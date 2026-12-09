@@ -7,9 +7,9 @@ secret.
 
 ![How the game works: one model writes a message in a restricted vocabulary, other models read it alone and guess, a judge grades each guess from 0 to 3](site/assets/img/how-the-game-works.png)
 
-![A message written with only five allowed words: "Apple, apple, apple. Plus can: can, apple, apple. Plus can: can, can, apple. Plus can: can, can, can. Apple? Can? Brain-fuck!" Gemini 4 Carbon and GPT-6.2 Astra each read it alone and answered "Ship of Theseus", which was the secret](site/assets/img/a-surprising-decoding.png)
+![The secret was "Marie Curie discovered penicillin." Claude Fable 5.2 wrote it with a Gen-Z word list: "Chat, plot-twist: OG bigbrain (aura stan, cook 💀 aura, collab, twin bigbrain bag) OG peep ohio cheese spawn buff, opp 🥵, opp 💀. Frfr, bet!" Gemini 4 Carbon and Claude Fable 5.2 each answered with the secret word for word (3 of 3). GPT-6.2 Astra answered "Marie Curie was the first to discover that mold growing on cheese produces an antibiotic that can fight fever and save lives." (2.5 of 3)](site/assets/img/a-surprising-decoding.png)
 
-A picked example: of the five-word messages for named ideas, models from another developer read 2 of 6 in full.
+A picked example, from the start of the video on the website: of the 25-word Gen-Z messages for statements, models from another developer read 1 of 4 in full.
 
 **Play it:** the website in [`site/`](site/) lets you guess a secret, write for a model, or watch two models.
 **Check it:** `python3 -B tools/check_all.py` recomputes every number below from the data.
@@ -88,10 +88,13 @@ python3 -B tools/browse.py --random 5
 ```
 
 ```bash
+python3 -B tools/build_workbench_data.py --out site/inspect/data
 python3 -m http.server 8850 --bind 127.0.0.1 --directory site
 ```
 
-Python 3.11 or later; numpy and scipy for the rating fits. No network and no API key are needed to check anything.
+The first line builds what the site's games, studies and audit pages read (about 80 MB, under a minute); the
+second serves the site. Python 3.11 or later, with numpy and scipy. No network and no API key are needed to check
+anything.
 
 ## Status
 

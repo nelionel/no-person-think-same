@@ -883,7 +883,7 @@ export async function renderGames(root, { core, store, route }) {
   let G;
   try { G = normalizeGameShard(await store.getGame(qid)); }
   catch (err) {
-    root.querySelector("#q-detail").innerHTML = `<div class="card"><p>Could not load <code>inspect/data/games/${esc(qid)}.json.gz</code> (${esc(err.message)}). Run <code>python3 -B tools/build_workbench_data.py</code> locally to generate workbench shards.</p></div>`;
+    root.querySelector("#q-detail").innerHTML = `<div class="card"><p>Could not load <code>inspect/data/games/${esc(qid)}.json.gz</code> (${esc(err.message)}). Run <code>python3 -B tools/build_workbench_data.py --out site/inspect/data</code> in the repository to build them.</p></div>`;
     return;
   }
 

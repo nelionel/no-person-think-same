@@ -336,7 +336,7 @@ export function renderStart(root, { core, store, route, avatar, openKeyDialog })
       <p class="lede">How a grade becomes a rating, and what effort does.</p>
       <div class="step-more">
         <a class="textlink" href="#method">The method &rarr;</a>
-        <a class="textlink" href="https://github.com/nelionel/universal-semantic-tunneling" target="_blank" rel="noopener">The code, the data and the audit files on GitHub &rarr;</a>
+        <a class="textlink" href="https://github.com/nelionel/no-person-think-same" target="_blank" rel="noopener">The code, the data and the audit files on GitHub &rarr;</a>
       </div>
     </section>`,
 

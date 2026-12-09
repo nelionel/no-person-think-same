@@ -149,7 +149,7 @@ export async function drawCharts(root) {
   root.appendChild(end);
   if (d.audit) {
     const own = document.createElement('div'); own.className = 'chart closing';
-    own.innerHTML = `<h3>We attacked our own first draft before publishing.</h3><p>The audit found ${d.audit.critical} critical and ${d.audit.major} major problems. <a href="https://github.com/nelionel/universal-semantic-tunneling/blob/main/KNOWN_ISSUES.md">Read what that leaves standing</a>.</p>`;
+    own.innerHTML = `<h3>We attacked our own first draft before publishing.</h3><p>The audit found ${d.audit.critical} critical and ${d.audit.major} major problems. <a href="https://github.com/nelionel/no-person-think-same/blob/main/KNOWN_ISSUES.md">Read what that leaves standing</a>.</p>`;
     root.appendChild(own);
   }
 }

@@ -1,16 +1,16 @@
 # The website
 
-One page. A visitor lands on it and plays the game with a model.
+One page with seven sections (Start, Findings, Studies, Ratings, Limits, Games, Method) and Play.
 
 ```bash
-python3 -m http.server 8850 --bind 127.0.0.1 --directory site     # then open http://127.0.0.1:8850/
+python3 -B tools/build_workbench_data.py --out site/inspect/data   # what Games, Studies and Limits read (not in the repository)
+python3 -m http.server 8850 --bind 127.0.0.1 --directory site      # then open http://127.0.0.1:8850/
 ```
 
 ## Put it online
 
-The site is a folder of static files with relative links, so any static host serves it as it is. With GitHub Pages:
-in the repository's Settings, under Pages, choose "Deploy from a branch", branch `main`, folder `/ (root)`. The
-page at the root of the repository sends visitors on to `site/`. Nothing is published until someone does that.
+The site is a folder of static files with relative links, so any static host serves it as it is, once
+`inspect/data/` has been built as above.
 
 ## What a visitor can do
 
@@ -27,7 +27,8 @@ A key stays in the browser and goes only to the provider it belongs to (OpenRout
 
 | Part | What it is |
 |---|---|
-| `index.html`, `assets/css/home.css`, `assets/js/home.js` | the page and the three ways to play |
+| `index.html`, `assets/css/ust.css`, `assets/js/app.js` and the modules it imports | the page: the top bar, the sections and Play |
+| `assets/css/home.css`, `assets/js/home.js` | an earlier one-page version, which `index.html` no longer loads |
 | `assets/js/charts.js`, `data/charts.json` | the plots; the numbers are written by `tools/build_site_charts.py` from `data/` |
 | `kit/` | the launch kit's stage: the characters, the mails, the judge, the recorded games. `kit/scenes/live.html` shows a game that was just played with the same scene the launch videos use |
 | `play/js/` | the game engine: the harness's prompts, cleaning, parsing and scoring in JavaScript, and the provider calls |
@@ -36,12 +37,17 @@ A key stays in the browser and goes only to the provider it belongs to (OpenRout
 
 ## The two pictures in the repository's README
 
-Both are frames of recorded scenes, cut to the stage. The second carries the scene's own title line as its heading, in place of the step number and caption of its last shot:
+The first is a frame of a recorded scene, cut to the stage:
 
 ```bash
 node site/tools/snap.mjs /site/kit/scenes/empathy.html --wait 2500 --seek 33 --wait 700 --out /tmp/how-the-game-works.png
-node site/tools/snap.mjs "/site/kit/scenes/game.html?game=theseus" --wait 2500 --seek 181.9 --wait 500 --do "(() => { const line = document.querySelector('.shot.title p').textContent; document.querySelectorAll('header .num').forEach((e) => { e.style.display = 'none'; }); document.querySelectorAll('header .caption').forEach((e) => { e.textContent = line; }); })()" --out /tmp/a-surprising-decoding.png
 ```
+
+The second, `assets/img/a-surprising-decoding.png`, is the frame at 24.0 s of `media/launch.330s.4k.hevc.mp4`, the end of the
+video's first game (Marie Curie), scaled to 1920 by 1080 pixels.
+
+The tab icon (`favicon.ico`, `apple-touch-icon.png`) is the judge of `kit/assets/js/avatars.js` without its gavel, drawn
+by `python3 -B site/tools/make_favicon.py site`.
 
 ## Check it
 

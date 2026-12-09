@@ -11,7 +11,7 @@ evaluation folders' texts (`evals/`), the targets and scoring examples (`harness
 
 You may share and adapt all of it, for any purpose, if you give credit, link to the licence and say what you
 changed. This credit is enough: "Universal Semantic Tunneling,
-https://github.com/nelionel/universal-semantic-tunneling, CC BY 4.0".
+https://github.com/nelionel/no-person-think-same, CC BY 4.0".
 
 The code (`harness/pst/`, `harness/tests/`, `tools/`, the scripts under `evals/` and `audit/`, and the
 website's code under `site/`) is under the MIT licence: see [LICENSE](LICENSE).

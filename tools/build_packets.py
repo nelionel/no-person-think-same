@@ -167,7 +167,7 @@ def build(eid: str) -> str:
     folder = ROOT / "evals" / eid
     parts = [f"# Review packet: {eid}", "",
              "One self-contained file for reviewing this evaluation without running code. Built by",
-             "`tools/build_packets.py`; do not edit. Repository: https://github.com/nelionel/universal-semantic-tunneling", "",
+             "`tools/build_packets.py`; do not edit. Repository: https://github.com/nelionel/no-person-think-same", "",
              "## A prompt you can use", "", "```text", REVIEW_PROMPT, "```", "",
              "## The evaluation", "", (folder / "README.md").read_text(encoding="utf-8").strip(), "",
              "## Output of the check script", "", "```text", run_check(folder), "```", "",

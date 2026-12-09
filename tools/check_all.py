@@ -29,6 +29,14 @@ import sys
 import time
 from pathlib import Path
 
+if sys.version_info < (3, 11):
+    sys.exit(f"tools/check_all.py needs Python 3.11 or later; this is {sys.version.split()[0]}")
+for _module in ("numpy", "scipy"):
+    try:
+        __import__(_module)
+    except ImportError:
+        sys.exit(f"tools/check_all.py needs numpy and scipy, and {_module} is missing: python3 -m pip install numpy scipy")
+
 ROOT = Path(__file__).resolve().parent.parent
 
 

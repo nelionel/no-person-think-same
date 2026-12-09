@@ -8,12 +8,12 @@ says what was claimed, what was done, and how to break it.
 ## The ten-minute path
 
 ```bash
-git clone https://github.com/nelionel/universal-semantic-tunneling && cd universal-semantic-tunneling
+git clone https://github.com/nelionel/no-person-think-same && cd no-person-think-same
 python3 -B tools/check_all.py            # recompute every number this repository prints; exit code 1 if any differs
 python3 -B tools/browse.py --random 5    # print five random games in full: target, message, guess, grade, reasons
 ```
 
-Python 3.11 or later. The checks use only the standard library, except the rating fits (numpy and scipy).
+Python 3.11 or later, with numpy and scipy (the rating fits, the site's numbers and one audit check use them).
 No network, no API key and no model call is needed to verify anything.
 
 Then read, in this order: [KNOWN_ISSUES.md](KNOWN_ISSUES.md) (what is wrong or weak, found by our own

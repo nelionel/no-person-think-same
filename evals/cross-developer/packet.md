@@ -1,7 +1,7 @@
 # Review packet: cross-developer
 
 One self-contained file for reviewing this evaluation without running code. Built by
-`tools/build_packets.py`; do not edit. Repository: https://github.com/nelionel/universal-semantic-tunneling
+`tools/build_packets.py`; do not edit. Repository: https://github.com/nelionel/no-person-think-same
 
 ## A prompt you can use
 
