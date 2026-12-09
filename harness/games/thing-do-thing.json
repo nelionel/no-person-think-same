@@ -1,0 +1,15 @@
+{
+  "id": "thing-do-thing",
+  "name": "Thing-Do-Thing",
+  "version": "v0",
+  "about": "The hard game: 20 of the 33 Person-Do-Thing words, one word for each basic job.",
+  "subset_of": "person-do-thing",
+  "words": {
+    "world": ["thing"],
+    "do": ["do", "go", "have", "make", "see", "say", "think", "want"],
+    "how": ["big", "good", "far", "many"],
+    "glue": ["and", "no", "in", "before", "more", "other", "same"]
+  },
+  "stands_for": null,
+  "table_shown_to": []
+}

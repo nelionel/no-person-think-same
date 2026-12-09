@@ -1,0 +1,25 @@
+{
+ "same_as_plan": 45,
+ "targets": 45,
+ "eligible_count_matches_plan": 45,
+ "selected_mean_counts": {
+  "3.0": 44,
+  "2.5": 1
+ },
+ "targets_with_ties_on_mean": 44,
+ "median_tied_on_mean": 32,
+ "max_tied_on_mean": 221,
+ "targets_decided_by_earliest_index": 17,
+ "variants_same_as_plan": {
+  "no_final_filter": 45,
+  "final_on_clue_only": 45,
+  "writer_excluded_only_at_same_effort": 45,
+  "writer_not_excluded": 45,
+  "kimi_not_excluded": 42,
+  "all_vocabularies": 45
+ },
+ "inputs_sha256": {
+  "site/review/data.json": "beb11156f08883c7c326826ef2373fdc7b699412f39f34b6f299efcda3033b3d",
+  "results/kimi-cot-free-v1/plan.json": "c7bcbed48321de98d1b56f8c124895d25ab2954b197668bfc288d0f6c2e84190"
+ }
+}

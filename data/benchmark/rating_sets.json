@@ -1,0 +1,93 @@
+[
+ {
+  "id": "low",
+  "label": "Low grid",
+  "combined_run": "lowgrid-20261117",
+  "source_runs": [
+   "coverage-20261117",
+   "coverage-read2-20261117",
+   "low-joiners-20261117"
+  ],
+  "assigned_readings": 5319,
+  "scored_readings": 4685,
+  "models": 28,
+  "questions": 45,
+  "scale": {
+   "centre": 100.0,
+   "per_tenfold": 40.0,
+   "sd_players": 30.0,
+   "sd_questions": 30.0,
+   "boot": 200
+  }
+ },
+ {
+  "id": "high",
+  "label": "High grid",
+  "combined_run": "highgrid-20261117",
+  "source_runs": [
+   "high-grid-p3-20261117",
+   "high-grid-p1-20261117",
+   "high-grid-p2-20261117",
+   "high-grid-p2-read2-20261117",
+   "high-grid-p1-read2-20261117",
+   "high-grid-p3-read2-20261117",
+   "high-joiners-p1-20261117",
+   "high-joiners-p2-20261117",
+   "high-joiners-p3-20261117",
+   "high-joiners-read-p1-20261117",
+   "high-joiners-read-p2-20261117",
+   "high-joiners-read-p3-20261117"
+  ],
+  "assigned_readings": 4652,
+  "scored_readings": 3962,
+  "models": 28,
+  "questions": 45,
+  "scale": {
+   "centre": 100.0,
+   "per_tenfold": 40.0,
+   "sd_players": 30.0,
+   "sd_questions": 30.0,
+   "boot": 200
+  }
+ },
+ {
+  "id": "all",
+  "label": "Pilot and calibration",
+  "combined_run": "combined-all-20261117",
+  "source_runs": [
+   "pilot-20261116",
+   "strings-nocount-20261117",
+   "calibration-20261117"
+  ],
+  "assigned_readings": 2108,
+  "scored_readings": 1593,
+  "models": 23,
+  "questions": 45,
+  "scale": {
+   "centre": 100.0,
+   "per_tenfold": 40.0,
+   "sd_players": 30.0,
+   "sd_questions": 30.0,
+   "boot": 500
+  }
+ },
+ {
+  "id": "cal",
+  "label": "Calibration run only*",
+  "combined_run": "calibration-20261117",
+  "source_runs": [
+   "calibration-20261117"
+  ],
+  "assigned_readings": 1656,
+  "scored_readings": 1201,
+  "models": 23,
+  "questions": 12,
+  "scale": {
+   "centre": 100.0,
+   "per_tenfold": 40.0,
+   "sd_players": 30.0,
+   "sd_questions": 30.0,
+   "boot": 500
+  }
+ }
+]

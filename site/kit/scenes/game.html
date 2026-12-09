@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="ust-page">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scene</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/avatar.css">
+<link rel="stylesheet" href="../assets/css/chat.css">
+<link rel="stylesheet" href="../assets/css/stage.css">
+<link rel="stylesheet" href="../assets/css/embed.css">
+</head>
+<body>
+<!-- Any game that has lines in data/narration.js: scenes/game.html?game=dilemma. The same parameters as the pages
+     that are named after one game: Space plays and pauses, the arrows step 2 s, ?t=12.5 opens at a moment, ?autoplay
+     starts, ?bare shows the stage alone at 1920 by 1080 (for tools/render_video.mjs), ?noscores leaves out the judge,
+     ?explain=full has each guesser read its whole explanation, ?quiz hides the secret, ?nodiagram leaves out the
+     picture of the setup, ?flow=rtl mirrors the third step. ?game=rules is the video of the rules. -->
+<div class="ust-frame"><div class="ust-stage" id="stage"></div></div>
+<script src="../data/games.js"></script>
+<script src="../data/short_games.js"></script>
+<script src="../data/launch_games.js"></script>
+<script src="../data/new_games.js" onerror="void 0"></script>
+<script src="../data/edit.js" onerror="void 0"></script>
+<script src="../data/narration.js"></script>
+<script src="../assets/audio/manifest.js" onerror="void 0"></script>
+<script src="../assets/audio/paced.js" onerror="void 0"></script>
+<script src="../assets/js/sprites.traced.js"></script>
+<script src="../assets/js/avatars.js"></script>
+<script src="../assets/js/chat.js"></script>
+<script src="../assets/js/figures.js"></script>
+<script src="../assets/js/narrator.js"></script>
+<script src="../assets/js/timeline.js"></script>
+<script src="../assets/js/scenes.js"></script>
+<script src="../assets/js/rules.js"></script>
+<script>
+  (function () {
+    var key = new URLSearchParams(location.search).get('game') || 'plato';
+    /* a thread video (t_image, t_erase ...) has a page of its own: go there, with the same moment and options */
+    if (/^t_[a-z]+$/.test(key)) { var q = new URLSearchParams(location.search); q.delete('game'); location.replace(key + '.html' + (String(q) ? '?' + q : '')); return; }
+    var known = Object.keys(window.UST_NARRATION.scenes);
+    document.title = 'Scene: ' + key;
+    UST.narrator.setBase('../');
+    if (known.indexOf(key) < 0) { document.getElementById('stage').textContent = 'No scene "' + key + '". There are: ' + known.join(', '); return; }
+    if (key === 'rules') UST.scenes.rules(document.getElementById('stage'));             /* the video of the rules is a scene of its own kind */
+    else UST.scenes.game(document.getElementById('stage'), key);
+  })();
+</script>
+</body>
+</html>

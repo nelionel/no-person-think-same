@@ -1,0 +1,7 @@
+/* SITE: the scene's control bar, as the website shows it: play, the slider, the time, the sound.
+   The kit's status line and its preview speeds are for the editor. */
+.ust-controls .tl-voice, .ust-controls .tl-speed { display: none; }
+.ust-controls { width: 100vw; font-size: 16px; gap: 16px; padding: 12px 18px; }
+.ust-controls button { width: 44px; height: 38px; font-size: 16px; }
+.ust-controls .tl-time { font-size: 16px; color: #f3f1ea; }
+html.ust-live .ust-controls .tl-mute { display: none; }

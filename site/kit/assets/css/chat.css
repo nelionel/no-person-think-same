@@ -1,0 +1,90 @@
+/* UST launch kit: a conversation. The rules of the two launch pictures (docs/launch/figures/make_figures.py),
+ * as parts that any page can use.
+ *
+ *   <div class="turn left">                       left: the user and the guessers.  right: the explainer.
+ *     <div class="speaker"><ust-avatar who="human" name="User"></ust-avatar></div>
+ *     <div class="box"><div class="say">Plain English that somebody says. <b>“The secret.”</b></div></div>
+ *   </div>
+ *
+ *   .say       plain English that somebody says: the serif, 22px
+ *   .caveman   caveman or bear talk: the mono, 19px; <s> is a word the cleaning step deleted; .rest is the orange note
+ *   .caption   the picture's own words: the sans, green
+ *
+ * Sizes follow --chat (1 by default), so a video stage can enlarge a whole conversation with one number.
+ */
+.turn { --c: var(--chat, 1); display: grid; grid-template-columns: calc(96px * var(--c)) auto; column-gap: calc(22px * var(--c)); justify-content: start; align-items: center; min-height: calc(106px * var(--c)); }
+.turn.right { grid-template-columns: auto calc(96px * var(--c)); justify-content: end; }
+.turn.right .speaker { order: 2; }
+.turn.right .box { order: 1; }
+.speaker { display: flex; flex-direction: column; align-items: center; }
+.speaker ust-avatar { --av-unit: calc(8px * var(--c, 1)); }
+.speaker .av-name { margin-top: calc(4px * var(--c, 1)); font: 600 calc(16px * var(--c, 1)) / calc(18px * var(--c, 1)) var(--sans); }
+
+/* every box has the same colour, whoever speaks, and none is shorter than a character */
+.box { --c: var(--chat, 1); position: relative; max-width: calc(700px * var(--c)); min-height: calc(80px * var(--c)); display: flex; align-items: center;
+  padding: calc(13px * var(--c)) calc(18px * var(--c)) calc(14px * var(--c)); border: calc(1.5px * var(--c)) solid var(--ink); background: var(--tint);
+  box-shadow: calc(4px * var(--c)) calc(4px * var(--c)) 0 var(--line); margin-bottom: calc(4px * var(--c)); color: var(--ink); }
+/* the notch points at the character, which stands 9px above the middle of the box (its name is under it) */
+.box::before { content: ""; position: absolute; left: calc(-6.75px * var(--c)); top: calc(50% - 9px * var(--c)); width: calc(12px * var(--c)); height: calc(12px * var(--c)); margin-top: calc(-6px * var(--c));
+  background: inherit; border-left: calc(1.5px * var(--c)) solid var(--ink); border-bottom: calc(1.5px * var(--c)) solid var(--ink); transform: rotate(45deg); }
+.turn.right .box::before { left: auto; right: calc(-6.75px * var(--c)); border-left: 0; border-bottom: 0; border-top: calc(1.5px * var(--c)) solid var(--ink); border-right: calc(1.5px * var(--c)) solid var(--ink); }
+.box.plain::before { display: none; }
+
+.say { font: 400 calc(22px * var(--c, 1)) / 1.35 var(--serif); text-wrap: balance; }
+.say b { font-weight: 600; display: block; }                /* the secret is a block of its own, so its lines balance by themselves */
+.say.lines { white-space: nowrap; }                          /* fixed lines: the ask on one, the secret on the next, or both on one */
+.say.one b { display: inline; }
+.caveman { font: 400 calc(19px * var(--c, 1)) / 1.6 var(--mono); max-width: 56ch; }
+.caveman s { color: var(--struck); }
+.caveman .w[data-word] { white-space: nowrap; }                 /* a list entry such as plot-twist never breaks at its hyphen */
+.caveman .rest { color: var(--orange); white-space: nowrap; }  /* the note of how much is left out stays in one piece */
+.caption { font: 400 32px/48px var(--sans); color: var(--accent); white-space: nowrap; }
+.caption b { font-weight: 600; }
+
+/* several guessers with short answers, laid like bricks: two to a row, each row shifted half a brick */
+.bricks { display: flex; flex-direction: column; row-gap: 14px; }
+.bricks .row { display: flex; column-gap: 88px; }
+.bricks .row:nth-child(even) { margin-left: 155px; }
+.bricks .box { min-height: 0; }
+
+/* a message as a file: a title bar with a small sheet and the file's name, then the text (a scene has the explainer
+   write it and sends it to the guessers) */
+.box.file { flex-direction: column; align-items: stretch; padding: 0; background: var(--paper); border-width: calc(2px * var(--c)); }
+.box.file::before { display: none; }
+.box.file .file-bar { display: flex; align-items: center; gap: calc(8px * var(--c)); padding: calc(7px * var(--c)) calc(14px * var(--c)); border-bottom: calc(1.5px * var(--c)) solid var(--ink);
+  background: var(--tint); font: 600 calc(13px * var(--c)) / 1.2 var(--mono); white-space: nowrap; }
+.box.file .file-bar .len { margin-left: auto; padding-left: calc(18px * var(--c)); font-weight: 500; font-size: calc(11px * var(--c)); color: var(--muted); }
+.box.file .file-body { padding: calc(13px * var(--c)) calc(18px * var(--c)) calc(15px * var(--c)); }
+/* the file's mail in its title bar: white for message.txt (assets/js/chat.js colours a mail by the file it is) */
+.box.file .file-bar .mail { flex: none; display: inline-block; width: calc(22px * var(--c)); height: calc(15.5px * var(--c)); filter: none; }
+.box.file .file-bar .mail-svg { display: block; width: 100%; height: 100%; }
+.file-icon { --u: calc(1.5px * var(--c, 1)); flex: none; position: relative; display: inline-block; width: calc(11px * var(--c, 1)); height: calc(14px * var(--c, 1)); border: var(--u) solid var(--ink); background: var(--paper); }
+.file-icon::after { content: ""; position: absolute; right: calc(var(--u) * -1); top: calc(var(--u) * -1); width: calc(4px * var(--c, 1)); height: calc(4px * var(--c, 1)); background: var(--tint);
+  border-left: var(--u) solid var(--ink); border-bottom: var(--u) solid var(--ink); }
+
+/* a text that is read aloud (assets/js/timeline.js): gray until a word is said, black once it has been. The word
+   that is being said turns black from its left edge, as far as the voice has come (--p, 0 to 1), with a soft edge.
+   An emoji is a picture, not ink: a word that holds one (.pic) keeps the plain switch. */
+.w { transition: none; }
+.karaoke .w { color: var(--unsaid); }
+.karaoke .w.said { color: var(--ink); }
+.karaoke .w.now:not(.pic) { color: transparent; -webkit-background-clip: text; background-clip: text;
+  background-image: linear-gradient(90deg, var(--ink) calc(var(--p, 0) * 118% - 18%), var(--unsaid) calc(var(--p, 0) * 118%)); }
+.karaoke .w.now.pic { color: var(--ink); }
+.karaoke .w s, .karaoke s.w { opacity: 0.45; }               /* a deleted word stays red: paler before it is said */
+.karaoke .w.now s { opacity: calc(0.45 + 0.55 * var(--p, 0)); }
+.karaoke .w.said s, .karaoke s.w.said { opacity: 1; }
+
+/* a score, where a page chooses to show it (the launch pictures do not) */
+.score { display: inline-flex; align-items: center; gap: 6px; font: 600 13px/1 var(--sans); color: var(--muted); white-space: nowrap; }
+.score i { width: 10px; height: 10px; border: 1.5px solid var(--ink); background: var(--paper); display: inline-block; }
+.score i.on { background: var(--accent); border-color: var(--accent); }
+.score i.half { background: linear-gradient(90deg, var(--accent) 50%, var(--paper) 50%); }
+
+/* Plain grouped vocabulary, shared by the studio and the film. */
+.lex-groups { margin:0; display:grid; gap:20px; }
+.lex-groups > div { min-width:0; }
+.lex-groups dt { margin:0 0 .55em; font:600 .83em/1.15 var(--sans); color:var(--cut-green,var(--accent)); }
+.lex-terms { display:flex; flex-wrap:wrap; align-content:flex-start; align-items:baseline; gap:.35em .85em; margin:0; font-family:var(--mono); }
+.lex-word { white-space:nowrap; }
+.lex-word small { color:var(--muted); font:400 .8em var(--sans); }

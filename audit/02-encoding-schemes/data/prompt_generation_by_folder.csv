@@ -1,0 +1,197 @@
+folder,role,generation,n_prompt_files
+results/carbon-masking-2026-11-18,decoder,D2-no-counting/final reading rule,156
+results/carbon-masking-2026-11-18,evaluator,evaluator,69
+results/neon-edited-curie-v3,decoder,D2-no-counting/final reading rule,50
+results/neon-edited-curie-v3,evaluator,evaluator,42
+results/neon-humanity-v2,decoder,D2-no-counting/final reading rule,50
+results/neon-humanity-v2,evaluator,evaluator,28
+results/neon-masking-20261125,decoder,D2-no-counting/final reading rule,50
+results/neon-masking-20261125,evaluator,evaluator,38
+results/neon-small-perturbations-20261125,decoder,D2-no-counting/final reading rule,100
+results/neon-small-perturbations-20261125,evaluator,evaluator,73
+results/short-encoding-length-calibration-20261118,decoder,D2-no-counting/final reading rule,143
+results/short-encoding-length-calibration-20261118,encoder,"G3-final (no counting, small words named)",145
+results/short-encoding-length-calibration-20261118,evaluator,evaluator,113
+results/short-encodings-2026-11-18,decoder,D2-no-counting/final reading rule,36
+results/short-encodings-2026-11-18,encoder,"G3-final (no counting, small words named)",40
+results/short-encodings-2026-11-18,evaluator,evaluator,23
+results/short-encodings-followup-20261118,decoder,D2-no-counting/final reading rule,1771
+results/short-encodings-followup-20261118,encoder,"G3-final (no counting, small words named)",614
+results/short-encodings-followup-20261118,evaluator,evaluator,1391
+results/short-encodings-gen-z-20261121,decoder,D2-no-counting/final reading rule,177
+results/short-encodings-gen-z-20261121,encoder,G2-no-counting (small words not named),109
+results/short-encodings-gen-z-20261121,encoder,"G3-final (no counting, small words named)",75
+results/short-encodings-gen-z-20261121,evaluator,evaluator,252
+results/short-pdt-decodings-20261125,decoder,D2-no-counting/final reading rule,15
+results/short-pdt-decodings-20261125,evaluator,evaluator,12
+results/short-pdt-empathy-20261125,decoder,D2-no-counting/final reading rule,3
+results/short-pdt-empathy-20261125,encoder,"G3-final (no counting, small words named)",2
+results/short-pdt-five-families-20261125,decoder,D2-no-counting/final reading rule,3
+results/short-pdt-five-families-20261125,evaluator,evaluator,3
+results/short-pdt-precision-20261125,decoder,D2-no-counting/final reading rule,3
+results/short-pdt-precision-20261125,encoder,"G3-final (no counting, small words named)",2
+runs/calibration-20261117,decoder,D2-no-counting/final reading rule,740
+runs/calibration-20261117,encoder,"G3-final (no counting, small words named)",36
+runs/calibration-20261117,evaluator,evaluator,786
+runs/check-20261116,decoder,D1-pilot-or-common reading rule,3
+runs/check-20261116,encoder,G0/G1-pilot-or-common (counting allowed),2
+runs/check-20261116,evaluator,evaluator,3
+runs/coverage-20261117,decoder,D2-no-counting/final reading rule,2259
+runs/coverage-20261117,encoder,"G3-final (no counting, small words named)",90
+runs/coverage-20261117,evaluator,evaluator,1208
+runs/coverage-read2-20261117,decoder,D2-no-counting/final reading rule,2259
+runs/coverage-read2-20261117,encoder,"G3-final (no counting, small words named)",90
+runs/coverage-read2-20261117,evaluator,evaluator,1215
+runs/effort-20261117,decoder,D2-no-counting/final reading rule,1006
+runs/effort-20261117,encoder,"G3-final (no counting, small words named)",24
+runs/effort-20261117,evaluator,evaluator,1340
+runs/effort-probe-20261117,decoder,D2-no-counting/final reading rule,90
+runs/effort-probe-20261117,encoder,"G3-final (no counting, small words named)",21
+runs/effort-probe-20261117,evaluator,evaluator,95
+runs/effort-topup-a-20261117,decoder,D2-no-counting/final reading rule,38
+runs/effort-topup-a-20261117,encoder,"G3-final (no counting, small words named)",19
+runs/effort-topup-a-20261117,evaluator,evaluator,22
+runs/effort-topup-b-20261117,decoder,D2-no-counting/final reading rule,464
+runs/effort-topup-b-20261117,encoder,"G3-final (no counting, small words named)",24
+runs/effort-topup-b-20261117,evaluator,evaluator,438
+runs/frontier-probe-20261117,decoder,D2-no-counting/final reading rule,38
+runs/frontier-probe-20261117,encoder,"G3-final (no counting, small words named)",2
+runs/frontier-probe-20261117,evaluator,evaluator,62
+runs/frontier-r1-20261117,decoder,D2-no-counting/final reading rule,287
+runs/frontier-r1-20261117,encoder,"G3-final (no counting, small words named)",20
+runs/frontier-r1-20261117,evaluator,evaluator,439
+runs/frontier-r2-20261117,decoder,D2-no-counting/final reading rule,217
+runs/frontier-r2-20261117,encoder,"G3-final (no counting, small words named)",20
+runs/frontier-r2-20261117,evaluator,evaluator,139
+runs/frontier-r3-20261117,decoder,D2-no-counting/final reading rule,90
+runs/frontier-r3-20261117,encoder,"G3-final (no counting, small words named)",16
+runs/frontier-r3-20261117,evaluator,evaluator,21
+runs/frontier-r3low-20261117,decoder,D2-no-counting/final reading rule,58
+runs/frontier-r3low-20261117,encoder,"G3-final (no counting, small words named)",16
+runs/frontier-r3low-20261117,evaluator,evaluator,21
+runs/frontier-r4-20261117,decoder,D2-no-counting/final reading rule,133
+runs/frontier-r4-20261117,encoder,"G3-final (no counting, small words named)",20
+runs/frontier-r4-20261117,evaluator,evaluator,112
+runs/frontier-r4-b-20261117,decoder,D2-no-counting/final reading rule,25
+runs/frontier-r4-b-20261117,encoder,"G3-final (no counting, small words named)",13
+runs/frontier-r4-b-20261117,evaluator,evaluator,25
+runs/frontier-r4-readers-20261117,decoder,D2-no-counting/final reading rule,87
+runs/frontier-r4-readers-20261117,encoder,"G3-final (no counting, small words named)",20
+runs/frontier-r4-readers-20261117,evaluator,evaluator,119
+runs/grok-reader-20261117,decoder,D2-no-counting/final reading rule,1
+runs/grok-reader-20261117,encoder,"G3-final (no counting, small words named)",1
+runs/grok-reader-20261117,evaluator,evaluator,1
+runs/high-grid-p1-20261117,decoder,D2-no-counting/final reading rule,593
+runs/high-grid-p1-20261117,encoder,"G3-final (no counting, small words named)",30
+runs/high-grid-p1-20261117,evaluator,evaluator,293
+runs/high-grid-p1-read2-20261117,decoder,D2-no-counting/final reading rule,593
+runs/high-grid-p1-read2-20261117,encoder,"G3-final (no counting, small words named)",30
+runs/high-grid-p1-read2-20261117,evaluator,evaluator,357
+runs/high-grid-p2-20261117,decoder,D2-no-counting/final reading rule,588
+runs/high-grid-p2-20261117,encoder,"G3-final (no counting, small words named)",30
+runs/high-grid-p2-20261117,evaluator,evaluator,331
+runs/high-grid-p2-read2-20261117,decoder,D2-no-counting/final reading rule,588
+runs/high-grid-p2-read2-20261117,encoder,"G3-final (no counting, small words named)",30
+runs/high-grid-p2-read2-20261117,evaluator,evaluator,352
+runs/high-grid-p3-20261117,decoder,D2-no-counting/final reading rule,589
+runs/high-grid-p3-20261117,encoder,"G3-final (no counting, small words named)",30
+runs/high-grid-p3-20261117,evaluator,evaluator,283
+runs/high-grid-p3-read2-20261117,decoder,D2-no-counting/final reading rule,357
+runs/high-grid-p3-read2-20261117,encoder,"G3-final (no counting, small words named)",15
+runs/high-grid-p3-read2-20261117,evaluator,evaluator,169
+runs/high-joiners-p1-20261117,decoder,D2-no-counting/final reading rule,161
+runs/high-joiners-p1-20261117,encoder,"G3-final (no counting, small words named)",30
+runs/high-joiners-p1-20261117,evaluator,evaluator,114
+runs/high-joiners-p2-20261117,decoder,D2-no-counting/final reading rule,173
+runs/high-joiners-p2-20261117,encoder,"G3-final (no counting, small words named)",30
+runs/high-joiners-p2-20261117,evaluator,evaluator,125
+runs/high-joiners-p3-20261117,decoder,D2-no-counting/final reading rule,350
+runs/high-joiners-p3-20261117,encoder,"G3-final (no counting, small words named)",30
+runs/high-joiners-p3-20261117,evaluator,evaluator,237
+runs/high-joiners-read-p1-20261117,decoder,D2-no-counting/final reading rule,57
+runs/high-joiners-read-p1-20261117,encoder,"G3-final (no counting, small words named)",30
+runs/high-joiners-read-p1-20261117,evaluator,evaluator,29
+runs/high-joiners-read-p2-20261117,decoder,D2-no-counting/final reading rule,59
+runs/high-joiners-read-p2-20261117,encoder,"G3-final (no counting, small words named)",30
+runs/high-joiners-read-p2-20261117,evaluator,evaluator,26
+runs/high-joiners-read-p3-20261117,decoder,D2-no-counting/final reading rule,58
+runs/high-joiners-read-p3-20261117,encoder,"G3-final (no counting, small words named)",30
+runs/high-joiners-read-p3-20261117,evaluator,evaluator,24
+runs/irony-readers-20261117,decoder,D2-no-counting/final reading rule,1
+runs/irony-readers-20261117,encoder,"G3-final (no counting, small words named)",1
+runs/launch-readers-20261117,decoder,D2-no-counting/final reading rule,1
+runs/launch-readers-20261117,encoder,"G3-final (no counting, small words named)",1
+runs/launch-readers-20261117,evaluator,evaluator,2
+runs/low-joiners-20261117,decoder,D2-no-counting/final reading rule,527
+runs/low-joiners-20261117,encoder,"G3-final (no counting, small words named)",90
+runs/low-joiners-20261117,evaluator,evaluator,408
+runs/low-medium-joiners-20261117,decoder,D2-no-counting/final reading rule,528
+runs/low-medium-joiners-20261117,encoder,"G3-final (no counting, small words named)",90
+runs/low-medium-joiners-20261117,evaluator,evaluator,368
+runs/matched-factorial-a-20261117,decoder,D2-no-counting/final reading rule,218
+runs/matched-factorial-a-20261117,encoder,"G3-final (no counting, small words named)",8
+runs/matched-factorial-a-20261117,evaluator,evaluator,97
+runs/matched-factorial-b-20261117,decoder,D2-no-counting/final reading rule,219
+runs/matched-factorial-b-20261117,encoder,"G3-final (no counting, small words named)",8
+runs/matched-factorial-b-20261117,evaluator,evaluator,110
+runs/matched-grok-g1-20261117,decoder,D2-no-counting/final reading rule,77
+runs/matched-grok-g1-20261117,encoder,"G3-final (no counting, small words named)",40
+runs/matched-grok-g1-20261117,evaluator,evaluator,43
+runs/matched-grok-g2-20261117,decoder,D2-no-counting/final reading rule,3
+runs/matched-grok-g2-20261117,encoder,"G3-final (no counting, small words named)",3
+runs/matched-grok-g2-20261117,evaluator,evaluator,2
+runs/matched-ladder-20261117,decoder,D2-no-counting/final reading rule,16
+runs/matched-ladder-20261117,encoder,"G3-final (no counting, small words named)",16
+runs/matched-ladder-20261117,evaluator,evaluator,226
+runs/matched-read-20261117,decoder,D2-no-counting/final reading rule,55
+runs/matched-read-20261117,encoder,"G3-final (no counting, small words named)",32
+runs/matched-read-20261117,evaluator,evaluator,772
+runs/matched-repeat-a-20261117,decoder,D2-no-counting/final reading rule,300
+runs/matched-repeat-a-20261117,encoder,"G3-final (no counting, small words named)",4
+runs/matched-repeat-a-20261117,evaluator,evaluator,209
+runs/matched-repeat-b-20261117,decoder,D2-no-counting/final reading rule,303
+runs/matched-repeat-b-20261117,encoder,"G3-final (no counting, small words named)",4
+runs/matched-repeat-b-20261117,evaluator,evaluator,339
+runs/matched-reread-a-20261117,decoder,D2-no-counting/final reading rule,8
+runs/matched-reread-a-20261117,encoder,"G3-final (no counting, small words named)",4
+runs/matched-reread-a-20261117,evaluator,evaluator,100
+runs/matched-reread-b-20261117,decoder,D2-no-counting/final reading rule,9
+runs/matched-reread-b-20261117,encoder,"G3-final (no counting, small words named)",4
+runs/matched-reread-b-20261117,evaluator,evaluator,115
+runs/matched-write-20261117,decoder,D2-no-counting/final reading rule,1539
+runs/matched-write-20261117,encoder,"G3-final (no counting, small words named)",32
+runs/matched-write-20261117,evaluator,evaluator,1138
+runs/max-grid-20261117,decoder,D2-no-counting/final reading rule,520
+runs/max-grid-20261117,encoder,"G3-final (no counting, small words named)",60
+runs/max-grid-20261117,evaluator,evaluator,234
+runs/max-grid-read2-20261117,decoder,D2-no-counting/final reading rule,53
+runs/max-grid-read2-20261117,encoder,"G3-final (no counting, small words named)",6
+runs/max-grid-read2-20261117,evaluator,evaluator,47
+runs/max-joiners-20261117,decoder,D2-no-counting/final reading rule,532
+runs/max-joiners-20261117,encoder,"G3-final (no counting, small words named)",60
+runs/max-joiners-20261117,evaluator,evaluator,333
+runs/pilot-20261116,decoder,D0-pilot-string-codes-allowed,31
+runs/pilot-20261116,decoder,D1-pilot-or-common reading rule,530
+runs/pilot-20261116,encoder,G0-pilot-string-codes-allowed,3
+runs/pilot-20261116,encoder,G0/G1-pilot-or-common (counting allowed),42
+runs/pilot-20261116,evaluator,evaluator,276
+runs/plato-grok-20261117,decoder,D2-no-counting/final reading rule,3
+runs/plato-grok-20261117,encoder,"G3-final (no counting, small words named)",1
+runs/plato-grok-20261117,evaluator,evaluator,7
+runs/plato-points-20261117,decoder,D2-no-counting/final reading rule,3
+runs/plato-points-20261117,encoder,"G3-final (no counting, small words named)",1
+runs/plato-points-20261117,evaluator,evaluator,7
+runs/smoke-models-20261116,decoder,D0-pilot-string-codes-allowed,2
+runs/smoke-models-20261116,decoder,D1-pilot-or-common reading rule,19
+runs/smoke-models-20261116,encoder,G0-pilot-string-codes-allowed,2
+runs/smoke-models-20261116,encoder,G0/G1-pilot-or-common (counting allowed),14
+runs/smoke-models-20261116,evaluator,evaluator,16
+runs/strings-20261117,decoder,D1-pilot-or-common reading rule,64
+runs/strings-20261117,encoder,G0/G1-pilot-or-common (counting allowed),3
+runs/strings-20261117,evaluator,evaluator,42
+runs/strings-nocount-20261117,decoder,D2-no-counting/final reading rule,64
+runs/strings-nocount-20261117,encoder,G2-no-counting (small words not named),3
+runs/strings-nocount-20261117,evaluator,evaluator,45
+runs/xhigh-grid-20261117,decoder,D2-no-counting/final reading rule,359
+runs/xhigh-grid-20261117,encoder,"G3-final (no counting, small words named)",60
+runs/xhigh-grid-20261117,evaluator,evaluator,418

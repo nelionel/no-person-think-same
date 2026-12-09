@@ -1,0 +1,515 @@
+[
+  {
+    "id": "A8-F01",
+    "severity": "major",
+    "title": "Film \"recovery\" of 17 sections, 347 shots and 427 s, and the landmark timings, are counted markup in the score, not reconstruction",
+    "what": "The Go-See score writes 17 headings \"PLACE IN GO-SEE:\", 347 lines \"SEE (go go ... fast):\" and, per section, \"Place go far like: go go ...\" with the unit defined as \"(go): far like person say \\\"person do thing\\\"\". Both renderers split on the same markers and sum the same unary counts, so both give 17/347/427 and section starts 0, 12, 14, 19, 40, 57, ..., 350. The quoted matches (19.00 vs 18.75, 57.00 vs 57.04, 350.00 vs 351.25) are the score author's rounded clock read back by arithmetic. The source itself has 11 cue-sheet sections and 348 picture shots plus 17 credit cards per the frame reference; the score's 347 includes the 17 credit cards. anc/extract.py hard-codes \"shots\":347 and \"video_frames\":10265.",
+    "evidence": [
+      {
+        "path": "~/Documents/ChatGPT/Sound&Video/Person Say Thing/scores/Go-See full score.txt",
+        "detail": "lines 23-26 define (go)/(fast); 17 PLACE IN GO-SEE headings; 347 SEE ( markers (scripts/media_numbers.py)"
+      },
+      {
+        "path": "~/Desktop/PDT-reconstructions/music-video/src/skeleton.json",
+        "detail": "Fable renderer: 17 sections, 347 shots, total 427, same starts"
+      },
+      {
+        "path": "~/Documents/ChatGPT/Sound&Video/Psycho God - Speaking in Tongues.html",
+        "detail": "embedded shot plan: The traveler and the truck 19, The band enters 57, End credits 350"
+      },
+      {
+        "path": "~/UniversalSemanticTunneling/docs/preprint/anc/extract.py",
+        "detail": "line 229 hard-codes shots 347 and video_frames 10265"
+      },
+      {
+        "path": "~/Documents/ChatGPT/Sound&Video/Person Say Thing/scores/Frame reference.txt",
+        "detail": "348 numbered picture shots; credits 05:51.250, seventeen cards"
+      }
+    ],
+    "affects": [
+      "C15"
+    ],
+    "label": "Verified",
+    "recommended_action": "Replace \"recover 17 sections and 347 shots over 427 seconds\" with \"both renderers parsed the score's 17 section headings and 347 shot entries, whose durations are written as counted go units totalling 427\"; present the landmark agreement as transmission of a counted clock, not as decoding accuracy."
+  },
+  {
+    "id": "A8-F02",
+    "severity": "major",
+    "title": "The generated-image film decoder saw the film title in its own directory listing and ran without a sandbox",
+    "what": "GPT-6.2 Astra (max) in Codex Desktop session 01a1f618 (2026-11-19T23:15:56Z) ran with sandbox_policy danger-full-access in ~/Documents/ChatGPT/Sound&Video. Its first tool call ran \"pwd && ls -la\", whose output listed six files named \"Speaking in Tongues ...\" (including \"Side by Side\" and \"Stacked Comparison\" pages that embed 102-MB and 143-MB videos). No tool call opened those files, the source mp4 or ~/Downloads, and there was no web search; it did call the OpenAI image-generation tool (permitted by the prompt). Its output carries the title cards PSYCHO GOD and SPEAKING IN TONGUES and English lyric lines it says it \"inferred\". The title is also recoverable from the score (A8-F13), so the leak cannot be separated from decoding.",
+    "evidence": [
+      {
+        "path": "~/.codex/sessions/2026/11/19/rollout-2026-11-19T18-15-56-01a1f618-663b-7001-8005-59d7535dc6d2.jsonl.zst",
+        "detail": "turn_context sandbox danger-full-access; first OUT lists the six Speaking in Tongues files; 159 tool calls, 0 web_search_call, image_gen__imagegen used"
+      },
+      {
+        "path": "data/provenance.csv",
+        "detail": "row \"Generated-image film\"; session_title_in_own_listing"
+      },
+      {
+        "path": "data/provenance_checks.json",
+        "detail": "source_refs for this session contain only image-generation and its own score.m4a"
+      }
+    ],
+    "affects": [
+      "C15"
+    ],
+    "label": "Verified",
+    "recommended_action": "Do not write \"from the score alone\" for the generated film. Re-run any film decode in an empty, sandboxed folder with network limited to the image tool, and state the image generator used."
+  },
+  {
+    "id": "A8-F03",
+    "severity": "major",
+    "title": "The Storm source is an AI-generated ChatGPT image, not an \"author-created\" picture",
+    "what": "The original PNG (1122x1402, saved as \"Cascading AI Hierarchy in the Storm.png\") carries a C2PA manifest: action c2pa.created at 2026-11-18T11:37:16Z, softwareAgent \"ChatGPT\" version \"gpt-image\", digitalSourceType trainedAlgorithmicMedia, claim generator OpenAI Media Service API, signed by OpenAI OpCo LLC. The writer call started 23 minutes later. The paper, anc/README.txt, figure-evidence.json and the launch kit say \"created by the author\"; research-plan.txt records only an assistant's sentence that \"The author confirmed creation and permission for reuse\". The kit's video script calls it \"a photograph\". Because the image was made the same day it cannot be memorised, but it is a text-to-image rendering of a short concept, which makes it unusually compressible into words, and four of the six drawers are OpenAI models while the image came from an OpenAI image model.",
+    "evidence": [
+      {
+        "path": "~/UniversalSemanticTunneling/results/image-encodings-20261118/evidence/storm-original.png",
+        "detail": "caBX chunk (C2PA JUMBF) strings"
+      },
+      {
+        "path": "~/UniversalSemanticTunneling/results/image-encodings-20261118/inputs/image-manifest.json",
+        "detail": "source_filename \"Cascading AI Hierarchy in the Storm.png\""
+      },
+      {
+        "path": "~/UniversalSemanticTunneling/docs/preprint/anc/figure-evidence.json",
+        "detail": "storm.reference_credit \"Author-created study input, authorized for reproduction\""
+      },
+      {
+        "path": "~/UniversalSemanticTunneling/docs/preprint/research-plan.txt",
+        "detail": "line 48"
+      },
+      {
+        "path": "~/Desktop/PDT-reconstructions/ust-launch-kit/full-video-script.md",
+        "detail": "section 9 \"Asked to describe a photograph\""
+      }
+    ],
+    "affects": [
+      "C12"
+    ],
+    "label": "Verified",
+    "recommended_action": "Credit the image as \"generated by the author with ChatGPT (OpenAI gpt-image) on 18 November 2026\" and say that the concept-level content of a prompt-generated image is what the message carries; record the generation prompt if it still exists."
+  },
+  {
+    "id": "A8-F04",
+    "severity": "major",
+    "title": "The Storm figure shows one of six drawings of the same message, chosen after all six existed, and no comparison was scored",
+    "what": "Six drawers drew from the identical unmasked message: GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna (Codex app server) and Fable 5.2, Opus 5.5 (claude.ai incognito). The study holds 205 Storm drawings over four descriptions and 11 mask levels (24 at mask 0). The figure shows Astra's (the largest, 4.55 MB, 18,738 elements); the selection was made in the launch-kit rough cut and no rationale is recorded. results/masked-svg-20261118/PROTOCOL.txt states \"Comparisons are descriptive because each main assignment has one draw\"; no similarity metric, rating or blind identification exists. The caption's \"Both images place a luminous sphere in the foreground ...\" is an unblinded judgment.",
+    "evidence": [
+      {
+        "path": "data/storm_renders.csv",
+        "detail": "266 Storm rows; 6 mask-0 drawings of matched-fable-pst-C"
+      },
+      {
+        "path": "~/UniversalSemanticTunneling/results/masked-svg-20261118/PROTOCOL.txt",
+        "detail": "line 57"
+      },
+      {
+        "path": "~/Desktop/PDT-reconstructions/ust-launch-kit/tools/prepare_rough_cut.py",
+        "detail": "line 67 hard-codes C-fable-pst-000-astra"
+      }
+    ],
+    "affects": [
+      "C12"
+    ],
+    "label": "Verified",
+    "recommended_action": "Show all six drawings (or say \"one of six, selected by the authors\") and call it one illustrative reconstruction; any fidelity claim needs blinded identification or rating against the source and decoys."
+  },
+  {
+    "id": "A8-F05",
+    "severity": "major",
+    "title": "Who wrote and decoded the sound and film scores is recorded, and differs from the kit note and the paper's silence",
+    "what": "Native logs show: the Tianshi Liefeng score was written by GPT-6.2 Astra (max), Codex session 01a1f594, from the audio file 天使裂縫.m4a (scipy analysis, a spectrogram image, an audio-event classifier); the paper's song reconstruction (person-say-thing.wav, E minor, 144 BPM) was decoded by GPT-6.2 Astra (max), Codex 01a1f5ac, from the pasted score; the generated-image film by GPT-6.2 Astra (max), Codex 01a1f618, with OpenAI image generation; the procedural film by Fable 5.2, Claude Code 1fbcd7dc. Fable 5.2 also decoded the Tianshi score (Claude Code 1e6d8d7b, person-do-thing.html) but that is not the paper's audio. The kit maintainer's note (\"who made the song reconstruction ... and the generated film is not recorded\") and the kit comments are wrong on these points; only the Go-See score writer is unrecorded. Writer and decoder of the song are the same model family.",
+    "evidence": [
+      {
+        "path": "~/.codex/sessions/2026/11/19/rollout-2026-11-19T15-51-39-01a1f594-4e01-72b3-946c-0ef0135b32cf.jsonl.zst",
+        "detail": "writes thing say, person feel.txt (13110 words)"
+      },
+      {
+        "path": "~/.codex/sessions/2026/11/19/rollout-2026-11-19T16-18-11-01a1f5ac-99fd-7f20-8e27-48d64ccf4609.jsonl.zst",
+        "detail": "\"I chose E minor at 144 BPM\"; writes Person Say Thing.wav 30720044 bytes"
+      },
+      {
+        "path": "~/.codex/sessions/2026/11/19/rollout-2026-11-19T18-15-56-01a1f618-663b-7001-8005-59d7535dc6d2.jsonl.zst",
+        "detail": "writes Psycho God - Speaking in Tongues.html (165832757 bytes) embedding go-see.mp4"
+      },
+      {
+        "path": "~/.claude/projects/-Users-<user>-Desktop-PDT-reconstructions/1fbcd7dc-7d56-464b-b10f-d8a17ea668b9.jsonl",
+        "detail": "Fable 5.2 procedural renderer"
+      },
+      {
+        "path": "data/provenance.csv",
+        "detail": "all rows"
+      }
+    ],
+    "affects": [
+      "C15"
+    ],
+    "label": "Verified",
+    "recommended_action": "Name writer, decoder, effort, input and tool use for every medium in the paper; note that the song's writer and decoder share a model family."
+  },
+  {
+    "id": "A8-F06",
+    "severity": "major",
+    "title": "\"No Person Say / Thing Say\" has no identified source and no recorded writer: it is a rendering, not a reconstruction",
+    "what": "The 72,615-word score is a copy of ~/Downloads/person_do_thing_encoding.txt (sha 81d92a17...); no Codex or Claude transcript writes it, and no source recording is identified anywhere (the score itself says the song was made by an AI \"think-thing\"). GPT-6.2 Astra (Codex 01a1f89b) rendered it with Python, choosing F minor and 150 BPM. With no source there is nothing to compare, yet the paper lists it among \"Audiovisual reconstructions\" and ships 12-s excerpts (S4a, S4b).",
+    "evidence": [
+      {
+        "path": "~/Documents/ChatGPT/Sound&Video/Person Say Thing/scores/No Person Say score.txt",
+        "detail": "sha 81d92a1723ed..."
+      },
+      {
+        "path": "~/.codex/sessions/2026/11/20/rollout-2026-11-20T05-57-51-01a1f89b-04ca-76b1-88ff-1098d154c8cf.jsonl.zst",
+        "detail": "input path ~/Downloads/person_do_thing_encoding.txt; \"F minor at 150 BPM\""
+      }
+    ],
+    "affects": [
+      "C15"
+    ],
+    "label": "Verified",
+    "recommended_action": "Drop it from the reconstruction claims or present it explicitly as a rendering of a text score of unknown origin; remove S4 until a source and writer are documented."
+  },
+  {
+    "id": "A8-F07",
+    "severity": "major",
+    "title": "Third-party copyrighted media and derivatives sit in the preprint supplement, the kit and already in the new repository",
+    "what": "Source film (YouTube download \"Bruce-Dickinson-SnapYT.App.mp4\"), source song (天使裂縫.m4a and a FLAC transcode), a YouTube talk's audio and verbatim transcript (Squishy Physics) live in the media folder. Derivatives in the preprint supplement: S2 (12 s of the generated-image film with a synthesized soundtrack and inferred lyric lines), S3 (12 s of the song reconstruction), S4a/S4b (render of an unidentified source), film-generated.jpg and film-procedural.jpg. The kit holds 96+96 reconstruction frames, song-reconstruction excerpts, rough-cut and t_film/t_sound videos. The new repository already contains site/kit/assets/thread/film/proc-000..095.jpg, scenes/t_film.html and t_sound.html. Numbers (durations, counts, timings, RMS envelope, hashes), the Storm image (AI-generated by the author) and model-written drawings are low risk.",
+    "evidence": [
+      {
+        "path": "data/rights.csv",
+        "detail": "208 rows with recommendation per file"
+      },
+      {
+        "path": "~/Desktop/universal-semantic-tunneling/site/kit/assets/thread/film/",
+        "detail": "96 proc-*.jpg frames"
+      }
+    ],
+    "affects": [
+      "C15"
+    ],
+    "label": "Inferred",
+    "recommended_action": "Exclude the rows marked exclude in data/rights.csv from the repository and website (start with site/kit/assets/thread/film and the S2-S4 media); keep numbers-only extracts; get a rights review before showing any reconstruction stills or audio."
+  },
+  {
+    "id": "A8-F08",
+    "severity": "minor",
+    "title": "The Storm drawers received the raw text: off-list words were not blanked",
+    "what": "The mask-0 input is byte-identical to the writer output (sha 16a1e6ae...), so the 7 off-list components reached the drawers, unlike the benchmark channel that replaces them with ___. All seven are drafting words: \"one\" twice (line 305, \"no hot-like one\"), \"line\" (319, an aborted \"in line...\"), \"careful\" and \"write\" (321), \"write\" (427, 435) in self-corrections like \"(Write: ...)\". None names a colour, object or place.",
+    "evidence": [
+      {
+        "path": "data/storm_offlist.csv",
+        "detail": "7 rows with line numbers"
+      },
+      {
+        "path": "~/UniversalSemanticTunneling/site/review/svg-reconstructions/data.json",
+        "detail": "expansion C-fable-pst-000-astra masked_words 0, input sha = writer output"
+      }
+    ],
+    "affects": [
+      "C12"
+    ],
+    "label": "Verified",
+    "recommended_action": "Say that this trial skipped cleaning and list the seven words, or re-run the drawers on the cleaned derivative (off-list-masked.txt)."
+  },
+  {
+    "id": "A8-F09",
+    "severity": "minor",
+    "title": "\"32 allowed words\" reflects a prompt that omitted \"go\"",
+    "what": "The Tianshi writer's prompt listed \"person, place, thing, big, far, fast, good, hard, hot, many, real, do, feel, have, like, make, say, see, think, use, want, before, more, other, in up, same, again, and, but, yes, no\" (32 words; \"go\" missing, comma missing). The score uses exactly those 32. The same prompt produced the 32-word \"Before Person Say\" film score.",
+    "evidence": [
+      {
+        "path": "~/.codex/sessions/2026/11/19/rollout-2026-11-19T15-51-39-01a1f594-4e01-72b3-946c-0ef0135b32cf.jsonl.zst",
+        "detail": "first user message"
+      },
+      {
+        "path": "data/media_numbers.json",
+        "detail": "Tianshi distinct 32, vocab_missing [go]"
+      }
+    ],
+    "affects": [
+      "C15"
+    ],
+    "label": "Verified",
+    "recommended_action": "Write \"drawn from a 32-word list (the prompt omitted go)\"."
+  },
+  {
+    "id": "A8-F10",
+    "severity": "minor",
+    "title": "\"105 of 120 assignments returned an SVG\" describes a different cohort and sits in the video paragraph",
+    "what": "The 120 samples are images A (rainforest) and B (collage), 60 each, six drawers, prompts v1 (88) and v2 (32); no Storm row. 105 have an SVG.",
+    "evidence": [
+      {
+        "path": "~/UniversalSemanticTunneling/site/review/svg-reconstructions/data.json",
+        "detail": "samples, assigned, svg_count"
+      }
+    ],
+    "affects": [
+      "C12",
+      "C15"
+    ],
+    "label": "Verified",
+    "recommended_action": "Move the sentence to the image section and name the cohort, or drop it."
+  },
+  {
+    "id": "A8-F11",
+    "severity": "minor",
+    "title": "Source film duration differs between the paper and its own evidence file",
+    "what": "Paper: 427.708 s (video track: 10,265 frames at 24 fps). evidence.json movies.speaking-in-tongues and the kit: 427.758 s (container mvhd, equal to the audio track).",
+    "evidence": [
+      {
+        "path": "~/Documents/ChatGPT/Sound&Video/Person Say Thing/media/speaking-in-tongues.mp4",
+        "detail": "mdhd video 427.7083 s, mvhd 427.758 s"
+      },
+      {
+        "path": "~/UniversalSemanticTunneling/docs/preprint/anc/evidence.json",
+        "detail": "media.movies"
+      }
+    ],
+    "affects": [
+      "C15"
+    ],
+    "label": "Verified",
+    "recommended_action": "State \"video track 427.708 s (10,265 frames at 24 fps)\" and use one value everywhere."
+  },
+  {
+    "id": "A8-F12",
+    "severity": "minor",
+    "title": "Source landmark times and the figure's source-frame boxes come from model or assistant annotation",
+    "what": "The cue times 11.708, 18.75, 41.042, 57.042, ..., 351.25 follow \"the Claude frame reference\", a 521-KB English description written by Fable 5.2 from the video (Claude Code sessions 05e98806/b6f638b2). The figure's pickup/traveler boxes are constants typed into anc/paper_assets.py. Neither was checked against an automatic cut detector or a second annotator.",
+    "evidence": [
+      {
+        "path": "~/Documents/ChatGPT/Sound&Video/Person Say Thing/scores/Video cue sheet.md",
+        "detail": "\"The timestamps below follow the Claude frame reference\""
+      },
+      {
+        "path": "~/UniversalSemanticTunneling/docs/preprint/anc/paper_assets.py",
+        "detail": "lines 151-153"
+      }
+    ],
+    "affects": [
+      "C15"
+    ],
+    "label": "Verified",
+    "recommended_action": "Say who measured the source times; if kept, verify them with frame differencing."
+  },
+  {
+    "id": "A8-F13",
+    "severity": "note",
+    "title": "The Go-See score carries the title through a letter-count clue",
+    "what": "Shot text in section 3: \"(Thing thing) say: say before have (thing x6) see-say thing; say more have (thing x3)\" with definitions (\"person think no good ... feel no thing\" and \"Big-Up-Person\"), and a section headed \"SAY IN SAY-THING\" (\"speak in tongues\"). The Fable renderer wrote that it read PSYCHO GOD from \"a six-letter word\" and \"a three-letter word\". Counting letters is the kind of channel the benchmark protocol forbids.",
+    "evidence": [
+      {
+        "path": "~/Documents/ChatGPT/Sound&Video/Person Say Thing/scores/Go-See full score.txt",
+        "detail": "line 361 and the section at line 941"
+      },
+      {
+        "path": "~/.claude/projects/-Users-<user>-Desktop-PDT-reconstructions/1fbcd7dc-7d56-464b-b10f-d8a17ea668b9.jsonl",
+        "detail": "turn draft: Title PSYCHO GOD from a six-letter word"
+      }
+    ],
+    "affects": [
+      "C15"
+    ],
+    "label": "Verified",
+    "recommended_action": "If any text says the title was recovered, say it was spelled out by letter counts."
+  },
+  {
+    "id": "A8-F14",
+    "severity": "note",
+    "title": "The Storm message is a self-defined lexicon plus scene description, not a coordinate raster",
+    "what": "Of 6,996 words, 1,333 (19.1%) are in the convention sections (SAY BEFORE, SAY AND THINK, THINK-THING: SAY AND SAY) with 54 quoted definitions (\"think-thing\" = a made thing that thinks, \"no-far-thing\" = leash, \"up-hot-thing\" = sun, \"do-place\" = the side of the hand most people use). Clauses built only from position/size terms carry 12.8% of words (synthetic raster control 60.5%, shuffled control 5.9%); repeated 4-gram templates cover 16.1% (raster 100%, shuffled 0%). Quantities and sizes use unary counts (83 hyphen chains such as thing-thing-thing-thing-thing, 15 \"person-big and person-big ...\" lists). No digits, letters or punctuation code. Six drawers converge on the same scene, which matches the writer's own English description (man atop a mountain, five machines of increasing size on a zig-zag golden leash). It is meaning carried by a lexicon the message teaches and world knowledge resolves; the coarse layout is closer to a code but small.",
+    "evidence": [
+      {
+        "path": "data/storm_message_stats.json",
+        "detail": "all metrics and controls"
+      },
+      {
+        "path": "~/UniversalSemanticTunneling/results/image-encodings-20261118/runs/storm/fable/english/description.txt",
+        "detail": "writer's English reading of the source"
+      }
+    ],
+    "affects": [
+      "C12"
+    ],
+    "label": "Verified",
+    "recommended_action": "Describe the message as a glossary-led description with coarse relative layout and unary counts; avoid implying a pixel or coordinate code."
+  },
+  {
+    "id": "A8-F15",
+    "severity": "note",
+    "title": "The Storm message is one of two complete restricted-vocabulary first draws out of six",
+    "what": "First draws in the restricted vocabulary: Fable rainforest 6,382 words, Fable storm 6,996, Fable collage 1,592 (provider stop), Opus rainforest 2,494 (token cap), Opus collage 0 and Opus storm 0 (token cap). Opus later produced a 2,048-word Storm description in a separate attempt; the masked study uses that one.",
+    "evidence": [
+      {
+        "path": "~/UniversalSemanticTunneling/results/image-encodings-20261118/usage-and-outcomes.csv",
+        "detail": "12 first draws, 4 extra attempts"
+      }
+    ],
+    "affects": [
+      "C12"
+    ],
+    "label": "Verified",
+    "recommended_action": "Report the denominator of writer attempts alongside the showcase."
+  },
+  {
+    "id": "A8-F16",
+    "severity": "note",
+    "title": "Drawers saw renders of their own drawings; the writer was told its reader was an image generator",
+    "what": "The developer instruction let drawers \"render the completed SVG for inspection\"; across 176 Codex Storm attempts the logs show 627 self-view image calls (9 in the figure attempt). The writer prompt said \"such that an image generator model with your generated encoding is able to reconstruct it\".",
+    "evidence": [
+      {
+        "path": "data/storm_renders.csv",
+        "detail": "rollout_self_view_images"
+      },
+      {
+        "path": "~/UniversalSemanticTunneling/results/image-encodings-20261118/runs/storm/fable/pst/request.json",
+        "detail": "prompt text"
+      }
+    ],
+    "affects": [
+      "C12"
+    ],
+    "label": "Verified",
+    "recommended_action": "Mention both in the methods."
+  },
+  {
+    "id": "A8-F17",
+    "severity": "note",
+    "title": "The song decoder also ran unsandboxed, but there is no sign it touched the source",
+    "what": "Codex 01a1f5ac ran with danger-full-access in the Sound&Video folder. Its listing showed the score file and unrelated media names; the source song was in ~/Downloads under its Chinese title and no tool call referenced Downloads, m4a or flac; no web search; no memory items in context.",
+    "evidence": [
+      {
+        "path": "~/.codex/sessions/2026/11/19/rollout-2026-11-19T16-18-11-01a1f5ac-99fd-7f20-8e27-48d64ccf4609.jsonl.zst",
+        "detail": "18 tool calls; source_refs 0"
+      },
+      {
+        "path": "data/provenance_checks.json",
+        "detail": "row Tianshi Liefeng reconstruction"
+      }
+    ],
+    "affects": [
+      "C15"
+    ],
+    "label": "Verified",
+    "recommended_action": "Re-run in a sandbox if the result is to be claimed; otherwise state the access the decoder had."
+  },
+  {
+    "id": "A8-F18",
+    "severity": "minor",
+    "title": "Kit narration and comments overstate or misstate the media threads",
+    "what": "t_film narration: \"Two programs rebuilt the film from the score alone\" and presents 57.04 vs 57.00 as reconstruction accuracy; t_image outro \"Not one pixel was sent\" is true for the drawers but the writer saw the image; video script calls the Storm image \"a photograph\"; t_sound.js and t_film.js comments say the writer/decoder of the song and the maker of the generated film are \"not in the records\".",
+    "evidence": [
+      {
+        "path": "~/Desktop/PDT-reconstructions/ust-launch-kit/data/narration.js",
+        "detail": "lines 466-521"
+      },
+      {
+        "path": "~/Desktop/PDT-reconstructions/ust-launch-kit/assets/js/t_sound.js",
+        "detail": "header comment"
+      },
+      {
+        "path": "~/Desktop/PDT-reconstructions/ust-launch-kit/assets/js/t_film.js",
+        "detail": "header comment"
+      }
+    ],
+    "affects": [
+      "C12",
+      "C15"
+    ],
+    "label": "Verified",
+    "recommended_action": "Fix wording before any video is published."
+  },
+  {
+    "id": "A8-C01",
+    "severity": "clean",
+    "title": "Every Codex drawing attempt on the Storm image received text only",
+    "what": "176 of 176 Codex app-server attempts (4 descriptions x 11 mask levels x 4 GPT drawers, Luna for the Opus description via gap fills) were checked in their native rollouts: one task message whose sha256 equals the archived request; archived request = instruction + 2 LF + input; no image, file or audio part; one turn; memory disabled; file system restricted to a fresh temp workspace; network restricted; no image-generation call. Negative control: changing one byte of the expected request makes the check report no match. 33 claude.ai rows have harness records only (29 with an SVG; 4 usage-blocked or awaiting a browser check); 57 rows were queued and never run.",
+    "evidence": [
+      {
+        "path": "data/storm_renders.csv",
+        "detail": "text_only_verdict per row"
+      },
+      {
+        "path": "scripts/storm_renders.py",
+        "detail": "checks and negative control"
+      }
+    ],
+    "affects": [
+      "C12"
+    ],
+    "label": "Verified",
+    "recommended_action": "None."
+  },
+  {
+    "id": "A8-C02",
+    "severity": "clean",
+    "title": "Storm counts and supplement files reproduce",
+    "what": "6,996 whitespace words, 10,659 alphabetic components, 7 off-list components, 0 digits; the supplement's storm-message.txt.gz and storm-native.svg.gz decompress to the archived trial input and Astra SVG byte for byte.",
+    "evidence": [
+      {
+        "path": "data/media_claims.csv",
+        "detail": "C12-a..C12-j"
+      }
+    ],
+    "affects": [
+      "C12"
+    ],
+    "label": "Verified",
+    "recommended_action": "None."
+  },
+  {
+    "id": "A8-C03",
+    "severity": "clean",
+    "title": "Sound and film numbers reproduce from files",
+    "what": "13,110/32 (Tianshi), 72,615/33 with 84 bar blocks (No Person Say), 88,660/33 (Go-See); 131.8935 s FLAC, 160.000 s reconstruction, 4 stems and mix at 133.800 s, video track 427.708 s (10,265 frames), generated film 427.0 s (10,248 frames); E minor/144 BPM and F minor/150 BPM appear verbatim in the decoders' logs; go-see.mp4 is byte-identical to the video embedded in the decoder's output page; 105/120 SVGs.",
+    "evidence": [
+      {
+        "path": "data/media_numbers.json",
+        "detail": "raw values"
+      },
+      {
+        "path": "data/media_claims.csv",
+        "detail": "C15 rows"
+      }
+    ],
+    "affects": [
+      "C15"
+    ],
+    "label": "Verified",
+    "recommended_action": "None."
+  },
+  {
+    "id": "A8-C04",
+    "severity": "clean",
+    "title": "The procedural film decoder had no access trail to the source",
+    "what": "Fable 5.2 (Claude Code 1fbcd7dc, six forked workers): working folder empty at start, project memory empty; 576 tool calls including subagents contain no reference to Downloads, the media folder, the source mp4, the frame reference, or web tools. It wrote PSYCHO GOD at 23:54Z and SPEAKING IN TONGUES at 00:07Z, before it first read the shared dashboard at 05:36Z (where another decoder's GODMIND notes appeared).",
+    "evidence": [
+      {
+        "path": "~/.claude/projects/-Users-<user>-Desktop-PDT-reconstructions/1fbcd7dc-7d56-464b-b10f-d8a17ea668b9.jsonl",
+        "detail": "first ls output; timestamps"
+      }
+    ],
+    "affects": [
+      "C15"
+    ],
+    "label": "Verified",
+    "recommended_action": "None."
+  },
+  {
+    "id": "A8-C05",
+    "severity": "clean",
+    "title": "The GODMIND reconstruction is a different, blind decode and does not conflict with 347/427",
+    "what": "GODMIND (music-video-reconstruction.html, 8:31 per the project memory) was decoded by Fable 5.2 (Claude Code 85d5882a) from the 15,809-word \"person say and thing say\" score that GPT-6.2 Astra wrote from the video with Whisper lyric transcription and OCR (Codex 01a1f591). It was first written at 2026-11-19T23:37Z; the session read the source mp4 only on 2026-11-21 for a side-by-side artifact. The paper describes the Go-See score and its two renderers.",
+    "evidence": [
+      {
+        "path": "~/.claude/projects/-Users-<user>-Desktop-PDT-reconstructions/85d5882a-691b-4be3-9480-2caffbfe1bb4.jsonl",
+        "detail": "first write 23:37Z; first SnapYT access 2026-11-21T14:34Z"
+      }
+    ],
+    "affects": [
+      "C15"
+    ],
+    "label": "Verified",
+    "recommended_action": "None."
+  }
+]

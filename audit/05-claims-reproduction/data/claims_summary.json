@@ -1,0 +1,202 @@
+{
+ "rows": 400,
+ "by_status": {
+  "reproduced": 311,
+  "reproduced-with-note": 81,
+  "external-unverified": 8
+ },
+ "by_level": {
+  "2": 241,
+  "3": 23,
+  "1": 136
+ },
+ "by_claim": {
+  "C1": {
+   "reproduced": 9,
+   "reproduced-with-note": 2
+  },
+  "C2": {
+   "reproduced": 37,
+   "reproduced-with-note": 6
+  },
+  "C3": {
+   "reproduced": 18,
+   "reproduced-with-note": 2
+  },
+  "C4": {
+   "reproduced": 18,
+   "reproduced-with-note": 2
+  },
+  "C5": {
+   "reproduced": 10,
+   "reproduced-with-note": 2
+  },
+  "C6": {
+   "reproduced": 12
+  },
+  "C7": {
+   "reproduced": 31,
+   "reproduced-with-note": 4
+  },
+  "C8": {
+   "reproduced-with-note": 25,
+   "external-unverified": 6
+  },
+  "C9": {
+   "reproduced-with-note": 27,
+   "reproduced": 7,
+   "external-unverified": 2
+  },
+  "C10": {
+   "reproduced": 16
+  },
+  "C11": {
+   "reproduced-with-note": 3,
+   "reproduced": 36
+  },
+  "C12": {
+   "reproduced": 6
+  },
+  "C13": {
+   "reproduced": 14
+  },
+  "C14": {
+   "reproduced": 41,
+   "reproduced-with-note": 2
+  },
+  "C15": {
+   "reproduced": 21,
+   "reproduced-with-note": 4
+  },
+  "other": {
+   "reproduced": 35,
+   "reproduced-with-note": 2
+  }
+ },
+ "auto_checked_rows": 381,
+ "auto_check_failures": 0,
+ "with_note_by_type": {
+  "wording-denominator": 10,
+  "model-judgment": 2,
+  "interpretation": 2,
+  "external-input": 49,
+  "inference-unit": 12,
+  "selection-posthoc": 5,
+  "protocol-drift": 2,
+  "refusal-handling": 2,
+  "monte-carlo": 2,
+  "rounding": 3,
+  "metadata-statement": 3,
+  "definition-scope": 1
+ },
+ "with_note_only_external_input": 41,
+ "with_note_substantive": 40,
+ "abstract_rows": [
+  {
+   "fragment": "comprises 28,469 reader assignments",
+   "printed": "28,469",
+   "recomputed": 28469,
+   "status": "reproduced",
+   "note": ""
+  },
+  {
+   "fragment": "across 29 models",
+   "printed": "29",
+   "recomputed": 29,
+   "status": "reproduced",
+   "note": ""
+  },
+  {
+   "fragment": "and 45 targets",
+   "printed": "45",
+   "recomputed": 45,
+   "status": "reproduced",
+   "note": ""
+  },
+  {
+   "fragment": "matched erasure experiment on 36 clues",
+   "printed": "36",
+   "recomputed": 36,
+   "status": "reproduced",
+   "note": ""
+  },
+  {
+   "fragment": "recovered 37 of 72 intact messages",
+   "printed": "37/72",
+   "recomputed": "37/72",
+   "status": "reproduced-with-note",
+   "note": "Denominator counts reads, not distinct messages: 36 distinct intact clues read twice / 36 distinct fully erased inputs read five times. 20 of the 37 successes rest on recorded blinded (Codex) statement judgments, 17 on exact/byte-exact matching."
+  },
+  {
+   "fragment": "0 of 180 fully erased messages",
+   "printed": "0/180",
+   "recomputed": "0/180",
+   "status": "reproduced-with-note",
+   "note": "Denominator counts reads, not distinct messages: 36 distinct intact clues read twice / 36 distinct fully erased inputs read five times."
+  },
+  {
+   "fragment": "On 130 cross-developer calibration readings",
+   "printed": "130",
+   "recomputed": 130,
+   "status": "reproduced",
+   "note": ""
+  },
+  {
+   "fragment": "44.6% of guesses matched their target",
+   "printed": "44.6%",
+   "recomputed": "44.62%",
+   "status": "reproduced",
+   "note": ""
+  },
+  {
+   "fragment": "15.2% expected under stratified label reassignment",
+   "printed": "15.2%",
+   "recomputed": "15.18%",
+   "status": "reproduced-with-note",
+   "note": "No eligible guess is accepted for any target other than its own; the expectation is the chance (mean 0.34) that a correct guess keeps its own label in strata of mean size 4.6, not an observed common-answer rate."
+  },
+  {
+   "fragment": "Across 23 models",
+   "printed": "23",
+   "recomputed": 23,
+   "status": "reproduced-with-note",
+   "note": "Count of models with low-grid PST-Elo and a no-filler NCRI value; depends on external NCRI inventory [Read by the original drafter; not re-verified]"
+  },
+  {
+   "fragment": "correlated with the NCRI (r=.90)",
+   "printed": ".90",
+   "recomputed": "0.9017",
+   "status": "reproduced-with-note",
+   "note": "Recomputed from external NCRI inputs [Read by the original drafter; not re-verified]; 95% Fisher interval .78-.96; 23 models from 5 developers (9 Anthropic, 9 OpenAI) are not independent observations."
+  },
+  {
+   "fragment": "A regression fitted to 21 earlier releases",
+   "printed": "21",
+   "recomputed": 21,
+   "status": "reproduced-with-note",
+   "note": "Membership depends on external release dates (cutoff 2026-11-01) [Read by the original drafter; not re-verified]"
+  },
+  {
+   "fragment": "overestimated GPT-6.2 Astra's low-effort rating by 20.6 points",
+   "printed": "20.6",
+   "recomputed": "20.58",
+   "status": "reproduced-with-note",
+   "note": "y-values recomputed from the raw joint ledger; x (NCRI 171, outside the 68.33-159.04 training range) external. Single retrospective extrapolation: 95% prediction interval 110.3-141.7, t=-2.74, p=.013 (df 19), cutoff and contrast chosen after the data."
+  },
+  {
+   "fragment": "full credit on 14 of 45 clues",
+   "printed": "14/45",
+   "recomputed": "14/45",
+   "status": "reproduced-with-note",
+   "note": "Clues were selected for perfect peer scores (44 of 45 had peer mean 3, chosen among 2-221 perfect clues per target)."
+  },
+  {
+   "fragment": "declined with target difficulty ... (rho=-.60)",
+   "printed": "-.60",
+   "recomputed": "-0.6002",
+   "status": "reproduced",
+   "note": ""
+  }
+ ],
+ "main_tex_sha256": "459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968"
+}

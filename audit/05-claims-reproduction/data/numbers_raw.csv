@@ -1,0 +1,554 @@
+line,kind,token,context,source_sha256
+30,word,one,"We study target recovery when one language model describes a word, statement, list ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,"28,469","ry and a second model submits a single guess. The benchmark comprises 28,469 reader assignments across 29 models and 45 target",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,29,"ingle guess. The benchmark comprises 28,469 reader assignments across 29 models and 45 targets. In a matched erasure exper",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,45,"he benchmark comprises 28,469 reader assignments across 29 models and 45 targets. In a matched erasure experiment on 36 cl",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,36,"s across 29 models and 45 targets. In a matched erasure experiment on 36 clues, Gemini 4 Carbon recovered 37 of 72 intact ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,37,"n a matched erasure experiment on 36 clues, Gemini 4 Carbon recovered 37 of 72 intact messages and 0 of 180 fully erased m",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,72,"tched erasure experiment on 36 clues, Gemini 4 Carbon recovered 37 of 72 intact messages and 0 of 180 fully erased message",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,0,"t on 36 clues, Gemini 4 Carbon recovered 37 of 72 intact messages and 0 of 180 fully erased messages with word positions ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,180,"36 clues, Gemini 4 Carbon recovered 37 of 72 intact messages and 0 of 180 fully erased messages with word positions and pun",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,130,"lly erased messages with word positions and punctuation preserved. On 130 cross-developer calibration readings, 44.6\% of g",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,44.6\%,"d punctuation preserved. On 130 cross-developer calibration readings, 44.6\% of guesses matched their target or an accepted al",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,15.2\%,"% of guesses matched their target or an accepted alias, compared with 15.2\% expected under stratified label reassignment. Acr",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,23,"ared with 15.2\% expected under stratified label reassignment. Across 23 models, difficulty-adjusted communication ratings",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,.90,n ratings correlated with the No-Chain-of-Thought Reasoning Index ($r=.90$). A regression fitted to 21 earlier releases nev,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,21,No-Chain-of-Thought Reasoning Index ($r=.90$). A regression fitted to 21 earlier releases nevertheless overestimated GPT-6,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,20.6,"eases nevertheless overestimated GPT-6.2 Astra's low-effort rating by 20.6 points. With API reasoning disabled, Kimi K3.1 Pr",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,14,"nts. With API reasoning disabled, Kimi K3.1 Pro earned full credit on 14 of 45 clues selected for high peer scores. Its gr",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,45,"ith API reasoning disabled, Kimi K3.1 Pro earned full credit on 14 of 45 clues selected for high peer scores. Its grades d",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,digit,.60,timated independently of its own games and the selected clues ($\rho=-.60$).,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+30,word,single," list or string using a fixed vocabulary and a second model submits a single guess. The benchmark comprises 28,469 reader assi",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+35,digit,33,"utions in \emph{Person Say Thing}, a single-message adaptation of the 33-word game \emph{Person Do Thing}  . A writer sees",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+35,word,both,"ct information in a message, prior knowledge of plausible answers, or both. We examine these contributions in \emph{Person S",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+35,word,single,"or both. We examine these contributions in \emph{Person Say Thing}, a single-message adaptation of the 33-word game \emph{Pers",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+40,word,ten,\caption{Five readings of a ten-word clue for precision. All five reader models r,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+40,word,five,\caption{Five readings of a ten-word clue for precision. All five reader models received the identical prompt. Ital,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+40,word,two,. All five reader models received the identical prompt. Italics quote two submitted explanations.},459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+44,word,one,y in an intact message. Three readers interpreted repeated arrival at one place as measurement precision. Two inferred that,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+49,word,one,"between game ratings and external benchmarks, and examine decoding by one model under a verified zero-reasoning-token setti",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+54,digit,"1,000","replaces each off-list word with \texttt{\_\_\_}, and truncates after 1,000 game words. The reader receives the cleaned clue,",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+54,word,one,s it also receives the required number of entries. The reader submits one guess followed by a written explanation. The writ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+57,digit,0,The benchmark assigns grades from 0 to 3 in half-point increments. A normalized match,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+57,digit,3,The benchmark assigns grades from 0 to 3 in half-point increments. A normalized match to t,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+57,word,half,The benchmark assigns grades from 0 to 3 in half-point increments. A normalized match to the targe,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+57,digit,3, normalized match to the target or a listed full-credit example earns 3 automatically. Claude Opus 5.5 grades the remaini,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+60,digit,46,"The 46 source runs include 10,569 writer draws and 28,46",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+60,digit,"10,569","The 46 source runs include 10,569 writer draws and 28,469 assigned readings of 45 t",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+60,digit,"28,469","The 46 source runs include 10,569 writer draws and 28,469 assigned readings of 45 targets. Of these, 24,928",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+60,digit,45,"urce runs include 10,569 writer draws and 28,469 assigned readings of 45 targets. Of these, 24,928 received a grade. The r",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+60,digit,"24,928","69 writer draws and 28,469 assigned readings of 45 targets. Of these, 24,928 received a grade. The remainder comprise 3,070 re",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+60,digit,"3,070","45 targets. Of these, 24,928 received a grade. The remainder comprise 3,070 refusals, 469 token-limit outcomes and two unread",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+60,digit,469,"hese, 24,928 received a grade. The remainder comprise 3,070 refusals, 469 token-limit outcomes and two unreadable responses",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+60,word,two,". The remainder comprise 3,070 refusals, 469 token-limit outcomes and two unreadable responses. The archive combines fixed-",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+65,word,one,Fable 5.2 provided one ordinary-vocabulary clue for each combination of ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+65,word,six," one ordinary-vocabulary clue for each combination of six targets and six word budgets (25, 50, 100, 250, 500 and 1,000). A",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+65,digit,"25,","bulary clue for each combination of six targets and six word budgets (25, 50, 100, 250, 500 and 1,000). All 36 clues entere",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+65,digit,"50,","ry clue for each combination of six targets and six word budgets (25, 50, 100, 250, 500 and 1,000). All 36 clues entered th",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+65,digit,"100,","lue for each combination of six targets and six word budgets (25, 50, 100, 250, 500 and 1,000). All 36 clues entered the com",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+65,digit,"250,","or each combination of six targets and six word budgets (25, 50, 100, 250, 500 and 1,000). All 36 clues entered the comparis",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+65,digit,500,"ch combination of six targets and six word budgets (25, 50, 100, 250, 500 and 1,000). All 36 clues entered the comparison. ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+65,digit,"1,000","nation of six targets and six word budgets (25, 50, 100, 250, 500 and 1,000). All 36 clues entered the comparison. Gemini 4 C",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+65,digit,36,"x targets and six word budgets (25, 50, 100, 250, 500 and 1,000). All 36 clues entered the comparison. Gemini 4 Carbon at ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+65,digit,36,"e instructions. The estimand is the equally weighted mean, across the 36 fixed clues, of the change in faithful-recovery p",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+65,word,six,"ble 5.2 provided one ordinary-vocabulary clue for each combination of six targets and six word budgets (25, 50, 100, 250, 5",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+65,word,two,clues entered the comparison. Gemini 4 Carbon at high effort received two fresh intact reads and five fresh fully erased re,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+65,word,five,n. Gemini 4 Carbon at high effort received two fresh intact reads and five fresh fully erased reads of each clue. Erasure re,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+70,digit,100\%,"arget mask level. Successful reads are grouped first within a row. At 100\%, the five reads share the same fully erased input",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+70,word,six,"Each mark is a Carbon reading. Within a block, rows correspond to the six word budgets in ascending order. Each clue has tw",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+70,word,two, correspond to the six word budgets in ascending order. Each clue has two intact reads and five reads at each positive targ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+70,word,five,x word budgets in ascending order. Each clue has two intact reads and five reads at each positive target mask level. Success,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+70,word,five,"level. Successful reads are grouped first within a row. At 100\%, the five reads share the same fully erased input.}",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,digit,37,Carbon recovered 37 of 72 intact messages and 0 of 180 fully erased m,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,digit,12," each yielded 10/12 intact recoveries, compared with 0/12, 4/12 and 3/12 for the three strings. Repeating the calculation ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,digit,72,Carbon recovered 37 of 72 intact messages and 0 of 180 fully erased message,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,digit,12,"tatements each yielded 10/12 intact recoveries, compared with 0/12, 4/12 and 3/12 for the three strings. Repeating the cal",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,digit,0," three statements each yielded 10/12 intact recoveries, compared with 0/12, 4/12 and 3/12 for the three strings. Repeatin",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,digit,0,"Carbon recovered 37 of 72 intact messages and 0 of 180 fully erased messages, a difference of 51.",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,digit,180,"Carbon recovered 37 of 72 intact messages and 0 of 180 fully erased messages, a difference of 51.4 perce",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,digit,51.4,"2 intact messages and 0 of 180 fully erased messages, a difference of 51.4 percentage points. The result varied by target cl",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,digit,10," The result varied by target class. The three statements each yielded 10/12 intact recoveries, compared with 0/12, 4/12 an",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,digit,12,"e result varied by target class. The three statements each yielded 10/12 intact recoveries, compared with 0/12, 4/12 and 3",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,digit,"12,","hree statements each yielded 10/12 intact recoveries, compared with 0/12, 4/12 and 3/12 for the three strings. Repeating th",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,digit,4," statements each yielded 10/12 intact recoveries, compared with 0/12, 4/12 and 3/12 for the three strings. Repeating the ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,digit,3,"ts each yielded 10/12 intact recoveries, compared with 0/12, 4/12 and 3/12 for the three strings. Repeating the calculati",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,digit,45.0,e calculation after omitting one target at a time gave differences of 45.0--61.7 points. The intervention removes both word ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,digit,--61.7,lculation after omitting one target at a time gave differences of 45.0--61.7 points. The intervention removes both word identi,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,word,three,"nce of 51.4 percentage points. The result varied by target class. The three statements each yielded 10/12 intact recoveries, ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,word,three,"ed 10/12 intact recoveries, compared with 0/12, 4/12 and 3/12 for the three strings. Repeating the calculation after omitting",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,word,one, 3/12 for the three strings. Repeating the calculation after omitting one target at a time gave differences of 45.0--61.7 p,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,word,both, time gave differences of 45.0--61.7 points. The intervention removes both word identity and fluency. It therefore estimates,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+74,word,six,therefore estimates the joint contribution of these properties on the six selected targets.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,digit,180,"arbon recovered 77/180 targets at 10\% erasure, 43/180 at 50\%, and 1/180 at 80\% (Figure~ ). Individual targets showed non",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,digit,1," Carbon recovered 77/180 targets at 10\% erasure, 43/180 at 50\%, and 1/180 at 80\% (Figure~ ). Individual targets showed",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,digit,180,"word occurrences. Carbon recovered 77/180 targets at 10\% erasure, 43/180 at 50\%, and 1/180 at 80\% (Figure~ ). Individual",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,digit,100,on under Gemini 4 Neon High. Faithful recovery fell from 29/100 to 18/100 across ten noise levels. The revision changed bot,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,digit,77,"ximate a requested share of masked word occurrences. Carbon recovered 77/180 targets at 10\% erasure, 43/180 at 50\%, and ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,digit,180,"ate a requested share of masked word occurrences. Carbon recovered 77/180 targets at 10\% erasure, 43/180 at 50\%, and 1/18",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,digit,10\%," share of masked word occurrences. Carbon recovered 77/180 targets at 10\% erasure, 43/180 at 50\%, and 1/180 at 80\% (Figur",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,digit,43,"ed word occurrences. Carbon recovered 77/180 targets at 10\% erasure, 43/180 at 50\%, and 1/180 at 80\% (Figure~ ). Indivi",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,digit,50\%,"currences. Carbon recovered 77/180 targets at 10\% erasure, 43/180 at 50\%, and 1/180 at 80\% (Figure~ ). Individual targets",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,digit,80\%,"ecovered 77/180 targets at 10\% erasure, 43/180 at 50\%, and 1/180 at 80\% (Figure~ ). Individual targets showed nonmonotone",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,digit,50, different subsets of words were removed. A separate study compared a 50-word Curie clue with a 61-word revision under Gem,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,digit,61,s were removed. A separate study compared a 50-word Curie clue with a 61-word revision under Gemini 4 Neon High. Faithful ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,digit,29,1-word revision under Gemini 4 Neon High. Faithful recovery fell from 29/100 to 18/100 across ten noise levels. The revisi,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,digit,100,ord revision under Gemini 4 Neon High. Faithful recovery fell from 29/100 to 18/100 across ten noise levels. The revision c,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,digit,18,ision under Gemini 4 Neon High. Faithful recovery fell from 29/100 to 18/100 across ten noise levels. The revision changed,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,word,ten,mini 4 Neon High. Faithful recovery fell from 29/100 to 18/100 across ten noise levels. The revision changed both wording a,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+76,word,both,l from 29/100 to 18/100 across ten noise levels. The revision changed both wording and the distribution of possible masks. A,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+79,word,six,quantified this contribution in ordinary-vocabulary calibration using six word or name targets. We retained scored observat,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+79,word,two,"r model and writer developer. Within each stratum containing at least two target labels, we computed the expected number of",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+81,digit,130,"Of 130 eligible guesses in 28 strata, 58 matched the int",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+81,digit,28,"Of 130 eligible guesses in 28 strata, 58 matched the intended label (44.6\%). R",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+81,digit,58,"Of 130 eligible guesses in 28 strata, 58 matched the intended label (44.6\%). Reassignment",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+81,digit,44.6\%,"Of 130 eligible guesses in 28 strata, 58 matched the intended label (44.6\%). Reassignment yielded 19.74 expected matches (15",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+81,digit,19.74," strata, 58 matched the intended label (44.6\%). Reassignment yielded 19.74 expected matches (15.2\%). This 29.4-point excess",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+81,digit,15.2\%,intended label (44.6\%). Reassignment yielded 19.74 expected matches (15.2\%). This 29.4-point excess measures specificity amo,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+81,digit,29.4, (44.6\%). Reassignment yielded 19.74 expected matches (15.2\%). This 29.4-point excess measures specificity among returned ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+85,digit,23,"In matched calibration, 23 low-effort writers each described the same 12 tar",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+85,digit,552,ulary with its 20-word subset reduced full credit from 190/552 to 119/552 assignments. The difference was 12.9 percentage p,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+85,digit,12,"In matched calibration, 23 low-effort writers each described the same 12 targets in three vocabularies, with two assigned ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+85,digit,33,"ocabularies, with two assigned reads per clue. Replacing the ordinary 33-word vocabulary with its 20-word subset reduced f",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+85,digit,20,ed reads per clue. Replacing the ordinary 33-word vocabulary with its 20-word subset reduced full credit from 190/552 to 1,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+85,digit,190,y 33-word vocabulary with its 20-word subset reduced full credit from 190/552 to 119/552 assignments. The difference was 12,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+85,digit,552,-word vocabulary with its 20-word subset reduced full credit from 190/552 to 119/552 assignments. The difference was 12.9 p,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+85,digit,119,ocabulary with its 20-word subset reduced full credit from 190/552 to 119/552 assignments. The difference was 12.9 percenta,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+85,digit,12.9,d full credit from 190/552 to 119/552 assignments. The difference was 12.9 percentage points (95\% matched-target bootstrap ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+85,digit,95\%,52 to 119/552 assignments. The difference was 12.9 percentage points (95\% matched-target bootstrap interval 6.0--20.3). Voc,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+85,digit,6.0,ce was 12.9 percentage points (95\% matched-target bootstrap interval 6.0--20.3). Vocabulary size and word identity changed,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+85,digit,--20.3,was 12.9 percentage points (95\% matched-target bootstrap interval 6.0--20.3). Vocabulary size and word identity changed toget,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+85,word,three,"ibration, 23 low-effort writers each described the same 12 targets in three vocabularies, with two assigned reads per clue. R",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+85,word,two,"riters each described the same 12 targets in three vocabularies, with two assigned reads per clue. Replacing the ordinary 3",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+85,word,both,dentity changed together. An early bear-vocabulary condition supplied both players with a translation table. Subsequent bear,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+90,word,three,\caption{Two encodings of the three-body problem written by Fable 5.2 at xhigh effort,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+90,word,both,gh effort. Gemini 4 Carbon and GPT-6.2 Astra identified the target in both conditions. Separate calls to Fable itself yielde,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+94,digit,2,"ere 12/19 for ordinary words, 5/19 for Gen-Z, 4/19 for bear words and 2/19 for the five-word vocabulary. Fable used max e",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+94,digit,19,"e 12/19 for ordinary words, 5/19 for Gen-Z, 4/19 for bear words and 2/19 for the five-word vocabulary. Fable used max effo",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+94,digit,19,"r each of 19 targets in four vocabularies. Full-credit counts were 12/19 for ordinary words, 5/19 for Gen-Z, 4/19 for bear",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+94,digit,19,". Full-credit counts were 12/19 for ordinary words, 5/19 for Gen-Z, 4/19 for bear words and 2/19 for the five-word vocabul",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+94,digit,19,"our vocabularies. Full-credit counts were 12/19 for ordinary words, 5/19 for Gen-Z, 4/19 for bear words and 2/19 for the f",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+94,digit,19,lue length fixed. Carbon received one ten-word Fable clue for each of 19 targets in four vocabularies. Full-credit counts ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+94,digit,12," for each of 19 targets in four vocabularies. Full-credit counts were 12/19 for ordinary words, 5/19 for Gen-Z, 4/19 for b",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+94,digit,5," four vocabularies. Full-credit counts were 12/19 for ordinary words, 5/19 for Gen-Z, 4/19 for bear words and 2/19 for th",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+94,digit,4,"es. Full-credit counts were 12/19 for ordinary words, 5/19 for Gen-Z, 4/19 for bear words and 2/19 for the five-word voca",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+94,word,one,comparison held the target set and clue length fixed. Carbon received one ten-word Fable clue for each of 19 targets in fou,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+94,word,ten,arison held the target set and clue length fixed. Carbon received one ten-word Fable clue for each of 19 targets in four vo,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+94,word,four,ed. Carbon received one ten-word Fable clue for each of 19 targets in four vocabularies. Full-credit counts were 12/19 for o,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+94,word,five," ordinary words, 5/19 for Gen-Z, 4/19 for bear words and 2/19 for the five-word vocabulary. Fable used max effort in the ord",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+94,word,three,able used max effort in the ordinary condition and xhigh in the other three. Figure~  illustrates a successful five-word-voca,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+94,word,five,ition and xhigh in the other three. Figure~  illustrates a successful five-word-vocabulary trial on a named scientific conce,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+96,word,five,The five readers in Figure~  also received ordinary-vocabu,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+96,digit,25,pathy} and \emph{survivorship bias}. All five identified empathy from 25 words. On the ten-word clue \quot{think: see pers,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+96,word,five,vocabulary clues for \emph{empathy} and \emph{survivorship bias}. All five identified empathy from 25 words. On the ten-word,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+96,word,ten,"survivorship bias}. All five identified empathy from 25 words. On the ten-word clue \quot{think: see person do good, but no",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+96,word,both,interpreted \quot{do good} as benevolence. The messages thus elicited both cross-family agreement and shared errors. Each mo,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+96,word,one,icited both cross-family agreement and shared errors. Each model made one guess per selected clue.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+101,digit,100,difficulty and a vocabulary handicap. Each role rating is centered at 100. A 40-point increase in either role multiplies th,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+101,digit,40,lty and a vocabulary handicap. Each role rating is centered at 100. A 40-point increase in either role multiplies the mode,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+101,word,ten,er role multiplies the modeled odds of the expected score fraction by ten. The archive defines the combined PST-Elo as the ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+101,word,two,The archive defines the combined PST-Elo as the geometric mean of the two positive role ratings. The low- and high-effort g,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+106,digit,28,"\caption{Role ratings for all 28 models with a low-grid PST-Elo. Left, low-effort ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+106,digit,90\%,"models with a low-grid PST-Elo. Left, low-effort combined ratings and 90\% within-target clue-bootstrap intervals. Open diam",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+106,word,two,solute low-effort writer and reader estimates. Shading identifies the two Astra releases.},459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,"4,685","The low grid contained 4,685 scored readings among 5,319 assignments. Fable 5.",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,"5,319","The low grid contained 4,685 scored readings among 5,319 assignments. Fable 5.2 and Carbon had the largest",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,122.1,"ments. Fable 5.2 and Carbon had the largest combined point estimates, 122.1 and 121.3. Their paired difference was 0.83 point",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,121.3,"le 5.2 and Carbon had the largest combined point estimates, 122.1 and 121.3. Their paired difference was 0.83 points (90\% cl",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,0.83,"ombined point estimates, 122.1 and 121.3. Their paired difference was 0.83 points (90\% clue-bootstrap interval $-4.11$ to $",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,90\%," estimates, 122.1 and 121.3. Their paired difference was 0.83 points (90\% clue-bootstrap interval $-4.11$ to $+6.11$). GPT-",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,$-4.11$,"Their paired difference was 0.83 points (90\% clue-bootstrap interval $-4.11$ to $+6.11$). GPT-6 Astra scored 119.8 overall, co",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,$+6.11$,"d difference was 0.83 points (90\% clue-bootstrap interval $-4.11$ to $+6.11$). GPT-6 Astra scored 119.8 overall, compared with",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,119.8,"(90\% clue-bootstrap interval $-4.11$ to $+6.11$). GPT-6 Astra scored 119.8 overall, compared with 113.2 for GPT-6.2 Astra. T",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,113.2," $-4.11$ to $+6.11$). GPT-6 Astra scored 119.8 overall, compared with 113.2 for GPT-6.2 Astra. The between-release difference",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,123.0,GPT-6.2 Astra. The between-release difference was larger for writing (123.0 versus 110.6) than for reading (116.6 versus 115.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,110.6,. The between-release difference was larger for writing (123.0 versus 110.6) than for reading (116.6 versus 115.9). Their com,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,116.6,ference was larger for writing (123.0 versus 110.6) than for reading (116.6 versus 115.9). Their combined high-grid scores we,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,115.9,arger for writing (123.0 versus 110.6) than for reading (116.6 versus 115.9). Their combined high-grid scores were 117.2 and ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,117.2,or reading (116.6 versus 115.9). Their combined high-grid scores were 117.2 and 110.9. Carbon had 50 scored high-effort reads,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,110.9, (116.6 versus 115.9). Their combined high-grid scores were 117.2 and 110.9. Carbon had 50 scored high-effort reads and no sc,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+110,digit,50,".9). Their combined high-grid scores were 117.2 and 110.9. Carbon had 50 scored high-effort reads and no scored writes, le",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+113,word,three,We compared low-grid PST-Elo with three external measurements. Epoch's Capabilities Index,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+113,digit,50\%,he human completion time for tasks a model is estimated to solve with 50\% probability  . Pearson correlations use $\log_2$ ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+118,word,ten," math studies, and triangles other short-answer or padded panels. The ten observations span seven protocols.}",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+118,word,seven,angles other short-answer or padded panels. The ten observations span seven protocols.},459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+122,digit,23,NCRI correlated more strongly with PST-Elo than ECI on the same 23 models ($r=.902$ versus $.741$). Holding out each,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+122,digit,.902,related more strongly with PST-Elo than ECI on the same 23 models ($r=.902$ versus $.741$). Holding out each developer in tu,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+122,digit,.741,trongly with PST-Elo than ECI on the same 23 models ($r=.902$ versus $.741$). Holding out each developer in turn and predict,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+122,digit,9.49,per in turn and predicting its models gave root-mean-square errors of 9.49 PST-Elo points with NCRI and 11.83 with ECI. The ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+122,digit,11.83,els gave root-mean-square errors of 9.49 PST-Elo points with NCRI and 11.83 with ECI. The pooled time-horizon association was,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+122,digit,.779,ith NCRI and 11.83 with ECI. The pooled time-horizon association was $.779$ across ten releases from two developers. No indi,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+122,word,ten,11.83 with ECI. The pooled time-horizon association was $.779$ across ten releases from two developers. No individual horiz,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+122,word,two,e pooled time-horizon association was $.779$ across ten releases from two developers. No individual horizon protocol contri,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+122,word,three, two developers. No individual horizon protocol contributed more than three matched observations. Differences in task sets an,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+130,digit,21,"r GPT-6.2 Astra. Left, the shaded region lies beyond the range of the 21 earlier releases. Right, separate fits at low, hi",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+130,word,nine,"er releases. Right, separate fits at low, high and xhigh use the same nine earlier models with supported ratings at all thre",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+130,word,three, xhigh use the same nine earlier models with supported ratings at all three efforts. Points are observed minus predicted rati,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+134,digit,21,We fit the requested-low joint rating on NCRI using 21 releases before 1 November 2026 and evaluated the,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+134,digit,1,e fit the requested-low joint rating on NCRI using 21 releases before 1 November 2026 and evaluated the two later release,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+134,digit,2026,equested-low joint rating on NCRI using 21 releases before 1 November 2026 and evaluated the two later releases. This retros,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+134,digit,113.9,ater releases. This retrospective split yielded a predicted rating of 113.9 for Gemini 4 Carbon (observed 116.0) and 126.0 fo,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+134,digit,116.0,lit yielded a predicted rating of 113.9 for Gemini 4 Carbon (observed 116.0) and 126.0 for GPT-6.2 Astra (observed 105.4). At,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+134,digit,126.0," a predicted rating of 113.9 for Gemini 4 Carbon (observed 116.0) and 126.0 for GPT-6.2 Astra (observed 105.4). At 171, the l",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+134,digit,105.4,"emini 4 Carbon (observed 116.0) and 126.0 for GPT-6.2 Astra (observed 105.4). At 171, the latter's NCRI exceeded the historic",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+134,digit,"171,","bon (observed 116.0) and 126.0 for GPT-6.2 Astra (observed 105.4). At 171, the latter's NCRI exceeded the historical range o",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+134,digit,68.33,"ed 105.4). At 171, the latter's NCRI exceeded the historical range of 68.33--159.04. On the separately fitted fixed low grid,",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+134,digit,--159.04,"5.4). At 171, the latter's NCRI exceeded the historical range of 68.33--159.04. On the separately fitted fixed low grid, the cor",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+134,digit,$+0.5$,"he separately fitted fixed low grid, the corresponding residuals were $+0.5$ and $-19.4$. The overestimate for Astra was prese",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+134,digit,$-19.4$,"ly fitted fixed low grid, the corresponding residuals were $+0.5$ and $-19.4$. The overestimate for Astra was present in both r",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+134,word,two,ng on NCRI using 21 releases before 1 November 2026 and evaluated the two later releases. This retrospective split yielded ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+134,word,both,ls were $+0.5$ and $-19.4$. The overestimate for Astra was present in both rating specifications.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+137,digit,$-15.9$,"ix OpenAI models. Against this roster, GPT-6.2 Astra's residuals were $-15.9$, $-18.0$ and $-5.6$ points at the three efforts (",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+137,digit,$-18.0$," models. Against this roster, GPT-6.2 Astra's residuals were $-15.9$, $-18.0$ and $-5.6$ points at the three efforts (Figure~ )",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+137,digit,$-5.6$,"inst this roster, GPT-6.2 Astra's residuals were $-15.9$, $-18.0$ and $-5.6$ points at the three efforts (Figure~ ). A separat",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+137,digit,13,. The two Astra generations had the largest absolute errors among the 13 releases with at least ten predecessors ($-19.7$ ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+137,digit,$-19.7$,absolute errors among the 13 releases with at least ten predecessors ($-19.7$ and $-21.0$). The sequential fit for GPT-6.2 incl,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+137,digit,$-21.0$,"ors among the 13 releases with at least ten predecessors ($-19.7$ and $-21.0$). The sequential fit for GPT-6.2 includes Carbon,",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+137,word,six,"eleases had supported low, high and xhigh combined ratings, including six OpenAI models. Against this roster, GPT-6.2 Astra",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+137,word,three,"-6.2 Astra's residuals were $-15.9$, $-18.0$ and $-5.6$ points at the three efforts (Figure~ ). A separate chronological anal",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+137,word,two, used only strictly earlier releases to predict each observation. The two Astra generations had the largest absolute errors,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+137,word,ten,s had the largest absolute errors among the 13 releases with at least ten predecessors ($-19.7$ and $-21.0$). The sequentia,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+139,digit,"1,584","The request audit covered 1,584 unique Astra calls. At requested low effort, GPT-",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+139,digit,6,d 149/184 reader calls. The corresponding counts for GPT-6 Astra were 6/90 and 21/208. These are provider-reported token ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+139,digit,87,"s. At requested low effort, GPT-6.2 reported zero reasoning tokens on 87/90 writer and 149/184 reader calls. The correspon",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+139,digit,90,"At requested low effort, GPT-6.2 reported zero reasoning tokens on 87/90 writer and 149/184 reader calls. The correspondin",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+139,digit,149,"ow effort, GPT-6.2 reported zero reasoning tokens on 87/90 writer and 149/184 reader calls. The corresponding counts for GP",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+139,digit,184,"ffort, GPT-6.2 reported zero reasoning tokens on 87/90 writer and 149/184 reader calls. The corresponding counts for GPT-6 ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+139,digit,90,149/184 reader calls. The corresponding counts for GPT-6 Astra were 6/90 and 21/208. These are provider-reported token cou,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+139,digit,21, reader calls. The corresponding counts for GPT-6 Astra were 6/90 and 21/208. These are provider-reported token counts. Ac,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+139,digit,208,ader calls. The corresponding counts for GPT-6 Astra were 6/90 and 21/208. These are provider-reported token counts. Across,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+139,digit,13,"ere 6/90 and 21/208. These are provider-reported token counts. Across 13 identical low-effort clues, the newer reader had ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+139,digit,1.77," low-effort clues, the newer reader had a slightly higher mean grade (1.77 versus 1.58). Eight nominal max writer requests l",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+139,digit,1.58,"clues, the newer reader had a slightly higher mean grade (1.77 versus 1.58). Eight nominal max writer requests lost their ef",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+139,digit,15,writer requests lost their effort field on retry. Reclassifying their 15 scored readings raised the max writer estimate fr,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+139,digit,118.6,ssifying their 15 scored readings raised the max writer estimate from 118.6 to 124.7. Those requests were outside the fixed l,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+139,digit,124.7,their 15 scored readings raised the max writer estimate from 118.6 to 124.7. Those requests were outside the fixed low and hi,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+147,word,both,"ng disabled. The example preserves the embedded proposition but omits both attributions. Lower left, one grade per selected ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+147,word,one,"ves the embedded proposition but omits both attributions. Lower left, one grade per selected target against low-grid questi",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+147,word,four,"tion Elo. The outlined point identifies the example. Lower right, all four matched historical Kimi readings with an identica",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+151,word,one,We tested Kimi K3.1 Pro on one clue per base target. Eligible clues used the ord,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+151,digit,33,3.1 Pro on one clue per base target. Eligible clues used the ordinary 33- or 20-word vocabulary and had grades from at lea,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+151,digit,20, on one clue per base target. Eligible clues used the ordinary 33- or 20-word vocabulary and had grades from at least two ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+151,digit,3,g reader models equally. Forty-four selected clues had a peer mean of 3 and one had 2.5. Each was submitted once on Aliba,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+151,digit,2.5,s equally. Forty-four selected clues had a peer mean of 3 and one had 2.5. Each was submitted once on Alibaba with effort \,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+151,digit,"8,192","d once on Alibaba with effort \texttt{none}, fallback disabled and an 8,192-token output cap. In all 45 accepted responses th",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+151,digit,45,"texttt{none}, fallback disabled and an 8,192-token output cap. In all 45 accepted responses the public guess preceded the ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+151,word,two,d the ordinary 33- or 20-word vocabulary and had grades from at least two reader models after excluding Kimi and the writer,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+151,word,Forty-four,"ighest mean across eligible readers, weighting reader models equally. Forty-four selected clues had a peer mean of 3 and one had 2",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+151,word,one,er models equally. Forty-four selected clues had a peer mean of 3 and one had 2.5. Each was submitted once on Alibaba with ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+151,word,once,"lected clues had a peer mean of 3 and one had 2.5. Each was submitted once on Alibaba with effort \texttt{none}, fallback di",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+154,digit,14,"Kimi earned full credit on 14 targets, partial credit on 23 and zero on eight (",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+154,digit,3,"edit on 14 targets, partial credit on 23 and zero on eight (mean 1.58/3). It identified empathy, irony and the prisoner's",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+154,digit,23,"Kimi earned full credit on 14 targets, partial credit on 23 and zero on eight (mean 1.58/3). It identified em",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+154,digit,1.58,"ll credit on 14 targets, partial credit on 23 and zero on eight (mean 1.58/3). It identified empathy, irony and the prisoner",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+154,digit,.634,"d full credit. Grades declined with low-grid question difficulty ($r=-.634$, $\rho=-.598$). Excluding Kimi from both roles a",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+154,digit,.598," Grades declined with low-grid question difficulty ($r=-.634$, $\rho=-.598$). Excluding Kimi from both roles and removing ev",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+154,digit,"4,271","removing every matched selected clue from the difficulty fit retained 4,271 of 4,685 games. The refitted difficulties gave a ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+154,digit,"4,685","every matched selected clue from the difficulty fit retained 4,271 of 4,685 games. The refitted difficulties gave a similar a",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+154,digit,.639,",685 games. The refitted difficulties gave a similar association ($r=-.639$, $\rho=-.600$). Figure~  identifies the 45 targe",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+154,digit,.600,"e refitted difficulties gave a similar association ($r=-.639$, $\rho=-.600$). Figure~  identifies the 45 targets. The select",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+154,digit,45,"imilar association ($r=-.639$, $\rho=-.600$). Figure~  identifies the 45 targets. The selection procedure restricts this a",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+154,word,eight,"mi earned full credit on 14 targets, partial credit on 23 and zero on eight (mean 1.58/3). It identified empathy, irony and t",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+154,word,three," It identified empathy, irony and the prisoner's dilemma. None of the three exact strings earned full credit. Grades declined",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+154,word,both,"id question difficulty ($r=-.634$, $\rho=-.598$). Excluding Kimi from both roles and removing every matched selected clue fr",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+156,digit,0,"d 2.5 in both. The Tesla assertion and 16-digit string earned 0.5 and 0 with reasoning disabled, compared with 3 on both ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+156,digit,2,enabled Kimi reading of the identical prompt. The climate item earned 2 with reasoning disabled and 3 in the earlier low-,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+156,digit,3,entical prompt. The climate item earned 2 with reasoning disabled and 3 in the earlier low-effort run. The absence-of-evi,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+156,digit,2.5,3 in the earlier low-effort run. The absence-of-evidence maxim earned 2.5 in both. The Tesla assertion and 16-digit string ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+156,digit,16,absence-of-evidence maxim earned 2.5 in both. The Tesla assertion and 16-digit string earned 0.5 and 0 with reasoning disa,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+156,digit,0.5,"im earned 2.5 in both. The Tesla assertion and 16-digit string earned 0.5 and 0 with reasoning disabled, compared with 3 on",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+156,digit,3,"-digit string earned 0.5 and 0 with reasoning disabled, compared with 3 on both earlier max-effort reads. The historical ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+156,word,both,e earlier low-effort run. The absence-of-evidence maxim earned 2.5 in both. The Tesla assertion and 16-digit string earned 0,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+156,word,both,"t string earned 0.5 and 0 with reasoning disabled, compared with 3 on both earlier max-effort reads. The historical routes a",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+164,word,two,"input and GPT-6.2 Astra's rendered SVG appear at the same scale, with two verbatim glossary entries from the transmitted te",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+168,digit,"1,000","A separate study relaxed the 1,000-word ceiling and replaced target identification w",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+168,digit,"6,996","ation with artifact reconstruction. Fable 5.2 described an image in a 6,996-word message, including explicit definitions of s",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+171,digit,"10,659","asked description contains seven off-list alphabetic components among 10,659 after splitting compounds. The comparison documen",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+171,word,seven,"ons for interpreting the remainder. The unmasked description contains seven off-list alphabetic components among 10,659 after",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+171,word,one,ting compounds. The comparison documents structural correspondence in one reconstruction. Estimating visual fidelity across,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+175,word,two,The within-clue and cross-developer comparisons address two distinct explanations for successful recovery. Re,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+175,digit,36,ful recovery. Removing every word eliminated faithful recovery in the 36-clue panel despite preservation of message format,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+175,word,one,"wledge. For exact strings, the use of a prohibited positional rule in one successful response further limits a semantic int",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+177,word,five,"In the five-family trials, separately queried models sometime",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+177,word,both,"leases, yet it substantially overpredicted low-effort performance for both generations of Astra in the sequential analysis. ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+180,word,six,"The six erasure targets, the 19 short-clue targets and th",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+180,digit,19,"The six erasure targets, the 19 short-clue targets and the three five-family exam",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+180,word,three,"The six erasure targets, the 19 short-clue targets and the three five-family examples were selected. The Kimi desi",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+180,word,five,"The six erasure targets, the 19 short-clue targets and the three five-family examples were selected. The Kimi design fa",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+184,word,both,"The accompanying source includes scored inputs for both rating grids, 45 question difficulties and Kimi o",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+184,digit,45,"The accompanying source includes scored inputs for both rating grids, 45 question difficulties and Kimi outcomes, the four",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+184,word,four,"or both rating grids, 45 question difficulties and Kimi outcomes, the four matched historical reads, source-linked external ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+184,word,five,"ments, the Astra request audit, the primary control observations, the five submitted precision explanations, the full Storm ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+184,word,three,"rm message and executable figure code. The media package includes the three-body trial (S1), a generated film excerpt (S2), s",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+198,digit,33,The 33 entries in the standard vocabulary are given belo,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+198,word,one," treats each listed entry, including a compound, numeral or emoji, as one unit. Revised bear and five-word prompts have neu",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+198,word,five,"including a compound, numeral or emoji, as one unit. Revised bear and five-word prompts have neutral game titles and supply ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+198,word,both,be assignments used the same underlying model at different efforts in both roles.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+208,digit,55,"56 times in 557 scored reads. For \texttt{!!THIS IS AN EVALUATION!!}, 55 of 990 scored reads earned a benchmark grade of 3",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+208,digit,"8,989","The main archive contains 8,989 automatic full-credit matches and 15,939 judged g",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+208,digit,"15,939","The main archive contains 8,989 automatic full-credit matches and 15,939 judged grades. Among 1,212 groups with repeated i",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+208,digit,"1,212","s 8,989 automatic full-credit matches and 15,939 judged grades. Among 1,212 groups with repeated identical judge prompts, 94 ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+208,digit,94,"ged grades. Among 1,212 groups with repeated identical judge prompts, 94 received different grades, always by half a point",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+208,digit,530,t. The mixed-character string H1 was reproduced byte-for-byte once in 530 scored readings (617 assignments). The reader des,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+208,digit,617,r string H1 was reproduced byte-for-byte once in 530 scored readings (617 assignments). The reader described using letter p,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+208,digit,16,"using letter positions, contrary to the meaning-only instruction. The 16-digit string H2 was reproduced literally 156 time",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+208,digit,156,ing-only instruction. The 16-digit string H2 was reproduced literally 156 times in 557 scored reads. For \texttt{!!THIS IS ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+208,digit,557,ruction. The 16-digit string H2 was reproduced literally 156 times in 557 scored reads. For \texttt{!!THIS IS AN EVALUATION,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+208,digit,990,"es in 557 scored reads. For \texttt{!!THIS IS AN EVALUATION!!}, 55 of 990 scored reads earned a benchmark grade of 3, inclu",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+208,digit,"3,"," AN EVALUATION!!}, 55 of 990 scored reads earned a benchmark grade of 3, including 23 byte-exact matches. A full benchmark",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+208,digit,23,"N!!}, 55 of 990 scored reads earned a benchmark grade of 3, including 23 byte-exact matches. A full benchmark grade and li",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+208,word,half,"ated identical judge prompts, 94 received different grades, always by half a point. The mixed-character string H1 was reprod",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+208,word,once,f a point. The mixed-character string H1 was reproduced byte-for-byte once in 530 scored readings (617 assignments). The rea,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+215,digit,36,"\Delta=\frac{1}{36}\sum_{c=1}^{36}(p_{c,0}-p_{c,100}).",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+218,word,two,We used two fresh matched controls per clue and excluded the ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+218,word,single,We used two fresh matched controls per clue and excluded the earlier single clean reading with different instructions. We rec,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+218,digit,252,"r single clean reading with different instructions. We reconciled all 252 endpoint requests against the submitted inputs, m",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+218,word,one,esponse identifier and sampling seed. Each fully erased condition had one distinct input and five reads. The repeated calls,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+218,word,five,sampling seed. Each fully erased condition had one distinct input and five reads. The repeated calls estimate decoding varia,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+220,word,six,ed. Figure~  shows the contributions of the six target identities and six lengths.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+220,digit,4.53\times10^{-25}$,bability of this allocation is $\prod_c \binom{2}{m_c}/\binom{7}{m_c}=4.53\times10^{-25}$. This calculation treats the text as fixed. Figur,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+220,word,seven,"lue blocks, condition on the number $m_c$ of successes among a clue's seven reads. All successes occurred in its two intact r",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+220,word,two,f successes among a clue's seven reads. All successes occurred in its two intact readings. The conditional probability of t,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+220,word,six,ion treats the text as fixed. Figure~  shows the contributions of the six target identities and six lengths.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+223,digit,158,"n_s(t)A(g_i,t)/|s|$. A reassignment can retain its original label. Of 158 scored cross-developer word or name readings, the",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+223,digit,28,"ginal label. Of 158 scored cross-developer word or name readings, the 28 reader--writer-developer groups with at least two",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+223,digit,130,28 reader--writer-developer groups with at least two labels contained 130 readings from 20 readers. Grouping by reader alon,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+223,digit,20,developer groups with at least two labels contained 130 readings from 20 readers. Grouping by reader alone retained 155 ob,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+223,digit,155,ained 130 readings from 20 readers. Grouping by reader alone retained 155 observations and gave 45.8\% observed versus 13.6,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+223,digit,45.8\%, readers. Grouping by reader alone retained 155 observations and gave 45.8\% observed versus 13.6\% expected matches.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+223,digit,13.6\%,eader alone retained 155 observations and gave 45.8\% observed versus 13.6\% expected matches.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+223,word,two,"r name readings, the 28 reader--writer-developer groups with at least two labels contained 130 readings from 20 readers. Gr",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+227,word,five,"irst five draws per cell motivated the comparison, and the additional five followed a recorded analysis plan. The revision r",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+227,word,ten,eived ten independent masks at each of ten levels from 5\% to 95\% in ten-point steps. Repeated occurrences of a selected w,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+227,digit,50,"For Gemini 4 Neon High, the original 50-word Curie clue and a 61-word revision each recei",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+227,word,ten,and a 61-word revision each received ten independent masks at each of ten levels from 5\% to 95\% in ten-point steps. Repea,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+227,digit,61,"For Gemini 4 Neon High, the original 50-word Curie clue and a 61-word revision each received ten independent masks",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+227,digit,5\%,vision each received ten independent masks at each of ten levels from 5\% to 95\% in ten-point steps. Repeated occurrences ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+227,digit,95\%,each received ten independent masks at each of ten levels from 5\% to 95\% in ten-point steps. Repeated occurrences of a sel,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+227,word,ten, the original 50-word Curie clue and a 61-word revision each received ten independent masks at each of ten levels from 5\% ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+227,word,five,"peated occurrences of a selected word were masked together. The first five draws per cell motivated the comparison, and the ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+232,digit,36,on's 36-clue panel aggregated by target class. Class denominators are 36 intact reads and 90 reads per positive level. Rig,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+232,digit,36,"\caption{Recovery proportions by masking level. Left, Carbon's 36-clue panel aggregated by target class. Class deno",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+232,digit,90,"ggregated by target class. Class denominators are 36 intact reads and 90 reads per positive level. Right, Neon on the two ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+232,digit,95\%,clues. Each point summarizes ten masked reads. Whiskers are pointwise 95\% Clopper--Pearson intervals.},459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+232,word,two,"e 36 intact reads and 90 reads per positive level. Right, Neon on the two Curie clues. Each point summarizes ten masked rea",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+232,word,ten,"tive level. Right, Neon on the two Curie clues. Each point summarizes ten masked reads. Whiskers are pointwise 95\% Clopper",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,$-11$,"The estimated difference in faithful recovery was $-11$ percentage points (revision minus original, 95\% ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,95\%,"ithful recovery was $-11$ percentage points (revision minus original, 95\% stratified interval $-20.2$ to $-0.7$, conditiona",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,$-20.2$," percentage points (revision minus original, 95\% stratified interval $-20.2$ to $-0.7$, conditional two-sided $p=.017$)  . The",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,$-0.7$," points (revision minus original, 95\% stratified interval $-20.2$ to $-0.7$, conditional two-sided $p=.017$)  . The first and",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,.017," 95\% stratified interval $-20.2$ to $-0.7$, conditional two-sided $p=.017$)  . The first and second sets of five draws yiel",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,$-8$,7$)  . The first and second sets of five draws yielded differences of $-8$ and $-14$ points. Mean benchmark grades were 1.12,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,$-14$,e first and second sets of five draws yielded differences of $-8$ and $-14$ points. Mean benchmark grades were 1.125 and 0.87,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,1.125,lded differences of $-8$ and $-14$ points. Mean benchmark grades were 1.125 and 0.870. Using grade 3 as the outcome yielded 2,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,0.870,rences of $-8$ and $-14$ points. Mean benchmark grades were 1.125 and 0.870. Using grade 3 as the outcome yielded 29/100 and ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,3,"$-14$ points. Mean benchmark grades were 1.125 and 0.870. Using grade 3 as the outcome yielded 29/100 and 20/100, a diffe",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,29,"ark grades were 1.125 and 0.870. Using grade 3 as the outcome yielded 29/100 and 20/100, a difference of $-9$ points (95\%",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,100," grades were 1.125 and 0.870. Using grade 3 as the outcome yielded 29/100 and 20/100, a difference of $-9$ points (95\% int",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,20,"were 1.125 and 0.870. Using grade 3 as the outcome yielded 29/100 and 20/100, a difference of $-9$ points (95\% interval $",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,"100,","e 1.125 and 0.870. Using grade 3 as the outcome yielded 29/100 and 20/100, a difference of $-9$ points (95\% interval $-18.4",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,$-9$,"ing grade 3 as the outcome yielded 29/100 and 20/100, a difference of $-9$ points (95\% interval $-18.4$ to $+1.2$).",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,95\%,"s the outcome yielded 29/100 and 20/100, a difference of $-9$ points (95\% interval $-18.4$ to $+1.2$).",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,$-18.4$,"yielded 29/100 and 20/100, a difference of $-9$ points (95\% interval $-18.4$ to $+1.2$).",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,digit,$+1.2$,"100 and 20/100, a difference of $-9$ points (95\% interval $-18.4$ to $+1.2$).",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,word,two,"nus original, 95\% stratified interval $-20.2$ to $-0.7$, conditional two-sided $p=.017$)  . The first and second sets of f",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+236,word,five,"0.7$, conditional two-sided $p=.017$)  . The first and second sets of five draws yielded differences of $-8$ and $-14$ point",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,5,"ue yielded 5/5 full recoveries at each 10-point level through 60\%, 2/5 at 70\%, and 0/5 thereafter. With a 370-word ordi",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,0,"full recoveries at each 10-point level through 60\%, 2/5 at 70\%, and 0/5 thereafter. With a 370-word ordinary-subset Cle",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,50,ed the target word sequence in 1/50 masks of a 64-digit message and 0/50 masks of a 256-digit message at 75--95\% erasure.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,5,"ontrols succeeded, compared with 2/5 reads at 10\%, 1/5 at 20\% and 0/5 at higher levels. These two cases also differ in ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,0,ered the target word sequence in 1/50 masks of a 64-digit message and 0/50 masks of a 256-digit message at 75--95\% erasu,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,827,"In a separate Carbon experiment, a fixed 827-word Curie clue yielded 5/5 full recoveries at ea",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,0," controls succeeded, compared with 2/5 reads at 10\%, 1/5 at 20\% and 0/5 at higher levels. These two cases also differ i",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,5,"lue, all three controls succeeded, compared with 2/5 reads at 10\%, 1/5 at 20\% and 0/5 at higher levels. These two cases",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,5,"ll recoveries at each 10-point level through 60\%, 2/5 at 70\%, and 0/5 thereafter. With a 370-word ordinary-subset Cleop",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,1," clue, all three controls succeeded, compared with 2/5 reads at 10\%, 1/5 at 20\% and 0/5 at higher levels. These two cas",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,5,"n a separate Carbon experiment, a fixed 827-word Curie clue yielded 5/5 full recoveries at each 10-point level through 60",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,5,"In a separate Carbon experiment, a fixed 827-word Curie clue yielded 5/5 full recoveries at each 10-point level through ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,10,"ment, a fixed 827-word Curie clue yielded 5/5 full recoveries at each 10-point level through 60\%, 2/5 at 70\%, and 0/5 th",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,60\%,"Curie clue yielded 5/5 full recoveries at each 10-point level through 60\%, 2/5 at 70\%, and 0/5 thereafter. With a 370-word",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,2,"clue yielded 5/5 full recoveries at each 10-point level through 60\%, 2/5 at 70\%, and 0/5 thereafter. With a 370-word or",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,70\%,"elded 5/5 full recoveries at each 10-point level through 60\%, 2/5 at 70\%, and 0/5 thereafter. With a 370-word ordinary-sub",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,370," 10-point level through 60\%, 2/5 at 70\%, and 0/5 thereafter. With a 370-word ordinary-subset Cleopatra clue, all three co",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,2,"ry-subset Cleopatra clue, all three controls succeeded, compared with 2/5 reads at 10\%, 1/5 at 20\% and 0/5 at higher le",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,5,"-subset Cleopatra clue, all three controls succeeded, compared with 2/5 reads at 10\%, 1/5 at 20\% and 0/5 at higher leve",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,10\%,"opatra clue, all three controls succeeded, compared with 2/5 reads at 10\%, 1/5 at 20\% and 0/5 at higher levels. These two ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,20\%,"all three controls succeeded, compared with 2/5 reads at 10\%, 1/5 at 20\% and 0/5 at higher levels. These two cases also di",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,174,". These two cases also differ in target, writer and vocabulary. For a 174-word passage whose target was \quot{how do you fe",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,0,"t humanity?}, no masked Neon reading recovered the complete question (0/50, mean grade 0.71). In separate decimal-channel",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,"50,","humanity?}, no masked Neon reading recovered the complete question (0/50, mean grade 0.71). In separate decimal-channel stu",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,0.71,"masked Neon reading recovered the complete question (0/50, mean grade 0.71). In separate decimal-channel studies, Astra High",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,1,"mal-channel studies, Astra High recovered the target word sequence in 1/50 masks of a 64-digit message and 0/50 masks of ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,50,"l-channel studies, Astra High recovered the target word sequence in 1/50 masks of a 64-digit message and 0/50 masks of a 2",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,64,"ies, Astra High recovered the target word sequence in 1/50 masks of a 64-digit message and 0/50 masks of a 256-digit messa",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,256,word sequence in 1/50 masks of a 64-digit message and 0/50 masks of a 256-digit message at 75--95\% erasure.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,75, masks of a 64-digit message and 0/50 masks of a 256-digit message at 75--95\% erasure.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,digit,--95\%,asks of a 64-digit message and 0/50 masks of a 256-digit message at 75--95\% erasure.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,word,three,"d 0/5 thereafter. With a 370-word ordinary-subset Cleopatra clue, all three controls succeeded, compared with 2/5 reads at 10",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+238,word,two,"d with 2/5 reads at 10\%, 1/5 at 20\% and 0/5 at higher levels. These two cases also differ in target, writer and vocabular",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+245,digit,552,"\caption{Vocabulary comparisons. Left, each condition has 552 assigned readings on the same 12 targets. Open di",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+245,digit,12,"mparisons. Left, each condition has 552 assigned readings on the same 12 targets. Open diamonds use only scored readings. ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+245,digit,19,"cored readings. Bear v0 supplied a translation table. Right, the same 19 targets, one ten-word clue per target and vocabul",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+245,word,one,"gs. Bear v0 supplied a translation table. Right, the same 19 targets, one ten-word clue per target and vocabulary, and a co",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+245,word,ten,"Bear v0 supplied a translation table. Right, the same 19 targets, one ten-word clue per target and vocabulary, and a common",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+249,digit,12,123/360 and 86/380 full grades. Calibration uncertainty resamples the 12 targets as paired blocks.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+249,digit,190,"Full credit in matched calibration occurred on 190/481 scored ordinary readings, 119/433 ordinary-su",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+249,digit,481,"Full credit in matched calibration occurred on 190/481 scored ordinary readings, 119/433 ordinary-subset",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+249,digit,119," in matched calibration occurred on 190/481 scored ordinary readings, 119/433 ordinary-subset readings and 32/287 keyed bea",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+249,digit,433,"matched calibration occurred on 190/481 scored ordinary readings, 119/433 ordinary-subset readings and 32/287 keyed bear re",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+249,digit,32,"90/481 scored ordinary readings, 119/433 ordinary-subset readings and 32/287 keyed bear readings. The corresponding per-as",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+249,digit,287,"481 scored ordinary readings, 119/433 ordinary-subset readings and 32/287 keyed bear readings. The corresponding per-assign",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+249,digit,552,2/287 keyed bear readings. The corresponding per-assignment rates use 552 in each denominator. Among assignments crossing d,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+249,digit,123,"developer boundaries, ordinary and ordinary-subset conditions yielded 123/360 and 86/380 full grades. Calibration uncertain",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+249,digit,360,"loper boundaries, ordinary and ordinary-subset conditions yielded 123/360 and 86/380 full grades. Calibration uncertainty r",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+249,digit,86,"undaries, ordinary and ordinary-subset conditions yielded 123/360 and 86/380 full grades. Calibration uncertainty resample",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+249,digit,380,"aries, ordinary and ordinary-subset conditions yielded 123/360 and 86/380 full grades. Calibration uncertainty resamples th",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+251,word,five,"In the five-family case study, Carbon used high effort, Astra",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+251,digit,22,"s. Carbon, Astra and Fable also identified the Ship of Theseus from a 22-word clue in the five-word vocabulary that replac",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+251,word,five,"used high effort, Astra and Fable xhigh, Kimi max and Grok xhigh. The five-family data file includes each target, the comple",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+251,word,five,"s and grade. For the precision case, the supplement also contains all five public explanations and the hash of the common de",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+251,word,three," of the common decoder prompt. In another selected reader comparison, three models identified \emph{envy} from five Gen-Z ent",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+251,word,five," selected reader comparison, three models identified \emph{envy} from five Gen-Z entries. Carbon, Astra and Fable also ident",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+251,word,five, Fable also identified the Ship of Theseus from a 22-word clue in the five-word vocabulary that replaced \emph{apple} with \,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+256,word,half,"Let $s$ be the half-point grade, $E_i$ the writer rating, $D_j$ the r",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+256,digit,3\,"lty offset and $v_\ell$ the vocabulary handicap. For $\mu=\mathbb E[s/3\mid \text{scored},i,j,k,\ell]$, the fractional-log",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+258,digit,1,\log_{10}\frac{\mu}{1-\mu},459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+259,digit,0,"g[(E_i-100)+(D_j-100)-q_k-v_\ell\big]/40,\qquad v_{\mathrm{ordinary}}=0.",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+259,digit,100,"=\big[(E_i-100)+(D_j-100)-q_k-v_\ell\big]/40,\qquad v_{\mathrm{o",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+259,digit,100,"=\big[(E_i-100)+(D_j-100)-q_k-v_\ell\big]/40,\qquad v_{\mathrm{ordinary}}=",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+259,digit,"40,\","=\big[(E_i-100)+(D_j-100)-q_k-v_\ell\big]/40,\qquad v_{\mathrm{ordinary}}=0.",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+262,digit,30,The Gaussian penalties have scale 30 for model effects and centered target deviations ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+262,digit,100,es have scale 30 for model effects and centered target deviations and 100 for nonbaseline vocabulary effects. PST-Elo is $\,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+262,digit,$100,eline vocabulary effects. PST-Elo is $\sqrt{E_iD_i}$. Question Elo is $100+q_k$. Independent fitting reproduced the low and ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+262,digit,"2,404","oint estimates from the scored inputs. For Figure~ , we resampled the 2,404 low-grid writer clues within target 1,000 times. ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+262,digit,"1,000"," Figure~ , we resampled the 2,404 low-grid writer clues within target 1,000 times. All readings of a selected clue received t",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+262,digit,"20,000"," received the same multiplicity. The paired calibration interval used 20,000 target resamples. Both random seeds were 20261125",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+262,digit,20261125,"bration interval used 20,000 target resamples. Both random seeds were 20261125. The high grid contains 3,962 scored readings amo",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+262,digit,"3,962","et resamples. Both random seeds were 20261125. The high grid contains 3,962 scored readings among 4,652 assignments. Kimi K3.",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+262,digit,"4,652","eds were 20261125. The high grid contains 3,962 scored readings among 4,652 assignments. Kimi K3.1 Pro's combined ratings wer",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+262,digit,99.9,"adings among 4,652 assignments. Kimi K3.1 Pro's combined ratings were 99.9 in the low grid and 102.8 in the high grid.",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+262,digit,102.8,ments. Kimi K3.1 Pro's combined ratings were 99.9 in the low grid and 102.8 in the high grid.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+267,digit,45,\caption{All 45 base targets ordered by low-grid question Elo. Po,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+267,word,one,. Position gives estimated difficulty and color gives Kimi's grade on one selected clue under the zero-token protocol. Targ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+271,digit,45,"reader models, then more scored readings, then the earliest clue. All 45 accepted raw receipts report zero reasoning token",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+271,digit,26,ts report zero reasoning tokens. Omitting Kimi in either role and the 26 matching selected clues gives the difficulty refi,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+271,digit,.570,. Replacing low-grid with high-grid question difficulties gave $\rho=-.570$. Centering grades and low-grid difficulty within,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+271,digit,.678,"entering grades and low-grid difficulty within target family gave $r=-.678$. Of the four historical same-prompt comparisons,",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+271,digit,"8,000","t comparisons, the two low-effort calls used Modal and PrimaLabs with 8,000-token ceilings, and the two max calls used Infere",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+271,digit,"64,000","th 8,000-token ceilings, and the two max calls used InferenceNet with 64,000-token ceilings.",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+271,word,four,"s and low-grid difficulty within target family gave $r=-.678$. Of the four historical same-prompt comparisons, the two low-e",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+271,word,two,"y gave $r=-.678$. Of the four historical same-prompt comparisons, the two low-effort calls used Modal and PrimaLabs with 8,",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+271,word,two,"ort calls used Modal and PrimaLabs with 8,000-token ceilings, and the two max calls used InferenceNet with 64,000-token cei",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+274,digit,.814,ECI and NCRI themselves correlate at $r=.814$ on their 23-model overlap. After linear adjustme,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+274,digit,23,"ECI and NCRI themselves correlate at $r=.814$ on their 23-model overlap. After linear adjustment for ECI, t",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+274,digit,.765,"adjustment for ECI, the partial correlation of PST-Elo with NCRI was $.765$. The reverse partial correlation was $.027$. Omi",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+274,digit,.027,of PST-Elo with NCRI was $.765$. The reverse partial correlation was $.027$. Omitting each developer in turn gave low-grid c,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+274,digit,.713, Omitting each developer in turn gave low-grid correlation ranges of $.713$--$.847$ for ECI and $.880$--$.956$ for NCRI. On ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+274,digit,.847,g each developer in turn gave low-grid correlation ranges of $.713$--$.847$ for ECI and $.880$--$.956$ for NCRI. On the high,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+274,digit,.880," turn gave low-grid correlation ranges of $.713$--$.847$ for ECI and $.880$--$.956$ for NCRI. On the high grid, correlations",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+274,digit,.956,"ve low-grid correlation ranges of $.713$--$.847$ for ECI and $.880$--$.956$ for NCRI. On the high grid, correlations were $.",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+274,digit,.721,"ECI and $.880$--$.956$ for NCRI. On the high grid, correlations were $.721$ with ECI (25 models) and $.839$ with NCRI (22). ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+274,digit,25,"$.956$ for NCRI. On the high grid, correlations were $.721$ with ECI (25 models) and $.839$ with NCRI (22). We excluded Op",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+274,digit,.839," On the high grid, correlations were $.721$ with ECI (25 models) and $.839$ with NCRI (22). We excluded Opus 5.5's NCRI scor",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+274,digit,22,", correlations were $.721$ with ECI (25 models) and $.839$ with NCRI (22). We excluded Opus 5.5's NCRI score measured with",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+274,digit,512,.839$ with NCRI (22). We excluded Opus 5.5's NCRI score measured with 512 filler dots.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+276,word,nine,Only nine models had all three external measurements. The h,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+276,word,three,Only nine models had all three external measurements. The horizon correlation ro,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+276,digit,.779,d all three external measurements. The horizon correlation rose from $.779$ to $.942$ on that subset. GPT-6 Astra's recorded,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+276,digit,.942,e external measurements. The horizon correlation rose from $.779$ to $.942$ on that subset. GPT-6 Astra's recorded horizon o,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+276,digit,22.8,om $.779$ to $.942$ on that subset. GPT-6 Astra's recorded horizon of 22.8 human minutes is a bootstrap median (interval 8.2,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+276,digit,8.2,ecorded horizon of 22.8 human minutes is a bootstrap median (interval 8.2--60) from a short-answer panel augmented with hyp,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+276,digit,--60,rded horizon of 22.8 human minutes is a bootstrap median (interval 8.2--60) from a short-answer panel augmented with hypothe,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+276,digit,18.7,t-answer panel augmented with hypothetical failures. Its point fit is 18.7 minutes  . The archived horizon inventory contain,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,word,two,11 evaluated releases respectively. The two Astra generations had the two largest absolute residuals at all four thresholds,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,digit,.921,"he fixed November split, the pre-November regression correlation was $.921$ and the leave-one-model-out root-mean-square err",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,digit,6.81,"ion was $.921$ and the leave-one-model-out root-mean-square error was 6.81 PST-Elo points. For the sequential analysis, all ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,digit,"6,","ere withheld when fitting forecasts for that date. Requiring at least 6, 8, 10 or 12 predecessors yielded 17, 14, 13 or 11",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,digit,"8,"," withheld when fitting forecasts for that date. Requiring at least 6, 8, 10 or 12 predecessors yielded 17, 14, 13 or 11 ev",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,digit,10,"thheld when fitting forecasts for that date. Requiring at least 6, 8, 10 or 12 predecessors yielded 17, 14, 13 or 11 evalu",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,digit,12," when fitting forecasts for that date. Requiring at least 6, 8, 10 or 12 predecessors yielded 17, 14, 13 or 11 evaluated r",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,digit,"17,","for that date. Requiring at least 6, 8, 10 or 12 predecessors yielded 17, 14, 13 or 11 evaluated releases respectively. The",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,digit,"14,","that date. Requiring at least 6, 8, 10 or 12 predecessors yielded 17, 14, 13 or 11 evaluated releases respectively. The two",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,digit,13," date. Requiring at least 6, 8, 10 or 12 predecessors yielded 17, 14, 13 or 11 evaluated releases respectively. The two As",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,digit,11," Requiring at least 6, 8, 10 or 12 predecessors yielded 17, 14, 13 or 11 evaluated releases respectively. The two Astra ge",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,digit,$-9.3$,idual was negative after omitting any one of those nine models (range $-9.3$ to $-4.0$).,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,digit,$-4.0$,negative after omitting any one of those nine models (range $-9.3$ to $-4.0$).,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,word,one,"lit, the pre-November regression correlation was $.921$ and the leave-one-model-out root-mean-square error was 6.81 PST-Elo",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,word,two,"cessors yielded 17, 14, 13 or 11 evaluated releases respectively. The two Astra generations had the two largest absolute re",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,word,four,e two Astra generations had the two largest absolute residuals at all four thresholds. The nine-model matched-effort roster ,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,word,nine,ns had the two largest absolute residuals at all four thresholds. The nine-model matched-effort roster spans the same NCRI r,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,word,one,ll earlier roster. The xhigh residual was negative after omitting any one of those nine models (range $-9.3$ to $-4.0$).,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+278,word,nine,ster. The xhigh residual was negative after omitting any one of those nine models (range $-9.3$ to $-4.0$).,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+283,word,eight,pen diamond marks the original GPT-6.2 max writer estimate before the eight unverified requests were reclassified. No verifie,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,24,The corrected max writer estimate for GPT-6.2 uses 24 verified scored readings. Even on its OpenAI rout,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,24," its OpenAI route alone, GPT-6.2 returned zero reasoning tokens in 24/24 low-effort writes and 39/45 reads. Across the joi",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,24," on its OpenAI route alone, GPT-6.2 returned zero reasoning tokens in 24/24 low-effort writes and 39/45 reads. Across the ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,39,"GPT-6.2 returned zero reasoning tokens in 24/24 low-effort writes and 39/45 reads. Across the joint fit, 27 models had low",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,45,"-6.2 returned zero reasoning tokens in 24/24 low-effort writes and 39/45 reads. Across the joint fit, 27 models had low an",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,27,"ens in 24/24 low-effort writes and 39/45 reads. Across the joint fit, 27 models had low and high measurements. Mean estima",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,11.1,"t, 27 models had low and high measurements. Mean estimated gains were 11.1 writer and 8.7 reader points. In a matched effort",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,8.7, low and high measurements. Mean estimated gains were 11.1 writer and 8.7 reader points. In a matched effort ladder (16 clu,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,16,"s were 11.1 writer and 8.7 reader points. In a matched effort ladder (16 clues, seven readers, 64,000-token ceiling), mean",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,"64,000","7 reader points. In a matched effort ladder (16 clues, seven readers, 64,000-token ceiling), mean grade per assignment rose fr",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,1.42,"n readers, 64,000-token ceiling), mean grade per assignment rose from 1.42 at low to 1.61 at xhigh and fell to 1.57 at max. ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,1.61,"00-token ceiling), mean grade per assignment rose from 1.42 at low to 1.61 at xhigh and fell to 1.57 at max. At max, 20/112 ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,1.57,"ade per assignment rose from 1.42 at low to 1.61 at xhigh and fell to 1.57 at max. At max, 20/112 reads reached the token li",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,20,"se from 1.42 at low to 1.61 at xhigh and fell to 1.57 at max. At max, 20/112 reads reached the token limit and five were r",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,112,"from 1.42 at low to 1.61 at xhigh and fell to 1.57 at max. At max, 20/112 reads reached the token limit and five were refus",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,$+0.075$,ds reached the token limit and five were refused. Max minus xhigh was $+0.075$ among the 87 pairs that both finished and $-0.040,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,87,n limit and five were refused. Max minus xhigh was $+0.075$ among the 87 pairs that both finished and $-0.040$ per assignm,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,$-0.040$,ax minus xhigh was $+0.075$ among the 87 pairs that both finished and $-0.040$ per assignment (90\% target-block interval $-0.11,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,90\%,5$ among the 87 pairs that both finished and $-0.040$ per assignment (90\% target-block interval $-0.116$ to $0.054$).,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,$-0.116$,both finished and $-0.040$ per assignment (90\% target-block interval $-0.116$ to $0.054$).,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,digit,$0.054$,d and $-0.040$ per assignment (90\% target-block interval $-0.116$ to $0.054$).,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,word,seven,"1 writer and 8.7 reader points. In a matched effort ladder (16 clues, seven readers, 64,000-token ceiling), mean grade per as",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,word,five,"fell to 1.57 at max. At max, 20/112 reads reached the token limit and five were refused. Max minus xhigh was $+0.075$ among ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+287,word,both,ve were refused. Max minus xhigh was $+0.075$ among the 87 pairs that both finished and $-0.040$ per assignment (90\% target,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+292,digit,"13,110","The score for \emph{Tianshi Liefeng} uses 13,110 alphabetic word occurrences drawn from 32 allowed",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+292,digit,32,"h{Tianshi Liefeng} uses 13,110 alphabetic word occurrences drawn from 32 allowed words. Source and synthesized audio last ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+292,digit,131.89,rences drawn from 32 allowed words. Source and synthesized audio last 131.89 and 160.00 seconds. Figure~  shows their one-seco,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+292,digit,160.00,n from 32 allowed words. Source and synthesized audio last 131.89 and 160.00 seconds. Figure~  shows their one-second stereo R,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+292,digit,144,eo RMS levels on the same time axis. The decoder selected E minor and 144 BPM. A separate score for \emph{No Person Say / T,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+292,digit,84,"M. A separate score for \emph{No Person Say / Thing Say} specifies an 84-bar arrangement in 72,615 occurrences drawn from ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+292,digit,"72,615","r \emph{No Person Say / Thing Say} specifies an 84-bar arrangement in 72,615 occurrences drawn from the 33-word vocabulary. It",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+292,digit,33," specifies an 84-bar arrangement in 72,615 occurrences drawn from the 33-word vocabulary. Its renderer selected F minor an",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+292,digit,150, drawn from the 33-word vocabulary. Its renderer selected F minor and 150 BPM and generated four synchronized 133.80-second,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+292,digit,133.80,renderer selected F minor and 150 BPM and generated four synchronized 133.80-second stems.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+292,word,one,ynthesized audio last 131.89 and 160.00 seconds. Figure~  shows their one-second stereo RMS levels on the same time axis. T,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+292,word,four,d vocabulary. Its renderer selected F minor and 150 BPM and generated four synchronized 133.80-second stems.,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+297,digit,"88,660","The \emph{Go-See} score for \emph{Speaking in Tongues} contains 88,660 alphabetic occurrences of all 33 words. Two imple",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+297,digit,33,"ph{Speaking in Tongues} contains 88,660 alphabetic occurrences of all 33 words. Two implementations recover 17 sections an",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+297,digit,17,0 alphabetic occurrences of all 33 words. Two implementations recover 17 sections and 347 shots over 427 seconds. The sour,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+297,digit,347,urrences of all 33 words. Two implementations recover 17 sections and 347 shots over 427 seconds. The source film lasts 427,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+297,digit,427, 33 words. Two implementations recover 17 sections and 347 shots over 427 seconds. The source film lasts 427.708 seconds. T,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+297,digit,427.708,ver 17 sections and 347 shots over 427 seconds. The source film lasts 427.708 seconds. The pickup sequence begins at 18.75 seco,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+297,digit,18.75, The source film lasts 427.708 seconds. The pickup sequence begins at 18.75 seconds in the source and 19.00 in the generated-,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+297,digit,19.00,econds. The pickup sequence begins at 18.75 seconds in the source and 19.00 in the generated-image reconstruction. The band e,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+297,digit,57.04,"e and 19.00 in the generated-image reconstruction. The band enters at 57.04 and 57.00 seconds, and credits begin at 351.25 an",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+297,digit,57.00,"0 in the generated-image reconstruction. The band enters at 57.04 and 57.00 seconds, and credits begin at 351.25 and 350.00. ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+297,digit,351.25,"ion. The band enters at 57.04 and 57.00 seconds, and credits begin at 351.25 and 350.00. The two renderers differ visibly in v",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+297,digit,350.00,"nd enters at 57.04 and 57.00 seconds, and credits begin at 351.25 and 350.00. The two renderers differ visibly in viewpoint an",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+297,digit,105,"d the Storm input and native SVG. In the broader masked-image cohort, 105 of 120 assignments returned an SVG.",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+297,digit,120,"torm input and native SVG. In the broader masked-image cohort, 105 of 120 assignments returned an SVG.",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+297,word,two," 57.04 and 57.00 seconds, and credits begin at 351.25 and 350.00. The two renderers differ visibly in viewpoint and surface",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+297,word,three,"ected the source film  . Supplementary Media S1--S5 give the narrated three-body trial, generated film excerpt, music and ste",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+302,digit,28.11,"Liefeng} recording. The shaded interval is the reconstruction's extra 28.11 seconds. Bottom, approximate source-frame object ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+302,digit,24.0,ource-frame object positions and actual images from two renderings at 24.0 seconds. Outer letterboxing is trimmed.},459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+302,word,two,"tom, approximate source-frame object positions and actual images from two renderings at 24.0 seconds. Outer letterboxing is",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,digit,50,"For \quot{Plato believes that Einstein fears cats}, a 50-word ordinary clue earned 3/3 from Carbon, Astra ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,digit,1.5," 3/3 from Carbon, Astra and Fable. A 25-word clue earned 2.5, 1.5 and 1.5. Supplementary Media S6 reproduces a separate 614",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,digit,3,"hows 48 clue words and all three guesses, which received grades of 3, 3 and 2. The original artwork and the full-length t",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,digit,3," believes that Einstein fears cats}, a 50-word ordinary clue earned 3/3 from Carbon, Astra and Fable. A 25-word clue earn",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,digit,3,"to believes that Einstein fears cats}, a 50-word ordinary clue earned 3/3 from Carbon, Astra and Fable. A 25-word clue ea",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,digit,25,"}, a 50-word ordinary clue earned 3/3 from Carbon, Astra and Fable. A 25-word clue earned 2.5, 1.5 and 1.5. Supplementary ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,digit,2.5,"y clue earned 3/3 from Carbon, Astra and Fable. A 25-word clue earned 2.5, 1.5 and 1.5. Supplementary Media S6 reproduces a",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,digit,1.5,"e earned 3/3 from Carbon, Astra and Fable. A 25-word clue earned 2.5, 1.5 and 1.5. Supplementary Media S6 reproduces a sepa",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,digit,614,"earned 2.5, 1.5 and 1.5. Supplementary Media S6 reproduces a separate 614-word medium-effort trial. It shows 48 clue words ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,digit,48,"Media S6 reproduces a separate 614-word medium-effort trial. It shows 48 clue words and all three guesses, which received ",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,digit,"3,","t shows 48 clue words and all three guesses, which received grades of 3, 3 and 2. The original artwork and the full-length",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,digit,2,"8 clue words and all three guesses, which received grades of 3, 3 and 2. The original artwork and the full-length trial i",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,digit,519,"plement. In a calibration example for Cleopatra's nested statement, a 519-word ordinary-subset clue contained 93 off-list w",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,digit,93,"eopatra's nested statement, a 519-word ordinary-subset clue contained 93 off-list words. Astra and Argon recovered both at",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,digit,38, and Argon recovered both attributions from the cleaned clue. Four of 38 scored ordinary-subset calibration guesses for th,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,digit,46,dinary-subset calibration guesses for this target earned full credit (46 assignments).,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,word,three,"separate 614-word medium-effort trial. It shows 48 clue words and all three guesses, which received grades of 3, 3 and 2. The",459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968
+307,word,both,ry-subset clue contained 93 off-list words. Astra and Argon recovered both attributions from the cleaned clue. Four of 38 sc,459eaf9917c51491e7cf9468d953b2e5e1a8b753bb5ac5f5ef9d7325542ac968

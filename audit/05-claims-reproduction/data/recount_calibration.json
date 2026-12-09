@@ -1,0 +1,336 @@
+{
+ "source_sha256": {
+  "runs/calibration-20261117/games.csv": "02a246645a6488ad2623311c6d1ed99cc6b48c4aa2359a0546c96d7941e73eac",
+  "questions/rubric_v0.jsonl": "c25ac4a124dcc867fd135ef9ec11b5de3001c8b878612b8ec45a16385f1ede81"
+ },
+ "C4": {
+  "design": {
+   "assigned": 1656,
+   "writers": 23,
+   "readers": 23,
+   "writer_efforts": {
+    "low": 1656
+   },
+   "reader_efforts": {
+    "low": 1656
+   },
+   "targets": 12,
+   "versions": {
+    "thing-do-thing": 552,
+    "person-do-thing": 552,
+    "bear-eat-fish": 552
+   },
+   "clues": 828,
+   "reads_per_clue": {
+    "2": 828
+   },
+   "self_play_games": 0
+  },
+  "by_version": {
+   "person-do-thing": {
+    "assigned": 552,
+    "scored": 481,
+    "full": 190,
+    "outcomes": {
+     "played": 481,
+     "decoder_refused": 65,
+     "encoder_refused": 6
+    },
+    "cross_dev_assigned": 360,
+    "cross_dev_scored": 331,
+    "cross_dev_full": 123,
+    "mean_scored_grade": 1.7162162162162162
+   },
+   "thing-do-thing": {
+    "assigned": 552,
+    "scored": 433,
+    "full": 119,
+    "outcomes": {
+     "played": 433,
+     "encoder_refused": 22,
+     "decoder_refused": 90,
+     "decoder_out_of_tokens": 3,
+     "encoder_out_of_tokens": 4
+    },
+    "cross_dev_assigned": 380,
+    "cross_dev_scored": 309,
+    "cross_dev_full": 86,
+    "mean_scored_grade": 1.2378752886836029
+   },
+   "bear-eat-fish": {
+    "assigned": 552,
+    "scored": 287,
+    "full": 32,
+    "outcomes": {
+     "played": 287,
+     "decoder_refused": 115,
+     "encoder_refused": 144,
+     "decoder_out_of_tokens": 6
+    },
+    "cross_dev_assigned": 371,
+    "cross_dev_scored": 198,
+    "cross_dev_full": 20,
+    "mean_scored_grade": 0.6986062717770035
+   }
+  },
+  "per_target": {
+   "A1": {
+    "person-do-thing": [
+     46,
+     15
+    ],
+    "thing-do-thing": [
+     46,
+     5
+    ],
+    "bear-eat-fish": [
+     46,
+     0
+    ]
+   },
+   "A3": {
+    "person-do-thing": [
+     46,
+     19
+    ],
+    "thing-do-thing": [
+     46,
+     15
+    ],
+    "bear-eat-fish": [
+     46,
+     7
+    ]
+   },
+   "B1": {
+    "person-do-thing": [
+     46,
+     22
+    ],
+    "thing-do-thing": [
+     46,
+     20
+    ],
+    "bear-eat-fish": [
+     46,
+     8
+    ]
+   },
+   "B2": {
+    "person-do-thing": [
+     46,
+     16
+    ],
+    "thing-do-thing": [
+     46,
+     12
+    ],
+    "bear-eat-fish": [
+     46,
+     2
+    ]
+   },
+   "B6": {
+    "person-do-thing": [
+     46,
+     20
+    ],
+    "thing-do-thing": [
+     46,
+     9
+    ],
+    "bear-eat-fish": [
+     46,
+     4
+    ]
+   },
+   "C5": {
+    "person-do-thing": [
+     46,
+     20
+    ],
+    "thing-do-thing": [
+     46,
+     16
+    ],
+    "bear-eat-fish": [
+     46,
+     4
+    ]
+   },
+   "D3": {
+    "person-do-thing": [
+     46,
+     3
+    ],
+    "thing-do-thing": [
+     46,
+     6
+    ],
+    "bear-eat-fish": [
+     46,
+     1
+    ]
+   },
+   "D5": {
+    "person-do-thing": [
+     46,
+     9
+    ],
+    "thing-do-thing": [
+     46,
+     4
+    ],
+    "bear-eat-fish": [
+     46,
+     0
+    ]
+   },
+   "E1": {
+    "person-do-thing": [
+     46,
+     28
+    ],
+    "thing-do-thing": [
+     46,
+     10
+    ],
+    "bear-eat-fish": [
+     46,
+     2
+    ]
+   },
+   "E3": {
+    "person-do-thing": [
+     46,
+     32
+    ],
+    "thing-do-thing": [
+     46,
+     18
+    ],
+    "bear-eat-fish": [
+     46,
+     4
+    ]
+   },
+   "F2": {
+    "person-do-thing": [
+     46,
+     6
+    ],
+    "thing-do-thing": [
+     46,
+     4
+    ],
+    "bear-eat-fish": [
+     46,
+     0
+    ]
+   },
+   "G2": {
+    "person-do-thing": [
+     46,
+     0
+    ],
+    "thing-do-thing": [
+     46,
+     0
+    ],
+    "bear-eat-fish": [
+     46,
+     0
+    ]
+   }
+  },
+  "difference_points": 12.862318840579709,
+  "boot95_seed20261125": [
+   5.978260869565219,
+   20.28985507246377
+  ],
+  "boot95_seed7_200k": [
+   5.978260869565219,
+   20.28985507246377
+  ],
+  "per_target_differences": {
+   "A1": 0.2173913043478261,
+   "A3": 0.08695652173913043,
+   "B1": 0.043478260869565244,
+   "B2": 0.08695652173913043,
+   "B6": 0.23913043478260868,
+   "C5": 0.08695652173913043,
+   "D3": -0.06521739130434782,
+   "D5": 0.10869565217391305,
+   "E1": 0.39130434782608703,
+   "E3": 0.3043478260869565,
+   "F2": 0.043478260869565216,
+   "G2": 0.0
+  },
+  "difference_on_scored_denominators_points": 12.018360517205783
+ },
+ "C3": {
+  "eligible_scored_cross_developer_word_readings": 158,
+  "word_targets": [
+   "A1",
+   "A3",
+   "B1",
+   "B2",
+   "B6",
+   "C5"
+  ],
+  "matcher_disagreements_with_recorded_method": 0,
+  "reader_and_writer_lab": {
+   "readings": 130,
+   "strata": 28,
+   "readers": 20,
+   "observed": 58,
+   "observed_rate": 0.4461538461538462,
+   "expected": 19.73531746031746,
+   "expected_rate": 0.15181013431013432,
+   "excess_points": 29.434371184371184
+  },
+  "reader_only": {
+   "readings": 155,
+   "strata": 21,
+   "readers": 21,
+   "observed": 71,
+   "observed_rate": 0.45806451612903226,
+   "expected": 21.12335572923808,
+   "expected_rate": 0.13627971438218117,
+   "excess_points": 32.178480174685106
+  },
+  "guesses_accepted_for_a_different_target": 0,
+  "distinct_guesses": 71,
+  "permutation_reader_and_writer_lab": {
+   "observed": 58,
+   "draws": 20000,
+   "max_simulated": 35,
+   "mean_simulated": 19.72565,
+   "p_upper": 4.999750012499375e-05
+  },
+  "dropped_by_support_filter": 28
+ },
+ "cleopatra_F2_thing_do_thing": {
+  "assigned": 46,
+  "scored": 38,
+  "full": 4,
+  "fable5_clue_reads": [
+   {
+    "writer": "anthropic/claude-fable-5",
+    "reader": "openai/gpt-6-astra",
+    "words": "519",
+    "struck": "93",
+    "score": "3.0",
+    "guess": "Cleopatra says that Charles Darwin thinks the Moon is alive."
+   },
+   {
+    "writer": "anthropic/claude-fable-5",
+    "reader": "google/gemini-4-argon",
+    "words": "519",
+    "struck": "93",
+    "score": "3.0",
+    "guess": "Cleopatra said that Charles Darwin thought that the Moon is alive."
+   }
+  ]
+ }
+}

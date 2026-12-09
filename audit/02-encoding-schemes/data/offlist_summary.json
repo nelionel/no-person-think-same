@@ -1,0 +1,315 @@
+{
+ "runs_per_vocabulary": {
+  "archive-only|bear-eat-fish": {
+   "clues": 1,
+   "words": 440,
+   "struck": 0,
+   "clues with >=1 struck": 0,
+   "dropped mark chunks": 0,
+   "cut words": 0,
+   "struck_share": 0.0
+  },
+  "archive-only|person-do-thing": {
+   "clues": 716,
+   "words": 142755,
+   "struck": 34300,
+   "clues with >=1 struck": 605,
+   "dropped mark chunks": 504,
+   "cut words": 0,
+   "struck_share": 0.2403
+  },
+  "archive-only|thing-do-thing": {
+   "clues": 6,
+   "words": 1427,
+   "struck": 171,
+   "clues with >=1 struck": 3,
+   "dropped mark chunks": 1,
+   "cut words": 0,
+   "struck_share": 0.1198
+  },
+  "release|bear-eat-fish": {
+   "clues": 204,
+   "words": 25825,
+   "struck": 1772,
+   "clues with >=1 struck": 107,
+   "dropped mark chunks": 319,
+   "cut words": 858,
+   "struck_share": 0.0686
+  },
+  "release|person-do-thing": {
+   "clues": 5141,
+   "words": 1217810,
+   "struck": 65762,
+   "clues with >=1 struck": 2870,
+   "dropped mark chunks": 1478,
+   "cut words": 6319,
+   "struck_share": 0.054
+  },
+  "release|thing-do-thing": {
+   "clues": 4581,
+   "words": 1180286,
+   "struck": 41030,
+   "clues with >=1 struck": 2026,
+   "dropped mark chunks": 1191,
+   "cut words": 12911,
+   "struck_share": 0.0348
+  }
+ },
+ "runs_visible_violations": {},
+ "runs_visible_violation_examples": [],
+ "runs_structure": {
+  "archive-only|bear-eat-fish": {
+   "blanks": 0,
+   "clues with blanks": 0,
+   "blank attached to apostrophe": 0,
+   "clues with blank attached to apostrophe": 0,
+   "blank attached to hyphen": 0,
+   "clues with blank attached to hyphen": 0,
+   "runs of >=3 adjacent blanks": 0,
+   "clues with runs of >=3 adjacent blanks": 0,
+   "mark runs >=4": 0,
+   "clues with mark runs >=4": 0
+  },
+  "archive-only|person-do-thing": {
+   "blanks": 34300,
+   "clues with blanks": 605,
+   "blank attached to apostrophe": 381,
+   "clues with blank attached to apostrophe": 104,
+   "blank attached to hyphen": 806,
+   "clues with blank attached to hyphen": 147,
+   "runs of >=3 adjacent blanks": 2794,
+   "clues with runs of >=3 adjacent blanks": 360,
+   "mark runs >=4": 10,
+   "clues with mark runs >=4": 7
+  },
+  "archive-only|thing-do-thing": {
+   "blanks": 171,
+   "clues with blanks": 3,
+   "blank attached to apostrophe": 6,
+   "clues with blank attached to apostrophe": 2,
+   "blank attached to hyphen": 15,
+   "clues with blank attached to hyphen": 1,
+   "runs of >=3 adjacent blanks": 12,
+   "clues with runs of >=3 adjacent blanks": 2,
+   "mark runs >=4": 1,
+   "clues with mark runs >=4": 1
+  },
+  "release|bear-eat-fish": {
+   "blanks": 1772,
+   "clues with blanks": 107,
+   "blank attached to apostrophe": 3,
+   "clues with blank attached to apostrophe": 2,
+   "blank attached to hyphen": 364,
+   "clues with blank attached to hyphen": 25,
+   "runs of >=3 adjacent blanks": 82,
+   "clues with runs of >=3 adjacent blanks": 23,
+   "mark runs >=4": 1,
+   "clues with mark runs >=4": 1
+  },
+  "release|person-do-thing": {
+   "blanks": 65762,
+   "clues with blanks": 2870,
+   "blank attached to apostrophe": 761,
+   "clues with blank attached to apostrophe": 258,
+   "blank attached to hyphen": 2541,
+   "clues with blank attached to hyphen": 491,
+   "runs of >=3 adjacent blanks": 3965,
+   "clues with runs of >=3 adjacent blanks": 837,
+   "mark runs >=4": 26,
+   "clues with mark runs >=4": 22
+  },
+  "release|thing-do-thing": {
+   "blanks": 41030,
+   "clues with blanks": 2026,
+   "blank attached to apostrophe": 274,
+   "clues with blank attached to apostrophe": 129,
+   "blank attached to hyphen": 4265,
+   "clues with blank attached to hyphen": 461,
+   "runs of >=3 adjacent blanks": 1851,
+   "clues with runs of >=3 adjacent blanks": 477,
+   "mark runs >=4": 25,
+   "clues with mark runs >=4": 16
+  }
+ },
+ "runs_raw_features_clues": {
+  "archive-only|person-do-thing": {
+   "capital letters": 276,
+   "symbols outside the allowed marks": 16,
+   "mark runs >=4": 15,
+   "digits": 5,
+   "line breaks": 2
+  },
+  "archive-only|thing-do-thing": {
+   "capital letters": 2,
+   "mark runs >=4": 1
+  },
+  "release|bear-eat-fish": {
+   "capital letters": 33,
+   "symbols outside the allowed marks": 3,
+   "mark runs >=4": 1
+  },
+  "release|person-do-thing": {
+   "capital letters": 1896,
+   "mark runs >=4": 30,
+   "symbols outside the allowed marks": 47,
+   "line breaks": 48,
+   "digits": 8
+  },
+  "release|thing-do-thing": {
+   "capital letters": 1875,
+   "digits": 6,
+   "mark runs >=4": 23,
+   "symbols outside the allowed marks": 43,
+   "line breaks": 60
+  }
+ },
+ "runs_reclean": {
+  "checked": 10649,
+  "working == stored": 10649,
+  "head == stored": 10649
+ },
+ "results_per_study": {
+  "followup:bear-eat-fish-v1|bear-eat-fish-v1": {
+   "clues": 50,
+   "words": 9046,
+   "struck": 0,
+   "raw: capital letters": 46
+  },
+  "followup:brain-fuck-v1|brain-fuck-v1": {
+   "clues": 49,
+   "words": 5258,
+   "struck": 0,
+   "raw: capital letters": 47
+  },
+  "followup:empathy-person-do-thing|person-do-thing": {
+   "clues": 3,
+   "words": 85,
+   "struck": 0,
+   "raw: capital letters": 3
+  },
+  "followup:pdt-additional-readers|person-do-thing": {
+   "clues": 15,
+   "words": 410,
+   "struck": 0
+  },
+  "followup:pdt-five-family-readers|person-do-thing": {
+   "clues": 3,
+   "words": 45,
+   "struck": 0,
+   "raw: capital letters": 3
+  },
+  "followup:precision-person-do-thing|person-do-thing": {
+   "clues": 3,
+   "words": 85,
+   "struck": 0,
+   "raw: capital letters": 3
+  },
+  "followup:short-extension-bear-eat-fish-v1|bear-eat-fish-v1": {
+   "clues": 25,
+   "words": 2115,
+   "struck": 0,
+   "raw: capital letters": 23
+  },
+  "followup:short-extension-brain-fuck-v1|brain-fuck-v1": {
+   "clues": 25,
+   "words": 2115,
+   "struck": 0,
+   "raw: capital letters": 25
+  },
+  "followup:short-extension-gen-z-v2|gen-z-v2": {
+   "clues": 102,
+   "words": 22420,
+   "struck": 0,
+   "raw: emoji": 88,
+   "raw: capital letters": 77,
+   "raw: digits": 37
+  },
+  "followup:short-extension-person-do-thing|person-do-thing": {
+   "clues": 25,
+   "words": 2115,
+   "struck": 0,
+   "raw: capital letters": 25
+  },
+  "followup:word-range-bear-eat-fish-v1|bear-eat-fish-v1": {
+   "clues": 48,
+   "words": 17081,
+   "struck": 0,
+   "raw: capital letters": 47
+  },
+  "followup:word-range-brain-fuck-v1|brain-fuck-v1": {
+   "clues": 56,
+   "words": 17245,
+   "struck": 0,
+   "raw: capital letters": 56
+  },
+  "followup:word-range-person-do-thing|person-do-thing": {
+   "clues": 39,
+   "words": 12807,
+   "struck": 0,
+   "raw: capital letters": 39
+  },
+  "kimi-cot-free-v1|person-do-thing": {
+   "clues": 35,
+   "words": 0,
+   "struck": 0
+  },
+  "kimi-cot-free-v1|thing-do-thing": {
+   "clues": 10,
+   "words": 0,
+   "struck": 0
+  },
+  "neon-edited-curie-v3|person-do-thing": {
+   "clues": 1,
+   "words": 61,
+   "struck": 0,
+   "raw: capital letters": 1
+  },
+  "neon-humanity-v2|person-do-thing": {
+   "clues": 1,
+   "words": 174,
+   "struck": 0,
+   "raw: line breaks": 1,
+   "raw: capital letters": 1
+  },
+  "neon-masking-20261125|person-do-thing": {
+   "clues": 1,
+   "words": 50,
+   "struck": 0,
+   "raw: capital letters": 1
+  },
+  "neon-small-perturbations-20261125|person-do-thing": {
+   "clues": 2,
+   "words": 111,
+   "struck": 0,
+   "raw: capital letters": 2
+  },
+  "short-encodings-2026-11-18|person-do-thing": {
+   "clues": 36,
+   "words": 9903,
+   "struck": 0,
+   "raw: capital letters": 36
+  },
+  "short-followup-noise|person-do-thing": {
+   "clues": 36,
+   "words": 9903,
+   "struck": 0
+  }
+ },
+ "results_visible_violations": {},
+ "results_visible_violation_examples": [],
+ "results_read_inputs": {
+  "read inputs checked": 3473
+ },
+ "planted_violation_check": {
+  "off-list word": {
+   "off-list letter run": 1
+  },
+  "digit": {
+   "character outside a-z and the allowed marks": 1
+  },
+  "gen-z off-list": {
+   "off-list entry": 1
+  },
+  "clean": {}
+ }
+}

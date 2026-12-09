@@ -1,0 +1,39 @@
+case,game,input,working_tree_output,working_words,working_struck,working_dropped,head_output,differs
+hyphen compound,person-do-thing,say-thing big-hot-place no-big,say-thing big-hot-place no-big,7,0,0,say-thing big-hot-place no-big,False
+hyphen with off-list part,person-do-thing,non-big thing anti-person,___-big thing ___-person,5,2,0,___-big thing ___-person,False
+apostrophe contraction,person-do-thing,don't thing's it's,___'___ thing'___ ___'___,6,5,0,___'___ thing'___ ___'___,False
+apostrophe joins two list words,person-do-thing,thing'good say'no,thing'good say'no,4,0,0,thing'good say'no,False
+digits,person-do-thing,"2 thing2 3.5 1,000",___ ___ ___ ___,4,4,0,___ ___ ___ ___,False
+emoji,person-do-thing,thing 💀 go 🥵,thing ___ go ___,4,2,0,thing ___ go ___,False
+straight quotes kept,person-do-thing,"'yes!' ""go!""","'yes!' ""go!""",2,0,0,"'yes!' ""go!""",False
+curly quotes strike the chunk,person-do-thing,“yes” ‘go’,___ ___,2,2,0,___ ___,False
+round brackets kept,person-do-thing,(thing) ((thing)),(thing) ((thing)),2,0,0,(thing) ((thing)),False
+square/curly brackets strike,person-do-thing,[thing] {thing} <thing>,___ ___ ___,3,3,0,___ ___ ___,False
+capitals lost,person-do-thing,THING Thing tHiNg,thing thing thing,3,0,0,thing thing thing,False
+Kelvin sign K lowercases to ASCII k,person-do-thing,liKe thinK maKe,like think make,3,0,0,like think make,False
+Cyrillic look-alike a,person-do-thing,аnd sаy,___ ___,2,2,0,___ ___,False
+fullwidth letters,person-do-thing,ＴＨＩＮＧ,___,1,1,0,___,False
+ligature fi,person-do-thing,ﬁve,___,1,1,0,___,False
+long s,person-do-thing,ſay,___,1,1,0,___,False
+zero-width space inside word,person-do-thing,thi​ng go,___ go,2,1,0,___ go,False
+no-break space is a separator,person-do-thing,thing go,thing go,2,0,0,thing go,False
+combining accent,person-do-thing,théing,___,1,1,0,___,False
+repeated marks attached (prompt allows <=3),person-do-thing,thing!!!!!!!! go?????,thing!!!!!!!! go?????,2,0,0,thing!!!!!!!! go?????,False
+standalone mark runs dropped,person-do-thing,thing ... !!! go,thing go,2,0,2,thing go,False
+morse attached to a word,person-do-thing,thing.-.-.- go-.-.,thing.-.-.- go-.-.,2,0,0,thing.-.-.- go-.-.,False
+line breaks and spacing,person-do-thing,"big
+
+thing		go   up",big thing go up,4,0,0,big thing go up,False
+literal triple underscore,person-do-thing,___ thing ___,___ thing ___,3,2,0,___ thing ___,False
+struck words keep count and position,person-do-thing,one and one and one and one and one and one and one,___ and ___ and ___ and ___ and ___ and ___ and ___,13,7,0,___ and ___ and ___ and ___ and ___ and ___ and ___,False
+struck word keeps attached marks,person-do-thing,Rome! (Paris) 'Eiffel',___! (___) '___',3,3,0,___! (___) '___',False
+thing-do-thing strikes PDT-only words,thing-do-thing,person place thing feel,___ ___ thing ___,4,3,0,___ ___ thing ___,False
+bear v1 list,bear-eat-fish-v1,bear eat fish thing,bear eat fish ___,4,1,0,bear eat fish ___,False
+five-word list,brain-fuck-v1,"apple plus apple, can! brain-fuck thing","apple plus apple, can! brain-fuck ___",7,1,0,"apple plus apple, can! brain-fuck ___",False
+gen-z entries kept,gen-z-v2,"NPC (67)! Skill-issue, 🥵. 💀? Run-it-back","npc (67)! skill-issue, 🥵. 💀? run-it-back",6,0,0,"npc ___ ___-___, ___ ___ ___-___-___",True
+gen-z unlimited trailing marks,gen-z-v2,67!!!!!!!!!! og...... npc?!?!?!,67!!!!!!!!!! og...... npc?!?!?!,3,0,0,___ og...... npc?!?!?!,True
+gen-z leading hyphen strikes,gen-z-v2,-67 67- skill-issue-skill,___ ___ ___,3,3,0,___ ___ ___-___-___,True
+gen-z emoji with variation selector,gen-z-v2,💀️ 🥵️,___ ___,2,2,0,___ ___,False
+gen-z digits other than 67,gen-z-v2,6 7 68 676 67 67,___ ___ ___ ___ 67 67,6,4,0,___ ___ ___ ___ ___ ___,True
+gen-z partial entries,gen-z-v2,skill issue run it back plot twist,___ ___ ___ ___ ___ ___ ___,7,7,0,___ ___ ___ ___ ___ ___ ___,False
+gen-z apostrophe inside entry,gen-z-v2,npc's og's,___ ___,2,2,0,npc'___ og'___,True

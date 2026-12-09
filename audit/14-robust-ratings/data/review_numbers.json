@@ -1,0 +1,14 @@
+{
+ "what": "Numbers of the independent review of the robust rating (2 December 2026) that this repository does not recompute. Transcribed from the review as relayed to the session that built tools/robust_tables.py; the review's own scripts are not part of this repository.",
+ "interval_coverage": {
+  "secrets_bootstrap_sd_over_true_error": 0.88,
+  "how": "a small simulation on the released-plus-later design: the fitted ratings taken as the truth, secret terms drawn again, the rating refitted and its secrets-bootstrap spread compared with its true error"
+ },
+ "gpt62_astra_minus_gpt6_astra_like_for_like": {
+  "estimate": -1.8,
+  "half_width_95": 4.3,
+  "how": "rating points; games that compare like with like only: the same message read by both models as readers, and messages of the same secret and word list written by both and read by the same reader at the same setting",
+  "fit_on_the_review_snapshot": {"estimate": -4.0, "lo": -6.8, "hi": -1.0}
+ },
+ "first_place_on_the_review_snapshot": {"model": "google/gemini-4-neon", "first_in_refits": 88, "refits": 100}
+}

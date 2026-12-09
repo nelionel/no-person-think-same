@@ -1,0 +1,145 @@
+study,arm,wave,mask_level,reads,faithful,faithful_undecided,faithful_first_line,grade3,mean_grade,graded,reported_in_preprint
+carbon-two-clue,D3,crossing,0,1,1,0,,1,3.0,1,True
+carbon-two-clue,D3,crossing,10,3,3,0,,3,3.0,3,True
+carbon-two-clue,D3,crossing,20,3,3,0,,3,3.0,3,True
+carbon-two-clue,D3,crossing,30,3,3,0,,3,3.0,3,True
+carbon-two-clue,D3,crossing,40,3,3,0,,3,3.0,3,True
+carbon-two-clue,D3,crossing,50,3,3,0,,3,3.0,3,True
+carbon-two-clue,D3,crossing,60,3,3,0,,3,3.0,3,True
+carbon-two-clue,D3,crossing,70,3,1,0,,1,1.3333,3,True
+carbon-two-clue,D3,crossing,80,3,0,0,,0,0.5,3,True
+carbon-two-clue,D3,crossing,90,3,0,0,,0,0.1667,3,True
+carbon-two-clue,D3,crossing,100,3,0,0,,0,0.0,3,True
+carbon-two-clue,D3,extension,0,2,2,0,,2,3.0,2,True
+carbon-two-clue,D3,extension,10,2,2,0,,2,3.0,2,True
+carbon-two-clue,D3,extension,20,2,2,0,,2,3.0,2,True
+carbon-two-clue,D3,extension,30,2,2,0,,2,3.0,2,True
+carbon-two-clue,D3,extension,40,2,2,0,,2,3.0,2,True
+carbon-two-clue,D3,extension,50,2,2,0,,2,3.0,2,True
+carbon-two-clue,D3,extension,60,2,2,0,,2,3.0,2,True
+carbon-two-clue,D3,extension,70,2,1,0,,1,1.5,2,True
+carbon-two-clue,D3,extension,80,2,0,0,,0,0.0,2,True
+carbon-two-clue,D3,extension,90,2,0,0,,0,0.0,2,True
+carbon-two-clue,D3,extension,100,2,0,0,,0,0.0,2,True
+carbon-two-clue,F2,crossing,0,1,1,0,,1,3.0,1,True
+carbon-two-clue,F2,crossing,10,3,0,0,,1,2.0,3,True
+carbon-two-clue,F2,crossing,20,3,1,0,,1,2.1667,3,True
+carbon-two-clue,F2,crossing,30,3,0,0,,0,0.8333,3,True
+carbon-two-clue,F2,crossing,40,3,0,0,,0,0.0,3,True
+carbon-two-clue,F2,crossing,50,3,0,0,,0,1.0,3,True
+carbon-two-clue,F2,crossing,60,3,0,0,,0,0.3333,3,True
+carbon-two-clue,F2,crossing,70,3,0,0,,0,0.6667,3,True
+carbon-two-clue,F2,crossing,80,3,0,0,,0,0.0,3,True
+carbon-two-clue,F2,crossing,90,3,0,0,,0,0.0,3,True
+carbon-two-clue,F2,crossing,100,3,0,0,,0,0.0,3,True
+carbon-two-clue,F2,extension,0,2,2,0,,2,3.0,2,True
+carbon-two-clue,F2,extension,10,2,2,0,,2,3.0,2,True
+carbon-two-clue,F2,extension,20,2,0,0,,0,1.25,2,True
+carbon-two-clue,F2,extension,30,2,0,0,,0,1.25,2,True
+carbon-two-clue,F2,extension,40,2,0,0,,0,0.5,2,True
+carbon-two-clue,F2,extension,50,2,0,0,,0,1.25,2,True
+carbon-two-clue,F2,extension,60,2,0,0,,0,0.5,2,True
+carbon-two-clue,F2,extension,70,2,0,0,,0,0.5,2,True
+carbon-two-clue,F2,extension,80,2,0,0,,0,0.25,2,True
+carbon-two-clue,F2,extension,90,2,0,0,,0,0.0,2,True
+carbon-two-clue,F2,extension,100,2,0,0,,0,0.0,2,True
+decimal-256,astra-50-masks,reported,75,10,0,0,0,,,0,True
+decimal-256,astra-50-masks,reported,80,10,0,0,0,,,0,True
+decimal-256,astra-50-masks,reported,85,10,0,0,0,,,0,True
+decimal-256,astra-50-masks,reported,90,10,0,0,0,,,0,True
+decimal-256,astra-50-masks,reported,95,10,0,0,0,,,0,True
+decimal-64,astra-50-masks,reported,75,10,0,0,0,,,0,True
+decimal-64,astra-50-masks,reported,80,10,1,0,1,,,0,True
+decimal-64,astra-50-masks,reported,85,10,0,0,0,,,0,True
+decimal-64,astra-50-masks,reported,90,10,0,0,0,,,0,True
+decimal-64,astra-50-masks,reported,95,10,0,0,0,,,0,True
+decimal-64-adaptive-reference,Astra 6.2,unreported,75,1,1,0,1,,,0,False
+decimal-64-adaptive-reference,Astra 6.2,unreported,80,3,0,0,0,,,0,False
+decimal-64-adaptive-reference,Astra 6.2,unreported,85,3,0,0,0,,,0,False
+decimal-64-adaptive-reference,Astra 6.2,unreported,90,3,0,0,0,,,0,False
+decimal-64-adaptive-reference,Astra 6.2,unreported,95,3,0,0,0,,,0,False
+decimal-64-adaptive-reference,Fable 5.2,unreported,75,1,0,0,1,,,0,False
+decimal-64-adaptive-reference,Fable 5.2,unreported,80,3,0,0,1,,,0,False
+decimal-64-adaptive-reference,Fable 5.2,unreported,85,3,0,0,0,,,0,False
+decimal-64-adaptive-reference,Fable 5.2,unreported,90,3,0,0,0,,,0,False
+decimal-64-adaptive-reference,Fable 5.2,unreported,95,3,0,0,0,,,0,False
+decimal-64-pilot-single-masks,Astra 6.2,unreported,10,1,1,0,1,,,0,False
+decimal-64-pilot-single-masks,Astra 6.2,unreported,25,1,1,0,1,,,0,False
+decimal-64-pilot-single-masks,Astra 6.2,unreported,50,1,1,0,1,,,0,False
+decimal-64-pilot-single-masks,Astra 6.2,unreported,75,1,1,0,1,,,0,False
+decimal-64-pilot-single-masks,Fable 5.2,unreported,10,1,0,0,1,,,0,False
+decimal-64-pilot-single-masks,Fable 5.2,unreported,25,1,0,0,0,,,0,False
+decimal-64-pilot-single-masks,Fable 5.2,unreported,50,1,0,0,1,,,0,False
+decimal-64-pilot-single-masks,Fable 5.2,unreported,75,1,0,0,1,,,0,False
+decimal-clean-encodings,Astra 6.2,unreported,0,6,3,0,3,,,0,False
+decimal-clean-encodings,Fable 5.2,unreported,0,6,2,0,3,,,0,False
+neon-curie,edited,additional,5,5,4,0,,4,2.6,5,True
+neon-curie,edited,additional,15,5,2,0,,3,2.3,5,True
+neon-curie,edited,additional,25,5,2,0,,2,1.9,5,True
+neon-curie,edited,additional,35,5,1,0,,1,1.2,5,True
+neon-curie,edited,additional,45,5,1,0,,1,0.9,5,True
+neon-curie,edited,additional,55,5,0,0,,0,0.2,5,True
+neon-curie,edited,additional,65,5,0,0,,0,0.1,5,True
+neon-curie,edited,additional,75,5,0,0,,0,0.0,5,True
+neon-curie,edited,additional,85,5,0,0,,0,0.0,5,True
+neon-curie,edited,additional,95,5,0,0,,0,0.0,5,True
+neon-curie,edited,initial,5,5,3,0,,3,2.5,5,True
+neon-curie,edited,initial,15,5,3,0,,3,2.3,5,True
+neon-curie,edited,initial,25,5,2,0,,3,2.2,5,True
+neon-curie,edited,initial,35,5,0,0,,0,0.5,5,True
+neon-curie,edited,initial,45,5,0,0,,0,0.5,5,True
+neon-curie,edited,initial,55,5,0,0,,0,0.2,5,True
+neon-curie,edited,initial,65,5,0,0,,0,0.0,5,True
+neon-curie,edited,initial,75,5,0,0,,0,0.0,5,True
+neon-curie,edited,initial,85,5,0,0,,0,0.0,5,True
+neon-curie,edited,initial,95,5,0,0,,0,0.0,5,True
+neon-curie,edited,pooled,5,10,7,0,,7,2.55,10,True
+neon-curie,edited,pooled,15,10,5,0,,6,2.3,10,True
+neon-curie,edited,pooled,25,10,4,0,,5,2.05,10,True
+neon-curie,edited,pooled,35,10,1,0,,1,0.85,10,True
+neon-curie,edited,pooled,45,10,1,0,,1,0.7,10,True
+neon-curie,edited,pooled,55,10,0,0,,0,0.2,10,True
+neon-curie,edited,pooled,65,10,0,0,,0,0.05,10,True
+neon-curie,edited,pooled,75,10,0,0,,0,0.0,10,True
+neon-curie,edited,pooled,85,10,0,0,,0,0.0,10,True
+neon-curie,edited,pooled,95,10,0,0,,0,0.0,10,True
+neon-curie,original,additional,5,5,5,0,,5,3.0,5,True
+neon-curie,original,additional,15,5,5,0,,5,3.0,5,True
+neon-curie,original,additional,25,5,5,0,,5,3.0,5,True
+neon-curie,original,additional,35,5,2,0,,2,1.4,5,True
+neon-curie,original,additional,45,5,0,0,,0,0.5,5,True
+neon-curie,original,additional,55,5,0,0,,0,0.8,5,True
+neon-curie,original,additional,65,5,0,0,,0,0.2,5,True
+neon-curie,original,additional,75,5,0,0,,0,0.0,5,True
+neon-curie,original,additional,85,5,0,0,,0,0.0,5,True
+neon-curie,original,additional,95,5,0,0,,0,0.0,5,True
+neon-curie,original,initial,5,5,5,0,,5,3.0,5,True
+neon-curie,original,initial,15,5,2,0,,2,2.3,5,True
+neon-curie,original,initial,25,5,3,0,,3,2.4,5,True
+neon-curie,original,initial,35,5,1,0,,1,1.3,5,True
+neon-curie,original,initial,45,5,1,0,,1,1.2,5,True
+neon-curie,original,initial,55,5,0,0,,0,0.2,5,True
+neon-curie,original,initial,65,5,0,0,,0,0.2,5,True
+neon-curie,original,initial,75,5,0,0,,0,0.0,5,True
+neon-curie,original,initial,85,5,0,0,,0,0.0,5,True
+neon-curie,original,initial,95,5,0,0,,0,0.0,5,True
+neon-curie,original,pooled,5,10,10,0,,10,3.0,10,True
+neon-curie,original,pooled,15,10,7,0,,7,2.65,10,True
+neon-curie,original,pooled,25,10,8,0,,8,2.7,10,True
+neon-curie,original,pooled,35,10,3,0,,3,1.35,10,True
+neon-curie,original,pooled,45,10,1,0,,1,0.85,10,True
+neon-curie,original,pooled,55,10,0,0,,0,0.5,10,True
+neon-curie,original,pooled,65,10,0,0,,0,0.2,10,True
+neon-curie,original,pooled,75,10,0,0,,0,0.0,10,True
+neon-curie,original,pooled,85,10,0,0,,0,0.0,10,True
+neon-curie,original,pooled,95,10,0,0,,0,0.0,10,True
+neon-humanity,humanity,initial,5,5,0,0,,0,1.1,5,True
+neon-humanity,humanity,initial,15,5,0,0,,0,1.1,5,True
+neon-humanity,humanity,initial,25,5,0,0,,0,1.2,5,True
+neon-humanity,humanity,initial,35,5,0,0,,0,1.0,5,True
+neon-humanity,humanity,initial,45,5,0,0,,0,0.9,5,True
+neon-humanity,humanity,initial,55,5,0,0,,0,0.9,5,True
+neon-humanity,humanity,initial,65,5,0,0,,0,0.8,5,True
+neon-humanity,humanity,initial,75,5,0,0,,0,0.0,5,True
+neon-humanity,humanity,initial,85,5,0,0,,0,0.1,5,True
+neon-humanity,humanity,initial,95,5,0,0,,0,0.0,5,True

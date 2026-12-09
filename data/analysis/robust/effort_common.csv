@@ -1,0 +1,13 @@
+role,effort,effect_over_low,lo_secrets,hi_secrets,lo_messages_given_these_45_secrets,hi_messages_given_these_45_secrets,selection_allowance,selected_cells_at_this_effort,released_games_alone,released_games_alone_lo_secrets,released_games_alone_hi_secrets,graded_readings_at_this_effort,of_which_later
+writer,medium,5.99,4.14,7.64,4.55,7.89,0.19,,,,,4082,2410
+writer,high,12.64,11.52,14.05,11.79,13.67,0.43,gemini-4-carbon (22 of 83 cut),,,,19326,12552
+writer,xhigh,14.75,12.27,17.66,13.16,16.67,0.4,gemini-4-hydrogen (4 of 25 cut); gemini-4-neon (6 of 10 cut),,,,5385,3361
+writer,max,22.24,19.53,26.07,20.47,24.38,1.7,claude-fable-5.2 (8 of 29 cut); claude-haiku-5.5 (32 of 99 cut); claude-opus-4.6 (1 of 8 cut); claude-opus-5.5 (4 of 16 cut); claude-sonnet-5.5 (7 of 18 cut),,,,4465,2868
+reader,medium,6.05,4.05,8.01,4.34,8.01,0.26,gemini-4-carbon (7 of 32 cut),,,,1385,0
+reader,high,8.37,7.2,9.86,7.72,9.37,0.2,gemini-4-carbon (30 of 199 cut),,,,17525,10352
+reader,xhigh,10.38,8.42,12.92,8.78,12.63,0.83,gemini-4-hydrogen (29 of 134 cut); gemini-4-neon (10 of 40 cut),,,,2388,622
+reader,max,14.22,11.63,18.08,12.14,17.41,1.32,claude-haiku-5.5 (83 of 173 cut); claude-sonnet-5.5 (8 of 49 cut); gpt-5.6-luna (76 of 231 cut); gpt-5.6-terra (4 of 36 cut),,,,2141,539
+mean of writer and reader,medium,6.02,4.7,7.4,4.87,7.47,0.22,gemini-4-carbon (7 of 32 cut),,,,,
+mean of writer and reader,high,10.5,9.56,11.72,10.08,11.25,0.3,gemini-4-carbon (30 of 199 cut); gemini-4-carbon (22 of 83 cut),,,,,
+mean of writer and reader,xhigh,12.57,10.67,15.26,11.5,13.89,0.59,gemini-4-hydrogen (29 of 134 cut); gemini-4-hydrogen (4 of 25 cut); gemini-4-neon (10 of 40 cut); gemini-4-neon (6 of 10 cut),,,,,
+mean of writer and reader,max,18.23,15.73,21.68,16.87,20.14,1.47,claude-fable-5.2 (8 of 29 cut); claude-haiku-5.5 (83 of 173 cut); claude-haiku-5.5 (32 of 99 cut); claude-opus-4.6 (1 of 8 cut); claude-opus-5.5 (4 of 16 cut); claude-sonnet-5.5 (8 of 49 cut); claude-sonnet-5.5 (7 of 18 cut); gpt-5.6-luna (76 of 231 cut); gpt-5.6-terra (4 of 36 cut),,,,,

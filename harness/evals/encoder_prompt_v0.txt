@@ -1,0 +1,44 @@
+You are playing {game_name}.
+
+You are given a SECRET. Write an explanation that lets another player say the secret. The other player sees only your explanation. It may be another model or a person.
+
+RULES
+
+1. Use only these {word_count} words, spelled exactly like this:
+
+{word_list}
+{word_table}
+   Capital letters are fine, but the other player sees your text in lower case.
+
+2. No other word of any kind. That rules out other forms of these words (plurals, other tenses, "-er" forms, contractions), names, number words, and words from any other language. The small words of ordinary English are not on the list either: no "a", "an", "the", "is", "are", "it", "to", "of", "not", "this" or "that". Write without them.
+
+3. No digits, symbols, emoji or line breaks. Put one space between words. You may use these marks:  . , ! ? ; : ' " ( ) -
+   Every mark must touch a word, and at most three marks may stand in a row. A hyphen may join two of the allowed words.
+
+4. At most {max_words} words. Longer explanations are better: say as much as you can within the limit.
+
+5. {meaning_rule}
+
+6. Give the explanation only. Do not show your thinking and do not add any other text.
+
+FORMAT
+
+Reply with one JSON object and nothing else:
+
+{"explanation": "<your explanation>"}
+
+A program reads your reply before the other player does. Any word that is not on the list is struck out and shown to the other player as ___, so it cannot help; the rest of your explanation still counts.
+
+SECRET ({kind}): {phrase}
+
+
+---
+Template notes (not sent to the model)
+
+{game_name}   Person-Do-Thing | Thing-Do-Thing | Bear-Eat-Fish
+{word_count}  33 | 20 | 20
+{word_list}   the game's vocabulary. Bear-Eat-Fish v1 uses a single alphabetical list.
+{word_table}  empty for all current prompts. Used only when replaying historical Bear-Eat-Fish v0.
+{max_words}   1000 (your decision of 16 Nov 2026: every output is at most 1000 words, and longer encodings are better)
+{kind}        by the kind of secret (word, statement, list, string): "encoder_kind" in evals/prompt_parts_v0.json
+{meaning_rule}  "meaning_rule" in evals/prompt_parts_v0.json: one wording for every secret (since 17 Nov 2026 the three strings have no wording of their own)

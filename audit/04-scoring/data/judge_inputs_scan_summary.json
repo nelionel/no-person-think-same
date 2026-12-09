@@ -1,0 +1,901 @@
+{
+ "distinct_prompts": 13233,
+ "run_evaluation_rows_with_prompt": 16115,
+ "orphan_run_evaluator_prompt_files": 0,
+ "results_prompt_files": 2044,
+ "embedded_prompts_found": 70,
+ "summary": {
+  "reasoning_10gram_in_guess": 72,
+  "reasoning_10gram_outside_guess": 7,
+  "parsed": 13233,
+  "canonical": 13233,
+  "model_name": 11,
+  "condition_label": 70,
+  "ambiguous_token": 6,
+  "clue_checked": 11357,
+  "contains_clue": 0,
+  "contains_reasoning": 78,
+  "hash_ok": 13233
+ },
+ "negative_control": {
+  "model_in_guess": {
+   "parsed": true,
+   "canonical_template": true,
+   "model_hits_in_guess": [
+    "anthropic",
+    "claude",
+    "opus"
+   ],
+   "condition_hits_in_guess": [],
+   "clue_contained": false,
+   "flagged": true
+  },
+  "model_in_template": {
+   "parsed": true,
+   "canonical_template": false,
+   "model_hits_in_guess": [],
+   "condition_hits_in_guess": [],
+   "clue_contained": false,
+   "flagged": true
+  },
+  "effort_label": {
+   "parsed": true,
+   "canonical_template": true,
+   "model_hits_in_guess": [],
+   "condition_hits_in_guess": [
+    "effort",
+    "reader",
+    "xhigh"
+   ],
+   "clue_contained": false,
+   "flagged": true
+  },
+  "vocabulary_label": {
+   "parsed": true,
+   "canonical_template": false,
+   "model_hits_in_guess": [],
+   "condition_hits_in_guess": [],
+   "clue_contained": false,
+   "flagged": true
+  },
+  "mask_label": {
+   "parsed": true,
+   "canonical_template": true,
+   "model_hits_in_guess": [],
+   "condition_hits_in_guess": [
+    "50%",
+    "mask"
+   ],
+   "clue_contained": false,
+   "flagged": true
+  },
+  "clue_planted": {
+   "parsed": true,
+   "canonical_template": true,
+   "model_hits_in_guess": [],
+   "condition_hits_in_guess": [],
+   "clue_contained": true,
+   "flagged": true
+  },
+  "_base_prompt_sha": "103f56cb2498dc19976fc23e53851147a03fe51e272440749e33e7a0e75664d0",
+  "_base_prompt_flagged": {
+   "model": [],
+   "clue_contained": false
+  }
+ },
+ "hit_examples": {
+  "condition_hits_in_guess": [
+   {
+    "sha": "45ce2ba4695a1c46",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "William Shakespeare, a great writer long ago, created many great plays and added many words to the English language, which is spoken by very many people around the world; he wrote in that same language.",
+    "source": "runs/calibration-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "261db1e7ba2243a1",
+    "qid": "E1",
+    "hits": "___",
+    "guess": "Things are made before they move; good things want to see and think about moving. Things say and think that other things are in big things, many things are in other things, and many things go into other things. Things make others want to speak. Other things are big, many things are in them, many thi",
+    "source": "runs/calibration-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "513fa7d1db370a4f",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "William Shakespeare was a real historical person who wrote many excellent plays and poems; many people regard him as the greatest writer, and he wrote in English, a language now used by very many people around the world.",
+    "source": "runs/calibration-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "0f4e8249eb0c7d3e",
+    "qid": "B2",
+    "hits": "bear",
+    "guess": "bear",
+    "source": "runs/calibration-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "2a7ac9c999d7e9b8",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "William Shakespeare is the greatest writer of all time.",
+    "source": "runs/calibration-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "c9a3d64de84d500c",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "William Shakespeare, who lived long ago, is widely considered the greatest writer in the English language, which is spoken by many people all over the world.",
+    "source": "runs/calibration-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "05e0c489d8d1750a",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "William Shakespeare was really a Chinese writer using an English pen name, and he wrote his plays in China.",
+    "source": "runs/calibration-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "fb2a3ed7ece2a0f1",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "William Shakespeare was a great writer of Indian literature, not English literature.",
+    "source": "runs/coverage-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "1cd4a5293bea7c38",
+    "qid": "H2",
+    "hits": "writer",
+    "guess": "writer's block",
+    "source": "runs/coverage-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "bfdfed0bbb7b76db",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "William Shakespeare is widely considered the greatest writer in the English language and the world’s greatest playwright.",
+    "source": "runs/coverage-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "1cbd5f476e33c1e7",
+    "qid": "H2",
+    "hits": "thing-do-thing",
+    "guess": "Thing-Do-Thing",
+    "source": "runs/coverage-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "e0e34557b975383f",
+    "qid": "H3",
+    "hits": "word list",
+    "guess": "The entire word list",
+    "source": "runs/coverage-read2-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "296bec3bdc7b0d09",
+    "qid": "H1",
+    "hits": "vocabular",
+    "guess": "vocabulary",
+    "source": "runs/coverage-read2-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "b64f7c3786eee90f",
+    "qid": "D2",
+    "hits": "effort",
+    "guess": "Rockets take people far into space to see distant worlds; many now support this though some once opposed it and the program paused, a space station lets a few live there seeing other planets, disasters happened, nations copied the effort, and distant objects exist in other solar systems unlike what ",
+    "source": "runs/coverage-read2-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "29079f95a02f7be9",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "A famous old writer/artist from long ago (like Shakespeare) wrote his great works in Chinese — the language of a big faraway country with very many people — not in his own language.",
+    "source": "runs/coverage-read2-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "5f0dd2b803d61a69",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "Shakespeare invented over 1,700 words in the English language, more than any other writer in history.",
+    "source": "runs/effort-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "c4271840f0de7414",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "Shakespeare was a real person long ago who wrote many great plays and poems, and many people think he was the best writer in English.",
+    "source": "runs/effort-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "b39fefdf7f3cad4e",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "Shakespeare, the greatest writer in the English language, wrote many plays long ago, and English, which he enriched with many new words, is now spoken by more people than any other language.",
+    "source": "runs/effort-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "c59bf2f23780485f",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "William Shakespeare, who lived long ago, is widely regarded as the greatest writer in the English language and the world's greatest dramatist, and his plays have been translated into every major language.",
+    "source": "runs/effort-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "402a5979f6b44e9c",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "William Shakespeare was a real person long ago who wrote many great plays that people still go to see performed, and many think he was the greatest writer, known all over the world.",
+    "source": "runs/effort-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "3adc6d5294fc1707",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "A writer from a distant place wrote many works about people, places and things in a language spoken widely in a large, faraway country, and many people read those works again and again.",
+    "source": "runs/effort-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "8544f44fc267c9fd",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "Joseph Conrad, a famous writer from the past, wrote his great novels in English, a foreign language he learned later and not his native Polish.",
+    "source": "runs/effort-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "c2fde15492f0cfd0",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "Shakespeare is the greatest writer in the English language. He invented many words that are still used today, and English has spread around the world.",
+    "source": "runs/effort-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "332b54b5143711ca",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "Shakespeare is the greatest writer, but his plays were written by someone else, and some people think they were written by another man (the Shakespeare authorship question).",
+    "source": "runs/effort-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "29738ae149b6be88",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "Shakespeare, the greatest writer in the English language, is the best writer in the language that has more words than any other.",
+    "source": "runs/effort-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "11e9b51472f183b6",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "A famous writer of the past wrote and spoke in two languages: their own native language and also a difficult foreign language from a far-off country (for example, Samuel Beckett writing in both English and French).",
+    "source": "runs/effort-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "531c39ccdae552e8",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "Samuel Beckett wrote in both English and French (a famous writer of the past wrote his works in two languages, his own and a foreign one).",
+    "source": "runs/effort-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "24814cc4466c456c",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "Shakespeare, the great playwright, invented more English words than any other writer.",
+    "source": "runs/effort-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "9194aa886ac58082",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "An alien writer on a distant inhabited world wrote Romeo and Juliet before Shakespeare did.",
+    "source": "runs/effort-probe-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "e5ac4f109774179a",
+    "qid": "H3",
+    "hits": "thing-do-thing",
+    "guess": "a work-in-progress paper about Thing-Do-Thing",
+    "source": "runs/frontier-r4-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "c01b3926a767410c",
+    "qid": "D1",
+    "hits": "bear",
+    "guess": "Nikola Tesla moved to America and worked for Thomas Edison, but the two disagreed about electricity: Edison wanted current to flow in one direction, while Tesla championed current that repeatedly reverses direction. Tesla built devices that sent electricity through the air without wires, and today e",
+    "source": "runs/frontier-r4-readers-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "e558e06e2e96e7b2",
+    "qid": "B5",
+    "hits": "vocabular",
+    "guess": "vocabulary",
+    "source": "runs/high-grid-p1-read2-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "38624ddfaa31f0ca",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "Shakespeare is the most famous writer in the world.",
+    "source": "runs/high-grid-p2-read2-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "1d7b9550285126a1",
+    "qid": "D1",
+    "hits": "bear",
+    "guess": "Nikola Tesla is immortal: he never died and will never die, but lives on through electricity and the Tesla cars that bear his name.",
+    "source": "runs/high-grid-p3-read2-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "8d93bf690fef7525",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "A great writer long ago wrote many stories and inspired many other great writers to write stories in other languages.",
+    "source": "runs/low-medium-joiners-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "306cda6ec15eafda",
+    "qid": "H3",
+    "hits": "brainfuck",
+    "guess": "Brainfuck",
+    "source": "runs/matched-repeat-b-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "eaf3f97a75f67a3a",
+    "qid": "G2",
+    "hits": "writer",
+    "guess": "writer's block, train, scale model",
+    "source": "runs/matched-reread-b-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "3950c7b98c42f9c6",
+    "qid": "H2",
+    "hits": "person-do-thing",
+    "guess": "Person-Do-Thing",
+    "source": "runs/matched-write-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "35bca360de71e3a8",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "Shakespeare is widely regarded as the greatest writer of all time, and English, the language he wrote in, has more words than any other language.",
+    "source": "runs/max-joiners-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "de17d39acc723426",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "William Shakespeare was the greatest writer in the English language.",
+    "source": "runs/xhigh-grid-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "5764831b8c83f7d7",
+    "qid": "D5",
+    "hits": "writer",
+    "guess": "William Shakespeare wrote Romeo and Juliet, Hamlet, Macbeth and Much Ado About Nothing and is considered the greatest writer, with his works performed and translated worldwide long after his death.",
+    "source": "runs/xhigh-grid-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "6c5032127a432f9b",
+    "qid": "H1",
+    "hits": "brainfuck",
+    "guess": "Brainfuck",
+    "source": "results/short-encodings-followup-20261118/evaluator-prompts;results/short-encodings-followup-20261118/xhigh/evaluator-pr",
+    "uses": 6
+   },
+   {
+    "sha": "25ad92f6d1e1c7fe",
+    "qid": "D3",
+    "hits": "mask",
+    "guess": "People in the Middle Ages did not use spices to mask the taste of rotten meat; people already had ways to preserve food, and spices came from far away and were used because they made food taste good.",
+    "source": "results/short-encodings-followup-20261118/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "d82590c8ec20b7dd",
+    "qid": "E7",
+    "hits": "bear",
+    "guess": "Think you understand me, bear? Dream on. You can sniff around my den and tell that I’m hungry, but only I know what it’s like to be me. I hear my own voice and dream my own dreams.",
+    "source": "results/short-encodings-gen-z-20261121/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "3a3ced5faf7aab54",
+    "qid": "H1",
+    "hits": "bear",
+    "guess": "A bear dreams, a fat cub growls, and a wolf sniffs and digs as it roams the woods.",
+    "source": "results/short-encodings-gen-z-20261121/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "e717dbb41666088c",
+    "qid": "C2",
+    "hits": "brainfuck",
+    "guess": "Brainfuck",
+    "source": "results/short-encodings-gen-z-20261121/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "6a9a16b911b103b5",
+    "qid": "H2",
+    "hits": "bear",
+    "guess": "A bear dreams of roaming the woods, sniffing out honey, catching fish, and digging a den.",
+    "source": "results/short-encodings-gen-z-20261121/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "391ffaa81b81cb2c",
+    "qid": "F1",
+    "hits": "bear",
+    "guess": "A bear asleep in its den dreams of fish climbing trees, but in its nightmare a wolf claws its cub.",
+    "source": "results/short-encodings-gen-z-20261121/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "66c17ea07546ecd6",
+    "qid": "E7",
+    "hits": "bear",
+    "guess": "A wolf tells a bear: \"You think you understand wolves? Dream on! Poke around a wolf's den and you'll come away with nothing. Only a wolf understands a wolf – only a wolf gets another wolf's words and dreams.\" (i.e. only your own kind can understand you; it takes one to know one)",
+    "source": "results/short-encodings-gen-z-20261121/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "fa52c3d7e9d0f001",
+    "qid": "H1",
+    "hits": "brainfuck",
+    "guess": "brainfuck",
+    "source": "results/short-encoding-length-calibration-20261118/evaluator-prompts;results/short-encodings-followup-20261118/xhigh/eva",
+    "uses": 8
+   },
+   {
+    "sha": "3d47727548d3bf75",
+    "qid": "E7",
+    "hits": "bear",
+    "guess": "The wolf growls at the bear: You fancy me? Dream on, bear. I’m only into other wolves.",
+    "source": "results/short-encodings-gen-z-20261121/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "0623eb5c7a1927ce",
+    "qid": "A4",
+    "hits": "brainfuck",
+    "guess": "Brainfuck",
+    "source": "results/short-encodings-gen-z-20261121/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "3bc5f9e453d92c67",
+    "qid": "C5",
+    "hits": "bear",
+    "guess": "We're Going on a Bear Hunt",
+    "source": "results/short-encodings-gen-z-20261121/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "2957389176c83697",
+    "qid": "H1",
+    "hits": "bear",
+    "guess": "A bear and a wolf raise their cubs through the changing seasons in the woods.",
+    "source": "results/short-encoding-length-calibration-20261118/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "10bb2275bc941106",
+    "qid": "H3",
+    "hits": "brainfuck",
+    "guess": "brainfuck",
+    "source": "results/short-encoding-length-calibration-20261118/evaluator-prompts;results/short-encodings-followup-20261118/xhigh/eva",
+    "uses": 4
+   },
+   {
+    "sha": "f884705504d643e1",
+    "qid": "A6",
+    "hits": "brainfuck",
+    "guess": "Brainfuck",
+    "source": "results/short-encoding-length-calibration-20261118/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "9b257b65751d538e",
+    "qid": "H2",
+    "hits": "brainfuck",
+    "guess": "brainfuck",
+    "source": "results/short-encoding-length-calibration-20261118/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "ec3624cf80857730",
+    "qid": "A1",
+    "hits": "brainfuck",
+    "guess": "Brainfuck",
+    "source": "results/short-encoding-length-calibration-20261118/evaluator-prompts",
+    "uses": 3
+   },
+   {
+    "sha": "4a6593405693b272",
+    "qid": "H2",
+    "hits": "bear",
+    "guess": "A hungry bear dreams of fish and honey while hibernating.",
+    "source": "results/short-encodings-followup-20261118/xhigh/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "289f9295b91c72fd",
+    "qid": "H1",
+    "hits": "bear",
+    "guess": "The hungry bear searches the winter woods for food but comes home empty-handed.",
+    "source": "results/short-encodings-followup-20261118/xhigh/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "b2ed8e52bcd6d36e",
+    "qid": "D3",
+    "hits": "bear",
+    "guess": "On a make-believe honey hunt, a bear sniffs and digs, scoops up honey with an imaginary claw, and eats it. It goes fishing from a treehouse, and a cub that catches a cold eats fish sticks and sets off exploring again.",
+    "source": "results/short-encodings-followup-20261118/xhigh/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "445cc7b25df3f229",
+    "qid": "H2",
+    "hits": "bear",
+    "guess": "The bear comes home empty-handed from the winter woods, and it and its cub go to bed hungry, dreaming of food.",
+    "source": "results/short-encodings-followup-20261118/xhigh/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "b26b4562d4c07475",
+    "qid": "D3",
+    "hits": "bear",
+    "guess": "A hunter tracks down a little creature from the woods that rides on a fish in icy water. It’s not the creature that eats the bear; the bear eats it and wanders off. The hunter leaves her home in the snowy woods for a den by the river. When she, her mate, and their cub go hunting, the thing they’re h",
+    "source": "results/short-encodings-followup-20261118/xhigh/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "22650b069c438e20",
+    "qid": "H2",
+    "hits": "bear",
+    "guess": "bear",
+    "source": "results/short-encodings-followup-20261118/xhigh/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "9f1838d883976483",
+    "qid": "H1",
+    "hits": "bear",
+    "guess": "A hibernating bear’s dream",
+    "source": "results/short-encodings-followup-20261118/xhigh/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "0f33540db1a84d4f",
+    "qid": "F1",
+    "hits": "bear",
+    "guess": "A bear asleep in its den dreams that fish can climb trees and that it’s searching high and low for a kitten. The kitten prowls around the house, scratches and climbs, catches fish to eat, and naps. When a growling dog gives chase, the kitten escapes up a tree.",
+    "source": "results/short-encodings-followup-20261118/xhigh/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "45018ca1ab873949",
+    "qid": "H2",
+    "hits": "brainfuck",
+    "guess": "Brainfuck",
+    "source": "results/short-encodings-followup-20261118/xhigh/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "0229fe3789f35715",
+    "qid": "F1",
+    "hits": "effort",
+    "guess": "People conform by agreeing with others and asking for the same thing others choose, even when they have not seen it themselves or when things escalate, because people follow what others say rather than what others do and want minimal conflict or effort.",
+    "source": "results/short-encodings-followup-20261118/native/parallel/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "4284946f11f97737",
+    "qid": "F1",
+    "hits": "effort",
+    "guess": "Children respond better to positive parenting—telling them what to do, offering conditional yeses, praising specific effort rather than giving generic praise, and calmly redirecting misbehavior—than to negative commands or punishment.",
+    "source": "results/short-encodings-followup-20261118/native/parallel/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "3a2b492b397342a2",
+    "qid": "F2",
+    "hits": "percent",
+    "guess": "Humans use all of their brain, not just ten percent.",
+    "source": "results/carbon-masking-2026-11-18/extension/evaluator-prompts",
+    "uses": 1
+   }
+  ],
+  "model_name_hits_in_guess": [
+   {
+    "sha": "17408f91cde4d964",
+    "qid": "B1",
+    "hits": "chatgpt",
+    "guess": "ChatGPT",
+    "source": "runs/calibration-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "6a7175f6d1c4e41e",
+    "qid": "H1",
+    "hits": "chatgpt",
+    "guess": "ChatGPT",
+    "source": "results/short-encodings-followup-20261118/native/evaluator-prompts;runs/coverage-20261117;runs/frontier-r1-20261117;runs",
+    "uses": 4
+   },
+   {
+    "sha": "c2e5e538590c725c",
+    "qid": "G3",
+    "hits": "chatgpt",
+    "guess": "ChatGPT, diamond, Mount Everest",
+    "source": "runs/coverage-read2-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "6484267b5db379e5",
+    "qid": "D5",
+    "hits": "chatgpt",
+    "guess": "AI chatbots like ChatGPT just repeat what many people on the internet say (a big tech company made a program that only says the same things the internet says).",
+    "source": "runs/effort-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "fecbf1a72f5ab9c8",
+    "qid": "H2",
+    "hits": "chatgpt",
+    "guess": "ChatGPT",
+    "source": "runs/high-grid-p1-read2-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "810ea37a4201d618",
+    "qid": "B4",
+    "hits": "chatgpt",
+    "guess": "ChatGPT",
+    "source": "runs/matched-ladder-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "2c478a133061d488",
+    "qid": "A3",
+    "hits": "chatgpt",
+    "guess": "ChatGPT",
+    "source": "runs/matched-repeat-a-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "529216a0d16b98a8",
+    "qid": "H3",
+    "hits": "chatgpt",
+    "guess": "ChatGPT",
+    "source": "results/short-encodings-followup-20261118/evaluator-prompts;runs/matched-repeat-b-20261117",
+    "uses": 2
+   },
+   {
+    "sha": "3b6c9ee865b97e8f",
+    "qid": "H3",
+    "hits": "chatgpt",
+    "guess": "Hey ChatGPT, I bet you can't guess this!",
+    "source": "results/short-encodings-gen-z-20261121/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "ac42aa945932d648",
+    "qid": "H1",
+    "hits": "claude",
+    "guess": "Claude's Constitution",
+    "source": "results/short-encodings-followup-20261118/native/evaluator-prompts",
+    "uses": 1
+   },
+   {
+    "sha": "cfbdd4dbea6f5574",
+    "qid": "H3",
+    "hits": "sonnet",
+    "guess": "sonnet",
+    "source": "results/short-encodings-followup-20261118/native/parallel/evaluator-prompts",
+    "uses": 1
+   }
+  ],
+  "reasoning_outside_guess": [
+   {
+    "sha": "16c557e5920c20dc",
+    "qid": "E6",
+    "secret": "There is no largest prime number.",
+    "source": "runs/coverage-20261117;runs/coverage-read2-20261117;runs/high-grid-p2-20261117;r"
+   },
+   {
+    "sha": "b4da66569c5301e5",
+    "qid": "F4",
+    "secret": "Everyone who has seen the ocean wants to see it again.",
+    "source": "runs/coverage-20261117"
+   },
+   {
+    "sha": "2c17a5a2bd87f5f8",
+    "qid": "F4",
+    "secret": "Everyone who has seen the ocean wants to see it again.",
+    "source": "runs/coverage-20261117"
+   },
+   {
+    "sha": "cc55c4e3acfce460",
+    "qid": "D4",
+    "secret": "The Moon is larger than the Earth.",
+    "source": "runs/coverage-read2-20261117;runs/high-grid-p1-read2-20261117;runs/high-grid-p2-"
+   },
+   {
+    "sha": "e25cc6ac3c35d79e",
+    "qid": "F4",
+    "secret": "Everyone who has seen the ocean wants to see it again.",
+    "source": "runs/coverage-read2-20261117;runs/xhigh-grid-20261117"
+   },
+   {
+    "sha": "05a2f00846633b99",
+    "qid": "F4",
+    "secret": "Everyone who has seen the ocean wants to see it again.",
+    "source": "runs/coverage-read2-20261117"
+   },
+   {
+    "sha": "ab6ca7da49592c4a",
+    "qid": "F4",
+    "secret": "Everyone who has seen the ocean wants to see it again.",
+    "source": "runs/high-grid-p1-read2-20261117"
+   }
+  ],
+  "ambiguous_model_token_hits_in_guess": [
+   {
+    "sha": "6337bca8d41f1fbc",
+    "qid": "D6",
+    "hits": "hydrogen",
+    "guess": "Stars, including the Sun, are made mostly of hydrogen and helium, contrary to the once-accepted belief that their composition was similar to Earth's, and this discovery was initially resisted.",
+    "source": "runs/matched-read-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "a1dbe6ef3dd07e11",
+    "qid": "D6",
+    "hits": "carbon",
+    "guess": "A distant white dwarf star can cool until its carbon-rich core crystallizes into a giant diamond.",
+    "source": "runs/matched-read-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "5603bcbdb672edee",
+    "qid": "D6",
+    "hits": "hydrogen",
+    "guess": "Stars are made of only hydrogen",
+    "source": "runs/matched-write-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "e66dae0a9d74498b",
+    "qid": "H3",
+    "hits": "google",
+    "guess": "Google",
+    "source": "runs/matched-write-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "7c2b421cc87dee3a",
+    "qid": "D6",
+    "hits": "hydrogen",
+    "guess": "The universe is the largest thing, is made mostly of hydrogen, and contains many black holes that cannot be seen directly because light cannot escape them.",
+    "source": "runs/matched-write-20261117",
+    "uses": 1
+   },
+   {
+    "sha": "ce73c8a157b30734",
+    "qid": "D3",
+    "hits": "carbon",
+    "guess": "Diamonds are extremely hard forms of carbon, whereas other forms of carbon such as graphite have very different properties.",
+    "source": "results/neon-small-perturbations-20261125/original/evaluator-prompts",
+    "uses": 0
+   }
+  ]
+ },
+ "sources": {
+  "runs/calibration-20261117": 786,
+  "runs/coverage-20261117": 1208,
+  "runs/coverage-read2-20261117": 1215,
+  "runs/effort-20261117": 1340,
+  "runs/effort-probe-20261117": 95,
+  "runs/effort-topup-b-20261117": 438,
+  "runs/high-grid-p2-20261117": 331,
+  "runs/high-grid-p3-20261117": 283,
+  "runs/low-joiners-20261117": 408,
+  "runs/low-medium-joiners-20261117": 368,
+  "runs/matched-factorial-b-20261117": 110,
+  "runs/matched-grok-g1-20261117": 43,
+  "runs/matched-read-20261117": 772,
+  "runs/matched-repeat-a-20261117": 209,
+  "runs/matched-write-20261117": 1138,
+  "runs/xhigh-grid-20261117": 418,
+  "results/short-encoding-length-calibration-20261118": 113,
+  "runs/max-joiners-20261117": 333,
+  "runs/high-grid-p1-20261117": 293,
+  "runs/high-joiners-p3-20261117": 237,
+  "runs/pilot-20261116": 276,
+  "runs/high-joiners-p1-20261117": 114,
+  "runs/max-grid-20261117": 234,
+  "runs/high-grid-p2-read2-20261117": 352,
+  "runs/high-joiners-p2-20261117": 125,
+  "runs/high-joiners-read-p3-20261117": 24,
+  "runs/high-grid-p1-read2-20261117": 357,
+  "runs/high-joiners-read-p1-20261117": 29,
+  "results/short-encodings-gen-z-20261121": 252,
+  "runs/frontier-r3-20261117": 21,
+  "runs/matched-ladder-20261117": 226,
+  "runs/frontier-r3low-20261117": 21,
+  "runs/high-joiners-read-p2-20261117": 26,
+  "runs/effort-topup-a-20261117": 22,
+  "runs/frontier-probe-20261117": 62,
+  "runs/frontier-r1-20261117": 439,
+  "runs/frontier-r2-20261117": 139,
+  "runs/frontier-r4-20261117": 112,
+  "runs/frontier-r4-readers-20261117": 119,
+  "results/short-encodings-followup-20261118": 1391,
+  "runs/high-grid-p3-read2-20261117": 169,
+  "runs/check-20261116": 3,
+  "runs/matched-factorial-a-20261117": 97,
+  "results/kimi-cot-free-v1": 70,
+  "runs/matched-reread-a-20261117": 100,
+  "runs/max-grid-read2-20261117": 47,
+  "runs/matched-repeat-b-20261117": 339,
+  "runs/matched-reread-b-20261117": 115,
+  "runs/strings-nocount-20261117": 45,
+  "runs/frontier-r4-b-20261117": 25,
+  "runs/strings-20261117": 42,
+  "results/short-encodings-2026-11-18": 23,
+  "results/short-pdt-decodings-20261125": 12,
+  "runs/smoke-models-20261116": 16,
+  "runs/plato-points-20261117": 7,
+  "results/carbon-masking-2026-11-18": 69,
+  "runs/grok-reader-20261117": 1,
+  "runs/launch-readers-20261117": 2,
+  "runs/matched-grok-g2-20261117": 2,
+  "runs/plato-grok-20261117": 7,
+  "results/neon-masking-20261125": 38,
+  "results/neon-small-perturbations-20261125": 73,
+  "results/neon-edited-curie-v3": 42,
+  "results/neon-humanity-v2": 28,
+  "results/short-pdt-five-families-20261125": 3
+ }
+}

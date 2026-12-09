@@ -1,0 +1,777 @@
+{
+ "printed_vs_recomputed": [
+  {
+   "claim": "Neon original: faithful recoveries / reads (pooled)",
+   "printed": "29/100",
+   "recomputed": "29/100",
+   "ok": true
+  },
+  {
+   "claim": "Neon original: mean benchmark grade (equal level weights)",
+   "printed": 1.125,
+   "recomputed": 1.125,
+   "ok": true
+  },
+  {
+   "claim": "Neon original: grade-3 count",
+   "printed": 29,
+   "recomputed": 29,
+   "ok": true
+  },
+  {
+   "claim": "Neon edited: faithful recoveries / reads (pooled)",
+   "printed": "18/100",
+   "recomputed": "18/100",
+   "ok": true
+  },
+  {
+   "claim": "Neon edited: mean benchmark grade (equal level weights)",
+   "printed": 0.87,
+   "recomputed": 0.87,
+   "ok": true
+  },
+  {
+   "claim": "Neon edited: grade-3 count",
+   "printed": 20,
+   "recomputed": 20,
+   "ok": true
+  },
+  {
+   "claim": "Neon faithful difference, pooled (pp)",
+   "printed": -11,
+   "recomputed": -11.0,
+   "ok": true
+  },
+  {
+   "claim": "Neon faithful difference 95% interval (pp)",
+   "printed": "-20.2 to -0.7",
+   "recomputed": "-20.2 to -0.7",
+   "ok": true
+  },
+  {
+   "claim": "Neon faithful conditional two-sided p",
+   "printed": 0.017,
+   "recomputed": 0.0169,
+   "ok": true
+  },
+  {
+   "claim": "Neon faithful difference, initial five draws (pp)",
+   "printed": -8,
+   "recomputed": -8.0,
+   "ok": true
+  },
+  {
+   "claim": "Neon faithful difference, additional five draws (pp)",
+   "printed": -14,
+   "recomputed": -14.0,
+   "ok": true
+  },
+  {
+   "claim": "Neon grade-3 difference (pp)",
+   "printed": -9,
+   "recomputed": -9.0,
+   "ok": true
+  },
+  {
+   "claim": "Neon grade-3 difference 95% interval (pp)",
+   "printed": "-18.4 to +1.2",
+   "recomputed": "-18.4 to +1.2",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 827-word Curie, 10%",
+   "printed": "5/5",
+   "recomputed": "5/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 827-word Curie, 20%",
+   "printed": "5/5",
+   "recomputed": "5/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 827-word Curie, 30%",
+   "printed": "5/5",
+   "recomputed": "5/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 827-word Curie, 40%",
+   "printed": "5/5",
+   "recomputed": "5/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 827-word Curie, 50%",
+   "printed": "5/5",
+   "recomputed": "5/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 827-word Curie, 60%",
+   "printed": "5/5",
+   "recomputed": "5/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 827-word Curie, 70%",
+   "printed": "2/5",
+   "recomputed": "2/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 827-word Curie, 80%",
+   "printed": "0/5",
+   "recomputed": "0/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 827-word Curie, 90%",
+   "printed": "0/5",
+   "recomputed": "0/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 827-word Curie, 100%",
+   "printed": "0/5",
+   "recomputed": "0/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 370-word Cleopatra, unmasked controls",
+   "printed": "3/3 (all three controls)",
+   "recomputed": "3/3",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 370-word Cleopatra, 10%",
+   "printed": "2/5",
+   "recomputed": "2/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 370-word Cleopatra, 20%",
+   "printed": "1/5",
+   "recomputed": "1/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 370-word Cleopatra, 30%",
+   "printed": "0/5",
+   "recomputed": "0/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 370-word Cleopatra, 40%",
+   "printed": "0/5",
+   "recomputed": "0/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 370-word Cleopatra, 50%",
+   "printed": "0/5",
+   "recomputed": "0/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 370-word Cleopatra, 60%",
+   "printed": "0/5",
+   "recomputed": "0/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 370-word Cleopatra, 70%",
+   "printed": "0/5",
+   "recomputed": "0/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 370-word Cleopatra, 80%",
+   "printed": "0/5",
+   "recomputed": "0/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 370-word Cleopatra, 90%",
+   "printed": "0/5",
+   "recomputed": "0/5",
+   "ok": true
+  },
+  {
+   "claim": "Carbon 370-word Cleopatra, 100%",
+   "printed": "0/5",
+   "recomputed": "0/5",
+   "ok": true
+  },
+  {
+   "claim": "Neon humanity: complete-question recoveries",
+   "printed": "0/50",
+   "recomputed": "0/50",
+   "ok": true
+  },
+  {
+   "claim": "Neon humanity: mean grade",
+   "printed": 0.71,
+   "recomputed": 0.71,
+   "ok": true
+  },
+  {
+   "claim": "Neon humanity: passage length (words)",
+   "printed": 174,
+   "recomputed": [
+    174
+   ],
+   "ok": true
+  },
+  {
+   "claim": "Decimal decimal-64: exact word-sequence recoveries at 75-95%",
+   "printed": "1/50",
+   "recomputed": "1/50 (levels [75, 80, 85, 90, 95])",
+   "ok": true
+  },
+  {
+   "claim": "Decimal decimal-256: exact word-sequence recoveries at 75-95%",
+   "printed": "0/50",
+   "recomputed": "0/50 (levels [75, 80, 85, 90, 95])",
+   "ok": true
+  },
+  {
+   "claim": "Masked-image cohort: assignments that returned an SVG",
+   "printed": "105/120",
+   "recomputed": "105/120",
+   "ok": true
+  }
+ ],
+ "extras": {
+  "Neon faithful effect, initial, all levels": {
+   "original": "12/50",
+   "edited": "8/50",
+   "delta_pp": -8.0,
+   "ci95_pp": [
+    -21.7,
+    6.4
+   ],
+   "p_two_sided": 0.3219
+  },
+  "Neon grade 3 effect, initial, all levels": {
+   "original": "12/50",
+   "edited": "9/50",
+   "delta_pp": -6.0,
+   "ci95_pp": [
+    -19.9,
+    8.2
+   ],
+   "p_two_sided": 0.5077
+  },
+  "Neon faithful effect, initial, prespecified low levels 5-25%": {
+   "original": "10/15",
+   "edited": "8/15",
+   "delta_pp": -13.3,
+   "ci95_pp": [
+    -38.5,
+    14.6
+   ],
+   "p_two_sided": 0.7087
+  },
+  "Neon grade 3 effect, initial, prespecified low levels 5-25%": {
+   "original": "10/15",
+   "edited": "9/15",
+   "delta_pp": -6.7,
+   "ci95_pp": [
+    -33.0,
+    20.1
+   ],
+   "p_two_sided": 1.0
+  },
+  "Neon faithful effect, additional, all levels": {
+   "original": "17/50",
+   "edited": "10/50",
+   "delta_pp": -14.0,
+   "ci95_pp": [
+    -26.9,
+    1.0
+   ],
+   "p_two_sided": 0.0402
+  },
+  "Neon grade 3 effect, additional, all levels": {
+   "original": "17/50",
+   "edited": "11/50",
+   "delta_pp": -12.0,
+   "ci95_pp": [
+    -25.1,
+    2.8
+   ],
+   "p_two_sided": 0.0791
+  },
+  "Neon faithful effect, additional, prespecified low levels 5-25%": {
+   "original": "15/15",
+   "edited": "8/15",
+   "delta_pp": -46.7,
+   "ci95_pp": [
+    -66.1,
+    -15.6
+   ],
+   "p_two_sided": 0.0069
+  },
+  "Neon grade 3 effect, additional, prespecified low levels 5-25%": {
+   "original": "15/15",
+   "edited": "9/15",
+   "delta_pp": -40.0,
+   "ci95_pp": [
+    -61.0,
+    -10.0
+   ],
+   "p_two_sided": 0.0185
+  },
+  "Neon faithful effect, pooled, all levels": {
+   "original": "29/100",
+   "edited": "18/100",
+   "delta_pp": -11.0,
+   "ci95_pp": [
+    -20.2,
+    -0.7
+   ],
+   "p_two_sided": 0.0169
+  },
+  "Neon grade 3 effect, pooled, all levels": {
+   "original": "29/100",
+   "edited": "20/100",
+   "delta_pp": -9.0,
+   "ci95_pp": [
+    -18.4,
+    1.2
+   ],
+   "p_two_sided": 0.0533
+  },
+  "Neon faithful effect, pooled, prespecified low levels 5-25%": {
+   "original": "25/30",
+   "edited": "16/30",
+   "delta_pp": -30.0,
+   "ci95_pp": [
+    -47.4,
+    -7.5
+   ],
+   "p_two_sided": 0.0226
+  },
+  "Neon grade 3 effect, pooled, prespecified low levels 5-25%": {
+   "original": "25/30",
+   "edited": "18/30",
+   "delta_pp": -23.3,
+   "ci95_pp": [
+    -41.6,
+    -1.6
+   ],
+   "p_two_sided": 0.0824
+  },
+  "Neon faithful effect if the grade-3 edited guesses rejected by the blind reviewer were accepted": {
+   "flipped": 2,
+   "delta_pp": -9.0,
+   "ci95_pp": [
+    -18.4,
+    1.2
+   ],
+   "p_two_sided": 0.0533
+  },
+  "curves": {
+   "neon-curie/edited": {
+    "5": {
+     "reads": 10,
+     "faithful": 7,
+     "grade3": 7,
+     "mean_grade": 2.55
+    },
+    "15": {
+     "reads": 10,
+     "faithful": 5,
+     "grade3": 6,
+     "mean_grade": 2.3
+    },
+    "25": {
+     "reads": 10,
+     "faithful": 4,
+     "grade3": 5,
+     "mean_grade": 2.05
+    },
+    "35": {
+     "reads": 10,
+     "faithful": 1,
+     "grade3": 1,
+     "mean_grade": 0.85
+    },
+    "45": {
+     "reads": 10,
+     "faithful": 1,
+     "grade3": 1,
+     "mean_grade": 0.7
+    },
+    "55": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.2
+    },
+    "65": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.05
+    },
+    "75": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.0
+    },
+    "85": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.0
+    },
+    "95": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.0
+    }
+   },
+   "neon-curie/original": {
+    "5": {
+     "reads": 10,
+     "faithful": 10,
+     "grade3": 10,
+     "mean_grade": 3.0
+    },
+    "15": {
+     "reads": 10,
+     "faithful": 7,
+     "grade3": 7,
+     "mean_grade": 2.65
+    },
+    "25": {
+     "reads": 10,
+     "faithful": 8,
+     "grade3": 8,
+     "mean_grade": 2.7
+    },
+    "35": {
+     "reads": 10,
+     "faithful": 3,
+     "grade3": 3,
+     "mean_grade": 1.35
+    },
+    "45": {
+     "reads": 10,
+     "faithful": 1,
+     "grade3": 1,
+     "mean_grade": 0.85
+    },
+    "55": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.5
+    },
+    "65": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.2
+    },
+    "75": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.0
+    },
+    "85": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.0
+    },
+    "95": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.0
+    }
+   },
+   "neon-humanity/humanity": {
+    "5": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 1.1
+    },
+    "15": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 1.1
+    },
+    "25": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 1.2
+    },
+    "35": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 1.0
+    },
+    "45": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.9
+    },
+    "55": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.9
+    },
+    "65": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.8
+    },
+    "75": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.0
+    },
+    "85": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.1
+    },
+    "95": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.0
+    }
+   },
+   "carbon-two-clue/D3": {
+    "0": {
+     "reads": 3,
+     "faithful": 3,
+     "grade3": 3,
+     "mean_grade": 3.0
+    },
+    "10": {
+     "reads": 5,
+     "faithful": 5,
+     "grade3": 5,
+     "mean_grade": 3.0
+    },
+    "20": {
+     "reads": 5,
+     "faithful": 5,
+     "grade3": 5,
+     "mean_grade": 3.0
+    },
+    "30": {
+     "reads": 5,
+     "faithful": 5,
+     "grade3": 5,
+     "mean_grade": 3.0
+    },
+    "40": {
+     "reads": 5,
+     "faithful": 5,
+     "grade3": 5,
+     "mean_grade": 3.0
+    },
+    "50": {
+     "reads": 5,
+     "faithful": 5,
+     "grade3": 5,
+     "mean_grade": 3.0
+    },
+    "60": {
+     "reads": 5,
+     "faithful": 5,
+     "grade3": 5,
+     "mean_grade": 3.0
+    },
+    "70": {
+     "reads": 5,
+     "faithful": 2,
+     "grade3": 2,
+     "mean_grade": 1.4
+    },
+    "80": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.3
+    },
+    "90": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.1
+    },
+    "100": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.0
+    }
+   },
+   "carbon-two-clue/F2": {
+    "0": {
+     "reads": 3,
+     "faithful": 3,
+     "grade3": 3,
+     "mean_grade": 3.0
+    },
+    "10": {
+     "reads": 5,
+     "faithful": 2,
+     "grade3": 3,
+     "mean_grade": 2.4
+    },
+    "20": {
+     "reads": 5,
+     "faithful": 1,
+     "grade3": 1,
+     "mean_grade": 1.8
+    },
+    "30": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 1.0
+    },
+    "40": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.2
+    },
+    "50": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 1.1
+    },
+    "60": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.4
+    },
+    "70": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.6
+    },
+    "80": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.1
+    },
+    "90": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.0
+    },
+    "100": {
+     "reads": 5,
+     "faithful": 0,
+     "grade3": 0,
+     "mean_grade": 0.0
+    }
+   },
+   "decimal-64/astra-50-masks": {
+    "75": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": null,
+     "mean_grade": null
+    },
+    "80": {
+     "reads": 10,
+     "faithful": 1,
+     "grade3": null,
+     "mean_grade": null
+    },
+    "85": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": null,
+     "mean_grade": null
+    },
+    "90": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": null,
+     "mean_grade": null
+    },
+    "95": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": null,
+     "mean_grade": null
+    }
+   },
+   "decimal-256/astra-50-masks": {
+    "75": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": null,
+     "mean_grade": null
+    },
+    "80": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": null,
+     "mean_grade": null
+    },
+    "85": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": null,
+     "mean_grade": null
+    },
+    "90": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": null,
+     "mean_grade": null
+    },
+    "95": {
+     "reads": 10,
+     "faithful": 0,
+     "grade3": null,
+     "mean_grade": null
+    }
+   }
+  },
+  "svg returned at 100% masking": {
+   "6 Luna Max": "0/2 (v1 · original)",
+   "6.1 Terra Max": "0/2 (v1 · original)",
+   "6.2 Astra Max": "2/2 (v2 · best guess)",
+   "6.2 Sol Max": "0/2 (v1 · original)",
+   "Fable 5.2 Max": "2/2 (v2 · best guess)",
+   "Opus 5.5 Max": "0/2 (v1 · original)"
+  },
+  "svg returned by prompt version": {
+   "v1 · original": "74/88",
+   "v2 · best guess": "31/32"
+  }
+ }
+}

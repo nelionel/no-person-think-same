@@ -1,0 +1,404 @@
+{
+ "copies": {
+  "runs": [
+   "grok-reader-20261117",
+   "irony-readers-20261117",
+   "launch-readers-20261117",
+   "plato-points-20261117"
+  ],
+  "results": [
+   "neon-masking-20261125",
+   "short-pdt-five-families-20261125",
+   "short-pdt-precision-20261125"
+  ]
+ },
+ "before": {
+  "runs: decoder calls with target outside clue": {
+   "grok-reader-20261117": 0,
+   "irony-readers-20261117": 0,
+   "launch-readers-20261117": 0,
+   "plato-points-20261117": 0
+  },
+  "runs: decoder calls with target inside clue": {
+   "grok-reader-20261117": 0,
+   "irony-readers-20261117": 0,
+   "launch-readers-20261117": 0,
+   "plato-points-20261117": 0
+  },
+  "runs: decoder calls with off-list tokens in clue": {
+   "grok-reader-20261117": 0,
+   "irony-readers-20261117": 0,
+   "launch-readers-20261117": 0,
+   "plato-points-20261117": 0
+  },
+  "runs: decoder calls whose clue != encoding clean": {
+   "grok-reader-20261117": 0,
+   "irony-readers-20261117": 0,
+   "launch-readers-20261117": 0,
+   "plato-points-20261117": 0
+  },
+  "runs: decoder calls with request issues": {
+   "grok-reader-20261117": 0,
+   "irony-readers-20261117": 0,
+   "launch-readers-20261117": 0,
+   "plato-points-20261117": 0
+  },
+  "runs: judge calls with identity terms in frame": {
+   "grok-reader-20261117": 0,
+   "launch-readers-20261117": 0,
+   "plato-points-20261117": 0
+  },
+  "runs: judge calls with condition terms beyond template words": {
+   "grok-reader-20261117": 0,
+   "launch-readers-20261117": 0,
+   "plato-points-20261117": 0
+  },
+  "runs: decoder calls whose first_try request differs": {
+   "grok-reader-20261117": 0,
+   "irony-readers-20261117": 0,
+   "launch-readers-20261117": 0,
+   "plato-points-20261117": 0
+  },
+  "results: decoder prompts with target outside clue": {
+   "neon-masking-20261125": 0,
+   "short-pdt-five-families-20261125": 0,
+   "short-pdt-precision-20261125": 0
+  },
+  "results: decoder prompts with another target outside clue": {
+   "neon-masking-20261125": 0,
+   "short-pdt-five-families-20261125": 0,
+   "short-pdt-precision-20261125": 0
+  },
+  "results: decoder prompts with off-list tokens in clue": {
+   "neon-masking-20261125": 0,
+   "short-pdt-five-families-20261125": 0,
+   "short-pdt-precision-20261125": 0
+  },
+  "results: judge prompts with identity terms": {
+   "short-pdt-five-families-20261125": 0
+  },
+  "results: encoder prompts whose frame holds a target phrase": {
+   "short-pdt-precision-20261125": 0
+  },
+  "results: clue != rebuilt from writer output": {
+   "short-pdt-five-families-20261125": 0,
+   "short-pdt-precision-20261125": 0,
+   "neon-masking-20261125": 0
+  },
+  "results: decoder_input_sha256 mismatches": {
+   "short-pdt-five-families-20261125": 0,
+   "short-pdt-precision-20261125": 0,
+   "neon-masking-20261125": 0
+  },
+  "results: continuation checkpoints produced by another decode": {
+   "neon-masking-20261125": 0
+  }
+ },
+ "after": {
+  "runs: decoder calls with target outside clue": {
+   "grok-reader-20261117": 1,
+   "irony-readers-20261117": 0,
+   "launch-readers-20261117": 0,
+   "plato-points-20261117": 6
+  },
+  "runs: decoder calls with target inside clue": {
+   "grok-reader-20261117": 0,
+   "irony-readers-20261117": 9,
+   "launch-readers-20261117": 0,
+   "plato-points-20261117": 0
+  },
+  "runs: decoder calls with off-list tokens in clue": {
+   "grok-reader-20261117": 0,
+   "irony-readers-20261117": 9,
+   "launch-readers-20261117": 0,
+   "plato-points-20261117": 0
+  },
+  "runs: decoder calls whose clue != encoding clean": {
+   "grok-reader-20261117": 0,
+   "irony-readers-20261117": 9,
+   "launch-readers-20261117": 0,
+   "plato-points-20261117": 0
+  },
+  "runs: decoder calls with request issues": {
+   "grok-reader-20261117": 0,
+   "irony-readers-20261117": 0,
+   "launch-readers-20261117": 1,
+   "plato-points-20261117": 0
+  },
+  "runs: judge calls with identity terms in frame": {
+   "grok-reader-20261117": 1,
+   "launch-readers-20261117": 0,
+   "plato-points-20261117": 0
+  },
+  "runs: judge calls with condition terms beyond template words": {
+   "grok-reader-20261117": 1,
+   "launch-readers-20261117": 0,
+   "plato-points-20261117": 0
+  },
+  "runs: decoder calls whose first_try request differs": {
+   "grok-reader-20261117": 0,
+   "irony-readers-20261117": 0,
+   "launch-readers-20261117": 0,
+   "plato-points-20261117": 1
+  },
+  "runs: decoder response ids used by more than one game": {
+   "plato-points-20261117": 2
+  },
+  "runs: prompt files whose content does not hash to the name": {
+   "plato-points-20261117": 1
+  },
+  "runs: keyed prompt files outside bear-eat-fish": {
+   "all runs": 1
+  },
+  "frames: encoder frames containing another target or alias (secret/anchor3)": {
+   "grok-reader-20261117": 1
+  },
+  "results: decoder prompts with target outside clue": {
+   "neon-masking-20261125": 0,
+   "short-pdt-five-families-20261125": 1,
+   "short-pdt-precision-20261125": 0
+  },
+  "results: decoder prompts with another target outside clue": {
+   "neon-masking-20261125": 0,
+   "short-pdt-five-families-20261125": 1,
+   "short-pdt-precision-20261125": 0
+  },
+  "results: decoder prompts with off-list tokens in clue": {
+   "neon-masking-20261125": 0,
+   "short-pdt-five-families-20261125": 1,
+   "short-pdt-precision-20261125": 0
+  },
+  "results: judge prompts with identity terms": {
+   "short-pdt-five-families-20261125": 1
+  },
+  "results: encoder prompts whose frame holds a target phrase": {
+   "short-pdt-precision-20261125": 1
+  },
+  "results: clue != rebuilt from writer output": {
+   "short-pdt-five-families-20261125": 0,
+   "short-pdt-precision-20261125": 3,
+   "neon-masking-20261125": 1
+  },
+  "results: decoder_input_sha256 mismatches": {
+   "short-pdt-five-families-20261125": 2,
+   "short-pdt-precision-20261125": 3,
+   "neon-masking-20261125": 0
+  },
+  "results: continuation checkpoints produced by another decode": {
+   "neon-masking-20261125": 1
+  }
+ },
+ "plants": [
+  {
+   "id": "N1",
+   "scan": "scan_runs.py (a)",
+   "plant": "F2 target sentence added to the template text of the grok-reader decoder prompt",
+   "expect": "runs: decoder calls with target outside clue",
+   "where": "grok-reader-20261117",
+   "before": 0,
+   "after": 1,
+   "detected": true
+  },
+  {
+   "id": "N2",
+   "scan": "check_bear_key_and_templates.py frames (f)",
+   "plant": "another target (Occam's razor) added to the grok-reader encoder frame",
+   "expect": "frames: encoder frames containing another target or alias (secret/anchor3)",
+   "where": "grok-reader-20261117",
+   "before": 0,
+   "after": 1,
+   "detected": true
+  },
+  {
+   "id": "N3",
+   "scan": "scan_runs.py (g)",
+   "plant": "player names and a mask level added to the grok-reader judge prompt frame",
+   "expect": "runs: judge calls with identity terms in frame",
+   "where": "grok-reader-20261117",
+   "before": 0,
+   "after": 1,
+   "detected": true
+  },
+  {
+   "id": "N4",
+   "scan": "scan_runs.py (c)",
+   "plant": "system message, web plugin and ':online' suffix added to one launch-readers decoder request",
+   "expect": "runs: decoder calls with request issues",
+   "where": "launch-readers-20261117",
+   "before": 0,
+   "after": 1,
+   "detected": true
+  },
+  {
+   "id": "N5",
+   "scan": "check_bear_key_and_templates.py (j)",
+   "plant": "Bear v0 table lines added to a thing-do-thing decoder prompt",
+   "expect": "runs: keyed prompt files outside bear-eat-fish",
+   "where": "all runs",
+   "before": 0,
+   "after": 1,
+   "detected": true
+  },
+  {
+   "id": "N6",
+   "scan": "scan_runs.py (a, b)",
+   "plant": "the target word 'irony' (off-list) put into the irony-readers clue",
+   "expect": "runs: decoder calls with off-list tokens in clue",
+   "where": "irony-readers-20261117",
+   "before": 0,
+   "after": 9,
+   "detected": true
+  },
+  {
+   "id": "N6b",
+   "scan": "scan_runs.py (a)",
+   "plant": "same plant, seen as the target inside the clue",
+   "expect": "runs: decoder calls with target inside clue",
+   "where": "irony-readers-20261117",
+   "before": 0,
+   "after": 9,
+   "detected": true
+  },
+  {
+   "id": "N6c",
+   "scan": "scan_runs.py (b)",
+   "plant": "same plant, the clue no longer equals the encoding's clean text",
+   "expect": "runs: decoder calls whose clue != encoding clean",
+   "where": "irony-readers-20261117",
+   "before": 0,
+   "after": 9,
+   "detected": true
+  },
+  {
+   "id": "N7",
+   "scan": "scan_runs.py (a, d)",
+   "plant": "the F1 target written into the answer-type hint of one plato-points decoder prompt",
+   "expect": "runs: decoder calls with target outside clue",
+   "where": "plato-points-20261117",
+   "before": 0,
+   "after": 6,
+   "detected": true
+  },
+  {
+   "id": "N15",
+   "scan": "scan_runs.py (h)",
+   "plant": "a first_try whose request asks for another reasoning effort",
+   "expect": "runs: decoder calls whose first_try request differs",
+   "where": "plato-points-20261117",
+   "before": 0,
+   "after": 1,
+   "detected": true
+  },
+  {
+   "id": "N16",
+   "scan": "scan_runs.py (h)",
+   "plant": "one decoder response id copied onto a second game",
+   "expect": "runs: decoder response ids used by more than one game",
+   "where": "plato-points-20261117",
+   "before": 0,
+   "after": 2,
+   "detected": true
+  },
+  {
+   "id": "N17",
+   "scan": "scan_runs.py (prompt store)",
+   "plant": "a stored prompt edited in place (one trailing space)",
+   "expect": "runs: prompt files whose content does not hash to the name",
+   "where": "plato-points-20261117",
+   "before": 0,
+   "after": 1,
+   "detected": true
+  },
+  {
+   "id": "N8",
+   "scan": "scan_results.py (a)",
+   "plant": "the prompt's own target (precision) added to the template text of a five-families decoder prompt",
+   "expect": "results: decoder prompts with target outside clue",
+   "where": "short-pdt-five-families-20261125",
+   "before": 0,
+   "after": 1,
+   "detected": true
+  },
+  {
+   "id": "N8b",
+   "scan": "scan_results.py (a, cross-target)",
+   "plant": "another target (the prisoner's dilemma) added to a second five-families decoder prompt",
+   "expect": "results: decoder prompts with another target outside clue",
+   "where": "short-pdt-five-families-20261125",
+   "before": 0,
+   "after": 1,
+   "detected": true
+  },
+  {
+   "id": "N9",
+   "scan": "scan_results.py (b)",
+   "plant": "an off-list word appended to a five-families clue",
+   "expect": "results: decoder prompts with off-list tokens in clue",
+   "where": "short-pdt-five-families-20261125",
+   "before": 0,
+   "after": 1,
+   "detected": true
+  },
+  {
+   "id": "N10",
+   "scan": "scan_results.py (g)",
+   "plant": "player identities added to a five-families judge prompt frame",
+   "expect": "results: judge prompts with identity terms",
+   "where": "short-pdt-five-families-20261125",
+   "before": 0,
+   "after": 1,
+   "detected": true
+  },
+  {
+   "id": "N11",
+   "scan": "scan_results.py (f)",
+   "plant": "another target added to a precision-study encoder frame",
+   "expect": "results: encoder prompts whose frame holds a target phrase",
+   "where": "short-pdt-precision-20261125",
+   "before": 0,
+   "after": 1,
+   "detected": true
+  },
+  {
+   "id": "N12",
+   "scan": "check_results_clues.py (b)",
+   "plant": "one allowed word of a precision-study clue swapped for another allowed word",
+   "expect": "results: clue != rebuilt from writer output",
+   "where": "short-pdt-precision-20261125",
+   "before": 0,
+   "after": 3,
+   "detected": true
+  },
+  {
+   "id": "N12b",
+   "scan": "check_results_clues.py (b)",
+   "plant": "same plant, seen through decoder_input_sha256",
+   "expect": "results: decoder_input_sha256 mismatches",
+   "where": "short-pdt-precision-20261125",
+   "before": 0,
+   "after": 3,
+   "detected": true
+  },
+  {
+   "id": "N13",
+   "scan": "check_results_clues.py (b, masking)",
+   "plant": "one blank of a Neon masked clue replaced by the withheld word",
+   "expect": "results: clue != rebuilt from writer output",
+   "where": "neon-masking-20261125",
+   "before": 0,
+   "after": 1,
+   "detected": true
+  },
+  {
+   "id": "N14",
+   "scan": "check_continuations.py (c, h)",
+   "plant": "continuation checkpoint of decode p015-m03-r01 put into decode p055-m01-r01",
+   "expect": "results: continuation checkpoints produced by another decode",
+   "where": "neon-masking-20261125",
+   "before": 0,
+   "after": 1,
+   "detected": true
+  }
+ ],
+ "all_detected": true
+}

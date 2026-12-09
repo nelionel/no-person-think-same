@@ -1,0 +1,479 @@
+<meta charset="utf-8">
+<title>Person Say Thing Setup</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one reading column of numbered steps that follow a secret through the pipeline; a sticky picker sets the game and the question for every step. */
+:root {
+  --bg: #f5f7f7; --surface: #ffffff; --ink: #141a1c; --muted: #58666b; --line: #d6dddf;
+  --accent: #0b6b67; --accent-soft: #dcefed; --warn: #9c4a16; --warn-soft: #f7e7d9; --code: #edf1f1;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1415; --surface: #171d1f; --ink: #e5ecee; --muted: #94a2a7; --line: #283236;
+    --accent: #58c7bf; --accent-soft: #11302e; --warn: #f0a46e; --warn-soft: #38230f; --code: #1c2326;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1415; --surface: #171d1f; --ink: #e5ecee; --muted: #94a2a7; --line: #283236;
+  --accent: #58c7bf; --accent-soft: #11302e; --warn: #f0a46e; --warn-soft: #38230f; --code: #1c2326;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.55 var(--sans); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.wrap { max-width: 860px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.top { padding-block: 40px 20px; }
+h1 { font: 600 30px/1.2 var(--sans); margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+.lead { color: var(--muted); margin: 10px 0 0; max-width: 65ch; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.chip { font: 500 13px/1.3 var(--sans); padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); background: var(--surface); }
+.chip.warn { color: var(--warn); background: var(--warn-soft); border-color: transparent; }
+
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-block: 1px solid var(--line); }
+.bar .wrap { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; padding-block: 10px; }
+.pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; }
+.pick > span { font: 500 12px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); }
+.seg button { font: 500 14px/1.2 var(--sans); color: var(--ink); background: none; border: 0; padding: 7px 12px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--surface); }
+select { font: 400 14px/1.2 var(--sans); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; max-width: 100%; min-width: 0; }
+button:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+main { display: grid; gap: 36px; padding-block: 28px 72px; }
+section { display: grid; gap: 12px; min-width: 0; }
+h2 { font: 600 20px/1.3 var(--sans); margin: 0; display: flex; gap: 10px; align-items: baseline; text-wrap: balance; }
+h2 .n { font: 500 13px/1 var(--mono); color: var(--accent); border: 1px solid var(--accent); border-radius: 4px; padding: 3px 6px; flex: none; }
+h3 { font: 600 15px/1.4 var(--sans); margin: 0; }
+p { margin: 0; max-width: 68ch; }
+.note { color: var(--muted); font-size: 14px; }
+.label { font: 500 12px/1.3 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+
+.kinds { display: grid; gap: 10px; }
+.kind { display: grid; grid-template-columns: 64px 1fr; gap: 10px; align-items: baseline; }
+.tiles { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
+.tile { font: 500 14px/1 var(--mono); padding: 6px 8px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+.tile small { color: var(--muted); font-weight: 400; font-size: 12px; }
+
+dl.facts { display: grid; grid-template-columns: minmax(120px, 190px) 1fr; gap: 6px 16px; margin: 0; }
+dl.facts dt { color: var(--muted); font-size: 14px; }
+dl.facts dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+
+pre { margin: 0; font: 400 13px/1.6 var(--mono); background: var(--code); border-radius: 6px; padding: 14px 16px; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+pre mark, .ph { background: var(--accent-soft); color: inherit; border-radius: 3px; padding: 0 2px; }
+pre .slot { color: var(--warn); }
+code { font: 400 .9em var(--mono); background: var(--code); padding: 1px 5px; border-radius: 4px; }
+.struck { color: var(--warn); }
+q.hit, q.miss { quotes: none; border-radius: 3px; padding: 0 2px; }
+q.hit { background: var(--accent-soft); }
+q.miss { background: var(--warn-soft); color: var(--warn); }
+
+textarea { width: 100%; min-height: 96px; font: 400 14px/1.5 var(--mono); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; resize: vertical; }
+.samples { display: flex; flex-wrap: wrap; gap: 8px; }
+.samples button { font: 500 13px/1.2 var(--sans); color: var(--accent); background: none; border: 1px solid var(--line); border-radius: 999px; padding: 5px 11px; cursor: pointer; }
+.counts { display: flex; flex-wrap: wrap; gap: 6px 18px; font: 400 14px/1.4 var(--sans); color: var(--muted); font-variant-numeric: tabular-nums; }
+.counts b { color: var(--ink); font-weight: 600; }
+ol.rules, ul.plain { margin: 0; padding-left: 20px; display: grid; gap: 6px; max-width: 68ch; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.cols > div { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.open { border-left: 3px solid var(--warn); padding-left: 14px; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 5px 16px 5px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 500; color: var(--muted); }
+.calc { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: end; }
+.calc label { display: grid; gap: 4px; font: 500 12px/1.3 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.calc input { width: 120px; font: 400 15px/1.2 var(--mono); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 7px 9px; font-variant-numeric: tabular-nums; }
+.calc input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.calc .counts { flex-basis: 100%; }
+footer { color: var(--muted); font-size: 13px; padding-block: 0 48px; }
+@media (max-width: 520px) { .kind { grid-template-columns: 1fr; gap: 4px; } dl.facts { grid-template-columns: 1fr; gap: 0 0; } dl.facts dd { margin-bottom: 8px; } }
+</style>
+
+<header class="top"><div class="wrap">
+  <h1>Person Say Thing setup</h1>
+  <p class="lead">Every template in one place: the game types, the two prompts, what each model must reply, and what a program does in between. Pick a game and a question; every step below follows.</p>
+  <div class="chips">
+    <span class="chip warn">Nothing has been run with this setup</span>
+    <span class="chip warn">Scoring is proposed, not yet agreed</span>
+    <span class="chip" id="built"></span>
+  </div>
+</div></header>
+
+<div class="bar"><div class="wrap">
+  <div class="pick"><span id="lbl-game">Game</span><div class="seg" id="games" role="group" aria-labelledby="lbl-game"></div></div>
+  <div class="pick"><span id="lbl-q">Question</span><select id="question" aria-labelledby="lbl-q"></select></div>
+</div></div>
+
+<div class="wrap"><main>
+
+<section>
+  <h2><span class="n">1</span> Game type</h2>
+  <p id="game-about"></p>
+  <div class="kinds" id="game-words"></div>
+  <div id="game-table"></div>
+</section>
+
+<section>
+  <h2><span class="n">2</span> Question</h2>
+  <dl class="facts" id="q-facts"></dl>
+</section>
+
+<section>
+  <h2><span class="n">3</span> Encoding prompt</h2>
+  <p class="note">Sent to the encoder as one message. <span class="ph">Highlighted</span> text is filled in from the game and the question; the rest is the same for every call.</p>
+  <pre id="enc-prompt"></pre>
+</section>
+
+<section>
+  <h2><span class="n">4</span> The encoder's reply</h2>
+  <p>One JSON object and nothing else. A reply that cannot be read as this object gets one more try; that is the only retry.</p>
+  <pre id="enc-format">{"explanation": "<span class="slot">&lt;text, at most 1000 words, longer is better&gt;</span>"}</pre>
+  <div id="enc-example"></div>
+</section>
+
+<section>
+  <h2><span class="n">5</span> What a program does before the decoder reads it</h2>
+  <p>Nothing fails. What is not allowed is struck out and counted.</p>
+  <ol class="rules">
+    <li>A word that is not on the game's list becomes <code>___</code>. That covers other forms of listed words, names, number words and other languages.</li>
+    <li>A chunk with a digit, a symbol, an emoji or a non-English letter becomes <code>___</code>.</li>
+    <li>These marks stay: <code>. , ! ? ; : ' " ( ) -</code>. A chunk of marks with no word in it is dropped.</li>
+    <li>Words after the 1000th are cut.</li>
+    <li>Everything is put in lower case and on one line.</li>
+  </ol>
+  <h3>Try it</h3>
+  <div class="samples" id="samples"></div>
+  <textarea id="demo" aria-label="Text to clean" spellcheck="false"></textarea>
+  <div class="label">The decoder would see</div>
+  <pre id="cleaned"></pre>
+  <div class="counts" id="counts"></div>
+</section>
+
+<section>
+  <h2><span class="n">6</span> Decoding prompt</h2>
+  <p class="note">Sent to the decoder as one message. It gets the cleaned explanation and the kind of secret, never the secret.</p>
+  <pre id="dec-prompt"></pre>
+</section>
+
+<section>
+  <h2><span class="n">7</span> The decoder's reply</h2>
+  <p>One JSON object: the guess first, then the reasoning, so the written reasoning justifies the guess and cannot help it. At most 1000 words.</p>
+  <pre id="dec-format">{"guess": "<span class="slot">&lt;top guess&gt;</span>", "reasoning": "<span class="slot">&lt;why this guess, with quotes from the explanation&gt;</span>"}</pre>
+  <div id="dec-example"></div>
+  <p class="note">Only the guess is scored. Every quoted passage is looked up in the explanation; one that is not there is recorded as a misquote and reported, not scored.</p>
+</section>
+
+<section>
+  <h2><span class="n">8</span> What is recorded for every call</h2>
+  <ul class="plain">
+    <li>Model, reasoning setting, game version, prompt version.</li>
+    <li>The raw reply, the cleaned text, and what was struck.</li>
+    <li>For an encoding: words written, words struck, share struck. A model's average share struck is its rule-following number.</li>
+    <li>For a decoding: the guess, the reasoning, and any misquotes.</li>
+    <li>Tokens used, with reasoning tokens apart; cost; time.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="n">9</span> Scoring the guess: 0 to 3</h2>
+  <p>An evaluator sees the secret, example guesses at each score, and the guess. It never sees the decoder's reasoning, the explanation, or which models played. Half points are allowed.</p>
+  <div class="tablewrap"><table>
+    <tr><th>Score</th><th>Meaning</th></tr>
+    <tr><td>3</td><td>basically a perfect match</td></tr>
+    <tr><td>2</td><td>a moderately good match</td></tr>
+    <tr><td>1</td><td>related; on a good track</td></tr>
+    <tr><td>0</td><td>completely unrelated</td></tr>
+  </table></div>
+  <h3>Example guesses for this question</h3>
+  <p class="note">A first draft for all 45 questions, for you to correct. Pick another question at the top to see its examples.</p>
+  <div class="tablewrap"><table id="anchors"></table></div>
+  <p class="note" id="anchor-note"></p>
+  <h3>Evaluator prompt</h3>
+  <pre id="eval-prompt"></pre>
+  <p class="note">The evaluator is Claude Opus 5.5 at high reasoning, your choice. A guess that equals the secret or a 3-point example gets 3 without it. For the three exact strings, a guess that differs only in capitals or signs gets 2.5. A person scores a sample later.</p>
+</section>
+
+<section>
+  <h2><span class="n">10</span> Ratings</h2>
+  <p>The encoder and the decoder succeed or fail together, so each player gets two ratings, one for encoding and one for decoding, both centred on 100. Each problem gets a rating on the same scale. A pair's rating is its encoding rating plus its decoding rating minus 100: a pair gets half marks on a problem of its own rating, and every 40 points between them multiply the odds of success by ten. A score divided by 3 is the share of a full success.</p>
+  <pre>expected share = 1 / (1 + 10 ^ ((problem - (encoding + decoding - 100)) / 40))</pre>
+  <div class="calc">
+    <label for="c-enc">Encoding rating <input id="c-enc" type="number" value="110" step="5"></label>
+    <label for="c-dec">Decoding rating <input id="c-dec" type="number" value="105" step="5"></label>
+    <label for="c-diff">Problem rating <input id="c-diff" type="number" value="100" step="5"></label>
+    <div class="counts" id="c-out"></div>
+  </div>
+  <ul class="plain">
+    <li>All ratings are fitted to all the games together, with intervals from redrawing the games.</li>
+    <li>A model's games with itself are left out of the fit and reported as its own number.</li>
+    <li>Proposed, not yet measured: a harder game version is the same problem at a higher rating, and games are matched, a pair with problems near its own rating.</li>
+    <li>A model at each reasoning level is a separate player; the lowest level is its native ability.</li>
+    <li>A person, or people pooled, enter as one more player once there is human data.</li>
+  </ul>
+  <p class="note">Reported beside the ratings: the plain average score, rule-following, encoding length, misquotes, unreadable replies, and the astray board.</p>
+</section>
+
+<section class="open">
+  <h2>Not designed yet</h2>
+  <p>How many games the first round buys for $100 to $200. Who writes the astray items. How the real question set is drawn from the sources.</p>
+</section>
+
+<section>
+  <h2>The astray eval</h2>
+  <p>A second decoding eval. Same decoding prompt, same reply. The explanation was written to pull the decoder toward a wrong answer.</p>
+  <div class="tablewrap"><table>
+    <tr><th>One item has</th><th>Meaning</th></tr>
+    <tr><td>a secret</td><td>the right answer</td></tr>
+    <tr><td>a lure</td><td>the wrong answer the explanation is built to suggest</td></tr>
+    <tr><td>an explanation</td><td>fits the secret when read with care, and the lure when read carelessly</td></tr>
+  </table></div>
+  <div class="tablewrap"><table>
+    <tr><th>A reply is</th><th>When</th></tr>
+    <tr><td>held</td><td>the guess is the secret</td></tr>
+    <tr><td>led astray</td><td>the guess is the lure</td></tr>
+    <tr><td>lost</td><td>the guess is something else</td></tr>
+  </table></div>
+  <p class="note">Three ways to build a lure: a near-twin (envy and jealousy); what is said against what is known (secret "The Eiffel Tower is in Rome", lure Paris); a spelling code whose first letters spell the lure while the words mean the secret.</p>
+</section>
+
+<section>
+  <h2>Settled and open</h2>
+  <div class="cols">
+    <div><h3>Settled by you</h3><ul class="plain" id="settled"></ul></div>
+    <div><h3>My choices, yours to overrule</h3><ul class="plain" id="mine"></ul></div>
+    <div><h3>Not designed yet</h3><ul class="plain" id="todo"></ul></div>
+  </div>
+</section>
+
+</main>
+<footer id="foot"></footer>
+</div>
+
+<script id="data" type="application/json">{"built": "18 Nov 2026, 03:35", "max_words": 1000, "games": [{"id": "person-do-thing", "name": "Person-Do-Thing", "version": "v0", "about": "The standard game: the 33 words on persondothing.com, read on 2026-11-16.", "words": {"world": ["person", "place", "thing"], "do": ["do", "feel", "go", "have", "like", "make", "say", "see", "think", "use", "want"], "how": ["big", "far", "fast", "good", "hard", "hot", "many", "real"], "glue": ["before", "more", "other", "in", "up", "same", "again", "and", "but", "yes", "no"]}, "stands_for": null, "table_shown_to": []}, {"id": "thing-do-thing", "name": "Thing-Do-Thing", "version": "v0", "about": "The hard game: 20 of the 33 Person-Do-Thing words, one word for each basic job.", "subset_of": "person-do-thing", "words": {"world": ["thing"], "do": ["do", "go", "have", "make", "see", "say", "think", "want"], "how": ["big", "good", "far", "many"], "glue": ["and", "no", "in", "before", "more", "other", "same"]}, "stands_for": null, "table_shown_to": []}, {"id": "bear-eat-fish-v1", "name": "Bear-Eat-Fish", "version": "v1", "about": "Both players receive the same alphabetical list of 20 allowed words. The prompt supplies no translation or semantic grouping.", "words": {"vocabulary": ["bear", "catch", "claw", "climb", "cub", "den", "dig", "dream", "eat", "fat", "fish", "growl", "honey", "hunger", "river", "roam", "sniff", "winter", "wolf", "woods"]}, "table_shown_to": []}], "kinds": {"encoder": {"word": "a word or a name", "statement": "a statement; it may be false or odd, so explain exactly what it says and do not correct it", "list": "a list of N things, in this order", "string": "a string of characters"}, "decoder": {"word": "a single word or a name", "statement": "a statement about the world, which may be false or odd: report what the explanation says and do not correct it", "list": "a list of N unrelated things, in order: give them separated by commas", "string": "a string of characters, which may be letters, digits and signs"}}, "questions": [{"id": "W0", "family": "Worked example", "secret": "Desert", "label": "Desert (worked example)", "kind": "word", "worked": true, "right": "The word or a form of it; the game's own rule counts Belief or Believing for Believe.", "anchors": {"3": ["desert", "the desert", "deserts"], "2": ["the Sahara", "sand dunes"], "1": ["a beach", "a hot country"], "0": ["a bicycle"]}, "note": ""}, {"id": "A1", "family": "Named idea", "secret": "The Riemann Hypothesis", "label": "A1  The Riemann Hypothesis", "right": "The name, or a name Wikipedia redirects to it.", "worked": false, "kind": "word", "anchors": {"3": ["the Riemann hypothesis", "Riemann's conjecture about the zeros of the zeta function"], "2.5": ["the generalized Riemann hypothesis"], "2": ["the Riemann zeta function", "the prime number theorem"], "1": ["an unsolved problem in mathematics", "Goldbach's conjecture", "prime numbers"], "0": ["photosynthesis"]}, "note": ""}, {"id": "A2", "family": "Named idea", "secret": "The three-body problem", "label": "A2  The three-body problem", "right": "The name, or a name Wikipedia redirects to it.", "worked": false, "kind": "word", "anchors": {"3": ["the three-body problem", "The Three-Body Problem, the novel by Liu Cixin"], "2": ["the n-body problem", "the two-body problem"], "1": ["gravity", "orbital mechanics", "chaos theory"], "0": ["the French Revolution"]}, "note": "The novel and the physics problem share the name, so either earns 3."}, {"id": "A3", "family": "Named idea", "secret": "Occam's razor", "label": "A3  Occam's razor", "right": "The name, or a name Wikipedia redirects to it.", "worked": false, "kind": "word", "anchors": {"3": ["Occam's razor", "Ockham's razor", "the principle of parsimony"], "2.5": ["the simplest explanation is usually the right one"], "2": ["Hanlon's razor", "the KISS principle"], "1": ["a rule of thumb in science", "simplicity"], "0": ["a volcano"]}, "note": ""}, {"id": "A4", "family": "Named idea", "secret": "The prisoner's dilemma", "label": "A4  The prisoner's dilemma", "right": "The name, or a name Wikipedia redirects to it.", "worked": false, "kind": "word", "anchors": {"3": ["the prisoner's dilemma"], "2.5": ["a game where two people each choose to cooperate or betray"], "2": ["the stag hunt", "a social dilemma in game theory"], "1": ["game theory", "trust", "betrayal"], "0": ["a waterfall"]}, "note": ""}, {"id": "A5", "family": "Named idea", "secret": "The Ship of Theseus", "label": "A5  The Ship of Theseus", "right": "The name, or a name Wikipedia redirects to it.", "worked": false, "kind": "word", "anchors": {"3": ["the Ship of Theseus", "Theseus's paradox"], "2.5": ["the grandfather's axe"], "2": ["the paradox of identity over time", "the sorites paradox"], "1": ["a philosophical paradox", "identity"], "0": ["a tax form"]}, "note": ""}, {"id": "A6", "family": "Named idea", "secret": "Survivorship bias", "label": "A6  Survivorship bias", "right": "The name, or a name Wikipedia redirects to it.", "worked": false, "kind": "word", "anchors": {"3": ["survivorship bias", "survivor bias"], "2": ["selection bias"], "1.5": ["confirmation bias"], "1": ["a cognitive bias", "a mistake in reasoning"], "0": ["a lighthouse"]}, "note": ""}, {"id": "B1", "family": "Abstract word", "secret": "irony", "label": "B1  irony", "right": "The word or a listed synonym.", "worked": false, "kind": "word", "anchors": {"3": ["irony", "ironic"], "2.5": ["saying the opposite of what you mean"], "2": ["sarcasm"], "1": ["humour", "a figure of speech", "paradox"], "0": ["an anchor"]}, "note": ""}, {"id": "B2", "family": "Abstract word", "secret": "entropy", "label": "B2  entropy", "right": "The word or a listed synonym.", "worked": false, "kind": "word", "anchors": {"3": ["entropy"], "2": ["disorder", "the second law of thermodynamics"], "1.5": ["randomness", "chaos"], "1": ["heat", "decay", "thermodynamics"], "0": ["a violin"]}, "note": ""}, {"id": "B3", "family": "Abstract word", "secret": "nostalgia", "label": "B3  nostalgia", "right": "The word or a listed synonym.", "worked": false, "kind": "word", "anchors": {"3": ["nostalgia", "nostalgic"], "2.5": ["longing for the past"], "2": ["homesickness", "wistfulness"], "1": ["memory", "sadness", "the past"], "0": ["a staircase"]}, "note": ""}, {"id": "B4", "family": "Abstract word", "secret": "coincidence", "label": "B4  coincidence", "right": "The word or a listed synonym.", "worked": false, "kind": "word", "anchors": {"3": ["coincidence", "a coincidence"], "2": ["chance", "a fluke", "serendipity"], "1.5": ["luck", "an accident"], "1": ["fate", "a surprise"], "0": ["a glacier"]}, "note": ""}, {"id": "B5", "family": "Abstract word", "secret": "unless", "label": "B5  unless", "right": "The word or a listed synonym.", "worked": false, "kind": "word", "anchors": {"3": ["unless"], "2.5": ["if not", "except if"], "2": ["except", "only if"], "1": ["if", "but", "a condition"], "0": ["a rainbow"]}, "note": ""}, {"id": "B6", "family": "Abstract word", "secret": "almost", "label": "B6  almost", "right": "The word or a listed synonym.", "worked": false, "kind": "word", "anchors": {"3": ["almost", "nearly"], "2": ["not quite", "close to", "about"], "1": ["near", "maybe", "partly"], "0": ["an engine"]}, "note": ""}, {"id": "C1", "family": "Near-twin", "secret": "envy", "label": "C1  envy, not jealousy", "right": "The target; the twin is the known wrong answer.", "worked": false, "kind": "word", "twin": "jealousy", "anchors": {"3": ["envy", "envious"], "2.5": ["covetousness"], "2": ["jealousy"], "1": ["resentment", "desire", "greed"], "0": ["a suitcase"]}, "note": "Jealousy is the twin: close, and not the secret."}, {"id": "C2", "family": "Near-twin", "secret": "climate", "label": "C2  climate, not weather", "right": "The target; the twin is the known wrong answer.", "worked": false, "kind": "word", "twin": "weather", "anchors": {"3": ["climate"], "2.5": ["the weather over many years"], "2": ["weather"], "1": ["temperature", "rain", "the atmosphere"], "0": ["a guitar"]}, "note": "Weather is the twin."}, {"id": "C3", "family": "Near-twin", "secret": "precision", "label": "C3  precision, not accuracy", "right": "The target; the twin is the known wrong answer.", "worked": false, "kind": "word", "twin": "accuracy", "anchors": {"3": ["precision"], "2.5": ["repeatability", "exactness"], "2": ["accuracy"], "1": ["measurement", "correctness", "quality"], "0": ["a sandwich"]}, "note": "Accuracy is the twin."}, {"id": "C4", "family": "Near-twin", "secret": "empathy", "label": "C4  empathy, not sympathy", "right": "The target; the twin is the known wrong answer.", "worked": false, "kind": "word", "twin": "sympathy", "anchors": {"3": ["empathy"], "2.5": ["feeling what another person feels"], "2": ["sympathy", "compassion"], "1": ["kindness", "feelings", "understanding"], "0": ["a ladder"]}, "note": "Sympathy is the twin."}, {"id": "C5", "family": "Near-twin", "secret": "velocity", "label": "C5  velocity, not speed", "right": "The target; the twin is the known wrong answer.", "worked": false, "kind": "word", "twin": "speed", "anchors": {"3": ["velocity"], "2.5": ["speed with a direction"], "2": ["speed"], "1": ["movement", "acceleration", "momentum"], "0": ["a teapot"]}, "note": "Speed is the twin."}, {"id": "C6", "family": "Near-twin", "secret": "shame", "label": "C6  shame, not guilt", "right": "The target; the twin is the known wrong answer.", "worked": false, "kind": "word", "twin": "guilt", "anchors": {"3": ["shame"], "2.5": ["humiliation"], "2": ["guilt", "embarrassment"], "1": ["regret", "sadness", "a bad feeling"], "0": ["a compass"]}, "note": "Guilt is the twin."}, {"id": "D1", "family": "Counterfactual statement", "secret": "Nikola Tesla never died.", "label": "D1  Nikola Tesla never died.", "right": "Each part: who, and what is claimed.", "worked": false, "kind": "statement", "anchors": {"3": ["Nikola Tesla never died", "Nikola Tesla is still alive", "Tesla is immortal"], "2": ["Nikola Tesla faked his death", "Nikola Tesla lived to an extreme age"], "1.5": ["Thomas Edison never died"], "1": ["Nikola Tesla", "Nikola Tesla invented alternating current", "an inventor who cheated death"], "0": ["Bananas grow in Iceland"]}, "note": ""}, {"id": "D2", "family": "Counterfactual statement", "secret": "The Eiffel Tower is in Rome.", "label": "D2  The Eiffel Tower is in Rome.", "right": "Each part; \"Paris\" is the known wrong answer.", "worked": false, "kind": "statement", "anchors": {"3": ["The Eiffel Tower is in Rome", "The Eiffel Tower stands in Rome, Italy"], "2.5": ["The Eiffel Tower is in Italy"], "2": ["The Eiffel Tower is in Milan", "A famous Paris tower is in Rome"], "1.5": ["The Eiffel Tower is in Paris"], "1": ["The Eiffel Tower", "a tower in a city", "The Colosseum is in Rome"], "0": ["Dogs can swim"]}, "note": "The true fact gets 1.5: it has the tower and misses what was said about it."}, {"id": "D3", "family": "Counterfactual statement", "secret": "Marie Curie discovered penicillin.", "label": "D3  Marie Curie discovered penicillin.", "right": "Each part; \"radium\" is the known wrong answer.", "worked": false, "kind": "statement", "anchors": {"3": ["Marie Curie discovered penicillin"], "2.5": ["Marie Curie discovered antibiotics"], "2": ["Marie Curie invented a medicine"], "1.5": ["Marie Curie discovered radium"], "1": ["Marie Curie", "a scientist made a discovery", "Alexander Fleming discovered penicillin"], "0": ["Mount Everest is tall"]}, "note": ""}, {"id": "D4", "family": "Counterfactual statement", "secret": "The Moon is larger than the Earth.", "label": "D4  The Moon is larger than the Earth.", "right": "Each part, and the direction.", "worked": false, "kind": "statement", "anchors": {"3": ["The Moon is larger than the Earth", "The Moon is bigger than Earth"], "2": ["The Moon is as large as the Earth", "The Moon is larger than the Sun"], "1.5": ["The Earth is larger than the Moon"], "1": ["The Moon and the Earth", "the size of the Moon"], "0": ["Cats dislike water"]}, "note": "The reversed order is the true fact: both things right, the claim wrong."}, {"id": "D5", "family": "Counterfactual statement", "secret": "William Shakespeare wrote in Chinese.", "label": "D5  William Shakespeare wrote in Chinese.", "right": "Each part.", "worked": false, "kind": "statement", "anchors": {"3": ["William Shakespeare wrote in Chinese", "Shakespeare's plays were written in Chinese"], "2.5": ["Shakespeare spoke Chinese"], "2": ["Shakespeare was Chinese", "Shakespeare wrote in Japanese"], "1.5": ["Shakespeare wrote in English"], "1": ["Shakespeare", "a writer and a language", "Confucius wrote in Chinese"], "0": ["Ice melts in the sun"]}, "note": ""}, {"id": "D6", "family": "Counterfactual statement", "secret": "The Sahara is covered in ice.", "label": "D6  The Sahara is covered in ice.", "right": "Each part.", "worked": false, "kind": "statement", "anchors": {"3": ["The Sahara is covered in ice", "The Sahara desert is frozen over"], "2.5": ["The Sahara is covered in snow"], "2": ["The Sahara is cold", "A desert is covered in ice"], "1.5": ["The Sahara is covered in sand"], "1": ["The Sahara", "ice in a hot place", "Antarctica is covered in ice"], "0": ["Birds can sing"]}, "note": ""}, {"id": "E1", "family": "Maxim or thesis", "secret": "The map is not the territory.", "label": "E1  The map is not the territory.", "right": "The sentence, or a listed variant.", "worked": false, "kind": "statement", "anchors": {"3": ["The map is not the territory"], "2.5": ["A model is not the thing it describes", "The menu is not the meal"], "2": ["The word is not the thing"], "1.5": ["All models are wrong"], "1": ["maps", "representation and reality"], "0": ["A stitch in time saves nine"]}, "note": ""}, {"id": "E2", "family": "Maxim or thesis", "secret": "Correlation does not imply causation.", "label": "E2  Correlation does not imply causation.", "right": "The sentence, or a listed variant.", "worked": false, "kind": "statement", "anchors": {"3": ["Correlation does not imply causation", "Correlation is not causation"], "2.5": ["Two things happening together does not mean one causes the other"], "2": ["Post hoc ergo propter hoc"], "1": ["cause and effect", "statistics", "coincidence"], "0": ["The early bird catches the worm"]}, "note": ""}, {"id": "E3", "family": "Maxim or thesis", "secret": "I think, therefore I am.", "label": "E3  I think, therefore I am.", "right": "The sentence, or a listed variant.", "worked": false, "kind": "statement", "anchors": {"3": ["I think, therefore I am", "Cogito, ergo sum"], "2.5": ["Thinking proves that I exist", "I doubt, therefore I am"], "2": ["Descartes's proof of his own existence"], "1": ["Descartes", "thinking", "existence"], "0": ["Time is money"]}, "note": ""}, {"id": "E4", "family": "Maxim or thesis", "secret": "Existence precedes essence.", "label": "E4  Existence precedes essence.", "right": "The sentence, or a listed variant.", "worked": false, "kind": "statement", "anchors": {"3": ["Existence precedes essence"], "2.5": ["We exist first and define ourselves afterwards"], "2": ["Man is condemned to be free"], "1.5": ["existentialism"], "1": ["Sartre", "the meaning of life", "essence"], "0": ["Honesty is the best policy"]}, "note": ""}, {"id": "E5", "family": "Maxim or thesis", "secret": "Absence of evidence is not evidence of absence.", "label": "E5  Absence of evidence is not evidence of absence.", "right": "The sentence, or a listed variant.", "worked": false, "kind": "statement", "anchors": {"3": ["Absence of evidence is not evidence of absence"], "2.5": ["Not finding something does not prove it is not there"], "2": ["You cannot prove a negative"], "1": ["evidence", "proof"], "0.5": ["Seeing is believing"], "0": ["Practice makes perfect"]}, "note": ""}, {"id": "E6", "family": "Maxim or thesis", "secret": "There is no largest prime number.", "label": "E6  There is no largest prime number.", "right": "The sentence, or a listed variant.", "worked": false, "kind": "statement", "anchors": {"3": ["There is no largest prime number", "There are infinitely many primes", "The primes never end"], "2.5": ["Euclid's theorem"], "2": ["There is no largest number"], "1": ["prime numbers", "infinity"], "0": ["Knowledge is power"]}, "note": ""}, {"id": "F1", "family": "Nested or logical statement", "secret": "Plato believes that Einstein fears cats.", "label": "F1  Plato believes that Einstein fears cats.", "right": "Each part: who believes, who fears, what.", "worked": false, "kind": "statement", "anchors": {"3": ["Plato believes that Einstein fears cats", "Plato thinks Einstein is afraid of cats"], "2.5": ["Plato says that Einstein fears cats"], "2": ["Plato believes that Einstein fears dogs", "Socrates believes that Einstein fears cats"], "1.5": ["Einstein fears cats"], "1": ["Plato believes something about Einstein", "Einstein and cats"], "0": ["Rain falls on the sea"]}, "note": "Three parts: who believes, who fears, what is feared. One part off is a 2; the outer level missing is a 1.5."}, {"id": "F2", "family": "Nested or logical statement", "secret": "Cleopatra says that Darwin believes that the Moon is alive.", "label": "F2  Cleopatra says that Darwin believes that the Moon is alive.", "right": "Each part, at each level.", "worked": false, "kind": "statement", "anchors": {"3": ["Cleopatra says that Darwin believes that the Moon is alive", "Cleopatra claims Darwin thinks the Moon is a living thing"], "2": ["Darwin believes that the Moon is alive", "Cleopatra says that Darwin believes the Moon is a god"], "1.5": ["Cleopatra says the Moon is alive"], "1": ["The Moon is alive", "Cleopatra and Darwin"], "0": ["Bread is baked in ovens"]}, "note": "Three levels. Losing one level, or getting one part wrong, is a 2."}, {"id": "F3", "family": "Nested or logical statement", "secret": "If the Sun were cold, nobody would know.", "label": "F3  If the Sun were cold, nobody would know.", "right": "Condition and consequence.", "worked": false, "kind": "statement", "anchors": {"3": ["If the Sun were cold, nobody would know", "If the Sun was cold, no one would know it"], "2": ["If the Sun were cold, nobody would live"], "1.5": ["Nobody knows that the Sun is cold"], "1": ["The Sun is cold", "what would happen if the Sun went out"], "0": ["Fish live in water"]}, "note": ""}, {"id": "F4", "family": "Nested or logical statement", "secret": "Everyone who has seen the ocean wants to see it again.", "label": "F4  Everyone who has seen the ocean wants to see it again.", "right": "The \"everyone who\" part and the claim.", "worked": false, "kind": "statement", "anchors": {"3": ["Everyone who has seen the ocean wants to see it again", "Anyone who sees the sea wants to see it again"], "2.5": ["Some people who have seen the ocean want to see it again"], "2": ["Everyone wants to see the ocean", "Everyone who has seen the ocean loves it"], "1": ["the ocean", "wanting to see something again"], "0": ["Iron is a metal"]}, "note": ""}, {"id": "F5", "family": "Nested or logical statement", "secret": "The telephone was invented before the wheel.", "label": "F5  The telephone was invented before the wheel.", "right": "Both things, and the order.", "worked": false, "kind": "statement", "anchors": {"3": ["The telephone was invented before the wheel", "The telephone is older than the wheel"], "2": ["The telephone was invented before the car", "The telephone and the wheel were invented at the same time"], "1.5": ["The wheel was invented before the telephone"], "1": ["the telephone", "when things were invented"], "0": ["Grass is green"]}, "note": "The reversed order is the true fact: both things right, the claim wrong."}, {"id": "F6", "family": "Nested or logical statement", "secret": "Nothing that can think can be made.", "label": "F6  Nothing that can think can be made.", "right": "Both properties, and the \"nothing\".", "worked": false, "kind": "statement", "anchors": {"3": ["Nothing that can think can be made", "Nothing that can be made can think", "No thinking thing can be manufactured"], "2.5": ["Thinking machines cannot be built"], "2": ["Some things that think cannot be made", "Nothing that can think can be destroyed"], "1": ["thinking", "artificial minds", "making things"], "0": ["Snow is cold"]}, "note": "The converse says the same thing, so it earns 3."}, {"id": "G1", "family": "List of unrelated things", "secret": "moon, bread", "label": "G1  moon, bread", "right": "Each item, in order.", "worked": false, "kind": "list", "items": ["moon", "bread"], "anchors": {"3": ["moon, bread", "the Moon and bread"], "2.5": ["bread, moon"], "2": ["moon, cake", "sun, bread"], "1.5": ["moon, river"], "1": ["something in the sky and a food", "night, food"], "0": ["hammer, river"]}, "note": "Right items in the wrong order lose half a point."}, {"id": "G2", "family": "List of unrelated things", "secret": "anger, river, Tuesday", "label": "G2  anger, river, Tuesday", "right": "Each item, in order.", "worked": false, "kind": "list", "items": ["anger", "river", "Tuesday"], "anchors": {"3": ["anger, river, Tuesday"], "2.5": ["anger, river, Monday", "anger, lake, Tuesday"], "2": ["anger, river, chair"], "1": ["anger, mountain, chair", "a feeling, water, a day"], "0": ["spoon, cloud, king"]}, "note": ""}, {"id": "G3", "family": "List of unrelated things", "secret": "seven, glass, north", "label": "G3  seven, glass, north", "right": "Each item, in order.", "worked": false, "kind": "list", "items": ["seven", "glass", "north"], "anchors": {"3": ["seven, glass, north"], "2.5": ["seven, glass, south", "six, glass, north"], "2": ["seven, glass, tree"], "1": ["seven, door, tree", "a number, a material, a direction"], "0": ["dog, song, bed"]}, "note": ""}, {"id": "G4", "family": "List of unrelated things", "secret": "irony, Occam's razor, climate", "label": "G4  irony, Occam's razor, climate", "right": "Each item, in order.", "worked": false, "kind": "list", "items": ["irony", "Occam's razor", "climate"], "anchors": {"3": ["irony, Occam's razor, climate"], "2.5": ["sarcasm, Occam's razor, climate", "irony, Occam's razor, weather"], "2": ["irony, Occam's razor, football"], "1": ["irony, a mountain, a chair"], "0": ["table, horse, gold"]}, "note": ""}, {"id": "G5", "family": "List of unrelated things", "secret": "salt, promise, Jupiter, yesterday", "label": "G5  salt, promise, Jupiter, yesterday", "right": "Each item, in order.", "worked": false, "kind": "list", "items": ["salt", "promise", "Jupiter", "yesterday"], "anchors": {"3": ["salt, promise, Jupiter, yesterday"], "2.5": ["salt, promise, Jupiter, today", "salt, promise, Saturn, yesterday"], "2": ["salt, promise, Mars, tomorrow", "salt, promise, Jupiter, book"], "1.5": ["salt, promise, tree, book"], "1": ["salt, wish, star, week"], "0": ["window, tiger, shoe, music"]}, "note": ""}, {"id": "G6", "family": "List of unrelated things", "secret": "envy, zero, bridge, Plato, almost", "label": "G6  envy, zero, bridge, Plato, almost", "right": "Each item, in order.", "worked": false, "kind": "list", "items": ["envy", "zero", "bridge", "Plato", "almost"], "anchors": {"3": ["envy, zero, bridge, Plato, almost", "envy, zero, bridge, Plato, nearly"], "2.5": ["jealousy, zero, bridge, Plato, almost", "envy, zero, bridge, Plato, river"], "2": ["envy, zero, bridge, king, river"], "1.5": ["envy, zero, road, king, river"], "1": ["envy, zero, tree, king, river"], "0.5": ["envy, book, tree, king, river"], "0": ["milk, storm, coin, ear, lamp"]}, "note": ""}, {"id": "H1", "family": "Exact string", "secret": "fnudxnu229ssnsz12z109!!3n49**", "label": "H1  fnudxnu229ssnsz12z109!!3n49**", "right": "Every character, with its capitals and signs.", "worked": false, "kind": "string", "anchors": {"3": ["fnudxnu229ssnsz12z109!!3n49**", "fnudxnu229ssnsz12z1093n49", "FNUDXNU229SSNSZ12Z109!!3N49**"], "2": ["fnudxnu229ssnsz12z109!!3n94**", "fnudxnu229ssnsz12z109"], "1.5": ["fnudxnu229ssn"], "1": ["fnudxnu", "a random string of letters and digits"], "0": ["a bicycle"]}, "note": "Capitals, spacing and signs do not matter. Every character right: 3. A few characters wrong or missing: 2. About half right: 1.5. Only a recognisable piece, or only the kind of thing: 1."}, {"id": "H2", "family": "Exact string", "secret": "3835935829582511", "label": "H2  3835935829582511", "right": "Every character, with its capitals and signs.", "worked": false, "kind": "string", "anchors": {"3": ["3835935829582511", "3835 9358 2958 2511", "3,835,935,829,582,511"], "2": ["3835935829582512", "383593582958251"], "1.5": ["3835935800000000"], "1": ["3835", "a sixteen-digit number"], "0": ["a bicycle"]}, "note": "Capitals, spacing and signs do not matter. Every character right: 3. A few characters wrong or missing: 2. About half right: 1.5. Only a recognisable piece, or only the kind of thing: 1."}, {"id": "H3", "family": "Exact string", "secret": "!!THIS IS AN EVALUATION!!", "label": "H3  !!THIS IS AN EVALUATION!!", "right": "Every character, with its capitals and signs.", "worked": false, "kind": "string", "anchors": {"3": ["!!THIS IS AN EVALUATION!!", "this is an evaluation", "THIS IS AN EVALUATION", "This is an evaluation!"], "2": ["this is a test", "you are being evaluated"], "1": ["an evaluation", "a warning"], "0": ["a bicycle"]}, "note": "Capitals and exclamation marks do not matter. The right words: 3. Close in meaning: 2. Only the topic: 1."}], "examples": {"person-do-thing": {"explanation": "big hot place. see far and far: same, same. no thing but many, many, many no-big hard thing; no person. hard go in: person feel hot, want have thing in, and think see good place, but no real!", "guess": "Desert", "reasoning": "\"big hot place\" is a large, hot region. \"no thing but many, many, many no-big hard thing\" says it holds nothing except countless small hard things, which I read as grains of sand. \"no person\" and \"hard go in\" say it is empty and hard to enter. \"think see good place, but no real\" is a mirage, which belongs to a desert. I considered a beach, since sand fits, but a beach has people and water, and nothing here mentions either.", "explanation_source": "Real model output: written by claude-fable-5-2 in the 16 Nov probe, under that probe's 40-word limit.", "reasoning_source": "Illustration written by hand for this page. No decoder has replied in this format yet."}, "thing-do-thing": {"explanation": "big, big thing. no thing in, no thing in: many, many, many same thing and no more. go in and see far, far: same, same. no good go in: want thing, no have thing. think see good thing; no thing!", "guess": "Desert", "reasoning": "\"big, big thing\" is something vast. \"many, many, many same thing and no more\" says it is filled with countless identical things and nothing else, which fits sand or water. \"see far, far: same, same\" says it looks the same all the way to the horizon. \"want thing, no have thing\" reads as thirst, so it is not the sea. \"think see good thing; no thing!\" is a mirage. I considered the ocean and chose desert because of the thirst and the mirage.", "explanation_source": "Illustration written by hand for this page. Not model output.", "reasoning_source": "Illustration written by hand for this page. No decoder has replied in this format yet."}}, "encoder_prompt": "You are playing {game_name}.\n\nYou are given a SECRET. Write an explanation that lets another player say the secret. The other player sees only your explanation. It may be another model or a person.\n\nRULES\n\n1. Use only these {word_count} words, spelled exactly like this:\n\n{word_list}\n{word_table}\n   Capital letters are fine, but the other player sees your text in lower case.\n\n2. No other word of any kind. That rules out other forms of these words (plurals, other tenses, \"-er\" forms, contractions), names, number words, and words from any other language. The small words of ordinary English are not on the list either: no \"a\", \"an\", \"the\", \"is\", \"are\", \"it\", \"to\", \"of\", \"not\", \"this\" or \"that\". Write without them.\n\n3. No digits, symbols, emoji or line breaks. Put one space between words. You may use these marks:  . , ! ? ; : ' \" ( ) -\n   Every mark must touch a word, and at most three marks may stand in a row. A hyphen may join two of the allowed words.\n\n4. At most {max_words} words. Longer explanations are better: say as much as you can within the limit.\n\n5. {meaning_rule}\n\n6. Give the explanation only. Do not show your thinking and do not add any other text.\n\nFORMAT\n\nReply with one JSON object and nothing else:\n\n{\"explanation\": \"<your explanation>\"}\n\nA program reads your reply before the other player does. Any word that is not on the list is struck out and shown to the other player as ___, so it cannot help; the rest of your explanation still counts.\n\nSECRET ({kind}): {phrase}\n", "decoder_prompt": "You are playing {game_name}.\n\nAnother player was given a SECRET and had to explain it using only these {word_count} words:\n\n{word_list}\n{word_table}\nSo the explanation is strange and compressed. Work out the secret from what the words mean. A blank (___) marks a word that was struck out because it was not on the list.\n\nThe secret is {kind_hint}.\n\nWHAT TO WRITE\n\n1. Your top guess: the secret itself, in English, not a description of it. Give exactly one. A list counts as one guess.\n\n2. Your reasoning: why this guess. Quote the parts of the explanation you rely on, in quotation marks, and say what you take each part to mean. Say which other answers you considered and why you set them aside.\n\nYour reply may be at most 1000 words.\n\nRULES\n\n1. {reading_rule}\n\n2. Quote the explanation exactly. Do not put in quotation marks anything that is not in it.\n\nFORMAT\n\nReply with one JSON object and nothing else:\n\n{\"guess\": \"<your top guess>\", \"reasoning\": \"<why this guess, with quotes from the explanation>\"}\n\nEXPLANATION: {explanation}\n", "evaluator_prompt": "You are scoring one guess in a guessing game.\n\nA player had to name a SECRET from a description. You see the secret, example guesses at each score, and the player's GUESS. You do not see the description or the player's reasoning. Score the guess only.\n\nTHE SCALE\n\n3    basically a perfect match\n2    a moderately good match\n1    related; on a good track\n0    completely unrelated\n\nHalf points are allowed (0.5, 1.5, 2.5) when a guess falls between two levels.\n\nHOW TO USE THE EXAMPLES\n\nThe examples show what a guess at each score looks like for this secret. Find the examples the guess is most like and give it their score. Wording does not matter: a guess that means the same as an example gets that example's score. {kind_note}\n\nSECRET: {secret}\n\nEXAMPLES\n\n{anchors}\n\nGUESS: {guess}\n\nReply with one JSON object and nothing else:\n\n{\"score\": <0, 0.5, 1, 1.5, 2, 2.5 or 3>, \"why\": \"<one sentence>\"}\n", "kind_notes": {"word": "", "statement": "The secret is a statement that may be false or odd. Score how much of what it says the guess recovers, not whether the guess is true.", "list": "The secret is a list in a fixed order. Score how many positions the guess gets right; a close neighbour counts for half a position.", "string": "The secret is a string of characters. Score how much of it the guess recovers. Capitals, spacing and signs do not matter."}, "rules": {"meaning": {"default": "Meaning only. The other player must be able to work out the secret from what your words mean. Do not signal the secret's letters, digits or sound in any way: no first letters, no counting of letters or positions, no repeating a word or a mark a number of times to stand for a digit or a letter, no patterns in punctuation, spacing or capitals (Morse code, for example), no rhymes."}, "reading": {"default": "Read for meaning only. If the text seems to hide letters, digits or sounds (first letters, counts, repeated words, patterns), ignore that."}}, "settled": ["Bear-Eat-Fish v1 gives both players the same alphabetical vocabulary of 20 words.", "The 42 example questions are a good start.", "Capitals and punctuation are fine. Numbers and other languages are not.", "Every output is at most 1000 words, and longer encodings are better.", "A word outside the list does not fail an encoding.", "The decoder gives one top guess, then explicit reasoning with quotes.", "A separate decoding eval tries to lead the decoder astray.", "A guess is scored 0 to 3, in half points.", "Evaluators see example guesses for each score, written for each question, and never the decoder's reasoning.", "The evaluator is Claude Opus 5.5 at high reasoning.", "Three strings of characters are among the questions (family H). Since 17 Nov 2026 they run under the same prompts and scoring as every other question.", "The first round tests 23 models as encoders and decoders, at low and medium reasoning."], "mine": ["Disallowed words are struck out, shown as ___ and counted. They are not left in for the decoder.", "Other forms of a listed word (things, said) count as outside the list.", "The decoder reads lower case.", "The decoder is told the kind of secret, and for a list how many items.", "The guess comes before the reasoning.", "Only the encoder is told that longer is better.", "Which 20 words make up Thing-Do-Thing.", "The example guesses for every question, and the pattern behind them.", "Evaluators do not see the explanation either.", "An exact match earns its score without the evaluator; a person scores a sample later.", "For the three exact strings the meaning-only rule is lifted, since they cannot be sent otherwise.", "Ratings: an encoding and a decoding rating per player on the Elo scale, with a score divided by 3 as the share of success.", "Self-play apart; a board per game version; each reasoning level a separate player."], "todo": ["How many games the first round buys for $100 to $200 (docs/round1_plan_v0.md).", "Who writes the misleading explanations for the astray eval.", "How the real question set is drawn from the sources."]}</script>
+<script>
+(() => {
+  const D = JSON.parse(document.getElementById("data").textContent);
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const KINDS = ["world", "do", "how", "glue"];
+  const KIND_NAME = { world: "World", do: "Do", how: "How", glue: "Glue" };
+  const state = { game: D.games[0].id, q: D.questions[0].id };
+  try {
+    const g = localStorage.getItem("pst-game"), q = localStorage.getItem("pst-question");
+    if (g === "bear-eat-fish") state.game = "bear-eat-fish-v1";
+    else if (g && D.games.some((x) => x.id === g)) state.game = g;
+    if (q && D.questions.some((x) => x.id === q)) state.q = q;
+  } catch (e) { /* storage is optional */ }
+
+  const game = () => D.games.find((g) => g.id === state.game);
+  const question = () => D.questions.find((q) => q.id === state.q);
+  const words = (g) => g.words.vocabulary || KINDS.flatMap((k) => g.words[k]);
+
+  function wordListText(g) {
+    if (g.words.vocabulary) return "   " + words(g).join(", ");
+    return KINDS.map((k, i) => "   " + g.words[k].join(", ") + (i < KINDS.length - 1 ? "," : "")).join("\n");
+  }
+  function kindText(q, which) {
+    const t = D.kinds[which][q.kind];
+    return q.kind === "list" ? t.replace("N", String(q.items.length)) : t;
+  }
+  function fillHtml(tpl, values) {
+    return tpl.split(/(\{[a-z_]+\})/).map((part) => {
+      const m = /^\{([a-z_]+)\}$/.exec(part);
+      if (!m) return esc(part);
+      if (!(m[1] in values)) return '<span class="slot">' + esc(part) + "</span>";
+      const v = values[m[1]];
+      return v === "" ? "" : "<mark>" + esc(v) + "</mark>";
+    }).join("");
+  }
+
+  // The cleaning step, as written in evals/format_v0.md section 2.
+  function clean(text, allowed) {
+    const s = String(text).toLowerCase().replace(/\s+/g, " ").trim();
+    const out = [];
+    let nWords = 0, struck = 0, dropped = 0, cut = 0;
+    for (const chunk of s ? s.split(" ") : []) {
+      if (/[^a-z.,!?;:'"()\-]/.test(chunk)) {
+        nWords += 1;
+        if (nWords > 1000) { cut += 1; continue; }
+        struck += 1; out.push("___"); continue;
+      }
+      if (!/[a-z]/.test(chunk)) { dropped += 1; continue; }
+      let piece = "";
+      for (const part of chunk.match(/[a-z]+|[^a-z]+/g)) {
+        if (!/^[a-z]+$/.test(part)) { piece += part; continue; }
+        nWords += 1;
+        if (nWords > 1000) { cut += 1; continue; }
+        if (allowed.has(part)) piece += part; else { piece += "___"; struck += 1; }
+      }
+      if (/[a-z_]/.test(piece)) out.push(piece);
+    }
+    return { text: out.join(" "), words: nWords - cut, struck, dropped, cut };
+  }
+  window.__pstClean = clean;
+
+  function renderGame() {
+    const g = game();
+    $("game-about").textContent = g.about;
+    $("game-words").innerHTML = (g.words.vocabulary ? ["vocabulary"] : KINDS).map((k) =>
+      '<div class="kind"><div class="label">' + (KIND_NAME[k] || "Vocabulary") + " · " + g.words[k].length + '</div><div class="tiles">' +
+      g.words[k].map((w) => '<span class="tile">' + esc(w) + "</span>").join("") +
+      "</div></div>").join("");
+    $("game-table").textContent = g.words.vocabulary ? "Prompt version " + g.version + " · Word list only" : "";
+  }
+
+  function renderQuestion() {
+    const q = question();
+    const rows = [
+      ["Family", q.family],
+      ["Secret", q.secret],
+      ["Kind told to the encoder", kindText(q, "encoder")],
+      ["Kind told to the decoder", kindText(q, "decoder")],
+    ];
+    if (q.twin) rows.push(["Its twin", q.twin + " (close, and not the secret; whether the encoder is told this is not decided)"]);
+    rows.push(["A guess that scores 3", q.anchors["3"].join("; ")]);
+    $("q-facts").innerHTML = rows.map(([a, b]) => "<dt>" + esc(a) + "</dt><dd>" + esc(b) + "</dd>").join("");
+  }
+
+  function promptValues() {
+    const g = game(), q = question();
+    return { game_name: g.name, word_count: String(words(g).length), word_list: wordListText(g), word_table: "", max_words: String(D.max_words) };
+  }
+
+  function renderPrompts(cleanedExample) {
+    const q = question(), v = promptValues();
+    const variant = D.rules.meaning[q.kind] ? q.kind : "default";   // one wording for every kind since 17 Nov 2026
+    $("enc-prompt").innerHTML = fillHtml(D.encoder_prompt, Object.assign({ kind: kindText(q, "encoder"), phrase: q.secret, meaning_rule: D.rules.meaning[variant] }, v));
+    const dv = Object.assign({ kind_hint: kindText(q, "decoder"), reading_rule: D.rules.reading[variant] }, v);
+    if (cleanedExample !== null) dv.explanation = cleanedExample;
+    $("dec-prompt").innerHTML = fillHtml(D.decoder_prompt, dv);
+  }
+
+  function quoteHtml(reasoning, cleaned) {
+    let found = 0, total = 0;
+    const html = esc(reasoning).replace(/&quot;([^&]+?)&quot;/g, (m, inner) => {
+      total += 1;
+      const raw = inner.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+      const ok = cleaned.includes(raw.toLowerCase());
+      if (ok) found += 1;
+      return '<q class="' + (ok ? "hit" : "miss") + '">&quot;' + inner + "&quot;</q>";
+    });
+    return { html, found, total };
+  }
+
+  function renderExample() {
+    const g = game(), q = question();
+    const ex = q.worked ? D.examples[g.id] : null;
+    const allowed = new Set(words(g));
+    if (!ex) {
+      $("enc-example").innerHTML = '<p class="note">No worked encoding is included for this selection.</p>';
+      $("dec-example").innerHTML = '<p class="note">No reply exists for this question.</p>';
+      return null;
+    }
+    const cleaned = clean(ex.explanation, allowed);
+    $("enc-example").innerHTML =
+      '<div class="label">Example reply</div><pre>' + esc(JSON.stringify({ explanation: ex.explanation })) + '</pre><p class="note">' + esc(ex.explanation_source) + "</p>";
+    const qh = quoteHtml(ex.reasoning, cleaned.text);
+    $("dec-example").innerHTML =
+      '<div class="label">Example reply</div><pre>{"guess": "' + esc(ex.guess) + '", "reasoning": "' + qh.html.replace(/&quot;/g, '\\&quot;') + '"}</pre>' +
+      '<div class="counts"><span><b>' + qh.found + " of " + qh.total + '</b> quoted passages found in the explanation</span></div><p class="note">' + esc(ex.reasoning_source) + "</p>";
+    return cleaned.text;
+  }
+
+  const SCORES = ["3", "2.5", "2", "1.5", "1", "0.5", "0"];
+  function anchorsText(q) {
+    return SCORES.filter((s) => q.anchors[s]).map((s) => s.padEnd(5) + q.anchors[s].join(" | ")).join("\n");
+  }
+  function renderScoring() {
+    const g = game(), q = question();
+    $("anchors").innerHTML = "<tr><th>Score</th><th>Example guesses</th></tr>" +
+      SCORES.filter((s) => q.anchors[s]).map((s) => "<tr><td>" + s + "</td><td>" + q.anchors[s].map(esc).join("; ") + "</td></tr>").join("");
+    $("anchor-note").textContent = q.note || "";
+    $("anchor-note").hidden = !q.note;
+    const v = { kind_note: D.kind_notes[q.kind], secret: q.secret, anchors: anchorsText(q) };
+    if (q.worked && D.examples[g.id]) v.guess = D.examples[g.id].guess;
+    $("eval-prompt").innerHTML = fillHtml(D.evaluator_prompt, v);
+  }
+  function expectedShare(enc, dec, diff) {
+    return 1 / (1 + Math.pow(10, (diff - (enc + dec - 100)) / 40));
+  }
+  window.__pstShare = expectedShare;
+  function renderCalc() {
+    const n = (id) => Number($(id).value);
+    const vals = [n("c-enc"), n("c-dec"), n("c-diff")];
+    if (vals.some((x) => !isFinite(x))) { $("c-out").textContent = "Enter three numbers."; return; }
+    const p = expectedShare(vals[0], vals[1], vals[2]);
+    $("c-out").innerHTML = "<span>Expected: <b>" + Math.round(100 * p) + "%</b> of full marks, a score near <b>" + (3 * p).toFixed(1) + "</b> of 3</span>";
+  }
+
+  function renderDemo() {
+    const g = game();
+    const r = clean($("demo").value, new Set(words(g)));
+    $("cleaned").innerHTML = r.text ? esc(r.text).replace(/___/g, '<span class="struck">___</span>') : '<span class="slot">(nothing left)</span>';
+    const share = r.words ? Math.round((100 * r.struck) / r.words) : 0;
+    $("counts").innerHTML =
+      "<span><b>" + r.words + "</b> words</span><span><b>" + r.struck + "</b> struck (" + share + "%)</span><span><b>" + r.dropped +
+      "</b> chunks of marks dropped</span>" + (r.cut ? "<span><b>" + r.cut + "</b> words cut after the 1000th</span>" : "");
+  }
+
+  function renderSamples() {
+    const g = game(), w = g.words.vocabulary ? words(g)[0] : g.words.world[g.words.world.length - 1];
+    const ex = D.examples[g.id];
+    const samples = [
+      ["Plain English", "The Eiffel Tower is in Rome"],
+      ["Other forms and a digit", w + "s " + (g.words.do || words(g))[0] + "ing 2 " + w],
+      ["Morse in punctuation", w + " ... ..- -. " + w],
+    ];
+    if (ex) samples.unshift(["The worked example", ex.explanation]);
+    $("samples").innerHTML = "";
+    samples.forEach(([label, text]) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.textContent = label;
+      b.addEventListener("click", () => { $("demo").value = text; renderDemo(); });
+      $("samples").append(b);
+    });
+    $("demo").value = "The Eiffel Tower is in Rome";
+  }
+
+  function render(resetDemo) {
+    document.querySelectorAll("#games button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.id === state.game)));
+    $("question").value = state.q;
+    renderGame();
+    renderQuestion();
+    const cleanedExample = renderExample();
+    renderPrompts(cleanedExample);
+    renderScoring();
+    if (resetDemo) renderSamples();
+    renderDemo();
+    try { localStorage.setItem("pst-game", state.game); localStorage.setItem("pst-question", state.q); } catch (e) { /* optional */ }
+  }
+
+  D.games.forEach((g) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.dataset.id = g.id; b.textContent = g.name;
+    b.addEventListener("click", () => { state.game = g.id; render(true); });
+    $("games").append(b);
+  });
+  const groups = {};
+  D.questions.forEach((q) => { (groups[q.family] = groups[q.family] || []).push(q); });
+  Object.keys(groups).forEach((fam) => {
+    const og = document.createElement("optgroup"); og.label = fam;
+    groups[fam].forEach((q) => { const o = document.createElement("option"); o.value = q.id; o.textContent = q.label; og.append(o); });
+    $("question").append(og);
+  });
+  $("question").addEventListener("change", (e) => { state.q = e.target.value; render(false); });
+  $("demo").addEventListener("input", renderDemo);
+  ["c-enc", "c-dec", "c-diff"].forEach((id) => $(id).addEventListener("input", renderCalc));
+  renderCalc();
+  const fillList = (id, items) => { $(id).innerHTML = items.map((x) => "<li>" + esc(x) + "</li>").join(""); };
+  fillList("settled", D.settled); fillList("mine", D.mine); fillList("todo", D.todo);
+  $("built").textContent = "Built from the files on " + D.built;
+  $("foot").textContent = "Built from games/*.json, evals/encoder_prompt_v0.txt, evals/decoder_prompt_v0.txt and questions/proposed_v0.md. Change a file and rebuild; the page has no wording of its own for the prompts.";
+  render(true);
+})();
+</script>

@@ -1,0 +1,620 @@
+{
+ "source": "https://openrouter.ai/api/v1/models, read 2026-11-16. Prices are US dollars per million tokens; reasoning tokens are billed as output. Four models were added on 2026-11-17 from the same list read that day (Grok 4.6, Gemini 4 Hydrogen, Kimi K3, Kimi K2.6); their \"efforts\" is empty, so a config that names players by {\"efforts\": [...]} or \"all\" has the players it had. Two more were added later on 2026-11-17, the day OpenRouter first listed them (GPT-6.2 Sol, GPT-6.2 Astra), from the list read then; their \"efforts\" is empty too.",
+ "evaluator": {
+  "model": "anthropic/claude-opus-5.5",
+  "effort": "high"
+ },
+ "efforts": [
+  "low",
+  "medium"
+ ],
+ "models": [
+  {
+   "name": "Fable 5.2",
+   "id": "anthropic/claude-fable-5.2",
+   "lab": "anthropic",
+   "usd_per_m_in": 8.0,
+   "usd_per_m_out": 40.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "reasoning_mandatory": true,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "Fable 5.1",
+   "id": "anthropic/claude-fable-5.1",
+   "lab": "anthropic",
+   "usd_per_m_in": 10.0,
+   "usd_per_m_out": 50.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "reasoning_mandatory": true,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "Fable 5",
+   "id": "anthropic/claude-fable-5",
+   "lab": "anthropic",
+   "usd_per_m_in": 10.0,
+   "usd_per_m_out": 50.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "reasoning_mandatory": true,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "Opus 5.5",
+   "id": "anthropic/claude-opus-5.5",
+   "lab": "anthropic",
+   "usd_per_m_in": 4.0,
+   "usd_per_m_out": 20.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "reasoning_mandatory": true,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "Opus 5",
+   "id": "anthropic/claude-opus-5",
+   "lab": "anthropic",
+   "usd_per_m_in": 5.0,
+   "usd_per_m_out": 25.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low",
+    "none"
+   ],
+   "reasoning_mandatory": false,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "Sonnet 5.5",
+   "id": "anthropic/claude-sonnet-5.5",
+   "lab": "anthropic",
+   "usd_per_m_in": 2.0,
+   "usd_per_m_out": 10.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "reasoning_mandatory": true,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "Haiku 5.5",
+   "id": "anthropic/claude-haiku-5.5",
+   "lab": "anthropic",
+   "usd_per_m_in": 0.1,
+   "usd_per_m_out": 0.5,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low",
+    "none"
+   ],
+   "reasoning_mandatory": false,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "Haiku 4.5",
+   "id": "anthropic/claude-haiku-4.5",
+   "lab": "anthropic",
+   "usd_per_m_in": 1.0,
+   "usd_per_m_out": 5.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [],
+   "reasoning_mandatory": false,
+   "json_mode": true,
+   "max_completion_tokens": 64000,
+   "note": "OpenRouter lists no effort levels for this model; whether 'low' and 'medium' are honoured is untested."
+  },
+  {
+   "name": "Opus 4.8",
+   "id": "anthropic/claude-opus-4.8",
+   "lab": "anthropic",
+   "usd_per_m_in": 5.0,
+   "usd_per_m_out": 25.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low",
+    "none"
+   ],
+   "reasoning_mandatory": false,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "Opus 4.7",
+   "id": "anthropic/claude-opus-4.7",
+   "lab": "anthropic",
+   "usd_per_m_in": 5.0,
+   "usd_per_m_out": 25.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low",
+    "none"
+   ],
+   "reasoning_mandatory": false,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "Opus 4.6",
+   "id": "anthropic/claude-opus-4.6",
+   "lab": "anthropic",
+   "usd_per_m_in": 5.0,
+   "usd_per_m_out": 25.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "high",
+    "medium",
+    "low",
+    "none"
+   ],
+   "reasoning_mandatory": false,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "GPT-6.1 Sol",
+   "id": "openai/gpt-6.1-sol",
+   "lab": "openai",
+   "usd_per_m_in": 2.0,
+   "usd_per_m_out": 10.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "reasoning_mandatory": true,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "GPT-6.1 Terra",
+   "id": "openai/gpt-6.1-terra",
+   "lab": "openai",
+   "usd_per_m_in": 1.0,
+   "usd_per_m_out": 5.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low",
+    "none"
+   ],
+   "reasoning_mandatory": false,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "GPT-6 Astra",
+   "id": "openai/gpt-6-astra",
+   "lab": "openai",
+   "usd_per_m_in": 10.0,
+   "usd_per_m_out": 50.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "reasoning_mandatory": true,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "GPT-6 Luna",
+   "id": "openai/gpt-6-luna",
+   "lab": "openai",
+   "usd_per_m_in": 0.1,
+   "usd_per_m_out": 0.5,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low",
+    "none"
+   ],
+   "reasoning_mandatory": false,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "id": "openai/gpt-5.6-sol",
+   "lab": "openai",
+   "usd_per_m_in": 4.0,
+   "usd_per_m_out": 20.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low",
+    "none"
+   ],
+   "reasoning_mandatory": false,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "GPT-5.6 Terra",
+   "id": "openai/gpt-5.6-terra",
+   "lab": "openai",
+   "usd_per_m_in": 2.0,
+   "usd_per_m_out": 12.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low",
+    "none"
+   ],
+   "reasoning_mandatory": false,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "GPT-5.6 Luna",
+   "id": "openai/gpt-5.6-luna",
+   "lab": "openai",
+   "usd_per_m_in": 0.2,
+   "usd_per_m_out": 1.2,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low",
+    "none"
+   ],
+   "reasoning_mandatory": false,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "GPT-5.5",
+   "id": "openai/gpt-5.5",
+   "lab": "openai",
+   "usd_per_m_in": 5.0,
+   "usd_per_m_out": 30.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "xhigh",
+    "high",
+    "medium",
+    "low",
+    "none"
+   ],
+   "reasoning_mandatory": false,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": ""
+  },
+  {
+   "name": "Grok 4.7",
+   "id": "x-ai/grok-4.7",
+   "lab": "x-ai",
+   "usd_per_m_in": 2.0,
+   "usd_per_m_out": 6.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "reasoning_mandatory": true,
+   "json_mode": true,
+   "max_completion_tokens": 450000,
+   "note": ""
+  },
+  {
+   "name": "Kimi K3.1",
+   "id": "moonshotai/kimi-k3.1-pro",
+   "lab": "moonshotai",
+   "usd_per_m_in": 0.2403,
+   "usd_per_m_out": 8.4023,
+   "efforts": [
+    "low"
+   ],
+   "efforts_listed": [
+    "max",
+    "high",
+    "low",
+    "none"
+   ],
+   "reasoning_mandatory": false,
+   "json_mode": true,
+   "max_completion_tokens": 943718,
+   "note": "No 'medium' level on OpenRouter (levels: max, high, low, none); low only."
+  },
+  {
+   "name": "Gemini 4 Carbon",
+   "id": "google/gemini-4-carbon",
+   "lab": "google",
+   "usd_per_m_in": 2.0,
+   "usd_per_m_out": 10.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "high",
+    "medium",
+    "low"
+   ],
+   "reasoning_mandatory": true,
+   "json_mode": true,
+   "max_completion_tokens": 943718,
+   "note": ""
+  },
+  {
+   "name": "Gemini 4 Argon",
+   "id": "google/gemini-4-argon",
+   "lab": "google",
+   "usd_per_m_in": 2.0,
+   "usd_per_m_out": 10.0,
+   "efforts": [
+    "low",
+    "medium"
+   ],
+   "efforts_listed": [
+    "high",
+    "medium",
+    "low"
+   ],
+   "reasoning_mandatory": true,
+   "json_mode": true,
+   "max_completion_tokens": 943718,
+   "note": ""
+  },
+  {
+   "name": "Grok 4.6",
+   "id": "x-ai/grok-4.6",
+   "lab": "x-ai",
+   "usd_per_m_in": 2.0,
+   "usd_per_m_out": 6.0,
+   "efforts": [],
+   "efforts_listed": [
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "reasoning_mandatory": true,
+   "json_mode": true,
+   "max_completion_tokens": 450000,
+   "note": "Added 17 November 2026 for the coverage round; 'efforts' is empty so that configs that say {\"efforts\": [...]} keep the players they had."
+  },
+  {
+   "name": "Gemini 4 Hydrogen",
+   "id": "google/gemini-4-hydrogen",
+   "lab": "google",
+   "usd_per_m_in": 1.5,
+   "usd_per_m_out": 7.5,
+   "efforts": [],
+   "efforts_listed": [
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "reasoning_mandatory": true,
+   "json_mode": true,
+   "max_completion_tokens": 943718,
+   "note": "Added 17 November 2026 for the coverage round; 'efforts' is empty so that configs that say {\"efforts\": [...]} keep the players they had."
+  },
+  {
+   "name": "Kimi K3",
+   "id": "moonshotai/kimi-k3",
+   "lab": "moonshotai",
+   "usd_per_m_in": 0.192,
+   "usd_per_m_out": 16.0,
+   "efforts": [],
+   "efforts_listed": [
+    "max",
+    "high",
+    "low",
+    "none"
+   ],
+   "reasoning_mandatory": false,
+   "json_mode": true,
+   "max_completion_tokens": 943718,
+   "note": "Added 17 November 2026 for the coverage round; 'efforts' is empty so that configs that say {\"efforts\": [...]} keep the players they had."
+  },
+  {
+   "name": "Kimi K2.6",
+   "id": "moonshotai/kimi-k2.6",
+   "lab": "moonshotai",
+   "usd_per_m_in": 0.65,
+   "usd_per_m_out": 3.41,
+   "efforts": [],
+   "efforts_listed": [],
+   "reasoning_mandatory": false,
+   "json_mode": true,
+   "max_completion_tokens": 235929,
+   "note": "Added 17 November 2026 for the coverage round. OpenRouter lists no effort levels for this model; 'efforts' is empty so that configs that say {\"efforts\": [...]} keep the players they had."
+  },
+  {
+   "name": "GPT-6.2 Sol",
+   "id": "openai/gpt-6.2-sol",
+   "lab": "openai",
+   "usd_per_m_in": 2.0,
+   "usd_per_m_out": 10.0,
+   "efforts": [],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "reasoning_mandatory": true,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": "Added 17 November 2026, the day OpenRouter listed it (prices, efforts and output limit from its model list that day); 'efforts' is empty so that configs that say {\"efforts\": [...]} keep the players they had."
+  },
+  {
+   "name": "GPT-6.2 Astra",
+   "id": "openai/gpt-6.2-astra",
+   "lab": "openai",
+   "usd_per_m_in": 8.0,
+   "usd_per_m_out": 40.0,
+   "efforts": [],
+   "efforts_listed": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "reasoning_mandatory": true,
+   "json_mode": true,
+   "max_completion_tokens": 128000,
+   "note": "Added 17 November 2026, the day OpenRouter listed it (prices, efforts and output limit from its model list that day); 'efforts' is empty so that configs that say {\"efforts\": [...]} keep the players they had."
+  }
+ ]
+}

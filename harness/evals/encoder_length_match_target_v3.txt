@@ -1,0 +1,1 @@
+4. Aim to match the target word count of {max_words} as closely as possible without going over. Use as many words as possible within the suggested range of {min_words} to {max_words} words to help the other player recover the secret.

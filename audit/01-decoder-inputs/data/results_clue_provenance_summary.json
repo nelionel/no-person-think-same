@@ -1,0 +1,123 @@
+{
+ "counters": {
+  "input sha ok": 3027,
+  "clue == rebuilt": 3151,
+  "letter-masked": 180,
+  "neon mask rebuilt == mask text": 250,
+  "neon prompt clue == mask text": 250,
+  "kimi clue == rebuilt": 45
+ },
+ "by_study": {
+  "short-pdt-decodings-20261125": {
+   "checked": 30,
+   "rebuilt OK": 30
+  },
+  "short-encodings-followup-20261118": {
+   "checked": 2107,
+   "rebuilt OK": 2107
+  },
+  "short-pdt-five-families-20261125": {
+   "checked": 6,
+   "rebuilt OK": 6
+  },
+  "short-encoding-length-calibration-20261118": {
+   "checked": 351,
+   "rebuilt OK": 351
+  },
+  "short-pdt-empathy-20261125": {
+   "checked": 8,
+   "rebuilt OK": 8
+  },
+  "short-encodings-gen-z-20261121": {
+   "checked": 481,
+   "rebuilt OK": 481
+  },
+  "short-encodings-2026-11-18": {
+   "checked": 36,
+   "rebuilt OK": 36
+  },
+  "short-pdt-precision-20261125": {
+   "checked": 8,
+   "rebuilt OK": 8
+  },
+  "carbon-masking-2026-11-18": {
+   "checked": 124,
+   "rebuilt OK": 124,
+   "letter-masked (not rebuilt)": 180
+  },
+  "neon-masking-20261125": {
+   "checked (neon plan)": 50,
+   "rebuilt OK": 50
+  },
+  "kimi-cot-free-v1": {
+   "checked (kimi plan)": 45,
+   "rebuilt OK": 45
+  },
+  "neon-humanity-v2": {
+   "checked (neon plan)": 50,
+   "rebuilt OK": 50
+  },
+  "neon-edited-curie-v3": {
+   "checked (neon plan)": 50,
+   "rebuilt OK": 50
+  },
+  "neon-small-perturbations-20261125": {
+   "checked (neon plan)": 100,
+   "rebuilt OK": 100
+  }
+ },
+ "writer_decoder_pairs": {
+  "short-pdt-decodings-20261125": {
+   "different developers": 15,
+   "same model": 15
+  },
+  "short-encodings-followup-20261118": {
+   "different developers": 2039,
+   "same model": 68
+  },
+  "short-pdt-five-families-20261125": {
+   "different developers": 6
+  },
+  "short-encoding-length-calibration-20261118": {
+   "same model": 104,
+   "different developers": 247
+  },
+  "short-pdt-empathy-20261125": {
+   "same model": 3,
+   "different developers": 5
+  },
+  "short-encodings-gen-z-20261121": {
+   "different developers": 329,
+   "same model": 152
+  },
+  "short-encodings-2026-11-18": {
+   "different developers": 36
+  },
+  "short-pdt-precision-20261125": {
+   "different developers": 5,
+   "same model": 3
+  },
+  "carbon-masking-2026-11-18": {
+   "different developers": 44
+  },
+  "neon-masking-20261125": {
+   "different developers": 50
+  },
+  "kimi-cot-free-v1": {
+   "different developers": 44,
+   "same developer, other model": 1
+  },
+  "neon-humanity-v2": {
+   "writer not a model (Supplied passage)": 50
+  },
+  "neon-edited-curie-v3": {
+   "writer not a model (Supplied passage)": 50
+  },
+  "neon-small-perturbations-20261125": {
+   "different developers": 50,
+   "writer not a model (Supplied passage)": 50
+  }
+ },
+ "mismatch_examples": [],
+ "writer_not_found_examples": []
+}

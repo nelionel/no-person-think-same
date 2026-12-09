@@ -1,0 +1,3241 @@
+{
+ "primary": {
+  "alpha": {
+   "medium": 4.7,
+   "high": 11.33,
+   "xhigh": 13.34,
+   "max": 19.14
+  },
+  "beta": {
+   "medium": 5.35,
+   "high": 8.75,
+   "xhigh": 10.44,
+   "max": 16.91
+  }
+ },
+ "high_grid_coverage": {
+  "problems_common_to_all_high_grid_writers": 17,
+  "problems_common_to_writers_with_60_or_more": 52,
+  "problems_per_writer": {
+   "claude-haiku-4.5": 89,
+   "gpt-5.5": 42,
+   "kimi-k3.1-pro": 90,
+   "grok-4.7": 60,
+   "claude-opus-4.7": 58,
+   "claude-sonnet-5.5": 90,
+   "gpt-6.1-terra": 90,
+   "claude-haiku-5.5": 90,
+   "claude-opus-5.5": 90,
+   "gemini-4-hydrogen": 60,
+   "gpt-6-luna": 90,
+   "gpt-6.1-sol": 90,
+   "gpt-6-astra": 60,
+   "gpt-5.6-terra": 90,
+   "claude-fable-5.2": 47,
+   "gpt-5.6-luna": 90,
+   "claude-fable-5": 40,
+   "grok-4.6": 90,
+   "claude-fable-5.1": 57,
+   "kimi-k3": 88,
+   "claude-opus-4.6": 22,
+   "gpt-5.6-sol": 60,
+   "gemini-4-argon": 42,
+   "claude-opus-4.8": 86,
+   "claude-opus-5": 59,
+   "gpt-6.2-sol": 89,
+   "gpt-6.2-astra": 88
+  }
+ },
+ "rule": "a quantity 'moved by more than its interval' if |variant - primary| exceeds the half-width of the primary's 95% message-bootstrap interval",
+ "variants": {
+  "i_fixed_grids_only": {
+   "graded_readings": 8647,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": null,
+     "primary": 4.7,
+     "note": "level absent from this variant"
+    },
+    "alpha|high": {
+     "variant": 10.09,
+     "primary": 11.33,
+     "change": -1.24,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": null,
+     "note": "NOT IDENTIFIED: no reading has its two players at different efforts at this level; only alpha+beta is identified"
+    },
+    "alpha|xhigh": {
+     "variant": null,
+     "primary": 13.34,
+     "note": "level absent from this variant"
+    },
+    "alpha|max": {
+     "variant": null,
+     "primary": 19.14,
+     "note": "level absent from this variant"
+    },
+    "beta|medium": {
+     "variant": null,
+     "primary": 5.35,
+     "note": "level absent from this variant"
+    },
+    "beta|high": {
+     "variant": 7.51,
+     "primary": 8.75,
+     "change": -1.24,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": null,
+     "note": "NOT IDENTIFIED: no reading has its two players at different efforts at this level; only alpha+beta is identified"
+    },
+    "beta|xhigh": {
+     "variant": null,
+     "primary": 10.44,
+     "note": "level absent from this variant"
+    },
+    "beta|max": {
+     "variant": null,
+     "primary": 16.91,
+     "note": "level absent from this variant"
+    }
+   },
+   "alpha_plus_beta": {
+    "high": {
+     "variant": 17.6,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 0,
+     "split_identified": false
+    }
+   },
+   "solver_hit_unidentified_direction": true,
+   "levels_with_unidentified_split": [
+    "high"
+   ],
+   "players_compared": 56,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 7.18,
+   "largest_player_changes": [
+    {
+     "player": "R|anthropic/claude-haiku-5.5|low",
+     "change": 7.18,
+     "primary_ci95_halfwidth": 3.26
+    },
+    {
+     "player": "W|openai/gpt-6-astra|low",
+     "change": 5.67,
+     "primary_ci95_halfwidth": 4.73
+    },
+    {
+     "player": "W|anthropic/claude-fable-5.2|low",
+     "change": -5.61,
+     "primary_ci95_halfwidth": 4.75
+    },
+    {
+     "player": "R|google/gemini-4-hydrogen|low",
+     "change": -4.99,
+     "primary_ci95_halfwidth": 2.34
+    },
+    {
+     "player": "W|openai/gpt-6.1-terra|low",
+     "change": -4.72,
+     "primary_ci95_halfwidth": 3.11
+    },
+    {
+     "player": "W|anthropic/claude-opus-4.6|low",
+     "change": -4.39,
+     "primary_ci95_halfwidth": 3.29
+    },
+    {
+     "player": "R|openai/gpt-6.1-sol|low",
+     "change": -4.39,
+     "primary_ci95_halfwidth": 2.52
+    },
+    {
+     "player": "R|google/gemini-4-argon|low",
+     "change": -4.37,
+     "primary_ci95_halfwidth": 2.38
+    }
+   ],
+   "players_moved_more_than_interval": 14,
+   "players_moved_more_than_interval_list": [
+    {
+     "player": "R|anthropic/claude-haiku-5.5|low",
+     "change": 7.18,
+     "halfwidth": 3.26
+    },
+    {
+     "player": "W|openai/gpt-6-astra|low",
+     "change": 5.67,
+     "halfwidth": 4.73
+    },
+    {
+     "player": "W|anthropic/claude-fable-5.2|low",
+     "change": -5.61,
+     "halfwidth": 4.75
+    },
+    {
+     "player": "R|google/gemini-4-hydrogen|low",
+     "change": -4.99,
+     "halfwidth": 2.34
+    },
+    {
+     "player": "W|openai/gpt-6.1-terra|low",
+     "change": -4.72,
+     "halfwidth": 3.11
+    },
+    {
+     "player": "W|anthropic/claude-opus-4.6|low",
+     "change": -4.39,
+     "halfwidth": 3.29
+    },
+    {
+     "player": "R|openai/gpt-6.1-sol|low",
+     "change": -4.39,
+     "halfwidth": 2.52
+    },
+    {
+     "player": "R|google/gemini-4-argon|low",
+     "change": -4.37,
+     "halfwidth": 2.38
+    },
+    {
+     "player": "R|anthropic/claude-opus-5|low",
+     "change": 4.12,
+     "halfwidth": 3.32
+    },
+    {
+     "player": "R|anthropic/claude-fable-5.2|low",
+     "change": -4.05,
+     "halfwidth": 2.59
+    },
+    {
+     "player": "R|openai/gpt-6-luna|low",
+     "change": 3.95,
+     "halfwidth": 2.73
+    },
+    {
+     "player": "R|anthropic/claude-opus-5.5|low",
+     "change": -2.88,
+     "halfwidth": 2.46
+    },
+    {
+     "player": "R|openai/gpt-5.5|low",
+     "change": 2.67,
+     "halfwidth": 2.44
+    },
+    {
+     "player": "R|openai/gpt-6.1-terra|low",
+     "change": 2.39,
+     "halfwidth": 2.04
+    }
+   ]
+  },
+  "ii_without_frontier": {
+   "graded_readings": 22077,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 4.88,
+     "primary": 4.7,
+     "change": 0.18,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 11.06,
+     "primary": 11.33,
+     "change": -0.28,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 10.69,
+     "primary": 13.34,
+     "change": -2.65,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": true
+    },
+    "alpha|max": {
+     "variant": 18.9,
+     "primary": 19.14,
+     "change": -0.24,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 5.22,
+     "primary": 5.35,
+     "change": -0.13,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 6.96,
+     "primary": 8.75,
+     "change": -1.79,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": true
+    },
+    "beta|xhigh": {
+     "variant": 9.38,
+     "primary": 10.44,
+     "change": -1.06,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 14.84,
+     "primary": 16.91,
+     "change": -2.06,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "alpha_plus_beta": {
+    "medium": {
+     "variant": 10.1,
+     "primary": 10.05,
+     "readings_with_players_at_different_efforts_at_this_level": 2969,
+     "split_identified": true
+    },
+    "high": {
+     "variant": 18.02,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 3340,
+     "split_identified": true
+    },
+    "xhigh": {
+     "variant": 20.07,
+     "primary": 23.78,
+     "readings_with_players_at_different_efforts_at_this_level": 1696,
+     "split_identified": true
+    },
+    "max": {
+     "variant": 33.74,
+     "primary": 36.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1187,
+     "split_identified": true
+    }
+   },
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 202,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 11.18,
+   "largest_player_changes": [
+    {
+     "player": "W|anthropic/claude-fable-5.2|xhigh",
+     "change": -11.18,
+     "primary_ci95_halfwidth": 6.72
+    },
+    {
+     "player": "R|openai/gpt-6.2-astra|xhigh",
+     "change": -10.82,
+     "primary_ci95_halfwidth": 4.86
+    },
+    {
+     "player": "R|google/gemini-4-hydrogen|high",
+     "change": -7.9,
+     "primary_ci95_halfwidth": 2.87
+    },
+    {
+     "player": "R|google/gemini-4-argon|high",
+     "change": -6.8,
+     "primary_ci95_halfwidth": 3.28
+    },
+    {
+     "player": "W|anthropic/claude-fable-5.2|high",
+     "change": -6.59,
+     "primary_ci95_halfwidth": 4.92
+    },
+    {
+     "player": "W|anthropic/claude-opus-5.5|xhigh",
+     "change": -6.55,
+     "primary_ci95_halfwidth": 5.44
+    },
+    {
+     "player": "W|openai/gpt-6.2-astra|xhigh",
+     "change": -6.49,
+     "primary_ci95_halfwidth": 4.3
+    },
+    {
+     "player": "R|anthropic/claude-fable-5.2|max",
+     "change": -6.37,
+     "primary_ci95_halfwidth": 8.05
+    }
+   ],
+   "players_moved_more_than_interval": 12,
+   "players_moved_more_than_interval_list": [
+    {
+     "player": "W|anthropic/claude-fable-5.2|xhigh",
+     "change": -11.18,
+     "halfwidth": 6.72
+    },
+    {
+     "player": "R|openai/gpt-6.2-astra|xhigh",
+     "change": -10.82,
+     "halfwidth": 4.86
+    },
+    {
+     "player": "R|google/gemini-4-hydrogen|high",
+     "change": -7.9,
+     "halfwidth": 2.87
+    },
+    {
+     "player": "R|google/gemini-4-argon|high",
+     "change": -6.8,
+     "halfwidth": 3.28
+    },
+    {
+     "player": "W|anthropic/claude-fable-5.2|high",
+     "change": -6.59,
+     "halfwidth": 4.92
+    },
+    {
+     "player": "W|anthropic/claude-opus-5.5|xhigh",
+     "change": -6.55,
+     "halfwidth": 5.44
+    },
+    {
+     "player": "W|openai/gpt-6.2-astra|xhigh",
+     "change": -6.49,
+     "halfwidth": 4.3
+    },
+    {
+     "player": "R|openai/gpt-6.2-astra|high",
+     "change": -6.29,
+     "halfwidth": 3.9
+    },
+    {
+     "player": "R|anthropic/claude-fable-5.2|high",
+     "change": -5.82,
+     "halfwidth": 3.58
+    },
+    {
+     "player": "R|openai/gpt-6-astra|high",
+     "change": -5.47,
+     "halfwidth": 3.95
+    },
+    {
+     "player": "W|google/gemini-4-argon|high",
+     "change": -5.36,
+     "halfwidth": 4.7
+    },
+    {
+     "player": "R|openai/gpt-6.2-sol|max",
+     "change": -5.09,
+     "halfwidth": 3.95
+    }
+   ]
+  },
+  "ii_b_without_frontier_rereads": {
+   "graded_readings": 23182,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 4.87,
+     "primary": 4.7,
+     "change": 0.16,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 11.29,
+     "primary": 11.33,
+     "change": -0.04,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 13.2,
+     "primary": 13.34,
+     "change": -0.14,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 19.46,
+     "primary": 19.14,
+     "change": 0.32,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 5.38,
+     "primary": 5.35,
+     "change": 0.03,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 8.1,
+     "primary": 8.75,
+     "change": -0.65,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 9.96,
+     "primary": 10.44,
+     "change": -0.47,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 15.86,
+     "primary": 16.91,
+     "change": -1.05,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "alpha_plus_beta": {
+    "medium": {
+     "variant": 10.25,
+     "primary": 10.05,
+     "readings_with_players_at_different_efforts_at_this_level": 2969,
+     "split_identified": true
+    },
+    "high": {
+     "variant": 19.4,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 3980,
+     "split_identified": true
+    },
+    "xhigh": {
+     "variant": 23.16,
+     "primary": 23.78,
+     "readings_with_players_at_different_efforts_at_this_level": 2076,
+     "split_identified": true
+    },
+    "max": {
+     "variant": 35.32,
+     "primary": 36.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1549,
+     "split_identified": true
+    }
+   },
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 202,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 10.33,
+   "largest_player_changes": [
+    {
+     "player": "R|openai/gpt-6.2-astra|xhigh",
+     "change": -10.33,
+     "primary_ci95_halfwidth": 4.86
+    },
+    {
+     "player": "R|openai/gpt-6.2-astra|high",
+     "change": -6.03,
+     "primary_ci95_halfwidth": 3.9
+    },
+    {
+     "player": "R|openai/gpt-6.2-sol|max",
+     "change": -4.6,
+     "primary_ci95_halfwidth": 3.95
+    },
+    {
+     "player": "R|google/gemini-4-argon|high",
+     "change": -3.97,
+     "primary_ci95_halfwidth": 3.28
+    },
+    {
+     "player": "W|anthropic/claude-fable-5.2|xhigh",
+     "change": -3.81,
+     "primary_ci95_halfwidth": 6.72
+    },
+    {
+     "player": "W|anthropic/claude-fable-5.2|high",
+     "change": -3.7,
+     "primary_ci95_halfwidth": 4.92
+    },
+    {
+     "player": "W|google/gemini-4-argon|low",
+     "change": -2.58,
+     "primary_ci95_halfwidth": 4.46
+    },
+    {
+     "player": "W|anthropic/claude-fable-5.2|low",
+     "change": -2.5,
+     "primary_ci95_halfwidth": 4.75
+    }
+   ],
+   "players_moved_more_than_interval": 4,
+   "players_moved_more_than_interval_list": [
+    {
+     "player": "R|openai/gpt-6.2-astra|xhigh",
+     "change": -10.33,
+     "halfwidth": 4.86
+    },
+    {
+     "player": "R|openai/gpt-6.2-astra|high",
+     "change": -6.03,
+     "halfwidth": 3.9
+    },
+    {
+     "player": "R|openai/gpt-6.2-sol|max",
+     "change": -4.6,
+     "halfwidth": 3.95
+    },
+    {
+     "player": "R|google/gemini-4-argon|high",
+     "change": -3.97,
+     "halfwidth": 3.28
+    }
+   ]
+  },
+  "iii_without_matched_panels": {
+   "graded_readings": 17925,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 5.46,
+     "primary": 4.7,
+     "change": 0.76,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 11.4,
+     "primary": 11.33,
+     "change": 0.06,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 13.12,
+     "primary": 13.34,
+     "change": -0.22,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 19.95,
+     "primary": 19.14,
+     "change": 0.81,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 5.07,
+     "primary": 5.35,
+     "change": -0.28,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 9.54,
+     "primary": 8.75,
+     "change": 0.79,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 12.13,
+     "primary": 10.44,
+     "change": 1.69,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 20.5,
+     "primary": 16.91,
+     "change": 3.6,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": true
+    }
+   },
+   "alpha_plus_beta": {
+    "medium": {
+     "variant": 10.53,
+     "primary": 10.05,
+     "readings_with_players_at_different_efforts_at_this_level": 2041,
+     "split_identified": true
+    },
+    "high": {
+     "variant": 20.94,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 2752,
+     "split_identified": true
+    },
+    "xhigh": {
+     "variant": 25.24,
+     "primary": 23.78,
+     "readings_with_players_at_different_efforts_at_this_level": 1348,
+     "split_identified": true
+    },
+    "max": {
+     "variant": 40.45,
+     "primary": 36.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1022,
+     "split_identified": true
+    }
+   },
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 196,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 5.89,
+   "largest_player_changes": [
+    {
+     "player": "R|anthropic/claude-fable-5.2|max",
+     "change": 5.89,
+     "primary_ci95_halfwidth": 8.05
+    },
+    {
+     "player": "W|openai/gpt-6.2-astra|max",
+     "change": 4.72,
+     "primary_ci95_halfwidth": 5.01
+    },
+    {
+     "player": "W|anthropic/claude-opus-4.8|low",
+     "change": -4.23,
+     "primary_ci95_halfwidth": 4.44
+    },
+    {
+     "player": "W|openai/gpt-6.1-sol|medium",
+     "change": 3.5,
+     "primary_ci95_halfwidth": 4.91
+    },
+    {
+     "player": "R|google/gemini-4-hydrogen|low",
+     "change": -3.32,
+     "primary_ci95_halfwidth": 2.34
+    },
+    {
+     "player": "W|openai/gpt-6-astra|low",
+     "change": 3.31,
+     "primary_ci95_halfwidth": 4.73
+    },
+    {
+     "player": "R|google/gemini-4-argon|medium",
+     "change": 3.28,
+     "primary_ci95_halfwidth": 5.06
+    },
+    {
+     "player": "R|openai/gpt-6.2-sol|xhigh",
+     "change": 3.11,
+     "primary_ci95_halfwidth": 4.82
+    }
+   ],
+   "players_moved_more_than_interval": 1,
+   "players_moved_more_than_interval_list": [
+    {
+     "player": "R|google/gemini-4-hydrogen|low",
+     "change": -3.32,
+     "halfwidth": 2.34
+    }
+   ]
+  },
+  "iv_with_earlier_prompt_runs": {
+   "graded_readings": 24626,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 4.74,
+     "primary": 4.7,
+     "change": 0.04,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 11.34,
+     "primary": 11.33,
+     "change": 0.0,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 13.29,
+     "primary": 13.34,
+     "change": -0.05,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 19.07,
+     "primary": 19.14,
+     "change": -0.07,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 5.43,
+     "primary": 5.35,
+     "change": 0.08,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 8.83,
+     "primary": 8.75,
+     "change": 0.08,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 10.46,
+     "primary": 10.44,
+     "change": 0.02,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 16.98,
+     "primary": 16.91,
+     "change": 0.08,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "alpha_plus_beta": {
+    "medium": {
+     "variant": 10.17,
+     "primary": 10.05,
+     "readings_with_players_at_different_efforts_at_this_level": 2969,
+     "split_identified": true
+    },
+    "high": {
+     "variant": 20.17,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 4568,
+     "split_identified": true
+    },
+    "xhigh": {
+     "variant": 23.76,
+     "primary": 23.78,
+     "readings_with_players_at_different_efforts_at_this_level": 2282,
+     "split_identified": true
+    },
+    "max": {
+     "variant": 36.06,
+     "primary": 36.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1786,
+     "split_identified": true
+    }
+   },
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 202,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 0.56,
+   "largest_player_changes": [
+    {
+     "player": "W|anthropic/claude-fable-5.2|low",
+     "change": -0.56,
+     "primary_ci95_halfwidth": 4.75
+    },
+    {
+     "player": "W|anthropic/claude-opus-5|low",
+     "change": -0.56,
+     "primary_ci95_halfwidth": 3.59
+    },
+    {
+     "player": "W|anthropic/claude-haiku-5.5|low",
+     "change": 0.51,
+     "primary_ci95_halfwidth": 3.27
+    },
+    {
+     "player": "R|openai/gpt-5.6-terra|low",
+     "change": -0.48,
+     "primary_ci95_halfwidth": 3.38
+    },
+    {
+     "player": "R|google/gemini-4-carbon|low",
+     "change": -0.43,
+     "primary_ci95_halfwidth": 2.89
+    },
+    {
+     "player": "W|anthropic/claude-haiku-5.5|medium",
+     "change": 0.43,
+     "primary_ci95_halfwidth": 5.06
+    },
+    {
+     "player": "W|anthropic/claude-opus-4.7|low",
+     "change": -0.42,
+     "primary_ci95_halfwidth": 3.84
+    },
+    {
+     "player": "W|google/gemini-4-argon|low",
+     "change": -0.41,
+     "primary_ci95_halfwidth": 4.46
+    }
+   ],
+   "players_moved_more_than_interval": 0,
+   "players_moved_more_than_interval_list": []
+  },
+  "vi_high_grid_on_24_common_problems": {
+   "graded_readings": 21208,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 4.91,
+     "primary": 4.7,
+     "change": 0.2,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 12.23,
+     "primary": 11.33,
+     "change": 0.89,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 13.29,
+     "primary": 13.34,
+     "change": -0.05,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 19.02,
+     "primary": 19.14,
+     "change": -0.12,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 5.46,
+     "primary": 5.35,
+     "change": 0.11,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 9.62,
+     "primary": 8.75,
+     "change": 0.87,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 10.67,
+     "primary": 10.44,
+     "change": 0.23,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 17.24,
+     "primary": 16.91,
+     "change": 0.33,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "alpha_plus_beta": {
+    "medium": {
+     "variant": 10.37,
+     "primary": 10.05,
+     "readings_with_players_at_different_efforts_at_this_level": 2969,
+     "split_identified": true
+    },
+    "high": {
+     "variant": 21.85,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 4568,
+     "split_identified": true
+    },
+    "xhigh": {
+     "variant": 23.95,
+     "primary": 23.78,
+     "readings_with_players_at_different_efforts_at_this_level": 2282,
+     "split_identified": true
+    },
+    "max": {
+     "variant": 36.26,
+     "primary": 36.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1786,
+     "split_identified": true
+    }
+   },
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 202,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 5.85,
+   "largest_player_changes": [
+    {
+     "player": "R|openai/gpt-6.2-astra|high",
+     "change": 5.85,
+     "primary_ci95_halfwidth": 3.9
+    },
+    {
+     "player": "W|moonshotai/kimi-k3|high",
+     "change": 4.96,
+     "primary_ci95_halfwidth": 4.73
+    },
+    {
+     "player": "R|anthropic/claude-haiku-5.5|high",
+     "change": -4.41,
+     "primary_ci95_halfwidth": 3.2
+    },
+    {
+     "player": "W|anthropic/claude-haiku-4.5|high",
+     "change": 4.3,
+     "primary_ci95_halfwidth": 4.34
+    },
+    {
+     "player": "R|anthropic/claude-opus-5.5|high",
+     "change": 4.19,
+     "primary_ci95_halfwidth": 4.2
+    },
+    {
+     "player": "R|google/gemini-4-carbon|high",
+     "change": 3.82,
+     "primary_ci95_halfwidth": 5.92
+    },
+    {
+     "player": "R|x-ai/grok-4.6|high",
+     "change": 3.52,
+     "primary_ci95_halfwidth": 4.61
+    },
+    {
+     "player": "W|anthropic/claude-haiku-5.5|high",
+     "change": 3.19,
+     "primary_ci95_halfwidth": 4.04
+    }
+   ],
+   "players_moved_more_than_interval": 3,
+   "players_moved_more_than_interval_list": [
+    {
+     "player": "R|openai/gpt-6.2-astra|high",
+     "change": 5.85,
+     "halfwidth": 3.9
+    },
+    {
+     "player": "W|moonshotai/kimi-k3|high",
+     "change": 4.96,
+     "halfwidth": 4.73
+    },
+    {
+     "player": "R|anthropic/claude-haiku-5.5|high",
+     "change": -4.41,
+     "halfwidth": 3.2
+    }
+   ]
+  },
+  "vi_high_grid_on_60_problems": {
+   "graded_readings": 22947,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 4.79,
+     "primary": 4.7,
+     "change": 0.09,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 11.87,
+     "primary": 11.33,
+     "change": 0.54,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 13.37,
+     "primary": 13.34,
+     "change": 0.03,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 19.14,
+     "primary": 19.14,
+     "change": -0.0,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 5.42,
+     "primary": 5.35,
+     "change": 0.07,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 9.25,
+     "primary": 8.75,
+     "change": 0.5,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 10.55,
+     "primary": 10.44,
+     "change": 0.11,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 17.1,
+     "primary": 16.91,
+     "change": 0.19,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "alpha_plus_beta": {
+    "medium": {
+     "variant": 10.22,
+     "primary": 10.05,
+     "readings_with_players_at_different_efforts_at_this_level": 2969,
+     "split_identified": true
+    },
+    "high": {
+     "variant": 21.12,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 4568,
+     "split_identified": true
+    },
+    "xhigh": {
+     "variant": 23.92,
+     "primary": 23.78,
+     "readings_with_players_at_different_efforts_at_this_level": 2282,
+     "split_identified": true
+    },
+    "max": {
+     "variant": 36.24,
+     "primary": 36.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1786,
+     "split_identified": true
+    }
+   },
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 202,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 2.99,
+   "largest_player_changes": [
+    {
+     "player": "W|moonshotai/kimi-k3|high",
+     "change": 2.99,
+     "primary_ci95_halfwidth": 4.73
+    },
+    {
+     "player": "R|x-ai/grok-4.7|high",
+     "change": -2.74,
+     "primary_ci95_halfwidth": 4.46
+    },
+    {
+     "player": "R|openai/gpt-6.2-astra|high",
+     "change": 2.69,
+     "primary_ci95_halfwidth": 3.9
+    },
+    {
+     "player": "R|x-ai/grok-4.6|high",
+     "change": 2.32,
+     "primary_ci95_halfwidth": 4.61
+    },
+    {
+     "player": "W|anthropic/claude-haiku-4.5|high",
+     "change": 2.31,
+     "primary_ci95_halfwidth": 4.34
+    },
+    {
+     "player": "R|anthropic/claude-opus-5.5|high",
+     "change": 1.88,
+     "primary_ci95_halfwidth": 4.2
+    },
+    {
+     "player": "R|anthropic/claude-opus-4.8|high",
+     "change": 1.7,
+     "primary_ci95_halfwidth": 5.99
+    },
+    {
+     "player": "R|anthropic/claude-opus-4.7|high",
+     "change": 1.5,
+     "primary_ci95_halfwidth": 5.23
+    }
+   ],
+   "players_moved_more_than_interval": 0,
+   "players_moved_more_than_interval_list": []
+  },
+  "without_effort_round": {
+   "graded_readings": 20549,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 2.87,
+     "primary": 4.7,
+     "change": -1.83,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 11.05,
+     "primary": 11.33,
+     "change": -0.29,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 14.48,
+     "primary": 13.34,
+     "change": 1.14,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 19.19,
+     "primary": 19.14,
+     "change": 0.05,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 6.22,
+     "primary": 5.35,
+     "change": 0.87,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 8.44,
+     "primary": 8.75,
+     "change": -0.31,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 9.95,
+     "primary": 10.44,
+     "change": -0.49,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 16.29,
+     "primary": 16.91,
+     "change": -0.62,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "alpha_plus_beta": {
+    "medium": {
+     "variant": 9.09,
+     "primary": 10.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1598,
+     "split_identified": true
+    },
+    "high": {
+     "variant": 19.49,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 3044,
+     "split_identified": true
+    },
+    "xhigh": {
+     "variant": 24.42,
+     "primary": 23.78,
+     "readings_with_players_at_different_efforts_at_this_level": 1943,
+     "split_identified": true
+    },
+    "max": {
+     "variant": 35.48,
+     "primary": 36.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1786,
+     "split_identified": true
+    }
+   },
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 200,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 10.67,
+   "largest_player_changes": [
+    {
+     "player": "R|anthropic/claude-sonnet-5.5|medium",
+     "change": 10.67,
+     "primary_ci95_halfwidth": 6.11
+    },
+    {
+     "player": "R|openai/gpt-6-astra|medium",
+     "change": 8.55,
+     "primary_ci95_halfwidth": 5.74
+    },
+    {
+     "player": "W|google/gemini-4-argon|medium",
+     "change": 7.52,
+     "primary_ci95_halfwidth": 6.4
+    },
+    {
+     "player": "W|anthropic/claude-fable-5|medium",
+     "change": -5.89,
+     "primary_ci95_halfwidth": 4.71
+    },
+    {
+     "player": "R|openai/gpt-5.6-luna|xhigh",
+     "change": -5.78,
+     "primary_ci95_halfwidth": 4.86
+    },
+    {
+     "player": "W|openai/gpt-5.5|medium",
+     "change": -5.42,
+     "primary_ci95_halfwidth": 6.18
+    },
+    {
+     "player": "W|anthropic/claude-opus-5.5|medium",
+     "change": -4.9,
+     "primary_ci95_halfwidth": 4.84
+    },
+    {
+     "player": "R|anthropic/claude-haiku-5.5|low",
+     "change": 4.81,
+     "primary_ci95_halfwidth": 3.26
+    }
+   ],
+   "players_moved_more_than_interval": 10,
+   "players_moved_more_than_interval_list": [
+    {
+     "player": "R|anthropic/claude-sonnet-5.5|medium",
+     "change": 10.67,
+     "halfwidth": 6.11
+    },
+    {
+     "player": "R|openai/gpt-6-astra|medium",
+     "change": 8.55,
+     "halfwidth": 5.74
+    },
+    {
+     "player": "W|google/gemini-4-argon|medium",
+     "change": 7.52,
+     "halfwidth": 6.4
+    },
+    {
+     "player": "W|anthropic/claude-fable-5|medium",
+     "change": -5.89,
+     "halfwidth": 4.71
+    },
+    {
+     "player": "R|openai/gpt-5.6-luna|xhigh",
+     "change": -5.78,
+     "halfwidth": 4.86
+    },
+    {
+     "player": "W|anthropic/claude-opus-5.5|medium",
+     "change": -4.9,
+     "halfwidth": 4.84
+    },
+    {
+     "player": "R|anthropic/claude-haiku-5.5|low",
+     "change": 4.81,
+     "halfwidth": 3.26
+    },
+    {
+     "player": "R|openai/gpt-6-luna|low",
+     "change": 4.07,
+     "halfwidth": 2.73
+    },
+    {
+     "player": "R|anthropic/claude-sonnet-5.5|low",
+     "change": 3.27,
+     "halfwidth": 2.56
+    },
+    {
+     "player": "R|anthropic/claude-opus-5.5|low",
+     "change": -2.75,
+     "halfwidth": 2.46
+    }
+   ]
+  },
+  "without_cheap_model_grids": {
+   "graded_readings": 22394,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 4.74,
+     "primary": 4.7,
+     "change": 0.04,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 11.45,
+     "primary": 11.33,
+     "change": 0.12,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 14.95,
+     "primary": 13.34,
+     "change": 1.61,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 19.55,
+     "primary": 19.14,
+     "change": 0.41,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 5.48,
+     "primary": 5.35,
+     "change": 0.13,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 8.75,
+     "primary": 8.75,
+     "change": -0.0,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 11.28,
+     "primary": 10.44,
+     "change": 0.84,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 17.04,
+     "primary": 16.91,
+     "change": 0.13,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "alpha_plus_beta": {
+    "medium": {
+     "variant": 10.22,
+     "primary": 10.05,
+     "readings_with_players_at_different_efforts_at_this_level": 2969,
+     "split_identified": true
+    },
+    "high": {
+     "variant": 20.2,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 4568,
+     "split_identified": true
+    },
+    "xhigh": {
+     "variant": 26.22,
+     "primary": 23.78,
+     "readings_with_players_at_different_efforts_at_this_level": 1859,
+     "split_identified": true
+    },
+    "max": {
+     "variant": 36.59,
+     "primary": 36.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1363,
+     "split_identified": true
+    }
+   },
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 202,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 8.87,
+   "largest_player_changes": [
+    {
+     "player": "R|x-ai/grok-4.6|xhigh",
+     "change": 8.87,
+     "primary_ci95_halfwidth": 4.38
+    },
+    {
+     "player": "R|anthropic/claude-haiku-5.5|max",
+     "change": -8.44,
+     "primary_ci95_halfwidth": 7.1
+    },
+    {
+     "player": "R|openai/gpt-6-luna|max",
+     "change": 8.14,
+     "primary_ci95_halfwidth": 4.13
+    },
+    {
+     "player": "W|x-ai/grok-4.6|xhigh",
+     "change": 6.47,
+     "primary_ci95_halfwidth": 4.6
+    },
+    {
+     "player": "W|openai/gpt-6.2-sol|xhigh",
+     "change": 5.97,
+     "primary_ci95_halfwidth": 4.84
+    },
+    {
+     "player": "W|moonshotai/kimi-k3|max",
+     "change": -5.1,
+     "primary_ci95_halfwidth": 5.1
+    },
+    {
+     "player": "R|moonshotai/kimi-k3|max",
+     "change": -5.06,
+     "primary_ci95_halfwidth": 4.88
+    },
+    {
+     "player": "W|x-ai/grok-4.7|xhigh",
+     "change": 4.92,
+     "primary_ci95_halfwidth": 4.85
+    }
+   ],
+   "players_moved_more_than_interval": 7,
+   "players_moved_more_than_interval_list": [
+    {
+     "player": "R|x-ai/grok-4.6|xhigh",
+     "change": 8.87,
+     "halfwidth": 4.38
+    },
+    {
+     "player": "R|anthropic/claude-haiku-5.5|max",
+     "change": -8.44,
+     "halfwidth": 7.1
+    },
+    {
+     "player": "R|openai/gpt-6-luna|max",
+     "change": 8.14,
+     "halfwidth": 4.13
+    },
+    {
+     "player": "W|x-ai/grok-4.6|xhigh",
+     "change": 6.47,
+     "halfwidth": 4.6
+    },
+    {
+     "player": "W|openai/gpt-6.2-sol|xhigh",
+     "change": 5.97,
+     "halfwidth": 4.84
+    },
+    {
+     "player": "R|moonshotai/kimi-k3|max",
+     "change": -5.06,
+     "halfwidth": 4.88
+    },
+    {
+     "player": "W|x-ai/grok-4.7|xhigh",
+     "change": 4.92,
+     "halfwidth": 4.85
+    }
+   ]
+  },
+  "without_calibration_run": {
+   "graded_readings": 23320,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 4.53,
+     "primary": 4.7,
+     "change": -0.18,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 11.19,
+     "primary": 11.33,
+     "change": -0.15,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 13.1,
+     "primary": 13.34,
+     "change": -0.24,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 18.97,
+     "primary": 19.14,
+     "change": -0.17,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 5.22,
+     "primary": 5.35,
+     "change": -0.13,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 8.79,
+     "primary": 8.75,
+     "change": 0.04,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 10.46,
+     "primary": 10.44,
+     "change": 0.02,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 16.9,
+     "primary": 16.91,
+     "change": -0.01,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "alpha_plus_beta": {
+    "medium": {
+     "variant": 9.75,
+     "primary": 10.05,
+     "readings_with_players_at_different_efforts_at_this_level": 2969,
+     "split_identified": true
+    },
+    "high": {
+     "variant": 19.98,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 4568,
+     "split_identified": true
+    },
+    "xhigh": {
+     "variant": 23.56,
+     "primary": 23.78,
+     "readings_with_players_at_different_efforts_at_this_level": 2282,
+     "split_identified": true
+    },
+    "max": {
+     "variant": 35.87,
+     "primary": 36.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1786,
+     "split_identified": true
+    }
+   },
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 202,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 1.29,
+   "largest_player_changes": [
+    {
+     "player": "R|x-ai/grok-4.7|low",
+     "change": 1.29,
+     "primary_ci95_halfwidth": 2.8
+    },
+    {
+     "player": "R|anthropic/claude-opus-4.6|low",
+     "change": -1.02,
+     "primary_ci95_halfwidth": 3.35
+    },
+    {
+     "player": "W|openai/gpt-6-luna|low",
+     "change": 0.99,
+     "primary_ci95_halfwidth": 3.55
+    },
+    {
+     "player": "W|anthropic/claude-fable-5.1|low",
+     "change": -0.82,
+     "primary_ci95_halfwidth": 3.18
+    },
+    {
+     "player": "R|anthropic/claude-haiku-4.5|low",
+     "change": -0.82,
+     "primary_ci95_halfwidth": 3.54
+    },
+    {
+     "player": "R|anthropic/claude-fable-5|low",
+     "change": 0.75,
+     "primary_ci95_halfwidth": 3.6
+    },
+    {
+     "player": "R|openai/gpt-6.1-sol|low",
+     "change": 0.74,
+     "primary_ci95_halfwidth": 2.52
+    },
+    {
+     "player": "W|anthropic/claude-fable-5.1|medium",
+     "change": -0.74,
+     "primary_ci95_halfwidth": 4.55
+    }
+   ],
+   "players_moved_more_than_interval": 0,
+   "players_moved_more_than_interval_list": []
+  },
+  "v_token_ceiling_terms": {
+   "graded_readings": 24234,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 3.41,
+     "primary": 4.7,
+     "change": -1.29,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 10.22,
+     "primary": 11.33,
+     "change": -1.11,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 12.23,
+     "primary": 13.34,
+     "change": -1.11,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 18.05,
+     "primary": 19.14,
+     "change": -1.09,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 4.35,
+     "primary": 5.35,
+     "change": -1.0,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 7.84,
+     "primary": 8.75,
+     "change": -0.91,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 9.43,
+     "primary": 10.44,
+     "change": -1.01,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 15.86,
+     "primary": 16.91,
+     "change": -1.04,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "alpha_plus_beta": {
+    "medium": {
+     "variant": 7.77,
+     "primary": 10.05,
+     "readings_with_players_at_different_efforts_at_this_level": 2969,
+     "split_identified": true
+    },
+    "high": {
+     "variant": 18.06,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 4568,
+     "split_identified": true
+    },
+    "xhigh": {
+     "variant": 21.65,
+     "primary": 23.78,
+     "readings_with_players_at_different_efforts_at_this_level": 2282,
+     "split_identified": true
+    },
+    "max": {
+     "variant": 33.91,
+     "primary": 36.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1786,
+     "split_identified": true
+    }
+   },
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 202,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 1.5,
+   "largest_player_changes": [
+    {
+     "player": "R|openai/gpt-6.2-sol|medium",
+     "change": -1.5,
+     "primary_ci95_halfwidth": 3.86
+    },
+    {
+     "player": "R|openai/gpt-6.2-astra|medium",
+     "change": -1.48,
+     "primary_ci95_halfwidth": 4.08
+    },
+    {
+     "player": "W|openai/gpt-5.6-luna|medium",
+     "change": -1.47,
+     "primary_ci95_halfwidth": 4.94
+    },
+    {
+     "player": "W|openai/gpt-5.6-terra|medium",
+     "change": -1.45,
+     "primary_ci95_halfwidth": 4.5
+    },
+    {
+     "player": "W|google/gemini-4-argon|medium",
+     "change": -1.4,
+     "primary_ci95_halfwidth": 6.4
+    },
+    {
+     "player": "W|moonshotai/kimi-k2.6|low",
+     "change": -1.4,
+     "primary_ci95_halfwidth": 8.99
+    },
+    {
+     "player": "W|anthropic/claude-opus-4.8|medium",
+     "change": -1.37,
+     "primary_ci95_halfwidth": 5.61
+    },
+    {
+     "player": "W|openai/gpt-6.1-sol|medium",
+     "change": -1.37,
+     "primary_ci95_halfwidth": 4.91
+    }
+   ],
+   "players_moved_more_than_interval": 0,
+   "players_moved_more_than_interval_list": [],
+   "ceiling_terms": {
+    "cap|writer|8000": -0.31,
+    "cap|writer|32000": 0.74,
+    "cap|reader|8000": -2.09,
+    "cap|reader|32000": -0.81
+   },
+   "ceiling_terms_ci95_message": {
+    "cap|writer|8000": [
+     -4.0,
+     3.7
+    ],
+    "cap|writer|32000": [
+     -3.12,
+     4.98
+    ],
+    "cap|reader|8000": [
+     -4.87,
+     1.27
+    ],
+    "cap|reader|32000": [
+     -4.23,
+     2.55
+    ]
+   },
+   "ceiling_note": "offsets relative to a 64,000-token ceiling, per role; positive = higher rating under that ceiling; confounded with run (8,000 = grids and calibration at low; 32,000 = the effort round)"
+  },
+  "low_low_readings_only": {
+   "graded_readings": 7782,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": null,
+     "primary": 4.7,
+     "note": "level absent from this variant"
+    },
+    "alpha|high": {
+     "variant": null,
+     "primary": 11.33,
+     "note": "level absent from this variant"
+    },
+    "alpha|xhigh": {
+     "variant": null,
+     "primary": 13.34,
+     "note": "level absent from this variant"
+    },
+    "alpha|max": {
+     "variant": null,
+     "primary": 19.14,
+     "note": "level absent from this variant"
+    },
+    "beta|medium": {
+     "variant": null,
+     "primary": 5.35,
+     "note": "level absent from this variant"
+    },
+    "beta|high": {
+     "variant": null,
+     "primary": 8.75,
+     "note": "level absent from this variant"
+    },
+    "beta|xhigh": {
+     "variant": null,
+     "primary": 10.44,
+     "note": "level absent from this variant"
+    },
+    "beta|max": {
+     "variant": null,
+     "primary": 16.91,
+     "note": "level absent from this variant"
+    }
+   },
+   "alpha_plus_beta": {},
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 58,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 6.87,
+   "largest_player_changes": [
+    {
+     "player": "W|x-ai/grok-4.6|low",
+     "change": 6.87,
+     "primary_ci95_halfwidth": 4.25
+    },
+    {
+     "player": "R|anthropic/claude-haiku-5.5|low",
+     "change": 5.13,
+     "primary_ci95_halfwidth": 3.26
+    },
+    {
+     "player": "R|google/gemini-4-hydrogen|low",
+     "change": -4.48,
+     "primary_ci95_halfwidth": 2.34
+    },
+    {
+     "player": "R|openai/gpt-6-luna|low",
+     "change": 4.3,
+     "primary_ci95_halfwidth": 2.73
+    },
+    {
+     "player": "W|openai/gpt-6.1-terra|low",
+     "change": -4.18,
+     "primary_ci95_halfwidth": 3.11
+    },
+    {
+     "player": "W|google/gemini-4-carbon|low",
+     "change": -3.79,
+     "primary_ci95_halfwidth": 5.78
+    },
+    {
+     "player": "W|openai/gpt-6-astra|low",
+     "change": 3.49,
+     "primary_ci95_halfwidth": 4.73
+    },
+    {
+     "player": "W|anthropic/claude-fable-5.2|low",
+     "change": -3.44,
+     "primary_ci95_halfwidth": 4.75
+    }
+   ],
+   "players_moved_more_than_interval": 7,
+   "players_moved_more_than_interval_list": [
+    {
+     "player": "W|x-ai/grok-4.6|low",
+     "change": 6.87,
+     "halfwidth": 4.25
+    },
+    {
+     "player": "R|anthropic/claude-haiku-5.5|low",
+     "change": 5.13,
+     "halfwidth": 3.26
+    },
+    {
+     "player": "R|google/gemini-4-hydrogen|low",
+     "change": -4.48,
+     "halfwidth": 2.34
+    },
+    {
+     "player": "R|openai/gpt-6-luna|low",
+     "change": 4.3,
+     "halfwidth": 2.73
+    },
+    {
+     "player": "W|openai/gpt-6.1-terra|low",
+     "change": -4.18,
+     "halfwidth": 3.11
+    },
+    {
+     "player": "R|anthropic/claude-opus-5.5|low",
+     "change": -3.13,
+     "halfwidth": 2.46
+    },
+    {
+     "player": "R|google/gemini-4-argon|low",
+     "change": -2.42,
+     "halfwidth": 2.38
+    }
+   ]
+  },
+  "tau_half": {
+   "graded_readings": 24234,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 4.38,
+     "primary": 4.7,
+     "change": -0.33,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 11.17,
+     "primary": 11.33,
+     "change": -0.16,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 13.1,
+     "primary": 13.34,
+     "change": -0.24,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 19.28,
+     "primary": 19.14,
+     "change": 0.14,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 5.33,
+     "primary": 5.35,
+     "change": -0.02,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 8.77,
+     "primary": 8.75,
+     "change": 0.02,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 10.8,
+     "primary": 10.44,
+     "change": 0.36,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 16.89,
+     "primary": 16.91,
+     "change": -0.02,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "alpha_plus_beta": {
+    "medium": {
+     "variant": 9.71,
+     "primary": 10.05,
+     "readings_with_players_at_different_efforts_at_this_level": 2969,
+     "split_identified": true
+    },
+    "high": {
+     "variant": 19.94,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 4568,
+     "split_identified": true
+    },
+    "xhigh": {
+     "variant": 23.9,
+     "primary": 23.78,
+     "readings_with_players_at_different_efforts_at_this_level": 2282,
+     "split_identified": true
+    },
+    "max": {
+     "variant": 36.17,
+     "primary": 36.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1786,
+     "split_identified": true
+    }
+   },
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 202,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 9.62,
+   "largest_player_changes": [
+    {
+     "player": "R|anthropic/claude-haiku-5.5|max",
+     "change": -9.62,
+     "primary_ci95_halfwidth": 7.1
+    },
+    {
+     "player": "W|google/gemini-4-argon|medium",
+     "change": 6.4,
+     "primary_ci95_halfwidth": 6.4
+    },
+    {
+     "player": "R|openai/gpt-6-astra|medium",
+     "change": 3.71,
+     "primary_ci95_halfwidth": 5.74
+    },
+    {
+     "player": "R|openai/gpt-6-luna|medium",
+     "change": -3.22,
+     "primary_ci95_halfwidth": 6.98
+    },
+    {
+     "player": "W|google/gemini-4-argon|high",
+     "change": -3.19,
+     "primary_ci95_halfwidth": 4.7
+    },
+    {
+     "player": "R|openai/gpt-5.6-luna|max",
+     "change": -3.11,
+     "primary_ci95_halfwidth": 4.92
+    },
+    {
+     "player": "W|x-ai/grok-4.7|xhigh",
+     "change": 3.1,
+     "primary_ci95_halfwidth": 4.85
+    },
+    {
+     "player": "W|anthropic/claude-haiku-4.5|xhigh",
+     "change": 2.98,
+     "primary_ci95_halfwidth": 5.35
+    }
+   ],
+   "players_moved_more_than_interval": 2,
+   "players_moved_more_than_interval_list": [
+    {
+     "player": "R|anthropic/claude-haiku-5.5|max",
+     "change": -9.62,
+     "halfwidth": 7.1
+    },
+    {
+     "player": "W|google/gemini-4-argon|medium",
+     "change": 6.4,
+     "halfwidth": 6.4
+    }
+   ]
+  },
+  "tau_double": {
+   "graded_readings": 24234,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 4.96,
+     "primary": 4.7,
+     "change": 0.25,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 11.58,
+     "primary": 11.33,
+     "change": 0.25,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 13.82,
+     "primary": 13.34,
+     "change": 0.48,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 19.12,
+     "primary": 19.14,
+     "change": -0.02,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 5.34,
+     "primary": 5.35,
+     "change": -0.01,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 8.74,
+     "primary": 8.75,
+     "change": -0.01,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 9.96,
+     "primary": 10.44,
+     "change": -0.48,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 16.23,
+     "primary": 16.91,
+     "change": -0.67,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "alpha_plus_beta": {
+    "medium": {
+     "variant": 10.29,
+     "primary": 10.05,
+     "readings_with_players_at_different_efforts_at_this_level": 2969,
+     "split_identified": true
+    },
+    "high": {
+     "variant": 20.33,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 4568,
+     "split_identified": true
+    },
+    "xhigh": {
+     "variant": 23.78,
+     "primary": 23.78,
+     "readings_with_players_at_different_efforts_at_this_level": 2282,
+     "split_identified": true
+    },
+    "max": {
+     "variant": 35.35,
+     "primary": 36.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1786,
+     "split_identified": true
+    }
+   },
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 202,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 10.1,
+   "largest_player_changes": [
+    {
+     "player": "R|anthropic/claude-haiku-5.5|max",
+     "change": 10.1,
+     "primary_ci95_halfwidth": 7.1
+    },
+    {
+     "player": "W|google/gemini-4-argon|medium",
+     "change": -5.7,
+     "primary_ci95_halfwidth": 6.4
+    },
+    {
+     "player": "W|anthropic/claude-haiku-4.5|xhigh",
+     "change": -5.14,
+     "primary_ci95_halfwidth": 5.35
+    },
+    {
+     "player": "W|anthropic/claude-opus-5.5|xhigh",
+     "change": 4.28,
+     "primary_ci95_halfwidth": 5.44
+    },
+    {
+     "player": "W|openai/gpt-5.6-terra|medium",
+     "change": -4.11,
+     "primary_ci95_halfwidth": 4.5
+    },
+    {
+     "player": "W|anthropic/claude-fable-5|medium",
+     "change": 3.84,
+     "primary_ci95_halfwidth": 4.71
+    },
+    {
+     "player": "W|anthropic/claude-haiku-5.5|medium",
+     "change": 3.53,
+     "primary_ci95_halfwidth": 5.06
+    },
+    {
+     "player": "W|anthropic/claude-opus-5.5|medium",
+     "change": 3.31,
+     "primary_ci95_halfwidth": 4.84
+    }
+   ],
+   "players_moved_more_than_interval": 1,
+   "players_moved_more_than_interval_list": [
+    {
+     "player": "R|anthropic/claude-haiku-5.5|max",
+     "change": 10.1,
+     "halfwidth": 7.1
+    }
+   ]
+  },
+  "tau_zero_common_gain_only": {
+   "graded_readings": 24234,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 4.02,
+     "primary": 4.7,
+     "change": -0.68,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 10.98,
+     "primary": 11.33,
+     "change": -0.36,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 13.03,
+     "primary": 13.34,
+     "change": -0.31,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 19.46,
+     "primary": 19.14,
+     "change": 0.32,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 5.25,
+     "primary": 5.35,
+     "change": -0.1,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 8.93,
+     "primary": 8.75,
+     "change": 0.18,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 11.08,
+     "primary": 10.44,
+     "change": 0.64,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 16.1,
+     "primary": 16.91,
+     "change": -0.8,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "alpha_plus_beta": {
+    "medium": {
+     "variant": 9.27,
+     "primary": 10.05,
+     "readings_with_players_at_different_efforts_at_this_level": 2969,
+     "split_identified": true
+    },
+    "high": {
+     "variant": 19.91,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 4568,
+     "split_identified": true
+    },
+    "xhigh": {
+     "variant": 24.11,
+     "primary": 23.78,
+     "readings_with_players_at_different_efforts_at_this_level": 2282,
+     "split_identified": true
+    },
+    "max": {
+     "variant": 35.56,
+     "primary": 36.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1786,
+     "split_identified": true
+    }
+   },
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 202,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 18.54,
+   "largest_player_changes": [
+    {
+     "player": "R|anthropic/claude-haiku-5.5|max",
+     "change": -18.54,
+     "primary_ci95_halfwidth": 7.1
+    },
+    {
+     "player": "W|google/gemini-4-argon|medium",
+     "change": 11.83,
+     "primary_ci95_halfwidth": 6.4
+    },
+    {
+     "player": "R|openai/gpt-5.6-luna|max",
+     "change": -8.99,
+     "primary_ci95_halfwidth": 4.92
+    },
+    {
+     "player": "R|openai/gpt-6-astra|medium",
+     "change": 7.67,
+     "primary_ci95_halfwidth": 5.74
+    },
+    {
+     "player": "W|google/gemini-4-argon|high",
+     "change": -6.87,
+     "primary_ci95_halfwidth": 4.7
+    },
+    {
+     "player": "R|anthropic/claude-sonnet-5.5|medium",
+     "change": 6.85,
+     "primary_ci95_halfwidth": 6.11
+    },
+    {
+     "player": "R|openai/gpt-6-luna|medium",
+     "change": -6.47,
+     "primary_ci95_halfwidth": 6.98
+    },
+    {
+     "player": "W|x-ai/grok-4.7|xhigh",
+     "change": 6.36,
+     "primary_ci95_halfwidth": 4.85
+    }
+   ],
+   "players_moved_more_than_interval": 19,
+   "players_moved_more_than_interval_list": [
+    {
+     "player": "R|anthropic/claude-haiku-5.5|max",
+     "change": -18.54,
+     "halfwidth": 7.1
+    },
+    {
+     "player": "W|google/gemini-4-argon|medium",
+     "change": 11.83,
+     "halfwidth": 6.4
+    },
+    {
+     "player": "R|openai/gpt-5.6-luna|max",
+     "change": -8.99,
+     "halfwidth": 4.92
+    },
+    {
+     "player": "R|openai/gpt-6-astra|medium",
+     "change": 7.67,
+     "halfwidth": 5.74
+    },
+    {
+     "player": "W|google/gemini-4-argon|high",
+     "change": -6.87,
+     "halfwidth": 4.7
+    },
+    {
+     "player": "R|anthropic/claude-sonnet-5.5|medium",
+     "change": 6.85,
+     "halfwidth": 6.11
+    },
+    {
+     "player": "W|x-ai/grok-4.7|xhigh",
+     "change": 6.36,
+     "halfwidth": 4.85
+    },
+    {
+     "player": "R|openai/gpt-6.2-astra|xhigh",
+     "change": -5.82,
+     "halfwidth": 4.86
+    },
+    {
+     "player": "R|google/gemini-4-argon|medium",
+     "change": 5.34,
+     "halfwidth": 5.06
+    },
+    {
+     "player": "W|openai/gpt-6.1-sol|max",
+     "change": 4.85,
+     "halfwidth": 4.29
+    },
+    {
+     "player": "W|anthropic/claude-haiku-5.5|max",
+     "change": -4.83,
+     "halfwidth": 4.73
+    },
+    {
+     "player": "W|google/gemini-4-hydrogen|high",
+     "change": -4.81,
+     "halfwidth": 4.27
+    },
+    {
+     "player": "R|x-ai/grok-4.7|high",
+     "change": 4.8,
+     "halfwidth": 4.46
+    },
+    {
+     "player": "W|openai/gpt-5.6-sol|high",
+     "change": -4.31,
+     "halfwidth": 3.73
+    },
+    {
+     "player": "R|anthropic/claude-haiku-4.5|high",
+     "change": 4.29,
+     "halfwidth": 4.18
+    },
+    {
+     "player": "R|openai/gpt-5.6-luna|low",
+     "change": 4.24,
+     "halfwidth": 2.54
+    },
+    {
+     "player": "W|anthropic/claude-fable-5.1|high",
+     "change": 3.82,
+     "halfwidth": 3.61
+    },
+    {
+     "player": "R|anthropic/claude-haiku-5.5|high",
+     "change": 3.68,
+     "halfwidth": 3.2
+    },
+    {
+     "player": "R|google/gemini-4-argon|high",
+     "change": -3.36,
+     "halfwidth": 3.28
+    }
+   ]
+  },
+  "sd_main_20": {
+   "graded_readings": 24234,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 4.7,
+     "primary": 4.7,
+     "change": -0.0,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 11.3,
+     "primary": 11.33,
+     "change": -0.04,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 13.29,
+     "primary": 13.34,
+     "change": -0.05,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 19.06,
+     "primary": 19.14,
+     "change": -0.08,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 5.35,
+     "primary": 5.35,
+     "change": 0.0,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 8.75,
+     "primary": 8.75,
+     "change": 0.0,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 10.41,
+     "primary": 10.44,
+     "change": -0.03,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 16.86,
+     "primary": 16.91,
+     "change": -0.04,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "alpha_plus_beta": {
+    "medium": {
+     "variant": 10.05,
+     "primary": 10.05,
+     "readings_with_players_at_different_efforts_at_this_level": 2969,
+     "split_identified": true
+    },
+    "high": {
+     "variant": 20.05,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 4568,
+     "split_identified": true
+    },
+    "xhigh": {
+     "variant": 23.7,
+     "primary": 23.78,
+     "readings_with_players_at_different_efforts_at_this_level": 2282,
+     "split_identified": true
+    },
+    "max": {
+     "variant": 35.92,
+     "primary": 36.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1786,
+     "split_identified": true
+    }
+   },
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 202,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 1.12,
+   "largest_player_changes": [
+    {
+     "player": "R|moonshotai/kimi-k2.6|low",
+     "change": 1.12,
+     "primary_ci95_halfwidth": 12.7
+    },
+    {
+     "player": "W|moonshotai/kimi-k2.6|low",
+     "change": 0.73,
+     "primary_ci95_halfwidth": 8.99
+    },
+    {
+     "player": "R|anthropic/claude-haiku-5.5|low",
+     "change": 0.41,
+     "primary_ci95_halfwidth": 3.26
+    },
+    {
+     "player": "R|anthropic/claude-haiku-4.5|low",
+     "change": 0.36,
+     "primary_ci95_halfwidth": 3.54
+    },
+    {
+     "player": "W|anthropic/claude-fable-5.2|low",
+     "change": -0.29,
+     "primary_ci95_halfwidth": 4.75
+    },
+    {
+     "player": "R|google/gemini-4-carbon|low",
+     "change": -0.28,
+     "primary_ci95_halfwidth": 2.89
+    },
+    {
+     "player": "R|openai/gpt-6.2-astra|low",
+     "change": -0.27,
+     "primary_ci95_halfwidth": 3.27
+    },
+    {
+     "player": "W|google/gemini-4-carbon|low",
+     "change": -0.26,
+     "primary_ci95_halfwidth": 5.78
+    }
+   ],
+   "players_moved_more_than_interval": 0,
+   "players_moved_more_than_interval_list": []
+  },
+  "sd_main_45": {
+   "graded_readings": 24234,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 4.71,
+     "primary": 4.7,
+     "change": 0.0,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 11.35,
+     "primary": 11.33,
+     "change": 0.02,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 13.36,
+     "primary": 13.34,
+     "change": 0.02,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 19.18,
+     "primary": 19.14,
+     "change": 0.04,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 5.35,
+     "primary": 5.35,
+     "change": -0.0,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 8.75,
+     "primary": 8.75,
+     "change": -0.0,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 10.45,
+     "primary": 10.44,
+     "change": 0.01,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 16.92,
+     "primary": 16.91,
+     "change": 0.02,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "alpha_plus_beta": {
+    "medium": {
+     "variant": 10.05,
+     "primary": 10.05,
+     "readings_with_players_at_different_efforts_at_this_level": 2969,
+     "split_identified": true
+    },
+    "high": {
+     "variant": 20.1,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 4568,
+     "split_identified": true
+    },
+    "xhigh": {
+     "variant": 23.81,
+     "primary": 23.78,
+     "readings_with_players_at_different_efforts_at_this_level": 2282,
+     "split_identified": true
+    },
+    "max": {
+     "variant": 36.1,
+     "primary": 36.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1786,
+     "split_identified": true
+    }
+   },
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 202,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 0.57,
+   "largest_player_changes": [
+    {
+     "player": "R|moonshotai/kimi-k2.6|low",
+     "change": -0.57,
+     "primary_ci95_halfwidth": 12.7
+    },
+    {
+     "player": "W|moonshotai/kimi-k2.6|low",
+     "change": -0.36,
+     "primary_ci95_halfwidth": 8.99
+    },
+    {
+     "player": "R|anthropic/claude-haiku-5.5|low",
+     "change": -0.18,
+     "primary_ci95_halfwidth": 3.26
+    },
+    {
+     "player": "R|anthropic/claude-haiku-4.5|low",
+     "change": -0.16,
+     "primary_ci95_halfwidth": 3.54
+    },
+    {
+     "player": "W|anthropic/claude-fable-5.2|low",
+     "change": 0.13,
+     "primary_ci95_halfwidth": 4.75
+    },
+    {
+     "player": "R|google/gemini-4-carbon|low",
+     "change": 0.13,
+     "primary_ci95_halfwidth": 2.89
+    },
+    {
+     "player": "R|openai/gpt-6.2-astra|low",
+     "change": 0.13,
+     "primary_ci95_halfwidth": 3.27
+    },
+    {
+     "player": "W|google/gemini-4-carbon|low",
+     "change": 0.12,
+     "primary_ci95_halfwidth": 5.78
+    }
+   ],
+   "players_moved_more_than_interval": 0,
+   "players_moved_more_than_interval_list": []
+  },
+  "vii_target_by_effort_departures": {
+   "graded_readings": 24234,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 4.37,
+     "primary": 4.7,
+     "change": -0.33,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 10.92,
+     "primary": 11.33,
+     "change": -0.42,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 13.0,
+     "primary": 13.34,
+     "change": -0.34,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 19.12,
+     "primary": 19.14,
+     "change": -0.02,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 5.41,
+     "primary": 5.35,
+     "change": 0.06,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 8.93,
+     "primary": 8.75,
+     "change": 0.18,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 10.19,
+     "primary": 10.44,
+     "change": -0.25,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 16.98,
+     "primary": 16.91,
+     "change": 0.07,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "alpha_plus_beta": {
+    "medium": {
+     "variant": 9.78,
+     "primary": 10.05,
+     "readings_with_players_at_different_efforts_at_this_level": 2969,
+     "split_identified": true
+    },
+    "high": {
+     "variant": 19.85,
+     "primary": 20.09,
+     "readings_with_players_at_different_efforts_at_this_level": 4568,
+     "split_identified": true
+    },
+    "xhigh": {
+     "variant": 23.19,
+     "primary": 23.78,
+     "readings_with_players_at_different_efforts_at_this_level": 2282,
+     "split_identified": true
+    },
+    "max": {
+     "variant": 36.1,
+     "primary": 36.05,
+     "readings_with_players_at_different_efforts_at_this_level": 1786,
+     "split_identified": true
+    }
+   },
+   "solver_hit_unidentified_direction": false,
+   "levels_with_unidentified_split": [],
+   "players_compared": 202,
+   "players_compared_note": "players with 30 or more graded readings in the primary fit, excluding players at a level whose writer/reader split is not identified here",
+   "max_abs_player_change": 1.51,
+   "largest_player_changes": [
+    {
+     "player": "R|google/gemini-4-argon|medium",
+     "change": 1.51,
+     "primary_ci95_halfwidth": 5.06
+    },
+    {
+     "player": "R|anthropic/claude-fable-5.2|medium",
+     "change": 1.5,
+     "primary_ci95_halfwidth": 6.18
+    },
+    {
+     "player": "R|anthropic/claude-sonnet-5.5|medium",
+     "change": -1.04,
+     "primary_ci95_halfwidth": 6.11
+    },
+    {
+     "player": "R|openai/gpt-6-astra|medium",
+     "change": 0.99,
+     "primary_ci95_halfwidth": 5.74
+    },
+    {
+     "player": "W|anthropic/claude-opus-5.5|xhigh",
+     "change": -0.84,
+     "primary_ci95_halfwidth": 5.44
+    },
+    {
+     "player": "R|anthropic/claude-opus-4.7|medium",
+     "change": -0.79,
+     "primary_ci95_halfwidth": 8.35
+    },
+    {
+     "player": "W|google/gemini-4-carbon|medium",
+     "change": -0.78,
+     "primary_ci95_halfwidth": 5.51
+    },
+    {
+     "player": "R|openai/gpt-6.1-terra|medium",
+     "change": 0.77,
+     "primary_ci95_halfwidth": 4.8
+    }
+   ],
+   "players_moved_more_than_interval": 0,
+   "players_moved_more_than_interval_list": []
+  },
+  "ix_message_effects_estimated_scale": {
+   "what": "one Gaussian effect per message (9,154), scale 10.81 rating points; NOT in the primary model",
+   "message_effect_scale_estimate": {
+    "pairs_of_readings_of_one_message": 149272,
+    "residual_covariance_based_sd_points": 10.81,
+    "note": "within-message covariance of held-in residuals divided by the product of logistic slopes"
+   },
+   "fitted_message_effect_sd": 2.95,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 4.69,
+     "primary": 4.7,
+     "change": -0.02,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 11.24,
+     "primary": 11.33,
+     "change": -0.1,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 13.37,
+     "primary": 13.34,
+     "change": 0.03,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 19.32,
+     "primary": 19.14,
+     "change": 0.18,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 5.4,
+     "primary": 5.35,
+     "change": 0.05,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 8.76,
+     "primary": 8.75,
+     "change": 0.0,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 10.3,
+     "primary": 10.44,
+     "change": -0.14,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 16.51,
+     "primary": 16.91,
+     "change": -0.39,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "max_abs_player_change": 2.78,
+   "largest_player_changes": [
+    {
+     "player": "W|anthropic/claude-opus-4.8|low",
+     "change": -2.78,
+     "primary_ci95_halfwidth": 4.44
+    },
+    {
+     "player": "W|openai/gpt-6-astra|low",
+     "change": 2.63,
+     "primary_ci95_halfwidth": 4.73
+    },
+    {
+     "player": "R|openai/gpt-5.6-terra|medium",
+     "change": -1.73,
+     "primary_ci95_halfwidth": 5.86
+    },
+    {
+     "player": "W|openai/gpt-6-astra|xhigh",
+     "change": 1.7,
+     "primary_ci95_halfwidth": 5.23
+    },
+    {
+     "player": "W|openai/gpt-5.6-sol|low",
+     "change": 1.7,
+     "primary_ci95_halfwidth": 3.78
+    },
+    {
+     "player": "R|anthropic/claude-fable-5.2|medium",
+     "change": 1.53,
+     "primary_ci95_halfwidth": 6.18
+    },
+    {
+     "player": "W|anthropic/claude-opus-4.8|medium",
+     "change": -1.44,
+     "primary_ci95_halfwidth": 5.61
+    },
+    {
+     "player": "R|moonshotai/kimi-k2.6|low",
+     "change": -1.38,
+     "primary_ci95_halfwidth": 12.7
+    }
+   ],
+   "players_moved_more_than_interval": 0
+  },
+  "ix_message_effects_scale_50": {
+   "what": "one Gaussian effect per message (9,154), scale 50.0 rating points; NOT in the primary model",
+   "message_effect_scale_estimate": {
+    "pairs_of_readings_of_one_message": 149272,
+    "residual_covariance_based_sd_points": 10.81,
+    "note": "within-message covariance of held-in residuals divided by the product of logistic slopes"
+   },
+   "fitted_message_effect_sd": 17.09,
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 4.6,
+     "primary": 4.7,
+     "change": -0.1,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 11.7,
+     "primary": 11.33,
+     "change": 0.37,
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 14.76,
+     "primary": 13.34,
+     "change": 1.42,
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 22.22,
+     "primary": 19.14,
+     "change": 3.08,
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": true
+    },
+    "beta|medium": {
+     "variant": 6.1,
+     "primary": 5.35,
+     "change": 0.75,
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 9.9,
+     "primary": 8.75,
+     "change": 1.15,
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 10.79,
+     "primary": 10.44,
+     "change": 0.35,
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 15.92,
+     "primary": 16.91,
+     "change": -0.98,
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "max_abs_player_change": 10.3,
+   "largest_player_changes": [
+    {
+     "player": "R|anthropic/claude-haiku-5.5|max",
+     "change": -10.3,
+     "primary_ci95_halfwidth": 7.1
+    },
+    {
+     "player": "W|google/gemini-4-argon|medium",
+     "change": 9.23,
+     "primary_ci95_halfwidth": 6.4
+    },
+    {
+     "player": "R|anthropic/claude-fable-5.2|medium",
+     "change": 7.99,
+     "primary_ci95_halfwidth": 6.18
+    },
+    {
+     "player": "R|openai/gpt-6-astra|medium",
+     "change": 6.67,
+     "primary_ci95_halfwidth": 5.74
+    },
+    {
+     "player": "W|openai/gpt-6.1-sol|max",
+     "change": 6.39,
+     "primary_ci95_halfwidth": 4.29
+    },
+    {
+     "player": "W|openai/gpt-6-astra|xhigh",
+     "change": 6.21,
+     "primary_ci95_halfwidth": 5.23
+    },
+    {
+     "player": "R|openai/gpt-6.1-sol|high",
+     "change": 5.97,
+     "primary_ci95_halfwidth": 3.55
+    },
+    {
+     "player": "R|openai/gpt-6.2-astra|low",
+     "change": 5.93,
+     "primary_ci95_halfwidth": 3.27
+    }
+   ],
+   "players_moved_more_than_interval": 25
+  },
+  "viii_skill_by_skill_bilinear": {
+   "what": "adds gamma * (E - 100)(D - 100)/40 rating points (E, D the two players' ratings), fitted by alternation",
+   "gamma": 0.69,
+   "gamma_ci95_message": [
+    0.58,
+    0.77
+   ],
+   "gamma_iterations": [
+    0.61,
+    0.69,
+    0.69,
+    0.69,
+    0.69
+   ],
+   "effort_effects": {
+    "alpha|medium": {
+     "variant": 4.82,
+     "primary": 4.7,
+     "change": 0.11,
+     "variant_ci95_message": [
+      3.02,
+      6.47
+     ],
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "alpha|high": {
+     "variant": 11.17,
+     "primary": 11.33,
+     "change": -0.16,
+     "variant_ci95_message": [
+      9.62,
+      12.57
+     ],
+     "primary_ci95_halfwidth": 1.69,
+     "moved_more_than_interval": false
+    },
+    "alpha|xhigh": {
+     "variant": 12.04,
+     "primary": 13.34,
+     "change": -1.3,
+     "variant_ci95_message": [
+      9.83,
+      14.65
+     ],
+     "primary_ci95_halfwidth": 2.37,
+     "moved_more_than_interval": false
+    },
+    "alpha|max": {
+     "variant": 18.4,
+     "primary": 19.14,
+     "change": -0.75,
+     "variant_ci95_message": [
+      16.58,
+      20.65
+     ],
+     "primary_ci95_halfwidth": 2.46,
+     "moved_more_than_interval": false
+    },
+    "beta|medium": {
+     "variant": 5.14,
+     "primary": 5.35,
+     "change": -0.21,
+     "variant_ci95_message": [
+      2.52,
+      6.76
+     ],
+     "primary_ci95_halfwidth": 1.93,
+     "moved_more_than_interval": false
+    },
+    "beta|high": {
+     "variant": 7.81,
+     "primary": 8.75,
+     "change": -0.94,
+     "variant_ci95_message": [
+      6.59,
+      9.1
+     ],
+     "primary_ci95_halfwidth": 1.37,
+     "moved_more_than_interval": false
+    },
+    "beta|xhigh": {
+     "variant": 9.69,
+     "primary": 10.44,
+     "change": -0.75,
+     "variant_ci95_message": [
+      7.99,
+      11.9
+     ],
+     "primary_ci95_halfwidth": 2.13,
+     "moved_more_than_interval": false
+    },
+    "beta|max": {
+     "variant": 15.67,
+     "primary": 16.91,
+     "change": -1.24,
+     "variant_ci95_message": [
+      13.1,
+      19.24
+     ],
+     "primary_ci95_halfwidth": 3.53,
+     "moved_more_than_interval": false
+    }
+   },
+   "max_abs_player_change": 7.5,
+   "largest_player_changes": [
+    {
+     "player": "R|anthropic/claude-haiku-5.5|high",
+     "change": 7.5,
+     "primary_ci95_halfwidth": 3.2
+    },
+    {
+     "player": "R|openai/gpt-6.2-astra|xhigh",
+     "change": -6.7,
+     "primary_ci95_halfwidth": 4.86
+    },
+    {
+     "player": "R|anthropic/claude-haiku-5.5|low",
+     "change": 6.14,
+     "primary_ci95_halfwidth": 3.26
+    },
+    {
+     "player": "W|anthropic/claude-fable-5.2|xhigh",
+     "change": -5.77,
+     "primary_ci95_halfwidth": 6.72
+    },
+    {
+     "player": "R|anthropic/claude-haiku-4.5|high",
+     "change": 4.83,
+     "primary_ci95_halfwidth": 4.18
+    },
+    {
+     "player": "R|google/gemini-4-argon|high",
+     "change": -4.55,
+     "primary_ci95_halfwidth": 3.28
+    },
+    {
+     "player": "R|anthropic/claude-fable-5.2|high",
+     "change": -4.39,
+     "primary_ci95_halfwidth": 3.58
+    },
+    {
+     "player": "R|google/gemini-4-hydrogen|high",
+     "change": -4.26,
+     "primary_ci95_halfwidth": 2.87
+    }
+   ],
+   "players_moved_more_than_interval": 8,
+   "interpretation_unit": "two players each 40 points above 100 gain gamma*40 points beyond additivity; a 40-above with a 40-below partner loses gamma*40"
+  }
+ }
+}

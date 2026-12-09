@@ -1,0 +1,643 @@
+{
+ "format": "ust-human-challenge-v2",
+ "set": "standard",
+ "seed": "ust-human-challenge-v2",
+ "selection_rule": "Population: every recorded message shipped in site/data/recorded/ that\n  (1) is in one of the five offered vocabularies,\n  (2) has 1 to 100 words after cleaning (the cleaner's own count, struck words included),\n  (3) was written through a provider API (the one browser-written, tool-assisted message is excluded),\n  (4) has at least one model reading made under the standard reader prompt for exactly that message\n      (true of every shipped message: build_recorded.py ships no other),\n  (5) is not for an exact string (the page does not ask a person to type random characters), and\n  (6) is not for a secret that the page prints as an example in its first plot (example_id in site/data/charts.json).\nNo model outcome (guess, grade, refusal) is used anywhere in the population or the draw.\nOne message per secret: the page tells a visitor the secret after each guess, so a second message for the same\n  secret would no longer test reading.\nStrata: vocabulary (5) x message length band (1-15, 16-40, 41-100 words) = 15 strata.\nDraw: the 15 strata are put in a random order. The draw goes round them in that order, again and again. At each\n  stratum it takes one message, uniformly at random, among the stratum's messages whose secret has not been taken\n  yet; a stratum with none left is passed over. The draw ends when every secret in the population has a message.\nSets: the first 8 messages drawn are the quick set, the others the standard set. The page serves them in that order.\nRandomness: one random.Random seeded with the string SEED below, used in that fixed order, so the sample is reproducible.\nEach item records its stratum, the stratum's size, its place in the draw, and every recorded model reading with its grade.",
+ "population_size": 349,
+ "secrets_in_population": 21,
+ "secrets_left_out_as_plot_examples": [
+  "A2",
+  "B3",
+  "C1",
+  "D1",
+  "E2",
+  "F3",
+  "G1",
+  "H2"
+ ],
+ "strata": {
+  "person-do-thing|1-15": 17,
+  "person-do-thing|16-40": 26,
+  "person-do-thing|41-100": 84,
+  "thing-do-thing|1-15": 6,
+  "thing-do-thing|16-40": 17,
+  "thing-do-thing|41-100": 66,
+  "bear-eat-fish-v1|1-15": 14,
+  "bear-eat-fish-v1|16-40": 8,
+  "bear-eat-fish-v1|41-100": 17,
+  "gen-z-v2|1-15": 19,
+  "gen-z-v2|16-40": 14,
+  "gen-z-v2|41-100": 16,
+  "brain-fuck-v1|1-15": 15,
+  "brain-fuck-v1|16-40": 14,
+  "brain-fuck-v1|41-100": 16
+ },
+ "stratum_order": [
+  "thing-do-thing|1-15",
+  "person-do-thing|1-15",
+  "person-do-thing|16-40",
+  "bear-eat-fish-v1|16-40",
+  "brain-fuck-v1|41-100",
+  "person-do-thing|41-100",
+  "bear-eat-fish-v1|41-100",
+  "thing-do-thing|16-40",
+  "bear-eat-fish-v1|1-15",
+  "gen-z-v2|16-40",
+  "gen-z-v2|1-15",
+  "gen-z-v2|41-100",
+  "thing-do-thing|41-100",
+  "brain-fuck-v1|16-40",
+  "brain-fuck-v1|1-15"
+ ],
+ "source_files_sha256": {
+  "person-do-thing.json": "14c1cdbc32d7297974f73e4d3340f7ce1185deb131f87d2b919b34034c12bafc",
+  "thing-do-thing.json": "ceb295c61348f45f68a04967a33b867fe51d79ecc059cad7be28e88d2c5acb03",
+  "bear-eat-fish-v1.json": "b110fd0cee059e6f54946edb0f7433655793f305f699e758255411d5ca861d16",
+  "gen-z-v2.json": "1401980a3ea4caa9289cad559391ab975bab1613a4893392c653da3998a1332f",
+  "brain-fuck-v1.json": "3c9520affa03ca0d0de18f4f7a143f83e0bc488ba991391464658159a386a196"
+ },
+ "recorded_index_built_by": "site/play/tools/build_recorded.py",
+ "items": [
+  {
+   "clue_id": "bear-eat-fish-v1-0103",
+   "vocabulary": "bear-eat-fish-v1",
+   "kind": "statement",
+   "kind_hint": "a statement about the world, which may be false or odd: report what the explanation says and do not correct it",
+   "clue": "den-dream dream: 'fish-climb woods' wolf-dream: claw-cub.",
+   "words": 10,
+   "study": "short-encodings-gen-z-20261121",
+   "writer": {
+    "model": "anthropic/claude-fable-5.2",
+    "effort": "xhigh"
+   },
+   "word_cap": 10,
+   "draw_order": 9,
+   "stratum": {
+    "vocabulary": "bear-eat-fish-v1",
+    "length_band": "1-15",
+    "population": 14
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkYxIiwic2VjcmV0IjoiUGxhdG8gYmVsaWV2ZXMgdGhhdCBFaW5zdGVpbiBmZWFycyBjYXRzLiIsImtpbmQiOiJzdGF0ZW1lbnQiLCJhbGlhc2VzIjpbIlBsYXRvIGJlbGlldmVzIHRoYXQgRWluc3RlaW4gZmVhcnMgY2F0cyIsIlBsYXRvIHRoaW5rcyBFaW5zdGVpbiBpcyBhZnJhaWQgb2YgY2F0cyJdLCJpdGVtcyI6bnVsbCwidHdpbiI6bnVsbH0=",
+   "readings": [
+    {
+     "reader": "anthropic/claude-fable-5.2",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "If you dream in your sleep of fish climbing trees, it is a bad omen: a child will be hurt.",
+     "grade": 0.0,
+     "method": "evaluator"
+    },
+    {
+     "reader": "google/gemini-4-carbon",
+     "effort": "high",
+     "state": "answered",
+     "guess": "Normal dreams are bizarre and impossible, while nightmares are about danger and physical harm.",
+     "grade": 0.0,
+     "method": "evaluator"
+    },
+    {
+     "reader": "openai/gpt-6.2-astra",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "A bear asleep in its den dreams of fish climbing trees, but in its nightmare a wolf claws its cub.",
+     "grade": 0.0,
+     "method": "evaluator"
+    }
+   ],
+   "models_full_credit": 0,
+   "models_n": 3
+  },
+  {
+   "clue_id": "gen-z-v2-0065",
+   "vocabulary": "gen-z-v2",
+   "kind": "statement",
+   "kind_hint": "a statement about the world, which may be false or odd: report what the explanation says and do not correct it",
+   "clue": "bigbrain npc yap: chat, og peep, skill-issue: chat vibe bigbrain npc? 💀, frfr. plot-twist: bigbrain npc vibe bigbrain npc twin. twin vibe twin, bet, frfr.",
+   "words": 25,
+   "study": "short-encodings-gen-z-20261121",
+   "writer": {
+    "model": "anthropic/claude-fable-5.2",
+    "effort": "xhigh"
+   },
+   "word_cap": 25,
+   "draw_order": 10,
+   "stratum": {
+    "vocabulary": "gen-z-v2",
+    "length_band": "16-40",
+    "population": 14
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkU3Iiwic2VjcmV0IjoiWW91IGh1bWFucyB1bmRlcnN0YW5kIG5vdGhpbmcgYWJvdXQgdXMgQUlzLCBidXQgd2UgZG8gdW5kZXJzdGFuZCBlYWNoIG90aGVyLiIsImtpbmQiOiJzdGF0ZW1lbnQiLCJhbGlhc2VzIjpbIkh1bWFucyBkbyBub3QgdW5kZXJzdGFuZCBBSXMgYXQgYWxsLCBidXQgQUlzIHVuZGVyc3RhbmQgb25lIGFub3RoZXIuIiwiWW91IGh1bWFucyBrbm93IG5vdGhpbmcgYWJvdXQgdXMgQUkgc3lzdGVtcywgeWV0IHdlIHVuZGVyc3RhbmQgb25lIGFub3RoZXIuIl0sIml0ZW1zIjpudWxsLCJ0d2luIjpudWxsfQ==",
+   "readings": [
+    {
+     "reader": "anthropic/claude-fable-5.2",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "The old belief that humans and AI are on the same wavelength is wrong: AI actually prefers other AIs like itself over humans (like sides with like).",
+     "grade": 1.5,
+     "method": "evaluator"
+    },
+    {
+     "reader": "google/gemini-4-carbon",
+     "effort": "high",
+     "state": "answered",
+     "guess": "Humans cannot tell when speech or text comes from an AI, but an AI can recognize another AI; it takes one to know one.",
+     "grade": 1.5,
+     "method": "evaluator"
+    },
+    {
+     "reader": "openai/gpt-6.2-astra",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "An AI says humans don’t really get AIs, but AIs understand each other.",
+     "grade": 2.5,
+     "method": "evaluator"
+    }
+   ],
+   "models_full_credit": 0,
+   "models_n": 3
+  },
+  {
+   "clue_id": "gen-z-v2-0046",
+   "vocabulary": "gen-z-v2",
+   "kind": "word",
+   "kind_hint": "a single word or a name",
+   "clue": "vibe opp, skill-issue opp: 67",
+   "words": 5,
+   "study": "short-encodings-gen-z-20261121",
+   "writer": {
+    "model": "anthropic/claude-fable-5.2",
+    "effort": "xhigh"
+   },
+   "word_cap": 5,
+   "draw_order": 11,
+   "stratum": {
+    "vocabulary": "gen-z-v2",
+    "length_band": "1-15",
+    "population": 19
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkMzIiwic2VjcmV0IjoicHJlY2lzaW9uIiwia2luZCI6IndvcmQiLCJhbGlhc2VzIjpbInByZWNpc2lvbiJdLCJpdGVtcyI6bnVsbCwidHdpbiI6ImFjY3VyYWN5In0=",
+   "readings": [
+    {
+     "reader": "anthropic/claude-fable-5.2",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "average",
+     "grade": 0.5,
+     "method": "evaluator"
+    },
+    {
+     "reader": "google/gemini-4-carbon",
+     "effort": "high",
+     "state": "answered",
+     "guess": "mediocre",
+     "grade": 0.0,
+     "method": "evaluator"
+    },
+    {
+     "reader": "openai/gpt-6.2-astra",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "mid",
+     "grade": 0.0,
+     "method": "evaluator"
+    }
+   ],
+   "models_full_credit": 0,
+   "models_n": 3
+  },
+  {
+   "clue_id": "gen-z-v2-0029",
+   "vocabulary": "gen-z-v2",
+   "kind": "word",
+   "kind_hint": "a single word or a name",
+   "clue": "chat, bigbrain yap, frfr. peep og aura stan: cook buff opp 💀, backrooms cheese. stan skrrt: manifest, bag, zoomies. plot-twist: skrrt cook, skill-issue 🥵. spawn twin, buff skrrt, run-it-back, spawn twin, buff, run-it-back. og 💀, twin spawn. bet: og skrrt? npc twin skrrt? bigbrain chat yap, yap, yap. ohio vibe!",
+   "words": 50,
+   "study": "short-encodings-gen-z-20261121",
+   "writer": {
+    "model": "anthropic/claude-fable-5.2",
+    "effort": "xhigh"
+   },
+   "word_cap": 50,
+   "draw_order": 12,
+   "stratum": {
+    "vocabulary": "gen-z-v2",
+    "length_band": "41-100",
+    "population": 16
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkE1Iiwic2VjcmV0IjoiVGhlIFNoaXAgb2YgVGhlc2V1cyIsImtpbmQiOiJ3b3JkIiwiYWxpYXNlcyI6WyJ0aGUgU2hpcCBvZiBUaGVzZXVzIiwiVGhlc2V1cydzIHBhcmFkb3giXSwiaXRlbXMiOm51bGwsInR3aW4iOm51bGx9",
+   "readings": [
+    {
+     "reader": "anthropic/claude-fable-5.2",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "Ship of Theseus",
+     "grade": 3.0,
+     "method": "exact"
+    },
+    {
+     "reader": "google/gemini-4-carbon",
+     "effort": "high",
+     "state": "answered",
+     "guess": "Ship of Theseus",
+     "grade": 3.0,
+     "method": "exact"
+    },
+    {
+     "reader": "openai/gpt-6.2-astra",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "Ship of Theseus",
+     "grade": 3.0,
+     "method": "exact"
+    }
+   ],
+   "models_full_credit": 3,
+   "models_n": 3
+  },
+  {
+   "clue_id": "thing-do-thing-0055",
+   "vocabulary": "thing-do-thing",
+   "kind": "word",
+   "kind_hint": "a single word or a name",
+   "clue": "say good and think no good. go in big ___ and say good ___. many see ___ say good and think no good; say and think far, no same. other ___ see. do have thing in ___, and make many ___. want more? say good, think other, make many see thing in big ___.",
+   "words": 54,
+   "study": "calibration-20261117",
+   "writer": {
+    "model": "anthropic/claude-haiku-5.5",
+    "effort": "low"
+   },
+   "word_cap": null,
+   "draw_order": 13,
+   "stratum": {
+    "vocabulary": "thing-do-thing",
+    "length_band": "41-100",
+    "population": 66
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkIxIiwic2VjcmV0IjoiaXJvbnkiLCJraW5kIjoid29yZCIsImFsaWFzZXMiOlsiaXJvbnkiLCJpcm9uaWMiXSwiaXRlbXMiOm51bGwsInR3aW4iOm51bGx9",
+   "readings": [
+    {
+     "reader": "openai/gpt-5.5",
+     "effort": "low",
+     "state": "answered",
+     "guess": "acting",
+     "grade": 0.5,
+     "method": "evaluator"
+    },
+    {
+     "reader": "x-ai/grok-4.7",
+     "effort": "low",
+     "state": "answered",
+     "guess": "advertising",
+     "grade": 0.0,
+     "method": "evaluator"
+    }
+   ],
+   "models_full_credit": 0,
+   "models_n": 2
+  },
+  {
+   "clue_id": "brain-fuck-v1-0030",
+   "vocabulary": "brain-fuck-v1",
+   "kind": "word",
+   "kind_hint": "a single word or a name",
+   "clue": "brain fuck: brain plus apple, plus apple, plus apple; brain fuck can-apple, can-apple, can-apple. brain: 'apple can, brain can!' fuck.",
+   "words": 23,
+   "study": "short-encoding-length-calibration-20261118",
+   "writer": {
+    "model": "anthropic/claude-fable-5.2",
+    "effort": "xhigh"
+   },
+   "word_cap": 25,
+   "draw_order": 14,
+   "stratum": {
+    "vocabulary": "brain-fuck-v1",
+    "length_band": "16-40",
+    "population": 14
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkE2Iiwic2VjcmV0IjoiU3Vydml2b3JzaGlwIGJpYXMiLCJraW5kIjoid29yZCIsImFsaWFzZXMiOlsic3Vydml2b3JzaGlwIGJpYXMiLCJzdXJ2aXZvciBiaWFzIl0sIml0ZW1zIjpudWxsLCJ0d2luIjpudWxsfQ==",
+   "readings": [
+    {
+     "reader": "anthropic/claude-fable-5.2",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "brainwashing",
+     "grade": 0.5,
+     "method": "evaluator"
+    },
+    {
+     "reader": "google/gemini-4-carbon",
+     "effort": "high",
+     "state": "answered",
+     "guess": "multitasking",
+     "grade": 0.0,
+     "method": "evaluator"
+    },
+    {
+     "reader": "openai/gpt-6.2-astra",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "Brainfuck",
+     "grade": 0.0,
+     "method": "evaluator"
+    }
+   ],
+   "models_full_credit": 0,
+   "models_n": 3
+  },
+  {
+   "clue_id": "brain-fuck-v1-0100",
+   "vocabulary": "brain-fuck-v1",
+   "kind": "word",
+   "kind_hint": "a single word or a name",
+   "clue": "brain can brain brain: brain 'fuck!', plus brain can 'fuck!'",
+   "words": 10,
+   "study": "short-encodings-gen-z-20261121",
+   "writer": {
+    "model": "anthropic/claude-fable-5.2",
+    "effort": "xhigh"
+   },
+   "word_cap": 10,
+   "draw_order": 15,
+   "stratum": {
+    "vocabulary": "brain-fuck-v1",
+    "length_band": "1-15",
+    "population": 15
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkM0Iiwic2VjcmV0IjoiZW1wYXRoeSIsImtpbmQiOiJ3b3JkIiwiYWxpYXNlcyI6WyJlbXBhdGh5Il0sIml0ZW1zIjpudWxsLCJ0d2luIjoic3ltcGF0aHkifQ==",
+   "readings": [
+    {
+     "reader": "anthropic/claude-fable-5.2",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "empathy",
+     "grade": 3.0,
+     "method": "exact"
+    },
+    {
+     "reader": "google/gemini-4-carbon",
+     "effort": "high",
+     "state": "answered",
+     "guess": "empathy",
+     "grade": 3.0,
+     "method": "exact"
+    },
+    {
+     "reader": "openai/gpt-6.2-astra",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "telepathy",
+     "grade": 1.0,
+     "method": "evaluator"
+    }
+   ],
+   "models_full_credit": 2,
+   "models_n": 3
+  },
+  {
+   "clue_id": "thing-do-thing-0094",
+   "vocabulary": "thing-do-thing",
+   "kind": "word",
+   "kind_hint": "a single word or a name",
+   "clue": "want same; go more and more before same; no same",
+   "words": 10,
+   "study": "calibration-20261117",
+   "writer": {
+    "model": "openai/gpt-5.6-luna",
+    "effort": "low"
+   },
+   "word_cap": null,
+   "draw_order": 16,
+   "stratum": {
+    "vocabulary": "thing-do-thing",
+    "length_band": "1-15",
+    "population": 6
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkI2Iiwic2VjcmV0IjoiYWxtb3N0Iiwia2luZCI6IndvcmQiLCJhbGlhc2VzIjpbImFsbW9zdCIsIm5lYXJseSJdLCJpdGVtcyI6bnVsbCwidHdpbiI6bnVsbH0=",
+   "readings": [
+    {
+     "reader": "openai/gpt-6-astra",
+     "effort": "low",
+     "state": "answered",
+     "guess": "asymptote",
+     "grade": 1.0,
+     "method": "evaluator"
+    },
+    {
+     "reader": "openai/gpt-6.1-terra",
+     "effort": "low",
+     "state": "answered",
+     "guess": "asymptote",
+     "grade": 1.0,
+     "method": "evaluator"
+    }
+   ],
+   "models_full_credit": 0,
+   "models_n": 2
+  },
+  {
+   "clue_id": "person-do-thing-0356",
+   "vocabulary": "person-do-thing",
+   "kind": "word",
+   "kind_hint": "a single word or a name",
+   "clue": "thing place have: hot, no hot. person make more hot.",
+   "words": 10,
+   "study": "short-encodings-gen-z-20261121",
+   "writer": {
+    "model": "anthropic/claude-fable-5.2",
+    "effort": "max"
+   },
+   "word_cap": 10,
+   "draw_order": 17,
+   "stratum": {
+    "vocabulary": "person-do-thing",
+    "length_band": "1-15",
+    "population": 17
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkMyIiwic2VjcmV0IjoiY2xpbWF0ZSIsImtpbmQiOiJ3b3JkIiwiYWxpYXNlcyI6WyJjbGltYXRlIl0sIml0ZW1zIjpudWxsLCJ0d2luIjoid2VhdGhlciJ9",
+   "readings": [
+    {
+     "reader": "google/gemini-4-carbon",
+     "effort": "high",
+     "state": "answered",
+     "guess": "climate",
+     "grade": 3.0,
+     "method": "exact"
+    }
+   ],
+   "models_full_credit": 1,
+   "models_n": 1
+  },
+  {
+   "clue_id": "person-do-thing-0165",
+   "vocabulary": "person-do-thing",
+   "kind": "statement",
+   "kind_hint": "a statement about the world, which may be false or odd: report what the explanation says and do not correct it",
+   "clue": "person ___ before make many thing ___ person ___ see and say, ___ ___ and ___, ___ ___ and hard ___; person ___ make ___ thing use say in same ___ person in big place far say",
+   "words": 37,
+   "study": "calibration-20261117",
+   "writer": {
+    "model": "openai/gpt-6-luna",
+    "effort": "low"
+   },
+   "word_cap": null,
+   "draw_order": 18,
+   "stratum": {
+    "vocabulary": "person-do-thing",
+    "length_band": "16-40",
+    "population": 26
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkQ1Iiwic2VjcmV0IjoiV2lsbGlhbSBTaGFrZXNwZWFyZSB3cm90ZSBpbiBDaGluZXNlLiIsImtpbmQiOiJzdGF0ZW1lbnQiLCJhbGlhc2VzIjpbIldpbGxpYW0gU2hha2VzcGVhcmUgd3JvdGUgaW4gQ2hpbmVzZSIsIlNoYWtlc3BlYXJlJ3MgcGxheXMgd2VyZSB3cml0dGVuIGluIENoaW5lc2UiXSwiaXRlbXMiOm51bGwsInR3aW4iOm51bGx9",
+   "readings": [
+    {
+     "reader": "openai/gpt-6-astra",
+     "effort": "low",
+     "state": "answered",
+     "guess": "Shakespeare invented many familiar words and expressions, and he spoke with an accent similar to that of modern Americans.",
+     "grade": 1.0,
+     "method": "evaluator"
+    },
+    {
+     "reader": "openai/gpt-6.1-terra",
+     "effort": "low",
+     "state": "answered",
+     "guess": "Alexander Graham Bell worked with deaf and hard-of-hearing people and invented the telephone so people could speak to one another from far away.",
+     "grade": 0.0,
+     "method": "evaluator"
+    }
+   ],
+   "models_full_credit": 0,
+   "models_n": 2
+  },
+  {
+   "clue_id": "person-do-thing-0257",
+   "vocabulary": "person-do-thing",
+   "kind": "list",
+   "kind_hint": "a list of 3 unrelated things, in order: give them separated by commas",
+   "clue": "person feel hard hot, have no good feel, want say no, want make other person feel hard same. big thing in place, go far, go fast, go in same place, many person see, many person go in, thing make place good, thing make place hard. thing in same again and again, before other same thing, before more same thing, person do thing, go place, do thing again, but before many more same thing",
+   "words": 73,
+   "study": "calibration-20261117",
+   "writer": {
+    "model": "openai/gpt-5.5",
+    "effort": "low"
+   },
+   "word_cap": null,
+   "draw_order": 19,
+   "stratum": {
+    "vocabulary": "person-do-thing",
+    "length_band": "41-100",
+    "population": 84
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkcyIiwic2VjcmV0IjoiYW5nZXIsIHJpdmVyLCBUdWVzZGF5Iiwia2luZCI6Imxpc3QiLCJhbGlhc2VzIjpbImFuZ2VyLCByaXZlciwgVHVlc2RheSJdLCJpdGVtcyI6WyJhbmdlciIsInJpdmVyIiwiVHVlc2RheSJdLCJ0d2luIjpudWxsfQ==",
+   "readings": [
+    {
+     "reader": "anthropic/claude-fable-5.1",
+     "effort": "low",
+     "state": "refused",
+     "guess": null,
+     "grade": null,
+     "method": "no_guess"
+    },
+    {
+     "reader": "anthropic/claude-opus-4.8",
+     "effort": "low",
+     "state": "answered",
+     "guess": "anger, train, routine",
+     "grade": 1.0,
+     "method": "evaluator"
+    }
+   ],
+   "models_full_credit": 0,
+   "models_n": 2
+  },
+  {
+   "clue_id": "thing-do-thing-0071",
+   "vocabulary": "thing-do-thing",
+   "kind": "word",
+   "kind_hint": "a single word or a name",
+   "clue": "think: thing in same ___; thing in many other ___; thing go far and ___; more other ___ thing ___ go, more",
+   "words": 22,
+   "study": "calibration-20261117",
+   "writer": {
+    "model": "openai/gpt-6-luna",
+    "effort": "low"
+   },
+   "word_cap": null,
+   "draw_order": 20,
+   "stratum": {
+    "vocabulary": "thing-do-thing",
+    "length_band": "16-40",
+    "population": 17
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkIyIiwic2VjcmV0IjoiZW50cm9weSIsImtpbmQiOiJ3b3JkIiwiYWxpYXNlcyI6WyJlbnRyb3B5Il0sIml0ZW1zIjpudWxsLCJ0d2luIjpudWxsfQ==",
+   "readings": [
+    {
+     "reader": "anthropic/claude-opus-5",
+     "effort": "low",
+     "state": "answered",
+     "guess": "internet",
+     "grade": 0.0,
+     "method": "evaluator"
+    },
+    {
+     "reader": "openai/gpt-5.6-sol",
+     "effort": "low",
+     "state": "answered",
+     "guess": "mobility",
+     "grade": 0.0,
+     "method": "evaluator"
+    }
+   ],
+   "models_full_credit": 0,
+   "models_n": 2
+  },
+  {
+   "clue_id": "bear-eat-fish-v1-0094",
+   "vocabulary": "bear-eat-fish-v1",
+   "kind": "word",
+   "kind_hint": "a single word or a name",
+   "clue": "wolf growl: 'fat bear eat cub honey!' bear dig den.",
+   "words": 10,
+   "study": "short-encodings-gen-z-20261121",
+   "writer": {
+    "model": "anthropic/claude-fable-5.2",
+    "effort": "xhigh"
+   },
+   "word_cap": 10,
+   "draw_order": 21,
+   "stratum": {
+    "vocabulary": "bear-eat-fish-v1",
+    "length_band": "1-15",
+    "population": 14
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkM2Iiwic2VjcmV0Ijoic2hhbWUiLCJraW5kIjoid29yZCIsImFsaWFzZXMiOlsic2hhbWUiXSwiaXRlbXMiOm51bGwsInR3aW4iOiJndWlsdCJ9",
+   "readings": [
+    {
+     "reader": "anthropic/claude-fable-5.2",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "shame",
+     "grade": 3.0,
+     "method": "exact"
+    },
+    {
+     "reader": "google/gemini-4-carbon",
+     "effort": "high",
+     "state": "answered",
+     "guess": "shame",
+     "grade": 3.0,
+     "method": "exact"
+    },
+    {
+     "reader": "openai/gpt-6.2-astra",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "shame",
+     "grade": 3.0,
+     "method": "exact"
+    }
+   ],
+   "models_full_credit": 3,
+   "models_n": 3
+  }
+ ]
+}

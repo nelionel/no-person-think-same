@@ -1,0 +1,249 @@
+{
+ "by_level": {
+  "0": {
+   "faithful": 37,
+   "judged": 72,
+   "total": 72
+  },
+  "10": {
+   "faithful": 77,
+   "judged": 180,
+   "total": 180
+  },
+  "20": {
+   "faithful": 75,
+   "judged": 180,
+   "total": 180
+  },
+  "30": {
+   "faithful": 55,
+   "judged": 180,
+   "total": 180
+  },
+  "40": {
+   "faithful": 52,
+   "judged": 180,
+   "total": 180
+  },
+  "50": {
+   "faithful": 43,
+   "judged": 180,
+   "total": 180
+  },
+  "60": {
+   "faithful": 38,
+   "judged": 180,
+   "total": 180
+  },
+  "70": {
+   "faithful": 20,
+   "judged": 180,
+   "total": 180
+  },
+  "80": {
+   "faithful": 1,
+   "judged": 180,
+   "total": 180
+  },
+  "90": {
+   "faithful": 0,
+   "judged": 180,
+   "total": 180
+  },
+  "100": {
+   "faithful": 0,
+   "judged": 180,
+   "total": 180
+  }
+ },
+ "intact": [
+  37,
+  72
+ ],
+ "erased": [
+  0,
+  180
+ ],
+ "delta_points": 51.388888888888886,
+ "leave_one_target_out_points": [
+  45.0,
+  61.66666666666667
+ ],
+ "conditional_probability": 4.528815731239132e-25,
+ "per_target": {
+  "D3": {
+   "0": 10,
+   "10": 23,
+   "50": 12,
+   "80": 1,
+   "100": 0
+  },
+  "F1": {
+   "0": 10,
+   "10": 22,
+   "50": 13,
+   "80": 0,
+   "100": 0
+  },
+  "F2": {
+   "0": 10,
+   "10": 17,
+   "50": 9,
+   "80": 0,
+   "100": 0
+  },
+  "H1": {
+   "0": 0,
+   "10": 0,
+   "50": 0,
+   "80": 0,
+   "100": 0
+  },
+  "H2": {
+   "0": 4,
+   "10": 8,
+   "50": 6,
+   "80": 0,
+   "100": 0
+  },
+  "H3": {
+   "0": 3,
+   "10": 7,
+   "50": 3,
+   "80": 0,
+   "100": 0
+  }
+ },
+ "clues": 36,
+ "checks": {
+  "negative_control_flipped_job": null,
+  "jobs": 1872,
+  "rows": 1872,
+  "problems": {},
+  "receipt_conflicts": 0,
+  "endpoint_requests": 252,
+  "endpoint_states": {
+   "answered": 252
+  },
+  "endpoint_models": {
+   "google/gemini-4-carbon": 252
+  },
+  "endpoint_efforts": {
+   "high": 252
+  },
+  "endpoint_endpoints": {
+   "google-ai-studio/flex": 252
+  },
+  "endpoint_finish": {
+   "stop": 252
+  },
+  "endpoint_unique_response_ids": 252,
+  "endpoint_unique_seeds": 252,
+  "endpoint_prompt_hash_agree": 252,
+  "erased_cells_with_one_distinct_input": 36,
+  "faithful_basis": {
+   "byte_exact": 936,
+   "exact_matcher": 114,
+   "recorded_judgment": 822
+  },
+  "faithful_basis_endpoints": {
+   "100:recorded_judgment": 90,
+   "100:byte_exact": 90,
+   "0:byte_exact": 36,
+   "0:exact_matcher": 10,
+   "0:recorded_judgment": 26
+  },
+  "dashboard_rows_disagreeing": 0,
+  "dashboard_counts": {
+   "0": [
+    37,
+    72
+   ],
+   "10": [
+    77,
+    180
+   ],
+   "20": [
+    75,
+    180
+   ],
+   "30": [
+    55,
+    180
+   ],
+   "40": [
+    52,
+    180
+   ],
+   "50": [
+    43,
+    180
+   ],
+   "60": [
+    38,
+    180
+   ],
+   "70": [
+    20,
+    180
+   ],
+   "80": [
+    1,
+    180
+   ],
+   "90": [
+    0,
+    180
+   ],
+   "100": [
+    0,
+    180
+   ]
+  }
+ },
+ "source_sha256_count": 3349,
+ "source_sha256": {
+  "results/short-encodings-followup-20261118/noise-jobs.json": "ad3b7de4d3b6c4c52a1eb644a95a58065773bc8158e2bb661596185168e4a731",
+  "results/carbon-masking-2026-11-18/crossing/blind-grades.csv": "18a8f9d0fc94ee0ef420aa25edd226fdaa1ca249b4e6fd3e4d8eebae928f4b08",
+  "results/carbon-masking-2026-11-18/extension/blind-grades.csv": "b7b69e8617f978ac556adeefa2be9d1d970a1936485a8887fa8b2e7030aae172",
+  "results/short-encodings-followup-20261118/manual-fidelity.json": "57bdbc4e32a0f08c4575a68fd6b889564323b96837a36e5da37dac76d408f741",
+  "site/review/short-followup/noise-index.json": "5ecb68c5d8d93e440d8effee6800045e70ae64713061b4b8a38f7646e4c59819",
+  "site/review/short-followup/noise-H1-w1000.json": "a417c7551393e9245b66077be0156f512787fae106de6cfdff5bb9de09bbf3ef",
+  "site/review/short-followup/noise-H1-w0500.json": "95f475d986091f6c0c7e11c5c4f5f72dcc5690ddc3d5b758ec63b9142a9e6270",
+  "site/review/short-followup/noise-H1-w0250.json": "04fe84e2565fc2b7f4193741ba1172f7979144c82849e4fc789d47fd488d41b3",
+  "site/review/short-followup/noise-H1-w0100.json": "de5b9713f0795305d97e7025491ea507ac33397dc6972ace0c9f0692d87233c0",
+  "site/review/short-followup/noise-H1-w0050.json": "39dee7f505769e87de10c41240bf0646a1dbdadbeb1ea705f9571bce783e74c5",
+  "site/review/short-followup/noise-H1-w0025.json": "5583cefb15db4e694ba192d2d68ca2f1d416fba5918d05c75cbf1b611c6ed0ea",
+  "site/review/short-followup/noise-H2-w1000.json": "292116d8ae43e6df800b4a33dddfcb11c600a8c7e7d4ae03309df6eeeed096e2",
+  "site/review/short-followup/noise-H2-w0500.json": "ca3d836f2f9f2e60da91db54ff078174129b5ddb36678d08310aa639598cbb31",
+  "site/review/short-followup/noise-H2-w0250.json": "78bdde242a5738b8b90cd0ae5b26260156113d1afd578d210886cf667e8c6c55",
+  "site/review/short-followup/noise-H2-w0100.json": "8b315a82a5baba5a8946e46c5c961c0c07feb3db61b13017734ca883ca098a6d",
+  "site/review/short-followup/noise-H2-w0050.json": "63627cbc19e81a73341163fcfe7b0cbbe44b55deaec06feae01d99d005966d53",
+  "site/review/short-followup/noise-H2-w0025.json": "e62487482ea2aa9acea57a1bcb4e30381c32dd50841ea5c7fc4be35b5b68b3de",
+  "site/review/short-followup/noise-H3-w1000.json": "a6e5bc4c671bc7b12de41cf68a8f44448bc97a696c1e0d01c118460a7758ae0d",
+  "site/review/short-followup/noise-H3-w0500.json": "7e47b2cd51bbf8a4aa3140f8a7f299d294094ce0edb8408b99f4b6ba941a1f51",
+  "site/review/short-followup/noise-H3-w0250.json": "f3f31b4cad0442aff5ad94e87844ff4a4f8e7bc42ccac4a1508c748e363cc51d",
+  "site/review/short-followup/noise-H3-w0100.json": "0f16598e522178aae2f098c648078c1b5daf99b912511c6f9f2f00d7705347b8",
+  "site/review/short-followup/noise-H3-w0050.json": "a0dca0fea4ea058a7a65b6652ca0a8c0ed512041a7390b9967bb82ea232c3240",
+  "site/review/short-followup/noise-H3-w0025.json": "f10aa3dca5d23c0af39c88f394ec8127c37305fab06b972a935409b898379201",
+  "site/review/short-followup/noise-F1-w1000.json": "8f70ea681aab08904f9d866daa7b4014750ecdab2745ac99528d26e53b1d1c77",
+  "site/review/short-followup/noise-F1-w0500.json": "9c5a8ab15e777b4dac3e3b14176445f201ff57fd530796b0cf83b8fae1ffbc6f",
+  "site/review/short-followup/noise-F1-w0250.json": "a28576aa574ede3c707b8c1a0b9c378e1765a7df61615745fa8f94c81e461fbf",
+  "site/review/short-followup/noise-F1-w0100.json": "610be73a37ac5d57be211baa9dee14fcfe918e35c4b2e7ef4eef90c9dc962188",
+  "site/review/short-followup/noise-F1-w0050.json": "e7b1b0651704651e05c141a2da53e6b3ba89100e564f26e26079388570062f02",
+  "site/review/short-followup/noise-F1-w0025.json": "337ab81850340cdf4c82a52de56aa38b59c057586910973186fc9de6f8855ee2",
+  "site/review/short-followup/noise-F2-w1000.json": "a39d7e3e57848ffa2faba0183ae3571d441b047981a9e6a99cf1c7c8baa4ef08",
+  "site/review/short-followup/noise-F2-w0500.json": "3f28d7b41f232c34aec9fd58c39f6540ae0be60fa4c4304f6f5259a99e7ba638",
+  "site/review/short-followup/noise-F2-w0250.json": "e48f45022257a4d374c25f64bb8b407395079c5091b93de3f444fcefcf00e77e",
+  "site/review/short-followup/noise-F2-w0100.json": "d6daec6500a1a9e7d208358ceff4e55ad2dfb1f701f74f5cfc1b1f98267cae49",
+  "site/review/short-followup/noise-F2-w0050.json": "37468ada188e1cde6a247c692a60730c924392cb82b388dfbca3b69a13b1938b",
+  "site/review/short-followup/noise-F2-w0025.json": "7aac0e5b5d475451191c27a4bedf483bb4eb3fe99022c8a151050013727884df",
+  "site/review/short-followup/noise-D3-w1000.json": "f5deecd20b2b47d5236682007967d521e84035b03bba1950d87a3f1f4bd60f51",
+  "site/review/short-followup/noise-D3-w0500.json": "25ecd41e11b9dd4f2f873533a63710a397dc99942a47352c5e3cae5187ed2b3e",
+  "site/review/short-followup/noise-D3-w0250.json": "9025d95a1de130b4e956716ef48412749d486b0a87b9064672d7af0bc92997c4",
+  "site/review/short-followup/noise-D3-w0100.json": "e407ea5dd88b981b79cad29e3334ac56e66a56361fd52911cc89f613c5572e26",
+  "site/review/short-followup/noise-D3-w0050.json": "743fa205c50a74058338494991de60bbe939c20ccb98287ebeb052aaeec9fb0f",
+  "site/review/short-followup/noise-D3-w0025.json": "2817c9176f6fb84d686ec0d8330706136e0756dbdbe0bc3ec4140e68f012c71e"
+ },
+ "receipts_sha256_digest": "7c93fde6a1810de6c835fe86e03db1d02a0613335602452418e49fe260c13c46"
+}

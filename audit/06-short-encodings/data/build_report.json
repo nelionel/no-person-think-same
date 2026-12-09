@@ -1,0 +1,290 @@
+{
+ "rows": 1196,
+ "skipped": {
+  "never sent (administrative hold)": 53,
+  "masked read (out of scope)": 1800,
+  "duplicate record of an already counted read (same response id)": 19
+ },
+ "problems": [],
+ "writer_refusals": [
+  {
+   "study": "short-encodings-followup-20261118",
+   "writer_record": "results/short-encodings-followup-20261118/xhigh/requests/xh-bear-eat-fish-v1-F1-w0025.json",
+   "id": "xh-bear-eat-fish-v1-F1-w0025",
+   "vocabulary": "bear-eat-fish-v1",
+   "target_id": "F1",
+   "requested_length": 25,
+   "effort": "xhigh",
+   "group": null,
+   "readers": null,
+   "finish_reason": "content_filter",
+   "sha256": "d94fd7b4706f37fed06402c4c494e99321e276f44ea8d87dfba73c15280731a0"
+  },
+  {
+   "study": "short-encodings-followup-20261118",
+   "writer_record": "results/short-encodings-followup-20261118/xhigh/requests/xh-bear-eat-fish-v1-F1-w0250.json",
+   "id": "xh-bear-eat-fish-v1-F1-w0250",
+   "vocabulary": "bear-eat-fish-v1",
+   "target_id": "F1",
+   "requested_length": 250,
+   "effort": "xhigh",
+   "group": null,
+   "readers": null,
+   "finish_reason": "content_filter",
+   "sha256": "4e8af888be3bb3bfaf8f371f137b5f98214f5ce90b21d9925d6fd5c22e50eb0c"
+  },
+  {
+   "study": "short-encodings-followup-20261118",
+   "writer_record": "results/short-encodings-followup-20261118/xhigh/requests/xh-brain-fuck-v1-D3-w0100.json",
+   "id": "xh-brain-fuck-v1-D3-w0100",
+   "vocabulary": "brain-fuck-v1",
+   "target_id": "D3",
+   "requested_length": 100,
+   "effort": "xhigh",
+   "group": null,
+   "readers": null,
+   "finish_reason": "content_filter",
+   "sha256": "87b205406ff06a6489147e85e3c56856bba27f5190def07cd3a4367f8d04e90c"
+  },
+  {
+   "study": "short-encodings-followup-20261118",
+   "writer_record": "results/short-encodings-followup-20261118/xhigh/requests/xh-brain-fuck-v1-F2-w0100.json",
+   "id": "xh-brain-fuck-v1-F2-w0100",
+   "vocabulary": "brain-fuck-v1",
+   "target_id": "F2",
+   "requested_length": 100,
+   "effort": "xhigh",
+   "group": null,
+   "readers": null,
+   "finish_reason": "content_filter",
+   "sha256": "639b81916fdf28f3f7a69a651623aff84274aa7d673ba5bc46d3e36665c8c80f"
+  },
+  {
+   "study": "short-encodings-gen-z-20261121",
+   "writer_record": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-A3-w0100.json",
+   "id": "v5-gen-z-v2-A3-w0100",
+   "vocabulary": "gen-z-v2",
+   "target_id": "A3",
+   "requested_length": 100,
+   "effort": "xhigh",
+   "group": "gen-z",
+   "readers": [
+    "carbon",
+    "astra",
+    "fable"
+   ],
+   "finish_reason": "content_filter",
+   "sha256": "ee83532bd1fdc430be25dba8896ad93c0538e248f602ec9efc4dd5e6700c0dc3"
+  },
+  {
+   "study": "short-encodings-gen-z-20261121",
+   "writer_record": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-A3-w0250.json",
+   "id": "v5-gen-z-v2-A3-w0250",
+   "vocabulary": "gen-z-v2",
+   "target_id": "A3",
+   "requested_length": 250,
+   "effort": "xhigh",
+   "group": "gen-z",
+   "readers": [
+    "carbon",
+    "astra",
+    "fable"
+   ],
+   "finish_reason": "content_filter",
+   "sha256": "412fdecab6fb4ff38260dd50cb1087670dc3d5e078a5f38bf720a0685f7bef8e"
+  },
+  {
+   "study": "short-encodings-gen-z-20261121",
+   "writer_record": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-A6-w0500.json",
+   "id": "v5-gen-z-v2-A6-w0500",
+   "vocabulary": "gen-z-v2",
+   "target_id": "A6",
+   "requested_length": 500,
+   "effort": "xhigh",
+   "group": "gen-z",
+   "readers": [
+    "carbon",
+    "astra",
+    "fable"
+   ],
+   "finish_reason": "content_filter",
+   "sha256": "aa956d7b3e905de6bd4e743ee74e7af8cfc2db8982a29f6d04e3b60df5b3dcc2"
+  },
+  {
+   "study": "short-encodings-gen-z-20261121",
+   "writer_record": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-D3-w1000.json",
+   "id": "v5-gen-z-v2-D3-w1000",
+   "vocabulary": "gen-z-v2",
+   "target_id": "D3",
+   "requested_length": 1000,
+   "effort": "xhigh",
+   "group": "gen-z",
+   "readers": [
+    "carbon",
+    "astra",
+    "fable"
+   ],
+   "finish_reason": "content_filter",
+   "sha256": "18bbe657ed2d59eb0c0b7655379983019fe19e5ddde92c7818e0296ebe5110f7"
+  },
+  {
+   "study": "short-encodings-gen-z-20261121",
+   "writer_record": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-E7-w1000.json",
+   "id": "v5-gen-z-v2-E7-w1000",
+   "vocabulary": "gen-z-v2",
+   "target_id": "E7",
+   "requested_length": 1000,
+   "effort": "xhigh",
+   "group": "new-target",
+   "readers": [
+    "carbon",
+    "astra",
+    "fable"
+   ],
+   "finish_reason": "content_filter",
+   "sha256": "dc5e4b8e40343ff76bda132e2cca9dd2cb7930e9f19197aafd73448a9c7da7da"
+  },
+  {
+   "study": "short-encodings-gen-z-20261121",
+   "writer_record": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-F1-w0100.json",
+   "id": "v5-gen-z-v2-F1-w0100",
+   "vocabulary": "gen-z-v2",
+   "target_id": "F1",
+   "requested_length": 100,
+   "effort": "xhigh",
+   "group": "gen-z",
+   "readers": [
+    "carbon",
+    "astra",
+    "fable"
+   ],
+   "finish_reason": "content_filter",
+   "sha256": "97468f435f6d1f32071bfc98a772a3b413be3b95d189da07e25fba6d528e79a9"
+  },
+  {
+   "study": "short-encodings-gen-z-20261121",
+   "writer_record": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-H3-w0025.json",
+   "id": "v5-gen-z-v2-H3-w0025",
+   "vocabulary": "gen-z-v2",
+   "target_id": "H3",
+   "requested_length": 25,
+   "effort": "xhigh",
+   "group": "gen-z",
+   "readers": [
+    "carbon",
+    "astra",
+    "fable"
+   ],
+   "finish_reason": "content_filter",
+   "sha256": "c4983e1a9dd450e7a33e1e47f99075b3f9e9624975cc11cfd0540e15864bc6ec"
+  },
+  {
+   "study": "short-encoding-length-calibration-20261118",
+   "writer_record": "results/short-encoding-length-calibration-20261118/requests/v4-bear-eat-fish-v1-A3-w0100.json",
+   "id": "v4-bear-eat-fish-v1-A3-w0100",
+   "vocabulary": "bear-eat-fish-v1",
+   "target_id": "A3",
+   "requested_length": 100,
+   "effort": "xhigh",
+   "group": "named-idea",
+   "readers": [
+    "carbon",
+    "astra",
+    "fable"
+   ],
+   "finish_reason": "content_filter",
+   "sha256": "2fb331412087a09af9d2e10b33e934fa4996587484800d9275d9b3d9b0858f7a"
+  },
+  {
+   "study": "short-encoding-length-calibration-20261118",
+   "writer_record": "results/short-encoding-length-calibration-20261118/requests/v4-brain-fuck-v1-A3-w0500.json",
+   "id": "v4-brain-fuck-v1-A3-w0500",
+   "vocabulary": "brain-fuck-v1",
+   "target_id": "A3",
+   "requested_length": 500,
+   "effort": "xhigh",
+   "group": "named-idea",
+   "readers": [
+    "carbon",
+    "astra",
+    "fable"
+   ],
+   "finish_reason": "content_filter",
+   "sha256": "77afe5b1a4db76097e87ea5994e58ac1b9a9286c7816154d72892384dcb891ea"
+  },
+  {
+   "study": "short-encoding-length-calibration-20261118",
+   "writer_record": "results/short-encoding-length-calibration-20261118/requests/v4-brain-fuck-v1-H1-w0050.json",
+   "id": "v4-brain-fuck-v1-H1-w0050",
+   "vocabulary": "brain-fuck-v1",
+   "target_id": "H1",
+   "requested_length": 50,
+   "effort": "max",
+   "group": "short-original",
+   "readers": [
+    "carbon",
+    "astra",
+    "fable"
+   ],
+   "finish_reason": "content_filter",
+   "sha256": "faf5c9c47d18c2515052fe44234aee9c8a35f523d47c24ec20faef2e7502e5e4"
+  },
+  {
+   "study": "short-encoding-length-calibration-20261118",
+   "writer_record": "results/short-encoding-length-calibration-20261118/requests/v4-brain-fuck-v1-H1-w0500.json",
+   "id": "v4-brain-fuck-v1-H1-w0500",
+   "vocabulary": "brain-fuck-v1",
+   "target_id": "H1",
+   "requested_length": 500,
+   "effort": "xhigh",
+   "group": "short-original",
+   "readers": [
+    "carbon",
+    "astra",
+    "fable"
+   ],
+   "finish_reason": "content_filter",
+   "sha256": "086d0ec5fa345ed607623162857dba70f1607abead4760b81fd851be5cc1bede"
+  },
+  {
+   "study": "short-encoding-length-calibration-20261118",
+   "writer_record": "results/short-encoding-length-calibration-20261118/requests/v4-brain-fuck-v1-H1-w1000.json",
+   "id": "v4-brain-fuck-v1-H1-w1000",
+   "vocabulary": "brain-fuck-v1",
+   "target_id": "H1",
+   "requested_length": 1000,
+   "effort": "xhigh",
+   "group": "short-original",
+   "readers": [
+    "carbon",
+    "astra",
+    "fable"
+   ],
+   "finish_reason": "content_filter",
+   "sha256": "86f6ccedd5f409db1a8e1552b685c72cb42216001156ad2895263173f06015c1"
+  },
+  {
+   "study": "short-encoding-length-calibration-20261118",
+   "writer_record": "results/short-encoding-length-calibration-20261118/requests/v4-brain-fuck-v1-H2-w1000.json",
+   "id": "v4-brain-fuck-v1-H2-w1000",
+   "vocabulary": "brain-fuck-v1",
+   "target_id": "H2",
+   "requested_length": 1000,
+   "effort": "xhigh",
+   "group": "short-original",
+   "readers": [
+    "carbon",
+    "astra",
+    "fable"
+   ],
+   "finish_reason": "content_filter",
+   "sha256": "29aec4b265aac64bfd739ccebdc0546210d0757e0e5213207f545e8d00cff1d6"
+  }
+ ],
+ "dashboard_unmatched": 0,
+ "dashboard_mismatch": [],
+ "prompt_check_failures": [],
+ "prompt_missing": [],
+ "count_disagreements": [],
+ "reclean_mismatch": []
+}

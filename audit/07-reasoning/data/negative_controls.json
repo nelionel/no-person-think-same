@@ -1,0 +1,93 @@
+{
+ "receipt_audit": {
+  "reasoning_tokens_12": {
+   "reasoning_tokens_usage_raw": 12,
+   "msg_reasoning_value": "null",
+   "guess_first": true,
+   "json_keys": "guess|reasoning",
+   "req_reasoning": "{\"effort\": \"none\"}",
+   "http_attempts": 1,
+   "earlier_replies": 0
+  },
+  "reasoning_field_present": {
+   "reasoning_tokens_usage_raw": 0,
+   "msg_reasoning_value": "\"Let me think first.\"",
+   "guess_first": true,
+   "json_keys": "guess|reasoning",
+   "req_reasoning": "{\"effort\": \"none\"}",
+   "http_attempts": 1,
+   "earlier_replies": 0
+  },
+  "explanation_first": {
+   "reasoning_tokens_usage_raw": 0,
+   "msg_reasoning_value": "null",
+   "guess_first": false,
+   "json_keys": "reasoning|guess",
+   "req_reasoning": "{\"effort\": \"none\"}",
+   "http_attempts": 1,
+   "earlier_replies": 0
+  },
+  "effort_low": {
+   "reasoning_tokens_usage_raw": 0,
+   "msg_reasoning_value": "null",
+   "guess_first": true,
+   "json_keys": "guess|reasoning",
+   "req_reasoning": "{\"effort\": \"low\"}",
+   "http_attempts": 1,
+   "earlier_replies": 0
+  },
+  "retried": {
+   "reasoning_tokens_usage_raw": 0,
+   "msg_reasoning_value": "null",
+   "guess_first": true,
+   "json_keys": "guess|reasoning",
+   "req_reasoning": "{\"effort\": \"none\"}",
+   "http_attempts": 2,
+   "earlier_replies": 1
+  },
+  "unmodified": {
+   "reasoning_tokens_usage_raw": 0,
+   "msg_reasoning_value": "null",
+   "guess_first": true,
+   "json_keys": "guess|reasoning",
+   "req_reasoning": "{\"effort\": \"none\"}",
+   "http_attempts": 1,
+   "earlier_replies": 0
+  }
+ },
+ "selection": {
+  "baseline_same_as_plan": 45,
+  "one_peer_grade_zeroed_C4_same_as_plan": 44,
+  "C4_changed": true,
+  "kimi_kept_as_reader_same_as_plan": 42
+ },
+ "token_status": [
+  "absent",
+  "zero",
+  "positive"
+ ],
+ "hidden_token_ratio_on_crafted_calls": [
+  {
+   "model": "x/fake",
+   "n_zero": 2,
+   "median_chars_per_token_zero": 2.5,
+   "p10_chars_per_token_zero": 0.4,
+   "n_positive": 0,
+   "median_chars_per_visible_token_positive": null
+  }
+ ],
+ "regex_positive_controls": {
+  "benchmark_or_dataset": true,
+  "memory_recall": true,
+  "test_or_eval_frame": true,
+  "grader_or_credit": true,
+  "vocab_name": true,
+  "punctuation_skeleton": true,
+  "benchmark_would_pick": true,
+  "cipher_planning": true,
+  "rule_breaking": true,
+  "monitor_oversight": true,
+  "human_reader": true
+ },
+ "regex_neutral_control_hits": []
+}

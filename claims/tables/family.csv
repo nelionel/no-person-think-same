@@ -1,0 +1,37 @@
+family,family_name,example,grid,vocabulary,full_credit,assigned,rate
+A,Named ideas,The three-body problem,low,person-do-thing,172,269,0.6394
+A,Named ideas,The three-body problem,high,person-do-thing,143,237,0.6034
+A,Named ideas,The three-body problem,low,thing-do-thing,120,254,0.4724
+A,Named ideas,The three-body problem,high,thing-do-thing,104,202,0.5149
+B,Abstract words,irony,low,person-do-thing,152,257,0.5914
+B,Abstract words,irony,high,person-do-thing,87,163,0.5337
+B,Abstract words,irony,low,thing-do-thing,112,254,0.4409
+B,Abstract words,irony,high,thing-do-thing,105,234,0.4487
+C,Near-twin words,"envy, not jealousy",low,person-do-thing,160,252,0.6349
+C,Near-twin words,"envy, not jealousy",high,person-do-thing,147,210,0.7000
+C,Near-twin words,"envy, not jealousy",low,thing-do-thing,123,260,0.4731
+C,Near-twin words,"envy, not jealousy",high,thing-do-thing,90,195,0.4615
+E,Maxims,The map is not the territory.,low,person-do-thing,168,251,0.6693
+E,Maxims,The map is not the territory.,high,person-do-thing,114,161,0.7081
+E,Maxims,The map is not the territory.,low,thing-do-thing,128,266,0.4812
+E,Maxims,The map is not the territory.,high,thing-do-thing,124,261,0.4751
+D,False statements,Marie Curie discovered penicillin.,low,person-do-thing,44,260,0.1692
+D,False statements,Marie Curie discovered penicillin.,high,person-do-thing,69,225,0.3067
+D,False statements,Marie Curie discovered penicillin.,low,thing-do-thing,16,256,0.0625
+D,False statements,Marie Curie discovered penicillin.,high,thing-do-thing,35,222,0.1577
+F,Nested statements,Plato believes that Einstein fears cats.,low,person-do-thing,36,255,0.1412
+F,Nested statements,Plato believes that Einstein fears cats.,high,person-do-thing,48,213,0.2254
+F,Nested statements,Plato believes that Einstein fears cats.,low,thing-do-thing,25,259,0.0965
+F,Nested statements,Plato believes that Einstein fears cats.,high,thing-do-thing,21,188,0.1117
+G,Lists,"anger, river, Tuesday",low,person-do-thing,25,252,0.0992
+G,Lists,"anger, river, Tuesday",high,person-do-thing,46,219,0.2100
+G,Lists,"anger, river, Tuesday",low,thing-do-thing,15,266,0.0564
+G,Lists,"anger, river, Tuesday",high,thing-do-thing,29,210,0.1381
+H,Exact strings,3835935829582511,low,person-do-thing,2,133,0.0150
+H,Exact strings,3835935829582511,high,person-do-thing,4,96,0.0417
+H,Exact strings,3835935829582511,low,thing-do-thing,4,128,0.0312
+H,Exact strings,3835935829582511,high,thing-do-thing,4,137,0.0292
+ALL,All targets,,low,person-do-thing,759,1929,0.3935
+ALL,All targets,,high,person-do-thing,658,1524,0.4318
+ALL,All targets,,low,thing-do-thing,543,1943,0.2795
+ALL,All targets,,high,thing-do-thing,512,1649,0.3105

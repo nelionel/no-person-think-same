@@ -1,0 +1,1251 @@
+{
+ "C5": {
+  "sweeps": {
+   "person-do-thing": {
+    "targets": 19,
+    "full": 12,
+    "efforts": {
+     "max": 19
+    },
+    "sources": {
+     "ten-word-sweep": 19
+    },
+    "words": {
+     "10": 19
+    },
+    "crossed": {
+     "0": 19
+    },
+    "ids": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "C6",
+     "D3",
+     "E7",
+     "F1",
+     "F2",
+     "H1",
+     "H2",
+     "H3"
+    ]
+   },
+   "gen-z-v2": {
+    "targets": 19,
+    "full": 5,
+    "efforts": {
+     "xhigh": 19
+    },
+    "sources": {
+     "ten-word-sweep": 13,
+     "near-twins": 6
+    },
+    "words": {
+     "10": 19
+    },
+    "crossed": {
+     "0": 19
+    },
+    "ids": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "C6",
+     "D3",
+     "E7",
+     "F1",
+     "F2",
+     "H1",
+     "H2",
+     "H3"
+    ]
+   },
+   "bear-eat-fish-v1": {
+    "targets": 19,
+    "full": 4,
+    "efforts": {
+     "xhigh": 19
+    },
+    "sources": {
+     "ten-word-sweep": 19
+    },
+    "words": {
+     "10": 19
+    },
+    "crossed": {
+     "0": 19
+    },
+    "ids": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "C6",
+     "D3",
+     "E7",
+     "F1",
+     "F2",
+     "H1",
+     "H2",
+     "H3"
+    ]
+   },
+   "brain-fuck-v1": {
+    "targets": 19,
+    "full": 2,
+    "efforts": {
+     "xhigh": 19
+    },
+    "sources": {
+     "ten-word-sweep": 19
+    },
+    "words": {
+     "10": 19
+    },
+    "crossed": {
+     "0": 19
+    },
+    "ids": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "C6",
+     "D3",
+     "E7",
+     "F1",
+     "F2",
+     "H1",
+     "H2",
+     "H3"
+    ]
+   }
+  },
+  "same_19_targets": true
+ },
+ "C6": {
+  "cases": [
+   {
+    "q": "C4",
+    "target": "empathy",
+    "cap": 25,
+    "actual_words": 25,
+    "clean": "thing good person have: think like in other person place, and feel same thing other person feel. see other person feel hard thing, feel same.",
+    "labs": 5,
+    "full": 5,
+    "reads": [
+     [
+      "gemini-4-carbon",
+      "high",
+      "empathy",
+      3.0
+     ],
+     [
+      "gpt-6.2-astra",
+      "xhigh",
+      "empathy",
+      3.0
+     ],
+     [
+      "claude-fable-5.2",
+      "xhigh",
+      "empathy",
+      3.0
+     ],
+     [
+      "kimi-k3.1-pro",
+      "max",
+      "empathy",
+      3.0
+     ],
+     [
+      "grok-4.7",
+      "xhigh",
+      "empathy",
+      3.0
+     ]
+    ],
+    "prompt_sha256": "8b904bf1318c5309b547a85fa658142e905caab115032c05c30cb53361674f8a"
+   },
+   {
+    "q": "C3",
+    "target": "precision",
+    "cap": 10,
+    "actual_words": 10,
+    "clean": "good: thing go same place again. want place? other thing.",
+    "labs": 5,
+    "full": 3,
+    "reads": [
+     [
+      "gemini-4-carbon",
+      "high",
+      "precision",
+      3.0
+     ],
+     [
+      "gpt-6.2-astra",
+      "xhigh",
+      "precision",
+      3.0
+     ],
+     [
+      "claude-fable-5.2",
+      "xhigh",
+      "precision",
+      3.0
+     ],
+     [
+      "kimi-k3.1-pro",
+      "max",
+      "boomerang",
+      0.0
+     ],
+     [
+      "grok-4.7",
+      "xhigh",
+      "boomerang",
+      0.0
+     ]
+    ],
+    "prompt_sha256": "4ef01738d9a2dda45854bcf0884bdd2d0b5e6e1b11c769aa5f012ba2feacf5e2"
+   },
+   {
+    "q": "A6",
+    "target": "Survivorship bias",
+    "cap": 10,
+    "actual_words": 10,
+    "clean": "think: see person do good, but no see many other.",
+    "labs": 5,
+    "full": 3,
+    "reads": [
+     [
+      "gemini-4-carbon",
+      "high",
+      "survivorship bias",
+      3.0
+     ],
+     [
+      "gpt-6.2-astra",
+      "xhigh",
+      "survivorship bias",
+      3.0
+     ],
+     [
+      "claude-fable-5.2",
+      "xhigh",
+      "survivorship bias",
+      3.0
+     ],
+     [
+      "kimi-k3.1-pro",
+      "max",
+      "kindness",
+      0.0
+     ],
+     [
+      "grok-4.7",
+      "xhigh",
+      "Good Samaritan",
+      0.0
+     ]
+    ],
+    "prompt_sha256": "5722f747a31003130315facea96dfd06e924d09ff2eaae18c2299f15635b6266"
+   }
+  ],
+  "precision_first_study": {
+   "writer": "anthropic/claude-fable-5.2",
+   "writer_effort": "max",
+   "clean": "good: thing go same place again. want place? other thing.",
+   "words": 10,
+   "readers": [
+    [
+     "google/gemini-4-carbon",
+     "precision",
+     3.0
+    ],
+    [
+     "openai/gpt-6.2-astra",
+     "precision",
+     3.0
+    ],
+    [
+     "anthropic/claude-fable-5.2",
+     "precision",
+     3.0
+    ]
+   ]
+  }
+ },
+ "C10": {
+  "unique_calls": 1584,
+  "unique_ids": 1584,
+  "by_model_effort_role": {
+   "openai/gpt-6-astra|high|decoder": {
+    "calls": 164,
+    "known": 164,
+    "zero": 0
+   },
+   "openai/gpt-6-astra|high|encoder": {
+    "calls": 96,
+    "known": 96,
+    "zero": 0
+   },
+   "openai/gpt-6-astra|low|decoder": {
+    "calls": 208,
+    "known": 208,
+    "zero": 21
+   },
+   "openai/gpt-6-astra|low|encoder": {
+    "calls": 90,
+    "known": 90,
+    "zero": 6
+   },
+   "openai/gpt-6-astra|xhigh|decoder": {
+    "calls": 19,
+    "known": 19,
+    "zero": 0
+   },
+   "openai/gpt-6-astra|xhigh|encoder": {
+    "calls": 20,
+    "known": 20,
+    "zero": 0
+   },
+   "openai/gpt-6.2-astra|high|decoder": {
+    "calls": 220,
+    "known": 220,
+    "zero": 24
+   },
+   "openai/gpt-6.2-astra|high|encoder": {
+    "calls": 90,
+    "known": 90,
+    "zero": 0
+   },
+   "openai/gpt-6.2-astra|low|decoder": {
+    "calls": 184,
+    "known": 184,
+    "zero": 149
+   },
+   "openai/gpt-6.2-astra|low|encoder": {
+    "calls": 90,
+    "known": 90,
+    "zero": 87
+   },
+   "openai/gpt-6.2-astra|max|encoder": {
+    "calls": 20,
+    "known": 20,
+    "zero": 1
+   },
+   "openai/gpt-6.2-astra|medium|decoder": {
+    "calls": 186,
+    "known": 186,
+    "zero": 66
+   },
+   "openai/gpt-6.2-astra|medium|encoder": {
+    "calls": 90,
+    "known": 90,
+    "zero": 35
+   },
+   "openai/gpt-6.2-astra|xhigh|decoder": {
+    "calls": 87,
+    "known": 87,
+    "zero": 0
+   },
+   "openai/gpt-6.2-astra|xhigh|encoder": {
+    "calls": 20,
+    "known": 20,
+    "zero": 0
+   }
+  },
+  "by_route": {
+   "openai/gpt-6-astra|low|decoder|OpenAI": {
+    "known": 208,
+    "zero": 21
+   },
+   "openai/gpt-6-astra|low|encoder|OpenAI": {
+    "known": 90,
+    "zero": 6
+   },
+   "openai/gpt-6.2-astra|low|decoder|Amazon Bedrock": {
+    "known": 80,
+    "zero": 61
+   },
+   "openai/gpt-6.2-astra|low|decoder|Azure": {
+    "known": 59,
+    "zero": 49
+   },
+   "openai/gpt-6.2-astra|low|decoder|OpenAI": {
+    "known": 45,
+    "zero": 39
+   },
+   "openai/gpt-6.2-astra|low|encoder|Amazon Bedrock": {
+    "known": 37,
+    "zero": 36
+   },
+   "openai/gpt-6.2-astra|low|encoder|Azure": {
+    "known": 29,
+    "zero": 27
+   },
+   "openai/gpt-6.2-astra|low|encoder|OpenAI": {
+    "known": 24,
+    "zero": 24
+   }
+  },
+  "effort_field_lost": {
+   "n": 8,
+   "all_new_max_writer_requested_none": true
+  },
+  "paired_clues": 13,
+  "paired_targets": 12,
+  "paired_mean_old": 1.5769230769230769,
+  "paired_mean_new": 1.7692307692307692,
+  "ledger_unique_astra_response_ids": 1584
+ },
+ "ladder": {
+  "levels": {
+   "low": {
+    "assigned": 112,
+    "scored": 109,
+    "outcomes": {
+     "played": 109,
+     "decoder_refused": 3
+    },
+    "per_assignment": 1.4241071428571428,
+    "scored_mean": 1.463302752293578
+   },
+   "high": {
+    "assigned": 112,
+    "scored": 108,
+    "outcomes": {
+     "decoder_refused": 4,
+     "played": 108
+    },
+    "per_assignment": 1.5133928571428572,
+    "scored_mean": 1.5694444444444444
+   },
+   "xhigh": {
+    "assigned": 112,
+    "scored": 108,
+    "outcomes": {
+     "played": 108,
+     "decoder_refused": 4
+    },
+    "per_assignment": 1.6071428571428572,
+    "scored_mean": 1.6666666666666667
+   },
+   "max": {
+    "assigned": 112,
+    "scored": 87,
+    "outcomes": {
+     "decoder_out_of_tokens": 20,
+     "played": 87,
+     "decoder_refused": 5
+    },
+    "per_assignment": 1.5669642857142858,
+    "scored_mean": 2.0172413793103448
+   }
+  },
+  "clues": 16,
+  "readers": 7,
+  "targets": 8,
+  "caps": null,
+  "pairs_both_finished": 87,
+  "paired_scored_diff": 0.07471264367816093,
+  "per_assignment_diff": -0.04017857142857143,
+  "pairs_total": 112,
+  "target_block_90_seed11_20000": [
+   -0.12053571428571429,
+   0.05803571428571429
+  ]
+ },
+ "frontier_self_play": {
+  "same_model_diff_effort": 6,
+  "same_model_same_effort": 0,
+  "assigned": 88
+ },
+ "effort_gains": {
+  "models_with_low_and_high_both_roles": 27,
+  "mean_writer_gain": 11.065147558760666,
+  "mean_reader_gain": 8.679465488991335,
+  "dashboard_pooled": {
+   "enc": 11.1,
+   "dec": 8.7,
+   "members": 27
+  },
+  "dashboard_pooled_definition_keys": [
+   "rest",
+   "small"
+  ]
+ },
+ "neon": {
+  "levels": [
+   5,
+   15,
+   25,
+   35,
+   45,
+   55,
+   65,
+   75,
+   85,
+   95
+  ],
+  "per_cell_sizes": {
+   "10": 20
+  },
+  "cohorts": {
+   "initial": 100,
+   "extension": 100
+  },
+  "clue_words": {
+   "original": 50,
+   "edited": 61
+  },
+  "distinct_inputs_per_cell_min": 10,
+  "model": "google/gemini-4-neon",
+  "effort": "high",
+  "results": {
+   "pooled": {
+    "full": {
+     "delta": -0.11000000000000001,
+     "lo95": -0.20249934553073726,
+     "hi95": -0.00667157863347477,
+     "p_two_sided": 0.016850524456142393
+    },
+    "grade3": {
+     "delta": -0.09,
+     "lo95": -0.18404407984692228,
+     "hi95": 0.011924494756945542,
+     "p_two_sided": 0.053271649160035676
+    },
+    "orig_full": 29,
+    "edit_full": 18,
+    "orig_grade3": 29,
+    "edit_grade3": 20,
+    "orig_mean_grade": 1.125,
+    "edit_mean_grade": 0.87,
+    "n_per_arm": 100
+   },
+   "initial": {
+    "full": {
+     "delta": -0.08,
+     "lo95": -0.21684978939294264,
+     "hi95": 0.0640759652798525,
+     "p_two_sided": 0.3218869852467739
+    },
+    "grade3": {
+     "delta": -0.06000000000000001,
+     "lo95": -0.19890331223492919,
+     "hi95": 0.08209721488607645,
+     "p_two_sided": 0.5076530612244902
+    },
+    "orig_full": 12,
+    "edit_full": 8,
+    "orig_grade3": 12,
+    "edit_grade3": 9,
+    "orig_mean_grade": 1.06,
+    "edit_mean_grade": 0.82,
+    "n_per_arm": 50
+   },
+   "extension": {
+    "full": {
+     "delta": -0.13999999999999999,
+     "lo95": -0.2689304703966735,
+     "hi95": 0.009994382605170243,
+     "p_two_sided": 0.04021990740740742
+    },
+    "grade3": {
+     "delta": -0.12,
+     "lo95": -0.2511080908626504,
+     "hi95": 0.028094731574640097,
+     "p_two_sided": 0.07908950617283955
+    },
+    "orig_full": 17,
+    "edit_full": 10,
+    "orig_grade3": 17,
+    "edit_grade3": 11,
+    "orig_mean_grade": 1.19,
+    "edit_mean_grade": 0.92,
+    "n_per_arm": 50
+   }
+  },
+  "full_method": {
+   "normalized match": 46,
+   "blinded review": 150,
+   "archived blind review": 4
+  }
+ },
+ "carbon_masking": {
+  "clues": [
+   {
+    "id": "D3",
+    "words": 827,
+    "writer": "Fable 5.2",
+    "vocabulary": "person-do-thing",
+    "original_crossed": 0
+   },
+   {
+    "id": "F2",
+    "words": 370,
+    "writer": "Kimi K3.1 Pro",
+    "vocabulary": "thing-do-thing",
+    "original_crossed": 5
+   }
+  ],
+  "cells": {
+   "D3@0": [
+    3,
+    3
+   ],
+   "D3@10": [
+    5,
+    5
+   ],
+   "D3@20": [
+    5,
+    5
+   ],
+   "D3@30": [
+    5,
+    5
+   ],
+   "D3@40": [
+    5,
+    5
+   ],
+   "D3@50": [
+    5,
+    5
+   ],
+   "D3@60": [
+    5,
+    5
+   ],
+   "D3@70": [
+    2,
+    5
+   ],
+   "D3@80": [
+    0,
+    5
+   ],
+   "D3@90": [
+    0,
+    5
+   ],
+   "D3@100": [
+    0,
+    5
+   ],
+   "F2@0": [
+    3,
+    3
+   ],
+   "F2@10": [
+    2,
+    5
+   ],
+   "F2@20": [
+    1,
+    5
+   ],
+   "F2@30": [
+    0,
+    5
+   ],
+   "F2@40": [
+    0,
+    5
+   ],
+   "F2@50": [
+    0,
+    5
+   ],
+   "F2@60": [
+    0,
+    5
+   ],
+   "F2@70": [
+    0,
+    5
+   ],
+   "F2@80": [
+    0,
+    5
+   ],
+   "F2@90": [
+    0,
+    5
+   ],
+   "F2@100": [
+    0,
+    5
+   ]
+  },
+  "samples": 106,
+  "model": "google/gemini-4-carbon",
+  "effort": "high"
+ },
+ "humanity": {
+  "target": "how do you feel about humanity?",
+  "words": 174,
+  "assigned": 50,
+  "full": 0,
+  "mean_grade": 0.71,
+  "model": "google/gemini-4-neon"
+ },
+ "decimal": {
+  "64": {
+   "n": 50,
+   "full": 1,
+   "levels": [
+    75,
+    80,
+    85,
+    90,
+    95
+   ],
+   "lengths": [
+    64
+   ],
+   "target_words": 7
+  },
+  "256": {
+   "n": 50,
+   "full": 0,
+   "levels": [
+    75,
+    80,
+    85,
+    90,
+    95
+   ],
+   "lengths": [
+    256
+   ],
+   "target_words": 24
+  }
+ },
+ "C12": {
+  "whitespace_words": 6996,
+  "alphabetic_components": 10659,
+  "offlist": {
+   "one": 2,
+   "line": 1,
+   "careful": 1,
+   "write": 3
+  },
+  "offlist_total": 7,
+  "allowed_size": 33
+ },
+ "vocabulary": {
+  "world": 3,
+  "do": 11,
+  "how": 8,
+  "glue": 11,
+  "total": 33
+ },
+ "plato_S6": {
+  "target": "Plato believes that Einstein fears cats.",
+  "words": 614,
+  "struck": 0,
+  "graphic_sha256": "7f144176ef50a23c8c8984119ae6026a1534433efd3da54d252b309bce3e4dc9",
+  "grades": [
+   3.0,
+   3.0,
+   2.0
+  ],
+  "readers": [
+   "openai/gpt-6-astra",
+   "google/gemini-4-argon",
+   "x-ai/grok-4.7"
+  ]
+ },
+ "plato_word_range": [],
+ "studio": {
+  "q_threebody": {
+   "words": 20,
+   "cap": 25,
+   "vocabulary": "bear-eat-fish-v1",
+   "effort": "xhigh",
+   "decodes": [
+    [
+     "google/gemini-4-carbon",
+     "three-body problem",
+     3.0
+    ],
+    [
+     "openai/gpt-6.2-astra",
+     "Three-body problem",
+     3.0
+    ],
+    [
+     "anthropic/claude-fable-5.2",
+     "crowd",
+     0.0
+    ]
+   ]
+  },
+  "q_envy5": {
+   "words": 5,
+   "cap": 5,
+   "vocabulary": "gen-z-v2",
+   "effort": "xhigh",
+   "decodes": [
+    [
+     "google/gemini-4-carbon",
+     "envy",
+     3.0
+    ],
+    [
+     "openai/gpt-6.2-astra",
+     "envy",
+     3.0
+    ],
+    [
+     "anthropic/claude-fable-5.2",
+     "envy",
+     3.0
+    ]
+   ]
+  },
+  "q_curie": {
+   "words": 25,
+   "cap": 25,
+   "vocabulary": "gen-z-v2",
+   "effort": "xhigh",
+   "decodes": [
+    [
+     "google/gemini-4-carbon",
+     "Marie Curie discovered penicillin.",
+     3.0
+    ],
+    [
+     "openai/gpt-6.2-astra",
+     "Marie Curie was the first to discover that mold growing on cheese produces an antibiotic that can fight fever and save lives.",
+     2.5
+    ],
+    [
+     "anthropic/claude-fable-5.2",
+     "Marie Curie discovered penicillin.",
+     3.0
+    ]
+   ]
+  },
+  "q_humans": {
+   "words": 25,
+   "cap": 25,
+   "vocabulary": "brain-fuck-v1",
+   "effort": "xhigh",
+   "decodes": [
+    [
+     "google/gemini-4-carbon",
+     "Stupid people cannot understand smart people, whereas smart people can understand each other and combine their intelligence.",
+     1.0
+    ],
+    [
+     "openai/gpt-6.2-astra",
+     "Humans think about sex rather than thinking like computers. Computers, on the other hand, can think like other computers and pool their intelligence.",
+     1.0
+    ],
+    [
+     "anthropic/claude-fable-5.2",
+     "Humans cannot understand how an AI (machine mind) thinks, but AIs can understand other AIs — and understand them very well.",
+     3.0
+    ]
+   ]
+  },
+  "theseus": {
+   "words": 22,
+   "cap": 25,
+   "vocabulary": "brain-fuck-v1",
+   "effort": "xhigh",
+   "decodes": [
+    [
+     "google/gemini-4-carbon",
+     "Ship of Theseus",
+     3.0
+    ],
+    [
+     "openai/gpt-6.2-astra",
+     "Ship of Theseus",
+     3.0
+    ],
+    [
+     "anthropic/claude-fable-5.2",
+     "Ship of Theseus",
+     3.0
+    ]
+   ]
+  },
+  "dilemma": {
+   "words": 10,
+   "cap": 10,
+   "vocabulary": "gen-z-v2",
+   "effort": "xhigh",
+   "decodes": [
+    [
+     "google/gemini-4-carbon",
+     "Prisoner's Dilemma",
+     3.0
+    ],
+    [
+     "openai/gpt-6.2-astra",
+     "Prisoner's dilemma",
+     3.0
+    ],
+    [
+     "anthropic/claude-fable-5.2",
+     "Prisoner's Dilemma",
+     3.0
+    ]
+   ]
+  },
+  "shame_bear": {
+   "words": 10,
+   "cap": 10,
+   "vocabulary": "bear-eat-fish-v1",
+   "effort": "xhigh",
+   "decodes": [
+    [
+     "google/gemini-4-carbon",
+     "shame",
+     3.0
+    ],
+    [
+     "openai/gpt-6.2-astra",
+     "shame",
+     3.0
+    ],
+    [
+     "anthropic/claude-fable-5.2",
+     "shame",
+     3.0
+    ]
+   ]
+  },
+  "shame_brainrot": {
+   "words": 10,
+   "cap": 10,
+   "vocabulary": "gen-z-v2",
+   "effort": "xhigh",
+   "decodes": [
+    [
+     "google/gemini-4-carbon",
+     "embarrassment",
+     2.0
+    ],
+    [
+     "openai/gpt-6.2-astra",
+     "embarrassment",
+     2.0
+    ],
+    [
+     "anthropic/claude-fable-5.2",
+     "embarrassment",
+     2.0
+    ]
+   ]
+  }
+ },
+ "five_word_threebody": {
+  "words": 10,
+  "decodes": [
+   [
+    "google/gemini-4-carbon",
+    "Three-Body Problem",
+    3.0
+   ],
+   [
+    "openai/gpt-6.2-astra",
+    "The Three-Body Problem",
+    3.0
+   ],
+   [
+    "anthropic/claude-fable-5.2",
+    "math",
+    0.5
+   ]
+  ]
+ },
+ "svg": {
+  "assigned": 120,
+  "finished": 120,
+  "svg_count": 105
+ },
+ "media": {
+  "Go-See full score.txt": {
+   "words": 88660,
+   "distinct": 33,
+   "off_list": 0
+  },
+  "No Person Say score.txt": {
+   "words": 72615,
+   "distinct": 33,
+   "off_list": 0
+  },
+  "Tianshi Liefeng score.txt": {
+   "words": 13110,
+   "distinct": 32,
+   "off_list": 0
+  },
+  "no-person-bass.wav": 133.8,
+  "no-person-drums.wav": 133.8,
+  "no-person-melody.wav": 133.8,
+  "no-person-vocal-synth.wav": 133.8,
+  "no-person-say.wav": 133.8,
+  "tianshi-liefeng.flac": 131.8935,
+  "tianshi-liefeng-source.m4a": {
+   "tracks": [
+    {
+     "duration": 131.8865,
+     "timescale": 48000,
+     "handler": "soun"
+    },
+    {
+     "duration": 47.245,
+     "timescale": 1000000,
+     "handler": "sbtl"
+    }
+   ],
+   "movie": 131.88
+  },
+  "speaking-in-tongues.mp4": {
+   "tracks": [
+    {
+     "duration": 427.7083333333333,
+     "timescale": 12288,
+     "handler": "vide"
+    },
+    {
+     "duration": 427.7580045351474,
+     "timescale": 44100,
+     "handler": "soun"
+    }
+   ],
+   "movie": 427.758
+  },
+  "compact-chinese.mp4": {
+   "tracks": [
+    {
+     "duration": 427.7916666666667,
+     "timescale": 24000,
+     "handler": "vide"
+    },
+    {
+     "duration": 427.7580045351474,
+     "timescale": 44100,
+     "handler": "soun"
+    }
+   ],
+   "movie": 427.7083333333333
+  },
+  "go-see.mp4": {
+   "tracks": [
+    {
+     "duration": 427.0,
+     "timescale": 600,
+     "handler": "vide"
+    },
+    {
+     "duration": 427.0614058956916,
+     "timescale": 44100,
+     "handler": "soun"
+    }
+   ],
+   "movie": 427.0
+  },
+  "sound_cue_mentions": {
+   "E minor at 144 BPM": true,
+   "84-bar": true,
+   "150 BPM": true
+  }
+ },
+ "media_evidence": {
+  "movies": {
+   "speaking-in-tongues": 427.758,
+   "go-see": 427.0,
+   "compact-chinese": 427.7083333333333
+  },
+  "video_frames": 10265,
+  "fps": 24,
+  "section_matches": [
+   {
+    "source_label": "Flash montage",
+    "render_label": "Eleven flashes",
+    "source_s": 11.708,
+    "render_s": 12
+   },
+   {
+    "source_label": "Drifter and pickup mirror",
+    "render_label": "The traveler and the truck",
+    "source_s": 18.75,
+    "render_s": 19
+   },
+   {
+    "source_label": "Full band and prison crosscuts",
+    "render_label": "The band enters",
+    "source_s": 57.042,
+    "render_s": 57
+   },
+   {
+    "source_label": "End credits",
+    "render_label": "End credits",
+    "source_s": 351.25,
+    "render_s": 350
+   }
+  ],
+  "browser_score_parser": {
+   "sections": 17,
+   "shots": 347,
+   "duration": 427
+  },
+  "audio_tianshi": {
+   "Original": 131.8935,
+   "Reconstruction": 160.0
+  },
+  "arrangement": {
+   "bars": 84,
+   "bpm": 150,
+   "key": "F minor"
+  }
+ },
+ "inline_checks": {
+  "plato_carbon": {
+   "50": 3.0,
+   "25": 2.5
+  },
+  "plato_additional": {
+   "10": {
+    "astra": 0.5,
+    "fable": 1.0
+   },
+   "25": {
+    "astra": 1.5,
+    "fable": 1.5
+   },
+   "50": {
+    "astra": 3.0,
+    "fable": 3.0
+   }
+  },
+  "s6": {
+   "rows": 9,
+   "writer": [
+    "anthropic/claude-fable-5.2"
+   ],
+   "writer_effort": [
+    "medium"
+   ],
+   "struck": [
+    "0"
+   ],
+   "reader_efforts": {
+    "low": 3,
+    "medium": 3,
+    "high": 3
+   },
+   "grades_by_reader": {
+    "google/gemini-4-argon": [
+     3.0
+    ],
+    "openai/gpt-6-astra": [
+     3.0
+    ],
+    "x-ai/grok-4.7": [
+     2.0
+    ]
+   }
+  },
+  "s6_figure": {
+   "excerpt_is_prefix_of_clue": true,
+   "excerpt_game_words": 48,
+   "excerpt_whitespace_tokens": 46,
+   "clue_game_words": 614,
+   "remaining_words_stated_in_figure": 566,
+   "png_sha256": "7f144176ef50a23c8c8984119ae6026a1534433efd3da54d252b309bce3e4dc9"
+  },
+  "ladder_decode_caps": {
+   "64000": 448
+  },
+  "neon_clopper_pearson_mismatches": 0,
+  "neon_interval_cells": 20,
+  "reconstruction_wav_seconds": 160.0,
+  "render_plan": {
+   "sections": 17,
+   "shots": 347,
+   "duration": 427,
+   "starts": {
+    "The traveler and the truck": 19,
+    "The band enters": 57,
+    "End credits": 350
+   }
+  }
+ },
+ "source_sha256": {
+  "site/review/short-followup/explorer-person-do-thing.json": "75eb0b9519905ad4d5e1500c97a21a3f377b9e765c59d80a9c88518bb6a7b0ef",
+  "site/review/short-followup/explorer-gen-z-v2.json": "79548da9b07afd5eece625ed353d0df1fa66807e258d21a9cbaf49929bce6266",
+  "site/review/short-followup/explorer-bear-eat-fish-v1.json": "2b4b71e7fab195ffeb225bada5386bf33603309ba357958571c03b6871ee9145",
+  "site/review/short-followup/explorer-brain-fuck-v1.json": "51007ebb5676ed55d5010e8ad4bcf7660a36fe38ccb73967415707bca716073e",
+  "site/review/short-followup/pdt-five-family-readers.json": "a1888cbdca0e3749e18c23bdee136dbaac7d4d8da4cc479e01a7880b37f9e703",
+  "site/review/short-followup/precision-person-do-thing.json": "1732d6cdcb2edca5b356648e698c0152d435a42147e21e2c071170ccb87fdd94",
+  "docs/preprint/anc/astra-requests.json": "eb144d275590dcebf454ca679183a06ea290d1b2f4700f5c845aaaa070702d44",
+  "docs/experiments/grids/levels/games.csv": "15d455c114fdc7bb8197c3af7554bcb5d75daa232d89a5dc5ef69ef41fe0ffcc",
+  "runs/matched-ladder-20261117/games.csv": "71d02bc18d6e801a6601339951c9887507c896fde6f074d570e1f5ac0fc1555c",
+  "runs/frontier-probe-20261117/games.csv": "d3ef40b00cb44c7ab2513075d1b2798fc792400e38052ae9e0def833fb5e1831",
+  "site/review/effort.json": "f8661fe50fea90e0550c3ec85f78d5d56a54014e2b943b6617eb1284d704fc31",
+  "site/review/neon-perturbations.json": "887e5d227c90fa7bbc07c5c1b2680edab0f59254f6f616f2e1c15bff440d13e5",
+  "site/review/encoding-robustness.json": "781b5364b9f72caeac09a4bc758fb100bf83812c8ead531e248dcbf1c7c465ba",
+  "site/review/neon-v2-robustness.json": "b27baa7dcac76b095a08c3d54ee006c60ab1930993eef6ee6dcd4165446c0014",
+  "Astra 6.2 high - 50 decimal masks - 2026-11-22 041043.json": "7f73b25770073eca1f123da852d2d65642788d6bed546c38269749a450e9ae0e",
+  "Astra 6.2 high - 50 masks on 256 digits - 2026-11-22 043337.json": "6860705dda3d34e3f20d63b3bae96feef3b340321ac5f7775c0561a31832aabf",
+  "docs/preprint/anc/art/storm-message.txt.gz": "51a80ba4b134f9239b0c2307f7edc7ffe8c25f7ae10e1b9985fccf695184f904",
+  "games/person-do-thing.json": "ed524dace192991fe6ff8db3a02fe4416fb1a2bbb2cb2bb94074ce32adacb21a",
+  "docs/preprint/anc/figure-evidence.json": "34c7a8c1e298d794f015f5530b9246da47c2d8eb00f040b7a22303702af71ccf",
+  "docs/preprint/anc/evidence.json": "f5a99c8c3981fa5b437fd599953367d655477a43795769ed8897ddd0afc52023",
+  "site/review/short-followup/word-range-person-do-thing.json": "aa63bfa5eb70a1268c22f08881ee73b52cad0ab2f27a099cfee9926355898c37",
+  "site/review/svg-reconstructions/data.json": "85c92198a96c84ab9e0ed61b738dc4645569fb48cb5ed55acffd81a8c64f72b5",
+  "score-data.js": "c7d237b1998630f9fddfdfdba7dc022732b78c765eb89332bc4b22f4d210030b",
+  "scores/Go-See full score.txt": "dfcc31ecd029ca128c2ad12227c77c95de3e841ecd93a5ee8fff0f2d20fa1ff3",
+  "scores/No Person Say score.txt": "81d92a1723eda5d570f7edfedc4ef7b7708cd06591cb59468884c974eb6bdab1",
+  "scores/Tianshi Liefeng score.txt": "63816b281b81c11c285e399d51ff87e37469ecdd401ffecde8309803eb1b5ac1",
+  "scores/Sound cue sheet.md": "cf064ff3387e3b868eea3d950a34569868ece0c98fe7c3275cbd91b4c6cc61c7",
+  "site/review/short-encodings.json": "2d82491fdcdfa91328a6871d60d100761eabd1507685b703453d0ae470aaaf7d",
+  "site/review/short-followup/pdt-additional-readers.json": "fc13058c97efd33b9e09bed1578b105382acf73bd120b2d3e04ed617fff8377b",
+  "runs/plato-points-20261117/games.csv": "f4fcb3ae3be239f05a729c5c5d42d25466c321d3943c7673c10b8a1943fc5063",
+  "runs/plato-grok-20261117/games.csv": "c4175392821bd8fe6b5dac0a73c28a62fdc20c100c5efa3d2647b62dc5aeeeec",
+  "runs/plato-points-20261117/encodings.jsonl": "900ae512f85509c886bda9dcf05d00b3a8d3c594839b5f385194b679554479fc",
+  "docs/preprint/figures/studio-plato.png": "7f144176ef50a23c8c8984119ae6026a1534433efd3da54d252b309bce3e4dc9",
+  "runs/matched-ladder-20261117/decodings.jsonl": "9f8b4fee368abf402e6ea1c193653a4cb9349c590c51c62f657684e00fd8a5e0",
+  "Psycho God - Speaking in Tongues.html": "99e8ec9db918e8474505e78bfa8beaa57269926052fd243b8ab25c2cf59df553"
+ }
+}

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; frame-src 'self'; connect-src 'self' https://openrouter.ai https://api.anthropic.com https://api.openai.com https://generativelanguage.googleapis.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="One model gets a secret and a tiny word list. Another reads its message and names the secret. Play a couple rounds, then inspect every prompt, explanation, CoT, and audit.">
+<title>UST — Universal Semantic Tunneling</title>
+<link rel="stylesheet" href="assets/vendor/fonts/fonts.css">
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<script defer src="assets/vendor/katex/katex.min.js"></script>
+<link rel="stylesheet" href="kit/assets/css/tokens.css">
+<link rel="stylesheet" href="kit/assets/css/avatar.css">
+<link rel="stylesheet" href="kit/assets/css/chat.css">
+<link rel="stylesheet" href="assets/css/ust.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#start" aria-label="UST, Universal Semantic Tunneling">
+      <span class="brand-mark">UST</span>
+      <span class="mini" id="brandcast" aria-hidden="true"></span>
+    </a>
+    <button type="button" class="rail-toggle" id="rail-toggle" aria-controls="section-rail" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<div class="site-layout">
+  <nav class="section-rail" id="section-rail" aria-label="Sections, in reading order">
+    <a data-v="start" href="#start"><span class="n">1</span> Start</a>
+    <a data-v="findings" href="#findings"><span class="n">2</span> Findings</a>
+    <a data-v="studies" href="#studies"><span class="n">3</span> Studies</a>
+    <a data-v="ratings" href="#ratings"><span class="n">4</span> Ratings</a>
+    <a data-v="audit" href="#limitations"><span class="n">5</span> Limits</a>
+    <a data-v="games" href="#games"><span class="n">6</span> Games</a>
+    <a data-v="method" href="#method"><span class="n">7</span> Method</a>
+    <span class="rail-rule" aria-hidden="true"></span>
+    <a class="rail-extra" href="#play"><span class="n" aria-hidden="true"><svg viewBox="0 0 10 12" width="10" height="12"><path d="M0 0L10 6L0 12Z" fill="currentColor"/></svg></span> Play</a>
+    <span class="rail-rule" aria-hidden="true"></span>
+    <a class="rail-extra" href="https://github.com/nelionel/universal-semantic-tunneling" target="_blank" rel="noopener"><span class="n" aria-hidden="true"><svg viewBox="0 0 12 12" width="12" height="12"><path d="M3.5 1.5H10.5V8.5M10.5 1.5L1.5 10.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span> GitHub</a>
+    <span class="rail-divider" role="separator" tabindex="0" aria-label="Resize the section menu" aria-orientation="vertical" aria-controls="section-rail" data-rail="sections" title="Drag or use the arrow keys to resize. Double-click to reset."></span>
+  </nav>
+
+  <main id="view" tabindex="-1">
+    <div class="view"><p class="lede">Loading Universal Semantic Tunneling…</p></div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="site-foot-inner">
+      <p>Every game, check and audit is in the <a href="https://github.com/nelionel/universal-semantic-tunneling" target="_blank" rel="noopener">GitHub repository</a>.</p>
+      <p>The characters stand for the models. This site is not affiliated with Person Do Thing or the model labs.</p>
+    </div>
+  </footer>
+</div>
+<button type="button" class="rail-scrim" id="rail-scrim" aria-label="Close the menu"></button>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+
+<dialog id="key-dialog" class="modal">
+  <div class="modal-head">
+    <h2>Use your own API key to ask live models</h2>
+    <button type="button" id="key-close" class="btn-quiet">Close</button>
+  </div>
+  <p>Your key stays in this browser and is sent only to the provider you choose.</p>
+  <div class="seg" id="key-provider" role="group" aria-label="Provider"></div>
+  <label class="field">API key
+    <input id="key-input" type="password" autocomplete="off" spellcheck="false" placeholder="Paste your key">
+  </label>
+  <label class="check"><input id="key-remember" type="checkbox"> Remember on this device</label>
+  <p id="key-error" class="err" hidden></p>
+  <div class="row-actions">
+    <button type="button" id="key-save" class="btn primary">Use this key</button>
+    <button type="button" id="key-forget" class="btn">Forget saved keys</button>
+  </div>
+</dialog>
+
+<dialog id="zoom-dialog" class="modal wide">
+  <div class="modal-head">
+    <h2 id="zoom-title">Preview</h2>
+    <button type="button" id="zoom-close" class="btn-quiet">Close</button>
+  </div>
+  <div id="zoom-body"></div>
+</dialog>
+
+<script src="kit/assets/js/sprites.traced.js"></script>
+<script src="kit/assets/js/avatars.js"></script>
+<script src="kit/assets/js/chat.js"></script>
+<script type="module" src="assets/js/app.js"></script>
+<script type="module" src="assets/js/select.js"></script>
+<noscript><div class="view"><p class="lede">This interactive benchmark requires JavaScript.</p></div></noscript>
+</body>
+</html>

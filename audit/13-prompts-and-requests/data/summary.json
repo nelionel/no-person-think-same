@@ -1,0 +1,115 @@
+{
+ "final_runs": {
+  "writer": {
+   "runs": 44,
+   "word_list_and_target_cells": 102,
+   "calls": 17551,
+   "calls_sent_exactly_the_harness_prompt": 17551,
+   "cells_with_more_than_one_prompt": 0,
+   "recorded_prompts_this_repository_renders_identically": "1297 of 1297"
+  },
+  "reader": {
+   "runs": 44,
+   "word_list_and_target_cells": 102,
+   "calls": 27506,
+   "calls_sent_exactly_the_harness_prompt": 27506,
+   "cells_with_more_than_one_prompt": 0,
+   "recorded_prompts_this_repository_renders_identically": "1297 of 1297"
+  },
+  "judge": {
+   "runs": 44,
+   "word_list_and_target_cells": 45,
+   "calls": 15677,
+   "calls_sent_exactly_the_harness_prompt": 15677,
+   "cells_with_more_than_one_prompt": 0,
+   "recorded_prompts_this_repository_renders_identically": "807 of 807"
+  }
+ },
+ "earlier_runs": {
+  "writer": {
+   "runs": [
+    "pilot-20261116",
+    "strings-nocount-20261117"
+   ],
+   "calls": 1104,
+   "calls_sent_exactly_the_harness_prompt": 0
+  },
+  "reader": {
+   "runs": [
+    "pilot-20261116",
+    "strings-nocount-20261117"
+   ],
+   "calls": 627,
+   "calls_sent_exactly_the_harness_prompt": 64
+  },
+  "judge": {
+   "runs": [
+    "pilot-20261116",
+    "strings-nocount-20261117"
+   ],
+   "calls": 340,
+   "calls_sent_exactly_the_harness_prompt": 328
+  }
+ },
+ "calls_without_their_setting": {
+  "calls": 8,
+  "models": [
+   "openai/gpt-6.2-astra"
+  ],
+  "settings_planned": [
+   "max"
+  ],
+  "runs": [
+   "frontier-r4-20261117"
+  ],
+  "hosts": {
+   "Amazon Bedrock": 3,
+   "Azure": 4,
+   "OpenAI": 1
+  },
+  "reasoning_tokens": [
+   0,
+   30,
+   33,
+   34,
+   57,
+   68,
+   73,
+   292
+  ],
+  "released_readings": 16,
+  "of_them_graded": 15,
+  "readings_marked_counted_0_in_games_csv": 16,
+  "graded_readings_labelled_gpt_6_2_astra_writer_at_max": 69
+ },
+ "requests": {
+  "calls": {
+   "writer": 17551,
+   "reader": 27506,
+   "judge": 15677
+  },
+  "request_shapes": 4,
+  "calls_whose_effort_field_was_not_the_planned_one": 8,
+  "models_with_more_than_one_request_shape": [
+   "openai/gpt-6.2-astra"
+  ]
+ },
+ "gpt_6_2_astra_ratings": {
+  "counting_them_as_before_this_audit": {
+   "readings": 24249,
+   "one_rating_writer": 110.3,
+   "one_rating_reader": 119.39,
+   "one_rating": 114.85,
+   "writer_at_max_in_the_fit_by_effort": 126.29,
+   "writer_at_xhigh_in_the_fit_by_effort": 125.78
+  },
+  "as_rated_now": {
+   "readings": 24234,
+   "one_rating_writer": 110.47,
+   "one_rating_reader": 119.39,
+   "one_rating": 114.93,
+   "writer_at_max_in_the_fit_by_effort": 127.4,
+   "writer_at_xhigh_in_the_fit_by_effort": 125.84
+  }
+ }
+}

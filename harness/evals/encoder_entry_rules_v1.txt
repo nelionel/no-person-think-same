@@ -1,0 +1,4 @@
+2. Each listed entry counts as one game word, including a listed hyphenated form, numeral or emoji. Use only entries on the list. Keep the hyphens inside the listed entries.
+
+3. Write on one line with one space between entries. You may attach these punctuation marks to either end of an entry: . , ! ? ; : ' " ( )
+

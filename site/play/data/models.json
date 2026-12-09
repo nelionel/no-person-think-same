@@ -1,0 +1,825 @@
+{
+ "generated_by": "site/play/tools/gen_models.py",
+ "openrouter_snapshot": {
+  "source": "https://openrouter.ai/api/v1/models",
+  "file": "tests/probes/raw/or_models.json",
+  "models_listed": 472
+ },
+ "openrouter": [
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "name": "Fable 5.2",
+   "lab": "anthropic",
+   "in_paper": true,
+   "usd_per_m_in": 8.0,
+   "usd_per_m_out": 40.0,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "high",
+   "reasoning_mandatory": true,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "anthropic/claude-fable-5.1",
+   "name": "Fable 5.1",
+   "lab": "anthropic",
+   "in_paper": true,
+   "usd_per_m_in": 10.0,
+   "usd_per_m_out": 50.0,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "high",
+   "reasoning_mandatory": true,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "anthropic/claude-fable-5",
+   "name": "Fable 5",
+   "lab": "anthropic",
+   "in_paper": true,
+   "usd_per_m_in": 10.0,
+   "usd_per_m_out": 50.0,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "high",
+   "reasoning_mandatory": true,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "anthropic/claude-opus-5.5",
+   "name": "Opus 5.5",
+   "lab": "anthropic",
+   "in_paper": true,
+   "usd_per_m_in": 4.0,
+   "usd_per_m_out": 20.0,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "high",
+   "reasoning_mandatory": true,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "anthropic/claude-opus-5",
+   "name": "Opus 5",
+   "lab": "anthropic",
+   "in_paper": true,
+   "usd_per_m_in": 5.0,
+   "usd_per_m_out": 25.0,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "high",
+   "reasoning_mandatory": false,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.5",
+   "name": "Sonnet 5.5",
+   "lab": "anthropic",
+   "in_paper": true,
+   "usd_per_m_in": 2.0,
+   "usd_per_m_out": 10.0,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "high",
+   "reasoning_mandatory": true,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "anthropic/claude-haiku-5.5",
+   "name": "Haiku 5.5",
+   "lab": "anthropic",
+   "in_paper": true,
+   "usd_per_m_in": 0.1,
+   "usd_per_m_out": 0.5,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "medium",
+   "reasoning_mandatory": false,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "anthropic/claude-haiku-4.5",
+   "name": "Haiku 4.5",
+   "lab": "anthropic",
+   "in_paper": true,
+   "usd_per_m_in": 1.0,
+   "usd_per_m_out": 5.0,
+   "efforts": [],
+   "default_effort": null,
+   "reasoning_mandatory": false,
+   "max_completion_tokens": 64000,
+   "json_mode": true
+  },
+  {
+   "id": "anthropic/claude-opus-4.8",
+   "name": "Opus 4.8",
+   "lab": "anthropic",
+   "in_paper": true,
+   "usd_per_m_in": 5.0,
+   "usd_per_m_out": 25.0,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "high",
+   "reasoning_mandatory": false,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "anthropic/claude-opus-4.7",
+   "name": "Opus 4.7",
+   "lab": "anthropic",
+   "in_paper": true,
+   "usd_per_m_in": 5.0,
+   "usd_per_m_out": 25.0,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "high",
+   "reasoning_mandatory": false,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "anthropic/claude-opus-4.6",
+   "name": "Opus 4.6",
+   "lab": "anthropic",
+   "in_paper": true,
+   "usd_per_m_in": 5.0,
+   "usd_per_m_out": 25.0,
+   "efforts": [
+    "max",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "high",
+   "reasoning_mandatory": false,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "openai/gpt-6.1-sol",
+   "name": "GPT-6.1 Sol",
+   "lab": "openai",
+   "in_paper": true,
+   "usd_per_m_in": 2.0,
+   "usd_per_m_out": 10.0,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "medium",
+   "reasoning_mandatory": true,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "openai/gpt-6.1-terra",
+   "name": "GPT-6.1 Terra",
+   "lab": "openai",
+   "in_paper": true,
+   "usd_per_m_in": 1.0,
+   "usd_per_m_out": 5.0,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "medium",
+   "reasoning_mandatory": false,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "openai/gpt-6-astra",
+   "name": "GPT-6 Astra",
+   "lab": "openai",
+   "in_paper": true,
+   "usd_per_m_in": 10.0,
+   "usd_per_m_out": 50.0,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "medium",
+   "reasoning_mandatory": true,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "lab": "openai",
+   "in_paper": true,
+   "usd_per_m_in": 0.1,
+   "usd_per_m_out": 0.5,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "medium",
+   "reasoning_mandatory": false,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "openai/gpt-5.6-sol",
+   "name": "GPT-5.6 Sol",
+   "lab": "openai",
+   "in_paper": true,
+   "usd_per_m_in": 4.0,
+   "usd_per_m_out": 20.0,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "medium",
+   "reasoning_mandatory": false,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "openai/gpt-5.6-terra",
+   "name": "GPT-5.6 Terra",
+   "lab": "openai",
+   "in_paper": true,
+   "usd_per_m_in": 2.0,
+   "usd_per_m_out": 12.0,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "medium",
+   "reasoning_mandatory": false,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "openai/gpt-5.6-luna",
+   "name": "GPT-5.6 Luna",
+   "lab": "openai",
+   "in_paper": true,
+   "usd_per_m_in": 0.2,
+   "usd_per_m_out": 1.2,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "medium",
+   "reasoning_mandatory": false,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "openai/gpt-5.5",
+   "name": "GPT-5.5",
+   "lab": "openai",
+   "in_paper": true,
+   "usd_per_m_in": 5.0,
+   "usd_per_m_out": 30.0,
+   "efforts": [
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "medium",
+   "reasoning_mandatory": false,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "name": "Grok 4.7",
+   "lab": "x-ai",
+   "in_paper": true,
+   "usd_per_m_in": 2.0,
+   "usd_per_m_out": 6.0,
+   "efforts": [
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "high",
+   "reasoning_mandatory": true,
+   "max_completion_tokens": 450000,
+   "json_mode": true
+  },
+  {
+   "id": "moonshotai/kimi-k3.1-pro",
+   "name": "Kimi K3.1",
+   "lab": "moonshotai",
+   "in_paper": true,
+   "usd_per_m_in": 0.253,
+   "usd_per_m_out": 8.8,
+   "efforts": [
+    "max",
+    "high",
+    "low"
+   ],
+   "default_effort": "max",
+   "reasoning_mandatory": false,
+   "max_completion_tokens": 943718,
+   "json_mode": true
+  },
+  {
+   "id": "google/gemini-4-carbon",
+   "name": "Gemini 4 Carbon",
+   "lab": "google",
+   "in_paper": true,
+   "usd_per_m_in": 2.0,
+   "usd_per_m_out": 10.0,
+   "efforts": [
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "medium",
+   "reasoning_mandatory": true,
+   "max_completion_tokens": 943718,
+   "json_mode": true
+  },
+  {
+   "id": "google/gemini-4-argon",
+   "name": "Gemini 4 Argon",
+   "lab": "google",
+   "in_paper": true,
+   "usd_per_m_in": 2.0,
+   "usd_per_m_out": 10.0,
+   "efforts": [
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "medium",
+   "reasoning_mandatory": true,
+   "max_completion_tokens": 943718,
+   "json_mode": true
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "name": "Grok 4.6",
+   "lab": "x-ai",
+   "in_paper": true,
+   "usd_per_m_in": 2.0,
+   "usd_per_m_out": 6.0,
+   "efforts": [
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "high",
+   "reasoning_mandatory": true,
+   "max_completion_tokens": 450000,
+   "json_mode": true
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "name": "Gemini 4 Hydrogen",
+   "lab": "google",
+   "in_paper": true,
+   "usd_per_m_in": 1.5,
+   "usd_per_m_out": 7.5,
+   "efforts": [
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "medium",
+   "reasoning_mandatory": true,
+   "max_completion_tokens": 943718,
+   "json_mode": true
+  },
+  {
+   "id": "moonshotai/kimi-k3",
+   "name": "Kimi K3",
+   "lab": "moonshotai",
+   "in_paper": true,
+   "usd_per_m_in": 0.192,
+   "usd_per_m_out": 16.0,
+   "efforts": [
+    "max",
+    "high",
+    "low"
+   ],
+   "default_effort": "max",
+   "reasoning_mandatory": false,
+   "max_completion_tokens": 943718,
+   "json_mode": true
+  },
+  {
+   "id": "moonshotai/kimi-k2.6",
+   "name": "Kimi K2.6",
+   "lab": "moonshotai",
+   "in_paper": true,
+   "usd_per_m_in": 0.65,
+   "usd_per_m_out": 3.41,
+   "efforts": [],
+   "default_effort": null,
+   "reasoning_mandatory": false,
+   "max_completion_tokens": 235929,
+   "json_mode": true
+  },
+  {
+   "id": "openai/gpt-6.2-sol",
+   "name": "GPT-6.2 Sol",
+   "lab": "openai",
+   "in_paper": true,
+   "usd_per_m_in": 2.0,
+   "usd_per_m_out": 10.0,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "medium",
+   "reasoning_mandatory": true,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "name": "GPT-6.2 Astra",
+   "lab": "openai",
+   "in_paper": true,
+   "usd_per_m_in": 8.0,
+   "usd_per_m_out": 40.0,
+   "efforts": [
+    "max",
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "medium",
+   "reasoning_mandatory": true,
+   "max_completion_tokens": 128000,
+   "json_mode": true
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "lab": "google",
+   "in_paper": true,
+   "usd_per_m_in": 3.0,
+   "usd_per_m_out": 15.0,
+   "efforts": [
+    "xhigh",
+    "high",
+    "medium",
+    "low"
+   ],
+   "default_effort": "medium",
+   "reasoning_mandatory": true,
+   "max_completion_tokens": 943718,
+   "json_mode": true
+  }
+ ],
+ "direct": {
+  "anthropic": [
+   {
+    "id": "claude-fable-5-2",
+    "openrouter_id": "anthropic/claude-fable-5.2",
+    "name": "Claude Fable 5.2",
+    "usd_per_m_in": 8.0,
+    "usd_per_m_out": 40.0,
+    "efforts": [
+     "low",
+     "medium",
+     "high",
+     "xhigh",
+     "max"
+    ],
+    "in_paper": true
+   },
+   {
+    "id": "claude-opus-5-5",
+    "openrouter_id": "anthropic/claude-opus-5.5",
+    "name": "Claude Opus 5.5",
+    "usd_per_m_in": 4.0,
+    "usd_per_m_out": 20.0,
+    "efforts": [
+     "low",
+     "medium",
+     "high",
+     "xhigh",
+     "max"
+    ],
+    "in_paper": true
+   },
+   {
+    "id": "claude-sonnet-5-5",
+    "openrouter_id": "anthropic/claude-sonnet-5.5",
+    "name": "Claude Sonnet 5.5",
+    "usd_per_m_in": 2.0,
+    "usd_per_m_out": 10.0,
+    "efforts": [
+     "low",
+     "medium",
+     "high",
+     "xhigh",
+     "max"
+    ],
+    "in_paper": true
+   },
+   {
+    "id": "claude-haiku-5-5",
+    "openrouter_id": "anthropic/claude-haiku-5.5",
+    "name": "Claude Haiku 5.5",
+    "usd_per_m_in": 0.1,
+    "usd_per_m_out": 0.5,
+    "efforts": [
+     "low",
+     "medium",
+     "high",
+     "xhigh",
+     "max"
+    ],
+    "in_paper": true
+   }
+  ],
+  "openai": [
+   {
+    "id": "gpt-6.2-astra",
+    "openrouter_id": "openai/gpt-6.2-astra",
+    "name": "GPT-6.2 Astra",
+    "usd_per_m_in": 8.0,
+    "usd_per_m_out": 40.0,
+    "efforts": [
+     "low",
+     "medium",
+     "high",
+     "xhigh",
+     "max"
+    ],
+    "in_paper": true
+   },
+   {
+    "id": "gpt-6.2-sol",
+    "openrouter_id": "openai/gpt-6.2-sol",
+    "name": "GPT-6.2 Sol",
+    "usd_per_m_in": 2.0,
+    "usd_per_m_out": 10.0,
+    "efforts": [
+     "low",
+     "medium",
+     "high",
+     "xhigh",
+     "max"
+    ],
+    "in_paper": true
+   },
+   {
+    "id": "gpt-6.1-terra",
+    "openrouter_id": "openai/gpt-6.1-terra",
+    "name": "GPT-6.1 Terra",
+    "usd_per_m_in": 1.0,
+    "usd_per_m_out": 5.0,
+    "efforts": [
+     "low",
+     "medium",
+     "high",
+     "xhigh",
+     "max"
+    ],
+    "in_paper": true
+   },
+   {
+    "id": "gpt-6-luna",
+    "openrouter_id": "openai/gpt-6-luna",
+    "name": "GPT-6 Luna",
+    "usd_per_m_in": 0.1,
+    "usd_per_m_out": 0.5,
+    "efforts": [
+     "low",
+     "medium",
+     "high",
+     "xhigh",
+     "max"
+    ],
+    "in_paper": true
+   }
+  ],
+  "google": [
+   {
+    "id": "gemini-4-carbon",
+    "openrouter_id": "google/gemini-4-carbon",
+    "name": "Gemini 4 Carbon",
+    "usd_per_m_in": 4.0,
+    "usd_per_m_out": 20.0,
+    "efforts": [
+     "low",
+     "medium",
+     "high"
+    ],
+    "in_paper": true
+   },
+   {
+    "id": "gemini-4-argon",
+    "openrouter_id": "google/gemini-4-argon",
+    "name": "Gemini 4 Argon",
+    "usd_per_m_in": 4.0,
+    "usd_per_m_out": 20.0,
+    "efforts": [
+     "low",
+     "medium",
+     "high"
+    ],
+    "in_paper": true
+   },
+   {
+    "id": "gemini-4-hydrogen",
+    "openrouter_id": "google/gemini-4-hydrogen",
+    "name": "Gemini 4 Hydrogen",
+    "usd_per_m_in": 1.5,
+    "usd_per_m_out": 7.5,
+    "efforts": [
+     "low",
+     "medium",
+     "high",
+     "xhigh"
+    ],
+    "in_paper": true
+   },
+   {
+    "id": "gemini-4-neon",
+    "openrouter_id": "google/gemini-4-neon",
+    "name": "Gemini 4 Neon",
+    "usd_per_m_in": 3.0,
+    "usd_per_m_out": 15.0,
+    "efforts": [
+     "low",
+     "medium",
+     "high",
+     "xhigh"
+    ],
+    "in_paper": true
+   }
+  ]
+ },
+ "judge": {
+  "openrouter": "anthropic/claude-opus-5.5",
+  "anthropic": "claude-opus-5-5",
+  "effort": "high",
+  "max_tokens": 6000,
+  "source": "configs/models_v0.json 'evaluator' and the runs' evaluator_max_tokens"
+ },
+ "max_tokens_by_effort": {
+  "low": 8000,
+  "medium": 8000,
+  "high": 64000,
+  "xhigh": 64000,
+  "max": 64000,
+  "source": "configs/*.json max_tokens and max_tokens_by_effort of the benchmark runs"
+ },
+ "typical_tokens": {
+  "decoder": {
+   "high": {
+    "n": 8242,
+    "completion_median": 1886,
+    "completion_p90": 11237,
+    "prompt_median": 673
+   },
+   "low": {
+    "n": 15119,
+    "completion_median": 685,
+    "completion_p90": 1968,
+    "prompt_median": 610
+   },
+   "max": {
+    "n": 1937,
+    "completion_median": 8094,
+    "completion_p90": 60996,
+    "prompt_median": 665
+   },
+   "medium": {
+    "n": 1593,
+    "completion_median": 825,
+    "completion_p90": 3770,
+    "prompt_median": 589
+   },
+   "xhigh": {
+    "n": 1904,
+    "completion_median": 4234,
+    "completion_p90": 23203,
+    "prompt_median": 626
+   }
+  },
+  "encoder": {
+   "high": {
+    "n": 5824,
+    "completion_median": 2694,
+    "completion_p90": 15163,
+    "prompt_median": 630
+   },
+   "low": {
+    "n": 9432,
+    "completion_median": 536,
+    "completion_p90": 1632,
+    "prompt_median": 622
+   },
+   "max": {
+    "n": 1327,
+    "completion_median": 13481,
+    "completion_p90": 46196,
+    "prompt_median": 541
+   },
+   "medium": {
+    "n": 932,
+    "completion_median": 809,
+    "completion_p90": 7564,
+    "prompt_median": 545
+   },
+   "xhigh": {
+    "n": 1244,
+    "completion_median": 6812,
+    "completion_p90": 17580,
+    "prompt_median": 545
+   }
+  },
+  "judge": {
+   "high": {
+    "n": 28795,
+    "completion_median": 49,
+    "completion_p90": 230,
+    "prompt_median": 384
+   }
+  }
+ }
+}

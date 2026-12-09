@@ -1,0 +1,331 @@
+{
+ "totals": {
+  "aliases": 127,
+  "automatic_3s": 8989,
+  "generous_aliases": 14,
+  "automatic_3s_through_generous_aliases": 54,
+  "missing_forms": 129,
+  "inconsistent_forms": 1,
+  "judged_games_in_missing_forms": 1118,
+  "judged_games_in_inconsistent_forms": 17,
+  "judged_3s_total": 1795,
+  "judged_games_that_match_an_alias_after_folding_curly_apostrophes": 27
+ },
+ "by_target": {
+  "A1": {
+   "automatic_3s": 334,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "A2": {
+   "automatic_3s": 178,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "A3": {
+   "automatic_3s": 670,
+   "judged_3s": 24,
+   "missing_forms_listed": 1,
+   "judged_games_in_missing_forms": 23,
+   "judged_3_in_missing_forms": 23
+  },
+  "A4": {
+   "automatic_3s": 287,
+   "judged_3s": 4,
+   "missing_forms_listed": 1,
+   "judged_games_in_missing_forms": 4,
+   "judged_3_in_missing_forms": 4
+  },
+  "A5": {
+   "automatic_3s": 217,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "A6": {
+   "automatic_3s": 196,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "B1": {
+   "automatic_3s": 301,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "B2": {
+   "automatic_3s": 412,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "B3": {
+   "automatic_3s": 847,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "B4": {
+   "automatic_3s": 173,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "B5": {
+   "automatic_3s": 129,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "B6": {
+   "automatic_3s": 353,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "C1": {
+   "automatic_3s": 384,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "C2": {
+   "automatic_3s": 132,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "C3": {
+   "automatic_3s": 113,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "C4": {
+   "automatic_3s": 324,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "C5": {
+   "automatic_3s": 288,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "C6": {
+   "automatic_3s": 726,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "D1": {
+   "automatic_3s": 97,
+   "judged_3s": 104,
+   "missing_forms_listed": 13,
+   "judged_games_in_missing_forms": 58,
+   "judged_3_in_missing_forms": 58
+  },
+  "D2": {
+   "automatic_3s": 83,
+   "judged_3s": 10,
+   "missing_forms_listed": 3,
+   "judged_games_in_missing_forms": 7,
+   "judged_3_in_missing_forms": 7
+  },
+  "D3": {
+   "automatic_3s": 213,
+   "judged_3s": 112,
+   "missing_forms_listed": 8,
+   "judged_games_in_missing_forms": 70,
+   "judged_3_in_missing_forms": 70
+  },
+  "D4": {
+   "automatic_3s": 38,
+   "judged_3s": 168,
+   "missing_forms_listed": 2,
+   "judged_games_in_missing_forms": 155,
+   "judged_3_in_missing_forms": 155
+  },
+  "D5": {
+   "automatic_3s": 23,
+   "judged_3s": 220,
+   "missing_forms_listed": 20,
+   "judged_games_in_missing_forms": 160,
+   "judged_3_in_missing_forms": 160
+  },
+  "D6": {
+   "automatic_3s": 11,
+   "judged_3s": 157,
+   "missing_forms_listed": 3,
+   "judged_games_in_missing_forms": 118,
+   "judged_3_in_missing_forms": 118
+  },
+  "E1": {
+   "automatic_3s": 340,
+   "judged_3s": 80,
+   "missing_forms_listed": 8,
+   "judged_games_in_missing_forms": 39,
+   "judged_3_in_missing_forms": 39
+  },
+  "E2": {
+   "automatic_3s": 276,
+   "judged_3s": 44,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "E3": {
+   "automatic_3s": 263,
+   "judged_3s": 55,
+   "missing_forms_listed": 6,
+   "judged_games_in_missing_forms": 29,
+   "judged_3_in_missing_forms": 29
+  },
+  "E4": {
+   "automatic_3s": 83,
+   "judged_3s": 77,
+   "missing_forms_listed": 3,
+   "judged_games_in_missing_forms": 8,
+   "judged_3_in_missing_forms": 8
+  },
+  "E5": {
+   "automatic_3s": 520,
+   "judged_3s": 60,
+   "missing_forms_listed": 5,
+   "judged_games_in_missing_forms": 13,
+   "judged_3_in_missing_forms": 13
+  },
+  "E6": {
+   "automatic_3s": 41,
+   "judged_3s": 97,
+   "missing_forms_listed": 8,
+   "judged_games_in_missing_forms": 80,
+   "judged_3_in_missing_forms": 80
+  },
+  "F1": {
+   "automatic_3s": 13,
+   "judged_3s": 162,
+   "missing_forms_listed": 12,
+   "judged_games_in_missing_forms": 130,
+   "judged_3_in_missing_forms": 130
+  },
+  "F2": {
+   "automatic_3s": 0,
+   "judged_3s": 263,
+   "missing_forms_listed": 23,
+   "judged_games_in_missing_forms": 179,
+   "judged_3_in_missing_forms": 179
+  },
+  "F3": {
+   "automatic_3s": 17,
+   "judged_3s": 19,
+   "missing_forms_listed": 1,
+   "judged_games_in_missing_forms": 6,
+   "judged_3_in_missing_forms": 6
+  },
+  "F4": {
+   "automatic_3s": 43,
+   "judged_3s": 28,
+   "missing_forms_listed": 5,
+   "judged_games_in_missing_forms": 15,
+   "judged_3_in_missing_forms": 15
+  },
+  "F5": {
+   "automatic_3s": 89,
+   "judged_3s": 12,
+   "missing_forms_listed": 2,
+   "judged_games_in_missing_forms": 8,
+   "judged_3_in_missing_forms": 8
+  },
+  "F6": {
+   "automatic_3s": 1,
+   "judged_3s": 82,
+   "missing_forms_listed": 4,
+   "judged_games_in_missing_forms": 12,
+   "judged_3_in_missing_forms": 12
+  },
+  "G1": {
+   "automatic_3s": 101,
+   "judged_3s": 1,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "G2": {
+   "automatic_3s": 226,
+   "judged_3s": 2,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "G3": {
+   "automatic_3s": 125,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "G4": {
+   "automatic_3s": 34,
+   "judged_3s": 8,
+   "missing_forms_listed": 1,
+   "judged_games_in_missing_forms": 17,
+   "judged_3_in_missing_forms": 7
+  },
+  "G5": {
+   "automatic_3s": 32,
+   "judged_3s": 4,
+   "missing_forms_listed": 1,
+   "judged_games_in_missing_forms": 4,
+   "judged_3_in_missing_forms": 4
+  },
+  "G6": {
+   "automatic_3s": 45,
+   "judged_3s": 1,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "H1": {
+   "automatic_3s": 1,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "H2": {
+   "automatic_3s": 156,
+   "judged_3s": 0,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  },
+  "H3": {
+   "automatic_3s": 54,
+   "judged_3s": 1,
+   "missing_forms_listed": 0,
+   "judged_games_in_missing_forms": 0,
+   "judged_3_in_missing_forms": 0
+  }
+ }
+}

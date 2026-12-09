@@ -1,0 +1,127 @@
+cohort,model,prompt_version,mask_level,assignments,svg_returned,failures,no_svg,provider_blocked,first_attempt_svg,first_attempt_no_svg_or_blocked,queued_never_run,source,source_sha256
+original 120 (preprint),6 Luna Max,v1 · original,10,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6 Luna Max,v1 · original,20,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6 Luna Max,v1 · original,30,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6 Luna Max,v1 · original,40,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6 Luna Max,v1 · original,50,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6 Luna Max,v1 · original,60,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6 Luna Max,v1 · original,70,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6 Luna Max,v1 · original,80,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6 Luna Max,v1 · original,90,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6 Luna Max,v1 · original,100,2,0,2,2,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.1 Terra Max,v1 · original,10,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.1 Terra Max,v1 · original,20,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.1 Terra Max,v1 · original,30,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.1 Terra Max,v1 · original,40,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.1 Terra Max,v1 · original,50,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.1 Terra Max,v1 · original,60,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.1 Terra Max,v1 · original,70,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.1 Terra Max,v1 · original,80,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.1 Terra Max,v1 · original,90,2,1,1,1,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.1 Terra Max,v1 · original,100,2,0,2,2,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Astra Max,v1 · original,10,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Astra Max,v1 · original,20,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Astra Max,v1 · original,30,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Astra Max,v1 · original,40,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Astra Max,v2 · best guess,50,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Astra Max,v2 · best guess,60,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Astra Max,v2 · best guess,70,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Astra Max,v2 · best guess,80,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Astra Max,v2 · best guess,90,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Astra Max,v2 · best guess,100,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Sol Max,v1 · original,10,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Sol Max,v1 · original,20,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Sol Max,v1 · original,30,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Sol Max,v1 · original,40,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Sol Max,v1 · original,50,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Sol Max,v1 · original,60,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Sol Max,v1 · original,70,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Sol Max,v1 · original,80,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Sol Max,v1 · original,90,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),6.2 Sol Max,v1 · original,100,2,0,2,2,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Fable 5.2 Max,v2 · best guess,10,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Fable 5.2 Max,v2 · best guess,20,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Fable 5.2 Max,v2 · best guess,30,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Fable 5.2 Max,v2 · best guess,40,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Fable 5.2 Max,v2 · best guess,50,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Fable 5.2 Max,v2 · best guess,60,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Fable 5.2 Max,v2 · best guess,70,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Fable 5.2 Max,v2 · best guess,80,2,1,1,0,1,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Fable 5.2 Max,v2 · best guess,90,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Fable 5.2 Max,v2 · best guess,100,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Opus 5.5 Max,v1 · original,10,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Opus 5.5 Max,v1 · original,20,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Opus 5.5 Max,v1 · original,30,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Opus 5.5 Max,v1 · original,40,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Opus 5.5 Max,v1 · original,50,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Opus 5.5 Max,v1 · original,60,2,2,0,0,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Opus 5.5 Max,v1 · original,70,2,1,1,0,1,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Opus 5.5 Max,v1 · original,80,2,0,2,2,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Opus 5.5 Max,v1 · original,90,2,0,2,2,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+original 120 (preprint),Opus 5.5 Max,v1 · original,100,2,0,2,2,0,,,,results/masked-svg-20261118/manifest.csv,536b3072fa22916bf0854d791c8db851c21d1853b64e067ea73d9e5d30eb535d
+792-cell matrix (gallery; not in preprint),6 Luna Max,mixed,0,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6 Luna Max,mixed,10,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6 Luna Max,mixed,20,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6 Luna Max,mixed,30,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6 Luna Max,mixed,40,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6 Luna Max,mixed,50,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6 Luna Max,mixed,60,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6 Luna Max,mixed,70,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6 Luna Max,mixed,80,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6 Luna Max,mixed,90,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6 Luna Max,mixed,100,12,12,0,,,10,2,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.1 Terra Max,mixed,0,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.1 Terra Max,mixed,10,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.1 Terra Max,mixed,20,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.1 Terra Max,mixed,30,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.1 Terra Max,mixed,40,12,12,0,,,9,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.1 Terra Max,mixed,50,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.1 Terra Max,mixed,60,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.1 Terra Max,mixed,70,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.1 Terra Max,mixed,80,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.1 Terra Max,mixed,90,12,12,0,,,11,1,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.1 Terra Max,mixed,100,12,12,0,,,10,2,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Astra Max,mixed,0,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Astra Max,mixed,10,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Astra Max,mixed,20,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Astra Max,mixed,30,12,12,0,,,8,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Astra Max,mixed,40,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Astra Max,mixed,50,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Astra Max,mixed,60,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Astra Max,mixed,70,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Astra Max,mixed,80,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Astra Max,mixed,90,12,12,0,,,5,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Astra Max,mixed,100,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Sol Max,mixed,0,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Sol Max,mixed,10,12,12,0,,,9,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Sol Max,mixed,20,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Sol Max,mixed,30,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Sol Max,mixed,40,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Sol Max,mixed,50,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Sol Max,mixed,60,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Sol Max,mixed,70,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Sol Max,mixed,80,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Sol Max,mixed,90,12,12,0,,,9,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),6.2 Sol Max,mixed,100,12,12,0,,,10,2,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Fable 5.2 Max,mixed,0,12,12,0,,,12,0,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Fable 5.2 Max,mixed,10,12,2,10,,,2,0,10,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Fable 5.2 Max,mixed,20,12,2,10,,,2,0,10,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Fable 5.2 Max,mixed,30,12,2,10,,,2,0,10,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Fable 5.2 Max,mixed,40,12,2,10,,,2,0,10,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Fable 5.2 Max,mixed,50,12,10,2,,,10,2,2,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Fable 5.2 Max,mixed,60,12,2,10,,,2,0,10,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Fable 5.2 Max,mixed,70,12,2,10,,,2,0,10,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Fable 5.2 Max,mixed,80,12,2,10,,,1,1,10,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Fable 5.2 Max,mixed,90,12,2,10,,,2,0,10,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Fable 5.2 Max,mixed,100,12,2,10,,,2,2,10,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Opus 5.5 Max,mixed,0,12,12,0,,,11,1,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Opus 5.5 Max,mixed,10,12,12,0,,,11,1,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Opus 5.5 Max,mixed,20,12,2,10,,,2,0,10,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Opus 5.5 Max,mixed,30,12,6,6,,,6,1,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Opus 5.5 Max,mixed,40,12,2,10,,,2,0,10,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Opus 5.5 Max,mixed,50,12,12,0,,,11,1,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Opus 5.5 Max,mixed,60,12,2,10,,,2,0,10,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Opus 5.5 Max,mixed,70,12,2,10,,,1,1,10,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Opus 5.5 Max,mixed,80,12,2,10,,,0,2,10,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Opus 5.5 Max,mixed,90,12,12,0,,,10,2,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41
+792-cell matrix (gallery; not in preprint),Opus 5.5 Max,mixed,100,12,12,0,,,10,2,0,site/review/svg-reconstructions/comparison-cells.csv,e950d6d2f0528215b6437e46d0083bdc50a04a96fed5021de925b3b378231d41

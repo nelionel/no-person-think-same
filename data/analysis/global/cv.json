@@ -1,0 +1,796 @@
+{
+ "design": {
+  "folds": 10,
+  "repeats": 3,
+  "grouping": "message (encoding_id): all readings of a message in one fold",
+  "seed": 20261130,
+  "readings": 24234,
+  "messages": 9154,
+  "loss": "mean held-out fractional log loss per graded reading, -[y log p + (1-y) log(1-p)], y = grade/3; averaged over repeats; standard errors of differences use messages as the unit"
+ },
+ "ladder": [
+  {
+   "key": "targets",
+   "model": "targets and vocabulary only",
+   "heldout_logloss": 0.583226,
+   "heldout_logloss_by_repeat": [
+    0.58352,
+    0.583249,
+    0.58291
+   ],
+   "heldout_brier": 0.129571,
+   "difference_vs_chosen": 0.145072,
+   "se_difference_vs_chosen": 0.003875
+  },
+  {
+   "key": "main",
+   "model": "+ model main effects (efforts pooled)",
+   "heldout_logloss": 0.458861,
+   "heldout_logloss_by_repeat": [
+    0.458627,
+    0.459002,
+    0.458952
+   ],
+   "heldout_brier": 0.078462,
+   "difference_vs_chosen": 0.020706,
+   "se_difference_vs_chosen": 0.001191
+  },
+  {
+   "key": "common",
+   "model": "+ common effort effects alpha, beta",
+   "heldout_logloss": 0.440426,
+   "heldout_logloss_by_repeat": [
+    0.44028,
+    0.440539,
+    0.440458
+   ],
+   "heldout_brier": 0.070987,
+   "difference_vs_chosen": 0.002272,
+   "se_difference_vs_chosen": 0.000384
+  },
+  {
+   "key": "s_2.5_2.5",
+   "model": "+ shrunk model-by-effort departures, tau 2.5/2.5",
+   "heldout_logloss": 0.43914,
+   "heldout_logloss_by_repeat": [
+    0.438999,
+    0.439209,
+    0.439211
+   ],
+   "heldout_brier": 0.070505,
+   "difference_vs_chosen": 0.000986,
+   "se_difference_vs_chosen": 0.000235
+  },
+  {
+   "key": "s_5_5",
+   "model": "+ departures, tau 5/5",
+   "heldout_logloss": 0.438318,
+   "heldout_logloss_by_repeat": [
+    0.438182,
+    0.438334,
+    0.43844
+   ],
+   "heldout_brier": 0.070191,
+   "difference_vs_chosen": 0.000164,
+   "se_difference_vs_chosen": 8.8e-05
+  },
+  {
+   "key": "s_5_10",
+   "model": "+ departures, tau 5.0/10.0 (chosen)",
+   "heldout_logloss": 0.438154,
+   "heldout_logloss_by_repeat": [
+    0.438001,
+    0.43816,
+    0.438302
+   ],
+   "heldout_brier": 0.070105,
+   "difference_vs_chosen": 0.0,
+   "se_difference_vs_chosen": null
+  },
+  {
+   "key": "s_15_15",
+   "model": "+ departures, tau 15/15",
+   "heldout_logloss": 0.438518,
+   "heldout_logloss_by_repeat": [
+    0.438381,
+    0.438475,
+    0.438698
+   ],
+   "heldout_brier": 0.070251,
+   "difference_vs_chosen": 0.000364,
+   "se_difference_vs_chosen": 0.000225
+  },
+  {
+   "key": "s_30_30",
+   "model": "+ departures, tau 30/30",
+   "heldout_logloss": 0.438908,
+   "heldout_logloss_by_repeat": [
+    0.438763,
+    0.438863,
+    0.439097
+   ],
+   "heldout_brier": 0.070387,
+   "difference_vs_chosen": 0.000754,
+   "se_difference_vs_chosen": 0.000289
+  },
+  {
+   "key": "s_70_70",
+   "model": "+ departures, tau 70/70",
+   "heldout_logloss": 0.439178,
+   "heldout_logloss_by_repeat": [
+    0.439037,
+    0.439145,
+    0.439351
+   ],
+   "heldout_brier": 0.070481,
+   "difference_vs_chosen": 0.001024,
+   "se_difference_vs_chosen": 0.000318
+  },
+  {
+   "key": "free",
+   "model": "fully free player effects (scale 30 each)",
+   "heldout_logloss": 0.439011,
+   "heldout_logloss_by_repeat": [
+    0.438856,
+    0.438989,
+    0.43919
+   ],
+   "heldout_brier": 0.070458,
+   "difference_vs_chosen": 0.000857,
+   "se_difference_vs_chosen": 0.000323
+  },
+  {
+   "key": "free_sd15",
+   "model": "fully free player effects (scale 15)",
+   "heldout_logloss": 0.43946,
+   "heldout_logloss_by_repeat": [
+    0.439327,
+    0.439463,
+    0.43959
+   ],
+   "heldout_brier": 0.070718,
+   "difference_vs_chosen": 0.001306,
+   "se_difference_vs_chosen": 0.000436
+  },
+  {
+   "key": "free_sd20",
+   "model": "fully free player effects (scale 20)",
+   "heldout_logloss": 0.43909,
+   "heldout_logloss_by_repeat": [
+    0.438941,
+    0.439083,
+    0.439245
+   ],
+   "heldout_brier": 0.070537,
+   "difference_vs_chosen": 0.000935,
+   "se_difference_vs_chosen": 0.000365
+  },
+  {
+   "key": "free_sd45",
+   "model": "fully free player effects (scale 45)",
+   "heldout_logloss": 0.439094,
+   "heldout_logloss_by_repeat": [
+    0.438944,
+    0.439058,
+    0.43928
+   ],
+   "heldout_brier": 0.070459,
+   "difference_vs_chosen": 0.00094,
+   "se_difference_vs_chosen": 0.000314
+  }
+ ],
+ "tau_grid": {
+  "tau_values": [
+   0,
+   2.5,
+   5,
+   7.5,
+   10,
+   12.5,
+   15,
+   20,
+   30,
+   45,
+   70
+  ],
+  "rows": "tau_u (writer departures)",
+  "columns": "tau_w (reader departures)",
+  "heldout_logloss": [
+   [
+    0.440426,
+    0.439905,
+    0.439489,
+    0.439351,
+    0.439323,
+    0.439332,
+    0.439351,
+    0.439394,
+    0.439459,
+    0.439515,
+    0.439559
+   ],
+   [
+    0.439665,
+    0.43914,
+    0.438726,
+    0.43859,
+    0.438563,
+    0.438571,
+    0.438589,
+    0.438631,
+    0.438695,
+    0.43875,
+    0.438794
+   ],
+   [
+    0.43926,
+    0.43873,
+    0.438318,
+    0.438183,
+    0.438154,
+    0.438161,
+    0.438179,
+    0.438219,
+    0.438282,
+    0.438336,
+    0.438379
+   ],
+   [
+    0.43928,
+    0.438748,
+    0.438337,
+    0.438202,
+    0.438173,
+    0.43818,
+    0.438197,
+    0.438237,
+    0.438299,
+    0.438353,
+    0.438396
+   ],
+   [
+    0.439393,
+    0.43886,
+    0.43845,
+    0.438315,
+    0.438286,
+    0.438293,
+    0.43831,
+    0.43835,
+    0.438411,
+    0.438465,
+    0.438509
+   ],
+   [
+    0.439507,
+    0.438973,
+    0.438564,
+    0.438429,
+    0.4384,
+    0.438406,
+    0.438423,
+    0.438463,
+    0.438525,
+    0.438579,
+    0.438622
+   ],
+   [
+    0.439602,
+    0.439068,
+    0.438658,
+    0.438524,
+    0.438494,
+    0.438501,
+    0.438518,
+    0.438558,
+    0.43862,
+    0.438674,
+    0.438717
+   ],
+   [
+    0.43974,
+    0.439206,
+    0.438796,
+    0.438661,
+    0.438632,
+    0.438638,
+    0.438655,
+    0.438695,
+    0.438757,
+    0.438811,
+    0.438854
+   ],
+   [
+    0.439893,
+    0.439357,
+    0.438947,
+    0.438812,
+    0.438782,
+    0.438788,
+    0.438806,
+    0.438846,
+    0.438908,
+    0.438962,
+    0.439005
+   ],
+   [
+    0.439995,
+    0.439459,
+    0.439048,
+    0.438913,
+    0.438884,
+    0.43889,
+    0.438907,
+    0.438947,
+    0.439009,
+    0.439063,
+    0.439107
+   ],
+   [
+    0.440067,
+    0.439531,
+    0.439119,
+    0.438984,
+    0.438954,
+    0.438961,
+    0.438978,
+    0.439018,
+    0.43908,
+    0.439134,
+    0.439178
+   ]
+  ]
+ },
+ "chosen": {
+  "tau_u": 5.0,
+  "tau_w": 10.0,
+  "rule": "minimum mean held-out log loss over the grid"
+ },
+ "within_one_se_of_best": [
+  [
+   5,
+   7.5
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   5,
+   12.5
+  ],
+  [
+   5,
+   15
+  ],
+  [
+   7.5,
+   7.5
+  ],
+  [
+   7.5,
+   10
+  ],
+  [
+   7.5,
+   12.5
+  ],
+  [
+   7.5,
+   15
+  ],
+  [
+   7.5,
+   20
+  ],
+  [
+   10,
+   7.5
+  ],
+  [
+   10,
+   10
+  ],
+  [
+   10,
+   12.5
+  ],
+  [
+   10,
+   15
+  ]
+ ],
+ "sd_main_check": {
+  "sd_15.0": {
+   "heldout_logloss": 0.438119
+  },
+  "sd_20.0": {
+   "heldout_logloss": 0.438131
+  },
+  "sd_30.0": {
+   "heldout_logloss": 0.438154
+  },
+  "sd_45.0": {
+   "heldout_logloss": 0.438169
+  },
+  "sd_70.0": {
+   "heldout_logloss": 0.438177
+  }
+ },
+ "sd_main_used": 30.0,
+ "target_by_effort_extension": {
+  "what": "effort effects allowed to differ by target (role x level x target departures, Gaussian penalty of scale tau_t), on top of the chosen model; NOT part of the primary model",
+  "grid": {
+   "tau_t_2.5": {
+    "heldout_logloss": 0.437728,
+    "difference_vs_chosen": -0.000426,
+    "se_difference_vs_chosen": 0.00011
+   },
+   "tau_t_5.0": {
+    "heldout_logloss": 0.437627,
+    "difference_vs_chosen": -0.000527,
+    "se_difference_vs_chosen": 0.000259
+   },
+   "tau_t_10.0": {
+    "heldout_logloss": 0.438308,
+    "difference_vs_chosen": 0.000153,
+    "se_difference_vs_chosen": 0.000445
+   },
+   "tau_t_20.0": {
+    "heldout_logloss": 0.439718,
+    "difference_vs_chosen": 0.001564,
+    "se_difference_vs_chosen": 0.000608
+   }
+  },
+  "best_tau_t": 5.0
+ },
+ "binary_outcome_ladder": {
+  "targets": {
+   "heldout_logloss": 0.534351,
+   "heldout_brier": 0.181517
+  },
+  "main": {
+   "heldout_logloss": 0.374746,
+   "heldout_brier": 0.120992
+  },
+  "common": {
+   "heldout_logloss": 0.344424,
+   "heldout_brier": 0.110137
+  },
+  "chosen": {
+   "heldout_logloss": 0.34062,
+   "heldout_brier": 0.108829
+  },
+  "free": {
+   "heldout_logloss": 0.342346,
+   "heldout_brier": 0.109471
+  }
+ },
+ "calibration_file": "calibration.csv (held-out predictions of the chosen model, first repeat)",
+ "residual_checks": {
+  "same_developer": {
+   "mean_residual_same": 0.0042,
+   "mean_residual_cross": -0.002,
+   "n_same": 6645,
+   "n_cross": 17589,
+   "difference": 0.0062,
+   "se_message_clustered": 0.0052,
+   "unit": "grade fraction (grade/3), held-out residual"
+  },
+  "writer_by_reader_skill": {
+   "slope_on_product_of_standardised_ratings": 0.0322,
+   "se_message_clustered": 0.0025,
+   "cells": {
+    "writer_tercile_1|reader_tercile_1": {
+     "n": 2412,
+     "mean_residual": 0.0495
+    },
+    "writer_tercile_1|reader_tercile_2": {
+     "n": 3034,
+     "mean_residual": -0.0016
+    },
+    "writer_tercile_1|reader_tercile_3": {
+     "n": 2500,
+     "mean_residual": -0.0466
+    },
+    "writer_tercile_2|reader_tercile_1": {
+     "n": 2749,
+     "mean_residual": -0.0068
+    },
+    "writer_tercile_2|reader_tercile_2": {
+     "n": 2655,
+     "mean_residual": -0.0037
+    },
+    "writer_tercile_2|reader_tercile_3": {
+     "n": 2296,
+     "mean_residual": -0.0038
+    },
+    "writer_tercile_3|reader_tercile_1": {
+     "n": 2792,
+     "mean_residual": -0.0395
+    },
+    "writer_tercile_3|reader_tercile_2": {
+     "n": 2489,
+     "mean_residual": 0.0074
+    },
+    "writer_tercile_3|reader_tercile_3": {
+     "n": 3307,
+     "mean_residual": 0.0374
+    }
+   },
+   "unit": "grade fraction per (1 SD writer x 1 SD reader)"
+  },
+  "effort_by_difficulty": {
+   "unit": "held-out residual (grade fraction) per 40 points of target difficulty, level x difficulty slope relative to low",
+   "writer": {
+    "medium": {
+     "slope": 0.032,
+     "se": 0.0109
+    },
+    "high": {
+     "slope": 0.016,
+     "se": 0.0077
+    },
+    "xhigh": {
+     "slope": 0.0166,
+     "se": 0.01
+    },
+    "max": {
+     "slope": 0.0167,
+     "se": 0.0096
+    }
+   },
+   "writer_cells": {
+    "low|difficulty_tercile_1": {
+     "n": 3922,
+     "mean_residual": 0.0132
+    },
+    "low|difficulty_tercile_2": {
+     "n": 4355,
+     "mean_residual": 0.0062
+    },
+    "low|difficulty_tercile_3": {
+     "n": 3865,
+     "mean_residual": -0.0215
+    },
+    "medium|difficulty_tercile_1": {
+     "n": 429,
+     "mean_residual": -0.0324
+    },
+    "medium|difficulty_tercile_2": {
+     "n": 711,
+     "mean_residual": 0.0039
+    },
+    "medium|difficulty_tercile_3": {
+     "n": 535,
+     "mean_residual": 0.0204
+    },
+    "high|difficulty_tercile_1": {
+     "n": 1978,
+     "mean_residual": -0.0035
+    },
+    "high|difficulty_tercile_2": {
+     "n": 2388,
+     "mean_residual": -0.0077
+    },
+    "high|difficulty_tercile_3": {
+     "n": 2420,
+     "mean_residual": 0.0093
+    },
+    "xhigh|difficulty_tercile_1": {
+     "n": 597,
+     "mean_residual": -0.0105
+    },
+    "xhigh|difficulty_tercile_2": {
+     "n": 587,
+     "mean_residual": -0.0225
+    },
+    "xhigh|difficulty_tercile_3": {
+     "n": 844,
+     "mean_residual": 0.022
+    },
+    "max|difficulty_tercile_1": {
+     "n": 514,
+     "mean_residual": -0.0101
+    },
+    "max|difficulty_tercile_2": {
+     "n": 470,
+     "mean_residual": 0.0065
+    },
+    "max|difficulty_tercile_3": {
+     "n": 619,
+     "mean_residual": 0.0049
+    }
+   },
+   "reader": {
+    "medium": {
+     "slope": -0.03,
+     "se": 0.0121
+    },
+    "high": {
+     "slope": -0.0012,
+     "se": 0.0048
+    },
+    "xhigh": {
+     "slope": 0.0047,
+     "se": 0.0077
+    },
+    "max": {
+     "slope": 0.006,
+     "se": 0.0085
+    }
+   },
+   "reader_cells": {
+    "low|difficulty_tercile_1": {
+     "n": 3969,
+     "mean_residual": 0.0045
+    },
+    "low|difficulty_tercile_2": {
+     "n": 4335,
+     "mean_residual": -0.0039
+    },
+    "low|difficulty_tercile_3": {
+     "n": 3965,
+     "mean_residual": -0.0005
+    },
+    "medium|difficulty_tercile_1": {
+     "n": 358,
+     "mean_residual": 0.0296
+    },
+    "medium|difficulty_tercile_2": {
+     "n": 592,
+     "mean_residual": 0.017
+    },
+    "medium|difficulty_tercile_3": {
+     "n": 436,
+     "mean_residual": -0.0497
+    },
+    "high|difficulty_tercile_1": {
+     "n": 2049,
+     "mean_residual": -0.0001
+    },
+    "high|difficulty_tercile_2": {
+     "n": 2488,
+     "mean_residual": 0.0012
+    },
+    "high|difficulty_tercile_3": {
+     "n": 2655,
+     "mean_residual": -0.0025
+    },
+    "xhigh|difficulty_tercile_1": {
+     "n": 595,
+     "mean_residual": -0.0013
+    },
+    "xhigh|difficulty_tercile_2": {
+     "n": 586,
+     "mean_residual": -0.0084
+    },
+    "xhigh|difficulty_tercile_3": {
+     "n": 593,
+     "mean_residual": 0.0072
+    },
+    "max|difficulty_tercile_1": {
+     "n": 469,
+     "mean_residual": -0.0177
+    },
+    "max|difficulty_tercile_2": {
+     "n": 510,
+     "mean_residual": 0.0196
+    },
+    "max|difficulty_tercile_3": {
+     "n": 634,
+     "mean_residual": -0.0027
+    }
+   }
+  }
+ },
+ "skill_by_skill_bilinear": {
+  "what": "extension NOT in the primary model: gamma * (E-100)(D-100)/40; first CV repeat's folds",
+  "heldout_logloss_bilinear": 0.432634,
+  "heldout_logloss_chosen": 0.438001,
+  "difference": -0.005366,
+  "se_difference": 0.000702,
+  "calibration_deciles_bilinear": [
+   {
+    "decile": 1,
+    "readings": 2424,
+    "predicted_mean": 0.0424,
+    "observed_mean": 0.071,
+    "observed_minus_predicted": 0.0285,
+    "se_observed": 0.0026,
+    "predicted_min": 0.0008,
+    "predicted_max": 0.092
+   },
+   {
+    "decile": 2,
+    "readings": 2424,
+    "predicted_mean": 0.1606,
+    "observed_mean": 0.1711,
+    "observed_minus_predicted": 0.0106,
+    "se_observed": 0.0042,
+    "predicted_min": 0.092,
+    "predicted_max": 0.2326
+   },
+   {
+    "decile": 3,
+    "readings": 2424,
+    "predicted_mean": 0.3061,
+    "observed_mean": 0.2757,
+    "observed_minus_predicted": -0.0304,
+    "se_observed": 0.0058,
+    "predicted_min": 0.2327,
+    "predicted_max": 0.3775
+   },
+   {
+    "decile": 4,
+    "readings": 2424,
+    "predicted_mean": 0.4428,
+    "observed_mean": 0.4169,
+    "observed_minus_predicted": -0.0259,
+    "se_observed": 0.007,
+    "predicted_min": 0.3775,
+    "predicted_max": 0.51
+   },
+   {
+    "decile": 5,
+    "readings": 2423,
+    "predicted_mean": 0.5714,
+    "observed_mean": 0.5495,
+    "observed_minus_predicted": -0.0219,
+    "se_observed": 0.0075,
+    "predicted_min": 0.5101,
+    "predicted_max": 0.6329
+   },
+   {
+    "decile": 6,
+    "readings": 2423,
+    "predicted_mean": 0.6902,
+    "observed_mean": 0.693,
+    "observed_minus_predicted": 0.0028,
+    "se_observed": 0.0072,
+    "predicted_min": 0.6329,
+    "predicted_max": 0.7449
+   },
+   {
+    "decile": 7,
+    "readings": 2423,
+    "predicted_mean": 0.7947,
+    "observed_mean": 0.8062,
+    "observed_minus_predicted": 0.0116,
+    "se_observed": 0.0062,
+    "predicted_min": 0.7449,
+    "predicted_max": 0.8441
+   },
+   {
+    "decile": 8,
+    "readings": 2423,
+    "predicted_mean": 0.8846,
+    "observed_mean": 0.8921,
+    "observed_minus_predicted": 0.0076,
+    "se_observed": 0.0048,
+    "predicted_min": 0.8441,
+    "predicted_max": 0.9221
+   },
+   {
+    "decile": 9,
+    "readings": 2423,
+    "predicted_mean": 0.9498,
+    "observed_mean": 0.9579,
+    "observed_minus_predicted": 0.0081,
+    "se_observed": 0.0029,
+    "predicted_min": 0.9221,
+    "predicted_max": 0.9739
+   },
+   {
+    "decile": 10,
+    "readings": 2423,
+    "predicted_mean": 0.9888,
+    "observed_mean": 0.9937,
+    "observed_minus_predicted": 0.0049,
+    "se_observed": 0.0011,
+    "predicted_min": 0.9739,
+    "predicted_max": 1.0
+   }
+  ]
+ }
+}

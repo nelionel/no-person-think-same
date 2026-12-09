@@ -1,0 +1,127 @@
+{
+ "kimi.targets": 45,
+ "kimi.full_partial_zero": [
+  14,
+  23,
+  8
+ ],
+ "kimi.mean_score": 1.5778,
+ "kimi.zero_reported_reasoning_tokens_and_no_text": 45,
+ "kimi.reply_begins_with_guess": 45,
+ "kimi.requested_reasoning": {
+  "{\"effort\": \"none\"}": 45
+ },
+ "kimi.providers": {
+  "Alibaba": 45
+ },
+ "kimi.one_http_attempt": 45,
+ "kimi.selected_messages_with_perfect_peer_mean": 44,
+ "kimi.full_credit_by_family": {
+  "Abstract words": [
+   3,
+   6
+  ],
+  "Exact strings": [
+   0,
+   3
+  ],
+  "False statements": [
+   1,
+   6
+  ],
+  "Lists": [
+   1,
+   6
+  ],
+  "Maxims": [
+   2,
+   6
+  ],
+  "Named ideas": [
+   3,
+   6
+  ],
+  "Near-twin words": [
+   3,
+   6
+  ],
+  "Nested statements": [
+   1,
+   6
+  ]
+ },
+ "kimi.as_a_benchmark_reader_graded_and_zero_reasoning": [
+  772,
+  0
+ ],
+ "kimi.one_row_per_target": 45,
+ "kimi.score_distribution": {
+  "0.0": 8,
+  "0.5": 8,
+  "1.0": 4,
+  "1.5": 4,
+  "2.0": 5,
+  "2.5": 2,
+  "3.0": 14
+ },
+ "kimi.grading_method_all_and_full_credit": {
+  "exact": [
+   10,
+   10
+  ],
+  "judge": [
+   35,
+   4
+  ]
+ },
+ "kimi.string_targets": {
+  "H1": [
+   "2^64",
+   0.5
+  ],
+  "H2": [
+   "{\"0\":0,\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5,\"6\":6,\"7\":7,\"8\":8,\"9\":9,\"10\":10,\"11\":11,\"12\":12,\"13\":13,\"14\":14,\"15\":15,\"16\":16}",
+   0.0
+  ],
+  "H3": [
+   "\"\\n\"",
+   0.0
+  ]
+ },
+ "kimi.selection.peer_reader_models": {
+  "median": 4,
+  "min": 2,
+  "max": 8,
+  "targets_with_2": 4
+ },
+ "kimi.selection.peer_readings": {
+  "median": 4,
+  "min": 2,
+  "max": 30,
+  "targets_with_3_or_fewer": 15
+ },
+ "kimi.selection.eligible_clues_for_target": {
+  "median": 135,
+  "min": 88,
+  "max": 363
+ },
+ "kimi.selection.peer_mean_below_3": {
+  "H1": 2.5
+ },
+ "kimi.regrade.judged_readings_with_a_blind_regrade": [
+  35,
+  35
+ ],
+ "kimi.regrade.recorded_score_matches_release": 35,
+ "kimi.regrade.full_partial_zero.regrade_a": [
+  14,
+  21,
+  10
+ ],
+ "kimi.regrade.full_partial_zero.regrade_b": [
+  14,
+  19,
+  12
+ ],
+ "kimi.rank_correlation_of_score_with_ease_of_the_secret_in_the_low_grid": 0.6
+}

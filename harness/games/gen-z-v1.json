@@ -1,0 +1,88 @@
+{
+  "id": "gen-z-v1",
+  "name": "Gen-Z",
+  "version": "v1",
+  "prompt_name": "a word game",
+  "about": "Both roles get the same flat list of 33 words. The supplied category groupings are recorded as source metadata.",
+  "words": {
+    "vocabulary": [
+      "backrooms",
+      "bajillion",
+      "based",
+      "bet",
+      "bigbrain",
+      "chonky",
+      "collab",
+      "cook",
+      "core",
+      "extra",
+      "farm",
+      "fire",
+      "flex",
+      "frfr",
+      "lore",
+      "manifest",
+      "nah",
+      "narnia",
+      "npc",
+      "opp",
+      "peep",
+      "prequel",
+      "reroll",
+      "sike",
+      "skrrt",
+      "spawn",
+      "speedrun",
+      "stan",
+      "stonks",
+      "sweaty",
+      "twins",
+      "vibe",
+      "yap"
+    ]
+  },
+  "source_groups": {
+    "nouns": [
+      "NPC",
+      "backrooms",
+      "lore"
+    ],
+    "adjectives": [
+      "chonky",
+      "Narnia",
+      "speedrun",
+      "based",
+      "sweaty",
+      "fire",
+      "bajillion",
+      "frfr"
+    ],
+    "verbs": [
+      "cook",
+      "vibe",
+      "skrrt",
+      "flex",
+      "stan",
+      "spawn",
+      "yap",
+      "peep",
+      "bigbrain",
+      "farm",
+      "manifest"
+    ],
+    "helpers": [
+      "prequel",
+      "extra",
+      "opp",
+      "core",
+      "stonks",
+      "twins",
+      "reroll",
+      "collab",
+      "sike",
+      "bet",
+      "nah"
+    ]
+  },
+  "table_shown_to": []
+}

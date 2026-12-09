@@ -1,0 +1,2988 @@
+{
+ "low": {
+  "assigned": 5319,
+  "scored": 4685,
+  "models": 28,
+  "writers": 28,
+  "readers": 28,
+  "vocabularies": [
+   "person-do-thing",
+   "thing-do-thing"
+  ],
+  "fit": {
+   "iterations": 8,
+   "max_abs_gradient": 4.169407874510256e-15,
+   "objective": 2004.6332718728931
+  },
+  "ratings": {
+   "anthropic/claude-fable-5": {
+    "enc": 112.87608742834612,
+    "dec": 109.44890988126379,
+    "pst": 111.14929023927552
+   },
+   "anthropic/claude-fable-5.1": {
+    "enc": 121.18135835087983,
+    "dec": 115.0701617972176,
+    "pst": 118.08623337308354
+   },
+   "anthropic/claude-fable-5.2": {
+    "enc": 122.03693547318397,
+    "dec": 122.16241811092773,
+    "pst": 122.09966067213868
+   },
+   "anthropic/claude-haiku-4.5": {
+    "enc": 80.01617007189424,
+    "dec": 64.74829204319323,
+    "pst": 71.9785408854113
+   },
+   "anthropic/claude-haiku-5.5": {
+    "enc": 75.28113145088814,
+    "dec": 56.3129854989843,
+    "pst": 65.10994750221347
+   },
+   "anthropic/claude-opus-4.6": {
+    "enc": 100.78210211527761,
+    "dec": 94.3614474506668,
+    "pst": 97.51894704475897
+   },
+   "anthropic/claude-opus-4.7": {
+    "enc": 97.2011838147859,
+    "dec": 94.93097277063521,
+    "pst": 96.05937192171803
+   },
+   "anthropic/claude-opus-4.8": {
+    "enc": 83.74207792103027,
+    "dec": 101.52936017289598,
+    "pst": 92.20780656143494
+   },
+   "anthropic/claude-opus-5": {
+    "enc": 91.79100878811886,
+    "dec": 101.40397405402584,
+    "pst": 96.47783721427042
+   },
+   "anthropic/claude-opus-5.5": {
+    "enc": 106.6275374935442,
+    "dec": 108.37324444578755,
+    "pst": 107.49684732791117
+   },
+   "anthropic/claude-sonnet-5.5": {
+    "enc": 90.51873158481737,
+    "dec": 81.38551817139064,
+    "pst": 85.83072803051007
+   },
+   "google/gemini-4-argon": {
+    "enc": 118.31075208876423,
+    "dec": 118.8493584043146,
+    "pst": 118.57974944349289
+   },
+   "google/gemini-4-carbon": {
+    "enc": 120.6286500136614,
+    "dec": 121.9176080423221,
+    "pst": 121.27141654586221
+   },
+   "google/gemini-4-hydrogen": {
+    "enc": 110.47005137579607,
+    "dec": 109.57561959739994,
+    "pst": 110.02192657129514
+   },
+   "moonshotai/kimi-k3": {
+    "enc": 76.86527846254975,
+    "dec": 90.45219679062802,
+    "pst": 83.38245195399912
+   },
+   "moonshotai/kimi-k3.1-pro": {
+    "enc": 102.72706219650252,
+    "dec": 97.1176199434188,
+    "pst": 99.88297044193207
+   },
+   "openai/gpt-5.5": {
+    "enc": 106.85771042829109,
+    "dec": 105.2180442374591,
+    "pst": 106.03470801090333
+   },
+   "openai/gpt-5.6-luna": {
+    "enc": 81.49605094282316,
+    "dec": 78.59036434421749,
+    "pst": 80.03002146826765
+   },
+   "openai/gpt-5.6-sol": {
+    "enc": 104.96810262384577,
+    "dec": 99.75078591283742,
+    "pst": 102.32619768420982
+   },
+   "openai/gpt-5.6-terra": {
+    "enc": 96.6796543497947,
+    "dec": 93.35285344823122,
+    "pst": 95.00169263724744
+   },
+   "openai/gpt-6-astra": {
+    "enc": 123.02651178866708,
+    "dec": 116.63826100022531,
+    "pst": 119.78980921578365
+   },
+   "openai/gpt-6-luna": {
+    "enc": 74.53616991189537,
+    "dec": 80.9511495250917,
+    "pst": 77.67746542959215
+   },
+   "openai/gpt-6.1-sol": {
+    "enc": 119.86937819315685,
+    "dec": 113.06422454761673,
+    "pst": 116.41708763070083
+   },
+   "openai/gpt-6.1-terra": {
+    "enc": 95.97735711745952,
+    "dec": 111.75011786174842,
+    "pst": 103.56389800473532
+   },
+   "openai/gpt-6.2-astra": {
+    "enc": 110.64504030667274,
+    "dec": 115.86604237109013,
+    "pst": 113.22545176913148
+   },
+   "openai/gpt-6.2-sol": {
+    "enc": 100.4658915019603,
+    "dec": 106.83827841904584,
+    "pst": 103.60310269438887
+   },
+   "x-ai/grok-4.6": {
+    "enc": 76.78310815315086,
+    "dec": 90.436670431295,
+    "pst": 83.33071850606464
+   },
+   "x-ai/grok-4.7": {
+    "enc": 97.63890605224226,
+    "dec": 99.9035207260698,
+    "pst": 98.76472282379456
+   }
+  },
+  "question_elo": {
+   "A1": 101.60916446251768,
+   "A2": 79.57902564778153,
+   "A3": 81.76093518120918,
+   "A4": 48.15913845518656,
+   "A5": 59.1780396643693,
+   "A6": 59.5238680520556,
+   "B1": 66.74442225915729,
+   "B2": 67.95136522610056,
+   "B3": 27.192237413211217,
+   "B4": 70.67375781259413,
+   "B5": 102.94256340312639,
+   "B6": 106.69936016782697,
+   "C1": 11.199859869625698,
+   "C2": 100.17471082035098,
+   "C3": 96.5760468233448,
+   "C4": 31.43824227240374,
+   "C5": 83.70315554032166,
+   "C6": 50.04398214492277,
+   "D1": 111.80767428371392,
+   "D2": 107.28543792091016,
+   "D3": 115.36819766822101,
+   "D4": 97.02601536497596,
+   "D5": 103.09543524768765,
+   "D6": 117.46071721303441,
+   "E1": 71.21378885629174,
+   "E2": 42.54528451064303,
+   "E3": 50.8671803098634,
+   "E4": 81.79528358449754,
+   "E5": 57.97221126816637,
+   "E6": 79.27085821214828,
+   "F1": 119.18717396053164,
+   "F2": 117.2578379391914,
+   "F3": 109.05602136214053,
+   "F4": 91.5417809991572,
+   "F5": 77.09166144012156,
+   "F6": 70.30092201106652,
+   "G1": 84.24734930037877,
+   "G2": 111.20893230688088,
+   "G3": 116.30393193163704,
+   "G4": 94.68568770934027,
+   "G5": 96.52081458595192,
+   "G6": 93.44441041150537,
+   "H1": 138.2629393670102,
+   "H2": 136.98819557928945,
+   "H3": 133.1773939536561
+  },
+  "vocabulary_handicap": {
+   "thing-do-thing": 18.262676275596764
+  },
+  "max_abs_diff_vs_archived_ratings_csv": 0.051707956806765765,
+  "n_compared": 84,
+  "archived": {
+   "anthropic/claude-fable-5": {
+    "enc": 112.9,
+    "dec": 109.5,
+    "pst": 111.2,
+    "enc_own_failures_0": 111.3,
+    "dec_own_failures_0": 83.9,
+    "enc_refused_in_games": 8.0,
+    "dec_refused": 76.0,
+    "enc_played": 155.0,
+    "dec_played": 110.0
+   },
+   "anthropic/claude-fable-5.1": {
+    "enc": 121.2,
+    "dec": 115.1,
+    "pst": 118.1,
+    "enc_own_failures_0": 120.7,
+    "dec_own_failures_0": 82.5,
+    "enc_refused_in_games": 2.0,
+    "dec_refused": 81.0,
+    "enc_played": 165.0,
+    "dec_played": 110.0
+   },
+   "anthropic/claude-fable-5.2": {
+    "enc": 122.0,
+    "dec": 122.2,
+    "pst": 122.1,
+    "enc_own_failures_0": 103.2,
+    "dec_own_failures_0": 121.4,
+    "enc_refused_in_games": 34.0,
+    "dec_refused": 2.0,
+    "enc_played": 110.0,
+    "dec_played": 189.0
+   },
+   "anthropic/claude-haiku-4.5": {
+    "enc": 80.0,
+    "dec": 64.8,
+    "pst": 72.0,
+    "enc_own_failures_0": 80.0,
+    "dec_own_failures_0": 64.8,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 166.0,
+    "dec_played": 184.0
+   },
+   "anthropic/claude-haiku-5.5": {
+    "enc": 75.3,
+    "dec": 56.3,
+    "pst": 65.1,
+    "enc_own_failures_0": 75.3,
+    "dec_own_failures_0": 54.3,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 12.0,
+    "enc_played": 184.0,
+    "dec_played": 179.0
+   },
+   "anthropic/claude-opus-4.6": {
+    "enc": 100.8,
+    "dec": 94.4,
+    "pst": 97.5,
+    "enc_own_failures_0": 99.5,
+    "dec_own_failures_0": 77.3,
+    "enc_refused_in_games": 7.0,
+    "dec_refused": 63.0,
+    "enc_played": 161.0,
+    "dec_played": 124.0
+   },
+   "anthropic/claude-opus-4.7": {
+    "enc": 97.2,
+    "dec": 94.9,
+    "pst": 96.1,
+    "enc_own_failures_0": 97.2,
+    "dec_own_failures_0": 57.3,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 109.0,
+    "enc_played": 178.0,
+    "dec_played": 79.0
+   },
+   "anthropic/claude-opus-4.8": {
+    "enc": 83.7,
+    "dec": 101.5,
+    "pst": 92.2,
+    "enc_own_failures_0": 83.6,
+    "dec_own_failures_0": 39.2,
+    "enc_refused_in_games": 3.0,
+    "dec_refused": 144.0,
+    "enc_played": 170.0,
+    "dec_played": 42.0
+   },
+   "anthropic/claude-opus-5": {
+    "enc": 91.8,
+    "dec": 101.4,
+    "pst": 96.5,
+    "enc_own_failures_0": 91.6,
+    "dec_own_failures_0": 86.8,
+    "enc_refused_in_games": 3.0,
+    "dec_refused": 48.0,
+    "enc_played": 168.0,
+    "dec_played": 143.0
+   },
+   "anthropic/claude-opus-5.5": {
+    "enc": 106.6,
+    "dec": 108.4,
+    "pst": 107.5,
+    "enc_own_failures_0": 106.6,
+    "dec_own_failures_0": 108.4,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 171.0,
+    "dec_played": 188.0
+   },
+   "anthropic/claude-sonnet-5.5": {
+    "enc": 90.5,
+    "dec": 81.4,
+    "pst": 85.8,
+    "enc_own_failures_0": 90.5,
+    "dec_own_failures_0": 81.4,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 170.0,
+    "dec_played": 187.0
+   },
+   "google/gemini-4-argon": {
+    "enc": 118.3,
+    "dec": 118.9,
+    "pst": 118.6,
+    "enc_own_failures_0": 118.3,
+    "dec_own_failures_0": 118.9,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 165.0,
+    "dec_played": 190.0
+   },
+   "google/gemini-4-carbon": {
+    "enc": 120.6,
+    "dec": 121.9,
+    "pst": 121.3,
+    "enc_own_failures_0": 106.2,
+    "dec_own_failures_0": 115.1,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 119.0,
+    "dec_played": 173.0
+   },
+   "google/gemini-4-hydrogen": {
+    "enc": 110.5,
+    "dec": 109.6,
+    "pst": 110.0,
+    "enc_own_failures_0": 110.5,
+    "dec_own_failures_0": 109.6,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 183.0,
+    "dec_played": 186.0
+   },
+   "moonshotai/kimi-k3": {
+    "enc": 76.9,
+    "dec": 90.5,
+    "pst": 83.4,
+    "enc_own_failures_0": 76.9,
+    "dec_own_failures_0": 90.5,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 175.0,
+    "dec_played": 184.0
+   },
+   "moonshotai/kimi-k3.1-pro": {
+    "enc": 102.7,
+    "dec": 97.1,
+    "pst": 99.9,
+    "enc_own_failures_0": 102.7,
+    "dec_own_failures_0": 97.1,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 166.0,
+    "dec_played": 187.0
+   },
+   "openai/gpt-5.5": {
+    "enc": 106.9,
+    "dec": 105.2,
+    "pst": 106.0,
+    "enc_own_failures_0": 106.9,
+    "dec_own_failures_0": 105.2,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 177.0,
+    "dec_played": 184.0
+   },
+   "openai/gpt-5.6-luna": {
+    "enc": 81.5,
+    "dec": 78.6,
+    "pst": 80.0,
+    "enc_own_failures_0": 81.5,
+    "dec_own_failures_0": 78.6,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 177.0,
+    "dec_played": 183.0
+   },
+   "openai/gpt-5.6-sol": {
+    "enc": 105.0,
+    "dec": 99.8,
+    "pst": 102.3,
+    "enc_own_failures_0": 105.0,
+    "dec_own_failures_0": 99.8,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 179.0,
+    "dec_played": 186.0
+   },
+   "openai/gpt-5.6-terra": {
+    "enc": 96.7,
+    "dec": 93.4,
+    "pst": 95.0,
+    "enc_own_failures_0": 96.7,
+    "dec_own_failures_0": 93.4,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 189.0,
+    "dec_played": 189.0
+   },
+   "openai/gpt-6-astra": {
+    "enc": 123.0,
+    "dec": 116.6,
+    "pst": 119.8,
+    "enc_own_failures_0": 123.0,
+    "dec_own_failures_0": 116.6,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 174.0,
+    "dec_played": 185.0
+   },
+   "openai/gpt-6-luna": {
+    "enc": 74.5,
+    "dec": 81.0,
+    "pst": 77.7,
+    "enc_own_failures_0": 74.5,
+    "dec_own_failures_0": 81.0,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 192.0,
+    "dec_played": 190.0
+   },
+   "openai/gpt-6.1-sol": {
+    "enc": 119.9,
+    "dec": 113.1,
+    "pst": 116.4,
+    "enc_own_failures_0": 119.9,
+    "dec_own_failures_0": 113.1,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 173.0,
+    "dec_played": 184.0
+   },
+   "openai/gpt-6.1-terra": {
+    "enc": 96.0,
+    "dec": 111.8,
+    "pst": 103.6,
+    "enc_own_failures_0": 96.0,
+    "dec_own_failures_0": 111.8,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 182.0,
+    "dec_played": 186.0
+   },
+   "openai/gpt-6.2-astra": {
+    "enc": 110.6,
+    "dec": 115.9,
+    "pst": 113.2,
+    "enc_own_failures_0": 110.6,
+    "dec_own_failures_0": 115.9,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 164.0,
+    "dec_played": 184.0
+   },
+   "openai/gpt-6.2-sol": {
+    "enc": 100.5,
+    "dec": 106.8,
+    "pst": 103.6,
+    "enc_own_failures_0": 100.5,
+    "dec_own_failures_0": 106.8,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 163.0,
+    "dec_played": 184.0
+   },
+   "x-ai/grok-4.6": {
+    "enc": 76.8,
+    "dec": 90.4,
+    "pst": 83.3,
+    "enc_own_failures_0": 76.7,
+    "dec_own_failures_0": 90.4,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 159.0,
+    "dec_played": 189.0
+   },
+   "x-ai/grok-4.7": {
+    "enc": 97.6,
+    "dec": 99.9,
+    "pst": 98.8,
+    "enc_own_failures_0": 97.6,
+    "dec_own_failures_0": 99.9,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 150.0,
+    "dec_played": 186.0
+   }
+  },
+  "pst_rank": [
+   "anthropic/claude-fable-5.2",
+   "google/gemini-4-carbon",
+   "openai/gpt-6-astra",
+   "google/gemini-4-argon",
+   "anthropic/claude-fable-5.1",
+   "openai/gpt-6.1-sol",
+   "openai/gpt-6.2-astra",
+   "anthropic/claude-fable-5",
+   "google/gemini-4-hydrogen",
+   "anthropic/claude-opus-5.5",
+   "openai/gpt-5.5",
+   "openai/gpt-6.2-sol",
+   "openai/gpt-6.1-terra",
+   "openai/gpt-5.6-sol",
+   "moonshotai/kimi-k3.1-pro",
+   "x-ai/grok-4.7",
+   "anthropic/claude-opus-4.6",
+   "anthropic/claude-opus-5",
+   "anthropic/claude-opus-4.7",
+   "openai/gpt-5.6-terra",
+   "anthropic/claude-opus-4.8",
+   "anthropic/claude-sonnet-5.5",
+   "moonshotai/kimi-k3",
+   "x-ai/grok-4.6",
+   "openai/gpt-5.6-luna",
+   "openai/gpt-6-luna",
+   "anthropic/claude-haiku-4.5",
+   "anthropic/claude-haiku-5.5"
+  ],
+  "mean_enc": 100.00000000000001,
+  "mean_dec": 100.00000000000001,
+  "refusals_as_zero": {
+   "ratings": {
+    "anthropic/claude-fable-5": {
+     "enc": 109.28267157238037,
+     "dec": 91.85623556019651,
+     "pst": 100.19129115147764
+    },
+    "anthropic/claude-fable-5.1": {
+     "enc": 116.77164459964737,
+     "dec": 90.69463242786048,
+     "pst": 102.91045323465337
+    },
+    "anthropic/claude-fable-5.2": {
+     "enc": 104.22891832676478,
+     "dec": 127.1924449375145,
+     "pst": 115.13961505569543
+    },
+    "anthropic/claude-haiku-4.5": {
+     "enc": 81.5839615973638,
+     "dec": 73.28074756222446,
+     "pst": 77.32097836255457
+    },
+    "anthropic/claude-haiku-5.5": {
+     "enc": 79.5317634009799,
+     "dec": 64.44602612455412,
+     "pst": 71.59263999791744
+    },
+    "anthropic/claude-opus-4.6": {
+     "enc": 102.4548127674314,
+     "dec": 85.33109165796735,
+     "pst": 93.50177013863198
+    },
+    "anthropic/claude-opus-4.7": {
+     "enc": 98.3316243057242,
+     "dec": 67.53384949892782,
+     "pst": 81.49057072353766
+    },
+    "anthropic/claude-opus-4.8": {
+     "enc": 85.74014953898964,
+     "dec": 51.53698562747628,
+     "pst": 66.47397125558676
+    },
+    "anthropic/claude-opus-5": {
+     "enc": 92.78648014045179,
+     "dec": 95.10301578632915,
+     "pst": 93.93760740808392
+    },
+    "anthropic/claude-opus-5.5": {
+     "enc": 105.41747192795793,
+     "dec": 114.00252889739049,
+     "pst": 109.62599322130166
+    },
+    "anthropic/claude-sonnet-5.5": {
+     "enc": 92.4480248591381,
+     "dec": 89.4337291876129,
+     "pst": 90.92838731211427
+    },
+    "google/gemini-4-argon": {
+     "enc": 115.28433053828417,
+     "dec": 124.38949685339611,
+     "pst": 119.75040655771393
+    },
+    "google/gemini-4-carbon": {
+     "enc": 104.28296587498797,
+     "dec": 119.78969606145527,
+     "pst": 111.76772694544665
+    },
+    "google/gemini-4-hydrogen": {
+     "enc": 112.72437003374623,
+     "dec": 114.91302533449547,
+     "pst": 113.81343677045747
+    },
+    "moonshotai/kimi-k3": {
+     "enc": 80.71802799900807,
+     "dec": 97.13539383604422,
+     "pst": 88.5470351810409
+    },
+    "moonshotai/kimi-k3.1-pro": {
+     "enc": 102.17378709950427,
+     "dec": 104.13245122349596,
+     "pst": 103.14847018477292
+    },
+    "openai/gpt-5.5": {
+     "enc": 108.16096393045899,
+     "dec": 110.86783121919852,
+     "pst": 109.50603405085926
+    },
+    "openai/gpt-5.6-luna": {
+     "enc": 87.83777644966477,
+     "dec": 86.33104529960552,
+     "pst": 87.08115213806391
+    },
+    "openai/gpt-5.6-sol": {
+     "enc": 108.25183772505007,
+     "dec": 106.08099963399766,
+     "pst": 107.16092178630515
+    },
+    "openai/gpt-5.6-terra": {
+     "enc": 101.78161362475247,
+     "dec": 101.16670760553434,
+     "pst": 101.473694843515
+    },
+    "openai/gpt-6-astra": {
+     "enc": 122.43423120712079,
+     "dec": 121.23724985571911,
+     "pst": 121.8342705471272
+    },
+    "openai/gpt-6-luna": {
+     "enc": 81.45518484640469,
+     "dec": 88.36931829271452,
+     "pst": 84.84184790705488
+    },
+    "openai/gpt-6.1-sol": {
+     "enc": 118.2046728378744,
+     "dec": 118.77279787640693,
+     "pst": 118.4883948537563
+    },
+    "openai/gpt-6.1-terra": {
+     "enc": 100.9698214499897,
+     "dec": 116.30863848613828,
+     "pst": 108.36818011315306
+    },
+    "openai/gpt-6.2-astra": {
+     "enc": 112.02268386865197,
+     "dec": 122.61327501779593,
+     "pst": 117.19841357893304
+    },
+    "openai/gpt-6.2-sol": {
+     "enc": 104.61550665078236,
+     "dec": 113.90838063768686,
+     "pst": 109.16310252178516
+    },
+    "x-ai/grok-4.6": {
+     "enc": 76.16515613193313,
+     "dec": 97.28726489487305,
+     "pst": 86.08077439455771
+    },
+    "x-ai/grok-4.7": {
+     "enc": 94.33954669495651,
+     "dec": 106.28514060338789,
+     "pst": 100.13436964865426
+    }
+   },
+   "pst_rank": [
+    "openai/gpt-6-astra",
+    "google/gemini-4-argon",
+    "openai/gpt-6.1-sol",
+    "openai/gpt-6.2-astra",
+    "anthropic/claude-fable-5.2",
+    "google/gemini-4-hydrogen",
+    "google/gemini-4-carbon",
+    "anthropic/claude-opus-5.5",
+    "openai/gpt-5.5",
+    "openai/gpt-6.2-sol",
+    "openai/gpt-6.1-terra",
+    "openai/gpt-5.6-sol",
+    "moonshotai/kimi-k3.1-pro",
+    "anthropic/claude-fable-5.1",
+    "openai/gpt-5.6-terra",
+    "anthropic/claude-fable-5",
+    "x-ai/grok-4.7",
+    "anthropic/claude-opus-5",
+    "anthropic/claude-opus-4.6",
+    "anthropic/claude-sonnet-5.5",
+    "moonshotai/kimi-k3",
+    "openai/gpt-5.6-luna",
+    "x-ai/grok-4.6",
+    "openai/gpt-6-luna",
+    "anthropic/claude-opus-4.7",
+    "anthropic/claude-haiku-4.5",
+    "anthropic/claude-haiku-5.5",
+    "anthropic/claude-opus-4.8"
+   ]
+  },
+  "carbon_scored_reads": 173,
+  "carbon_scored_writes": 119,
+  "carbon_assigned_writes": 171,
+  "bootstrap": {
+   "draws": 1000,
+   "seed": 1,
+   "unique_clues": 2404,
+   "diff_90": [
+    -4.520677756050028,
+    5.876631943771941
+   ],
+   "fable_90": [
+    119.21612839071906,
+    126.00829220240713
+   ],
+   "carbon_90": [
+    118.25437850289883,
+    125.37743510460602
+   ],
+   "share_fable_above_carbon": 0.645,
+   "per_model_90": {
+    "anthropic/claude-fable-5": [
+     108.25879064736257,
+     114.30853007253481
+    ],
+    "anthropic/claude-fable-5.1": [
+     115.06744509910426,
+     121.58378036352788
+    ],
+    "anthropic/claude-fable-5.2": [
+     119.21612839071906,
+     126.00829220240713
+    ],
+    "anthropic/claude-haiku-4.5": [
+     68.82819966151588,
+     74.4400418539279
+    ],
+    "anthropic/claude-haiku-5.5": [
+     61.255083760212074,
+     67.93831153295318
+    ],
+    "anthropic/claude-opus-4.6": [
+     94.57335285685778,
+     100.36501127526431
+    ],
+    "anthropic/claude-opus-4.7": [
+     92.97344131444072,
+     99.36763234299944
+    ],
+    "anthropic/claude-opus-4.8": [
+     88.50470854913276,
+     95.56911143388547
+    ],
+    "anthropic/claude-opus-5": [
+     93.53439246438684,
+     99.14560194378664
+    ],
+    "anthropic/claude-opus-5.5": [
+     104.9026588032185,
+     110.09507319650785
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     82.72257855793707,
+     88.52626732469902
+    ],
+    "google/gemini-4-argon": [
+     115.74644478670554,
+     121.90040508293312
+    ],
+    "google/gemini-4-carbon": [
+     118.25437850289883,
+     125.37743510460602
+    ],
+    "google/gemini-4-hydrogen": [
+     107.38065062135404,
+     112.87405388694792
+    ],
+    "moonshotai/kimi-k3": [
+     79.98747719160026,
+     86.42424679444524
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     97.38455028317304,
+     102.46895080634953
+    ],
+    "openai/gpt-5.5": [
+     103.54187062725289,
+     108.72095592841161
+    ],
+    "openai/gpt-5.6-luna": [
+     76.97022682047835,
+     82.91647995834877
+    ],
+    "openai/gpt-5.6-sol": [
+     99.33648698717609,
+     105.30252532610734
+    ],
+    "openai/gpt-5.6-terra": [
+     92.08812638551429,
+     97.4796065547391
+    ],
+    "openai/gpt-6-astra": [
+     117.51230533699594,
+     122.57874381122662
+    ],
+    "openai/gpt-6-luna": [
+     74.37264761550779,
+     80.77814818210872
+    ],
+    "openai/gpt-6.1-sol": [
+     114.15827548673818,
+     119.14341286279355
+    ],
+    "openai/gpt-6.1-terra": [
+     100.59557451141616,
+     106.33718179359472
+    ],
+    "openai/gpt-6.2-astra": [
+     110.59032254324961,
+     116.18911347444168
+    ],
+    "openai/gpt-6.2-sol": [
+     100.31087712063832,
+     107.02601900331257
+    ],
+    "x-ai/grok-4.6": [
+     79.80807603867464,
+     86.09810229115237
+    ],
+    "x-ai/grok-4.7": [
+     95.52014111354622,
+     101.83174011883804
+    ]
+   }
+  }
+ },
+ "high": {
+  "assigned": 4652,
+  "scored": 3962,
+  "models": 28,
+  "writers": 27,
+  "readers": 28,
+  "vocabularies": [
+   "person-do-thing",
+   "thing-do-thing"
+  ],
+  "fit": {
+   "iterations": 9,
+   "max_abs_gradient": 1.927928303113724e-15,
+   "objective": 1624.0406161085252
+  },
+  "ratings": {
+   "anthropic/claude-fable-5": {
+    "enc": 120.93509741326056,
+    "dec": 107.18761552010909,
+    "pst": 113.85405010108123
+   },
+   "anthropic/claude-fable-5.1": {
+    "enc": 107.10386826663681,
+    "dec": 104.19976109602214,
+    "pst": 105.64183586933437
+   },
+   "anthropic/claude-fable-5.2": {
+    "enc": 120.06729071067932,
+    "dec": 123.22293556526236,
+    "pst": 121.63487997584271
+   },
+   "anthropic/claude-haiku-4.5": {
+    "enc": 70.6232884001549,
+    "dec": 60.01744938030191,
+    "pst": 65.10475893993281
+   },
+   "anthropic/claude-haiku-5.5": {
+    "enc": 70.78467109942812,
+    "dec": 48.98121792851337,
+    "pst": 58.882250306176566
+   },
+   "anthropic/claude-opus-4.6": {
+    "enc": 107.11655609752252,
+    "dec": 99.12389950876535,
+    "pst": 103.04276171733679
+   },
+   "anthropic/claude-opus-4.7": {
+    "enc": 95.10594459913025,
+    "dec": 90.62511273962936,
+    "pst": 92.83849929584775
+   },
+   "anthropic/claude-opus-4.8": {
+    "enc": 87.78634337238562,
+    "dec": 93.73928878016021,
+    "pst": 90.71399777508627
+   },
+   "anthropic/claude-opus-5": {
+    "enc": 102.57619969602824,
+    "dec": 99.22261261461436,
+    "pst": 100.885472323414
+   },
+   "anthropic/claude-opus-5.5": {
+    "enc": 106.63317730180457,
+    "dec": 102.2845127897071,
+    "pst": 104.43621300838868
+   },
+   "anthropic/claude-sonnet-5.5": {
+    "enc": 88.28155496550195,
+    "dec": 89.8020199527843,
+    "pst": 89.03854199432305
+   },
+   "google/gemini-4-argon": {
+    "enc": 119.90558896604857,
+    "dec": 119.25865859406073,
+    "pst": 119.58168629862084
+   },
+   "google/gemini-4-carbon": {
+    "enc": null,
+    "dec": 119.80675696700115,
+    "pst": null
+   },
+   "google/gemini-4-hydrogen": {
+    "enc": 124.41079772544043,
+    "dec": 112.44103076110765,
+    "pst": 118.2745887080576
+   },
+   "moonshotai/kimi-k3": {
+    "enc": 71.3972232191462,
+    "dec": 92.08120310425718,
+    "pst": 81.08231750710009
+   },
+   "moonshotai/kimi-k3.1-pro": {
+    "enc": 105.39799988557287,
+    "dec": 100.3584978921521,
+    "pst": 102.84738669190051
+   },
+   "openai/gpt-5.5": {
+    "enc": 109.72374142024444,
+    "dec": 111.08904704366827,
+    "pst": 110.40428375946662
+   },
+   "openai/gpt-5.6-luna": {
+    "enc": 85.57746021767018,
+    "dec": 87.00663378904545,
+    "pst": 86.28908819633821
+   },
+   "openai/gpt-5.6-sol": {
+    "enc": 114.13057734143881,
+    "dec": 100.88380637088868,
+    "pst": 107.30296857734854
+   },
+   "openai/gpt-5.6-terra": {
+    "enc": 90.09505645839772,
+    "dec": 95.00319211422529,
+    "pst": 92.51658206645516
+   },
+   "openai/gpt-6-astra": {
+    "enc": 116.07725895555016,
+    "dec": 118.36472365024258,
+    "pst": 117.21541143702623
+   },
+   "openai/gpt-6-luna": {
+    "enc": 79.86205551157505,
+    "dec": 77.9741595152347,
+    "pst": 78.912461979551
+   },
+   "openai/gpt-6.1-sol": {
+    "enc": 119.74352308979115,
+    "dec": 114.76003998726401,
+    "pst": 117.22530229434388
+   },
+   "openai/gpt-6.1-terra": {
+    "enc": 102.8919862669061,
+    "dec": 112.22438933357053,
+    "pst": 107.45692311862304
+   },
+   "openai/gpt-6.2-astra": {
+    "enc": 107.16563805144963,
+    "dec": 114.84552963119046,
+    "pst": 110.93914755523944
+   },
+   "openai/gpt-6.2-sol": {
+    "enc": 104.06992771146717,
+    "dec": 115.27280509474367,
+    "pst": 109.52822692488004
+   },
+   "x-ai/grok-4.6": {
+    "enc": 72.51826809806148,
+    "dec": 92.26894185627137,
+    "pst": 81.79965686149016
+   },
+   "x-ai/grok-4.7": {
+    "enc": 100.01890515870713,
+    "dec": 97.95415841920646,
+    "pst": 98.98114810827153
+   }
+  },
+  "question_elo": {
+   "A1": 84.90670883941928,
+   "A2": 68.63574330636428,
+   "A3": 65.96270763105221,
+   "A4": 21.11993329552223,
+   "A5": 52.69468645035597,
+   "A6": 59.474790244741705,
+   "B1": 54.865692581937346,
+   "B2": 61.781833776231196,
+   "B3": 26.887038697139076,
+   "B4": 55.511993472006644,
+   "B5": 91.16068420150107,
+   "B6": 90.0408805905372,
+   "C1": -7.45805412977883,
+   "C2": 77.81610845331168,
+   "C3": 85.35786799550398,
+   "C4": 29.185822649698437,
+   "C5": 67.9583751681283,
+   "C6": 39.71431080062359,
+   "D1": 94.34754176405687,
+   "D2": 85.46446597715891,
+   "D3": 93.53009190228752,
+   "D4": 64.59841210091898,
+   "D5": 90.13225450866078,
+   "D6": 109.24439186761043,
+   "E1": 46.364832739203116,
+   "E2": 26.28326098988741,
+   "E3": 41.96208545333916,
+   "E4": 66.41297187227642,
+   "E5": 51.880478803219816,
+   "E6": 55.67275961990719,
+   "F1": 105.27287706549244,
+   "F2": 92.24648202603125,
+   "F3": 97.47692609041272,
+   "F4": 76.30149956432415,
+   "F5": 63.081804824020544,
+   "F6": 47.38953378826567,
+   "G1": 61.500608296044014,
+   "G2": 92.54421306810863,
+   "G3": 101.71343451785606,
+   "G4": 82.22261375350064,
+   "G5": 82.31326756439432,
+   "G6": 82.81856329456154,
+   "H1": 132.00440062137451,
+   "H2": 115.5867942804573,
+   "H3": 119.90082799278476
+  },
+  "vocabulary_handicap": {
+   "thing-do-thing": 16.18461168290114
+  },
+  "max_abs_diff_vs_archived_ratings_csv": 0.047386691900513256,
+  "n_compared": 82,
+  "archived": {
+   "anthropic/claude-fable-5": {
+    "enc": 120.9,
+    "dec": 107.2,
+    "pst": 113.9,
+    "enc_own_failures_0": 120.0,
+    "dec_own_failures_0": 65.1,
+    "enc_refused_in_games": 2.0,
+    "dec_refused": 48.0,
+    "enc_played": 86.0,
+    "dec_played": 38.0
+   },
+   "anthropic/claude-fable-5.1": {
+    "enc": 107.1,
+    "dec": 104.2,
+    "pst": 105.6,
+    "enc_own_failures_0": 106.8,
+    "dec_own_failures_0": 64.4,
+    "enc_refused_in_games": 3.0,
+    "dec_refused": 62.0,
+    "enc_played": 118.0,
+    "dec_played": 54.0
+   },
+   "anthropic/claude-fable-5.2": {
+    "enc": 120.1,
+    "dec": 123.2,
+    "pst": 121.6,
+    "enc_own_failures_0": 108.4,
+    "dec_own_failures_0": 121.4,
+    "enc_refused_in_games": 13.0,
+    "dec_refused": 2.0,
+    "enc_played": 99.0,
+    "dec_played": 97.0
+   },
+   "anthropic/claude-haiku-4.5": {
+    "enc": 70.6,
+    "dec": 60.0,
+    "pst": 65.1,
+    "enc_own_failures_0": 70.6,
+    "dec_own_failures_0": 60.0,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 182.0,
+    "dec_played": 180.0
+   },
+   "anthropic/claude-haiku-5.5": {
+    "enc": 70.8,
+    "dec": 49.0,
+    "pst": 58.9,
+    "enc_own_failures_0": 70.8,
+    "dec_own_failures_0": 45.4,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 74.0,
+    "enc_played": 185.0,
+    "dec_played": 557.0
+   },
+   "anthropic/claude-opus-4.6": {
+    "enc": 107.1,
+    "dec": 99.1,
+    "pst": 103.0,
+    "enc_own_failures_0": 106.2,
+    "dec_own_failures_0": 72.5,
+    "enc_refused_in_games": 2.0,
+    "dec_refused": 131.0,
+    "enc_played": 49.0,
+    "dec_played": 220.0
+   },
+   "anthropic/claude-opus-4.7": {
+    "enc": 95.1,
+    "dec": 90.6,
+    "pst": 92.8,
+    "enc_own_failures_0": 95.0,
+    "dec_own_failures_0": 50.4,
+    "enc_refused_in_games": 2.0,
+    "dec_refused": 117.0,
+    "enc_played": 121.0,
+    "dec_played": 83.0
+   },
+   "anthropic/claude-opus-4.8": {
+    "enc": 87.8,
+    "dec": 93.7,
+    "pst": 90.7,
+    "enc_own_failures_0": 87.2,
+    "dec_own_failures_0": 31.4,
+    "enc_refused_in_games": 4.0,
+    "dec_refused": 183.0,
+    "enc_played": 175.0,
+    "dec_played": 47.0
+   },
+   "anthropic/claude-opus-5": {
+    "enc": 102.6,
+    "dec": 99.2,
+    "pst": 100.9,
+    "enc_own_failures_0": 102.5,
+    "dec_own_failures_0": 82.2,
+    "enc_refused_in_games": 1.0,
+    "dec_refused": 24.0,
+    "enc_played": 123.0,
+    "dec_played": 83.0
+   },
+   "anthropic/claude-opus-5.5": {
+    "enc": 106.6,
+    "dec": 102.3,
+    "pst": 104.4,
+    "enc_own_failures_0": 106.6,
+    "dec_own_failures_0": 102.3,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 184.0,
+    "dec_played": 129.0
+   },
+   "anthropic/claude-sonnet-5.5": {
+    "enc": 88.3,
+    "dec": 89.8,
+    "pst": 89.0,
+    "enc_own_failures_0": 88.3,
+    "dec_own_failures_0": 89.8,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 188.0,
+    "dec_played": 201.0
+   },
+   "google/gemini-4-argon": {
+    "enc": 119.9,
+    "dec": 119.3,
+    "pst": 119.6,
+    "enc_own_failures_0": 119.9,
+    "dec_own_failures_0": 118.3,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 90.0,
+    "dec_played": 88.0
+   },
+   "google/gemini-4-carbon": {
+    "enc": 100.0,
+    "dec": 119.8,
+    "pst": 109.5,
+    "enc_own_failures_0": 100.0,
+    "dec_own_failures_0": 112.7,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 0.0,
+    "dec_played": 50.0
+   },
+   "google/gemini-4-hydrogen": {
+    "enc": 124.4,
+    "dec": 112.4,
+    "pst": 118.3,
+    "enc_own_failures_0": 124.4,
+    "dec_own_failures_0": 111.0,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 128.0,
+    "dec_played": 90.0
+   },
+   "moonshotai/kimi-k3": {
+    "enc": 71.4,
+    "dec": 92.1,
+    "pst": 81.1,
+    "enc_own_failures_0": 71.2,
+    "dec_own_failures_0": 92.1,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 182.0,
+    "dec_played": 97.0
+   },
+   "moonshotai/kimi-k3.1-pro": {
+    "enc": 105.4,
+    "dec": 100.4,
+    "pst": 102.8,
+    "enc_own_failures_0": 105.4,
+    "dec_own_failures_0": 100.0,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 180.0,
+    "dec_played": 90.0
+   },
+   "openai/gpt-5.5": {
+    "enc": 109.7,
+    "dec": 111.1,
+    "pst": 110.4,
+    "enc_own_failures_0": 109.7,
+    "dec_own_failures_0": 111.1,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 88.0,
+    "dec_played": 47.0
+   },
+   "openai/gpt-5.6-luna": {
+    "enc": 85.6,
+    "dec": 87.0,
+    "pst": 86.3,
+    "enc_own_failures_0": 85.6,
+    "dec_own_failures_0": 87.0,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 187.0,
+    "dec_played": 222.0
+   },
+   "openai/gpt-5.6-sol": {
+    "enc": 114.1,
+    "dec": 100.9,
+    "pst": 107.3,
+    "enc_own_failures_0": 114.1,
+    "dec_own_failures_0": 100.9,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 121.0,
+    "dec_played": 76.0
+   },
+   "openai/gpt-5.6-terra": {
+    "enc": 90.1,
+    "dec": 95.0,
+    "pst": 92.5,
+    "enc_own_failures_0": 90.1,
+    "dec_own_failures_0": 95.0,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 186.0,
+    "dec_played": 128.0
+   },
+   "openai/gpt-6-astra": {
+    "enc": 116.1,
+    "dec": 118.4,
+    "pst": 117.2,
+    "enc_own_failures_0": 116.1,
+    "dec_own_failures_0": 118.4,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 125.0,
+    "dec_played": 74.0
+   },
+   "openai/gpt-6-luna": {
+    "enc": 79.9,
+    "dec": 78.0,
+    "pst": 78.9,
+    "enc_own_failures_0": 79.9,
+    "dec_own_failures_0": 78.0,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 188.0,
+    "dec_played": 436.0
+   },
+   "openai/gpt-6.1-sol": {
+    "enc": 119.7,
+    "dec": 114.8,
+    "pst": 117.2,
+    "enc_own_failures_0": 119.7,
+    "dec_own_failures_0": 114.8,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 176.0,
+    "dec_played": 143.0
+   },
+   "openai/gpt-6.1-terra": {
+    "enc": 102.9,
+    "dec": 112.2,
+    "pst": 107.5,
+    "enc_own_failures_0": 102.9,
+    "dec_own_failures_0": 112.2,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 180.0,
+    "dec_played": 228.0
+   },
+   "openai/gpt-6.2-astra": {
+    "enc": 107.2,
+    "dec": 114.8,
+    "pst": 110.9,
+    "enc_own_failures_0": 107.2,
+    "dec_own_failures_0": 114.8,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 157.0,
+    "dec_played": 133.0
+   },
+   "openai/gpt-6.2-sol": {
+    "enc": 104.1,
+    "dec": 115.3,
+    "pst": 109.5,
+    "enc_own_failures_0": 104.1,
+    "dec_own_failures_0": 115.3,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 161.0,
+    "dec_played": 171.0
+   },
+   "x-ai/grok-4.6": {
+    "enc": 72.5,
+    "dec": 92.3,
+    "pst": 81.8,
+    "enc_own_failures_0": 72.5,
+    "dec_own_failures_0": 92.3,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 182.0,
+    "dec_played": 131.0
+   },
+   "x-ai/grok-4.7": {
+    "enc": 100.0,
+    "dec": 98.0,
+    "pst": 99.0,
+    "enc_own_failures_0": 100.0,
+    "dec_own_failures_0": 98.0,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0,
+    "enc_played": 121.0,
+    "dec_played": 69.0
+   }
+  },
+  "pst_rank": [
+   "anthropic/claude-fable-5.2",
+   "google/gemini-4-argon",
+   "google/gemini-4-hydrogen",
+   "openai/gpt-6.1-sol",
+   "openai/gpt-6-astra",
+   "anthropic/claude-fable-5",
+   "openai/gpt-6.2-astra",
+   "openai/gpt-5.5",
+   "openai/gpt-6.2-sol",
+   "openai/gpt-6.1-terra",
+   "openai/gpt-5.6-sol",
+   "anthropic/claude-fable-5.1",
+   "anthropic/claude-opus-5.5",
+   "anthropic/claude-opus-4.6",
+   "moonshotai/kimi-k3.1-pro",
+   "anthropic/claude-opus-5",
+   "x-ai/grok-4.7",
+   "anthropic/claude-opus-4.7",
+   "openai/gpt-5.6-terra",
+   "anthropic/claude-opus-4.8",
+   "anthropic/claude-sonnet-5.5",
+   "openai/gpt-5.6-luna",
+   "x-ai/grok-4.6",
+   "moonshotai/kimi-k3",
+   "openai/gpt-6-luna",
+   "anthropic/claude-haiku-4.5",
+   "anthropic/claude-haiku-5.5"
+  ],
+  "mean_enc": 100.00000000000001,
+  "mean_dec": 100.0,
+  "refusals_as_zero": {
+   "ratings": {
+    "anthropic/claude-fable-5": {
+     "enc": 119.7667029083217,
+     "dec": 75.21167166501205,
+     "pst": 94.90971465314674
+    },
+    "anthropic/claude-fable-5.1": {
+     "enc": 104.12109265183315,
+     "dec": 75.07108090210137,
+     "pst": 88.4108758585784
+    },
+    "anthropic/claude-fable-5.2": {
+     "enc": 105.11135022688576,
+     "dec": 128.17349971453413,
+     "pst": 116.07105417932604
+    },
+    "anthropic/claude-haiku-4.5": {
+     "enc": 75.34411900312904,
+     "dec": 71.76988695840657,
+     "pst": 73.53529019345272
+    },
+    "anthropic/claude-haiku-5.5": {
+     "enc": 77.84713722374542,
+     "dec": 57.65081722199926,
+     "pst": 66.99217177657432
+    },
+    "anthropic/claude-opus-4.6": {
+     "enc": 108.1213059513826,
+     "dec": 82.46827359725158,
+     "pst": 94.42763070675217
+    },
+    "anthropic/claude-opus-4.7": {
+     "enc": 98.65317194031313,
+     "dec": 62.37305925662162,
+     "pst": 78.44297380445768
+    },
+    "anthropic/claude-opus-4.8": {
+     "enc": 92.42084784133151,
+     "dec": 44.455107331442605,
+     "pst": 64.0981958439496
+    },
+    "anthropic/claude-opus-5": {
+     "enc": 103.3966465555133,
+     "dec": 91.44488128770732,
+     "pst": 97.23730801403309
+    },
+    "anthropic/claude-opus-5.5": {
+     "enc": 105.17578009058707,
+     "dec": 109.99676898305025,
+     "pst": 107.55926731452014
+    },
+    "anthropic/claude-sonnet-5.5": {
+     "enc": 90.58080025253307,
+     "dec": 99.33310623487274,
+     "pst": 94.85606071477275
+    },
+    "google/gemini-4-argon": {
+     "enc": 112.35199619378572,
+     "dec": 124.81945451652614,
+     "pst": 118.42176691280685
+    },
+    "google/gemini-4-carbon": {
+     "enc": null,
+     "dec": 120.03540147084681,
+     "pst": null
+    },
+    "google/gemini-4-hydrogen": {
+     "enc": 121.89280950222413,
+     "dec": 116.60288354911036,
+     "pst": 119.21850977034453
+    },
+    "moonshotai/kimi-k3": {
+     "enc": 75.07741218981137,
+     "dec": 101.74097040629232,
+     "pst": 87.39821950008255
+    },
+    "moonshotai/kimi-k3.1-pro": {
+     "enc": 101.85528392669913,
+     "dec": 106.96104938724953,
+     "pst": 104.3769517395291
+    },
+    "openai/gpt-5.5": {
+     "enc": 110.60751168320272,
+     "dec": 119.37615070914653,
+     "pst": 114.90821982894737
+    },
+    "openai/gpt-5.6-luna": {
+     "enc": 95.08187276149698,
+     "dec": 95.39607762118467,
+     "pst": 95.23884561628921
+    },
+    "openai/gpt-5.6-sol": {
+     "enc": 111.65686853752652,
+     "dec": 108.7881426554311,
+     "pst": 110.21317227500147
+    },
+    "openai/gpt-5.6-terra": {
+     "enc": 98.59974897581624,
+     "dec": 103.73779287640754,
+     "pst": 101.13614752856172
+    },
+    "openai/gpt-6-astra": {
+     "enc": 110.01858072149685,
+     "dec": 124.66556463510062,
+     "pst": 117.11331472551616
+    },
+    "openai/gpt-6-luna": {
+     "enc": 90.1631321422116,
+     "dec": 87.53476002532936,
+     "pst": 88.83922633161858
+    },
+    "openai/gpt-6.1-sol": {
+     "enc": 110.11741420068584,
+     "dec": 122.02079389588705,
+     "pst": 115.9164108421664
+    },
+    "openai/gpt-6.1-terra": {
+     "enc": 104.25136929615826,
+     "dec": 118.6188317407923,
+     "pst": 111.20330765444074
+    },
+    "openai/gpt-6.2-astra": {
+     "enc": 107.57192446968847,
+     "dec": 122.75522174691113,
+     "pst": 114.91307776758303
+    },
+    "openai/gpt-6.2-sol": {
+     "enc": 104.61913214730983,
+     "dec": 123.14856491987568,
+     "pst": 113.50636980850034
+    },
+    "x-ai/grok-4.6": {
+     "enc": 73.64264882425822,
+     "dec": 100.72219811389921,
+     "pst": 86.12461590340617
+    },
+    "x-ai/grok-4.7": {
+     "enc": 91.95333978205194,
+     "dec": 105.12798857701058,
+     "pst": 98.32024030801354
+    }
+   },
+   "pst_rank": [
+    "google/gemini-4-hydrogen",
+    "google/gemini-4-argon",
+    "openai/gpt-6-astra",
+    "anthropic/claude-fable-5.2",
+    "openai/gpt-6.1-sol",
+    "openai/gpt-6.2-astra",
+    "openai/gpt-5.5",
+    "openai/gpt-6.2-sol",
+    "openai/gpt-6.1-terra",
+    "openai/gpt-5.6-sol",
+    "anthropic/claude-opus-5.5",
+    "moonshotai/kimi-k3.1-pro",
+    "openai/gpt-5.6-terra",
+    "x-ai/grok-4.7",
+    "anthropic/claude-opus-5",
+    "openai/gpt-5.6-luna",
+    "anthropic/claude-fable-5",
+    "anthropic/claude-sonnet-5.5",
+    "anthropic/claude-opus-4.6",
+    "openai/gpt-6-luna",
+    "anthropic/claude-fable-5.1",
+    "moonshotai/kimi-k3",
+    "x-ai/grok-4.6",
+    "anthropic/claude-opus-4.7",
+    "anthropic/claude-haiku-4.5",
+    "anthropic/claude-haiku-5.5",
+    "anthropic/claude-opus-4.8"
+   ]
+  },
+  "carbon_scored_reads": 50,
+  "carbon_scored_writes": 0,
+  "carbon_assigned_writes": 0
+ },
+ "kimi_refit": {
+  "retained": 4271,
+  "original": 4685,
+  "matched_selected_clues_in_low_grid_scored": 26,
+  "matched_selected_clue_encodings_any": 26,
+  "games_with_kimi": 353,
+  "games_on_matched_clues": 63,
+  "question_elo": {
+   "A1": 103.20461543105516,
+   "A2": 80.43635544833003,
+   "A3": 84.04141002099865,
+   "A4": 48.658315058120024,
+   "A5": 59.70408987914828,
+   "A6": 60.23610924165061,
+   "B1": 67.37506732655338,
+   "B2": 67.13008875091228,
+   "B3": 27.88465673654042,
+   "B4": 72.33412149163902,
+   "B5": 102.67356974522116,
+   "B6": 106.40594544255742,
+   "C1": 13.396186109553113,
+   "C2": 100.05783486070018,
+   "C3": 97.12855032056245,
+   "C4": 33.12282293888285,
+   "C5": 84.62277901353671,
+   "C6": 50.99703131679377,
+   "D1": 110.644703190829,
+   "D2": 106.95258837356509,
+   "D3": 115.37722609078995,
+   "D4": 96.61046218482053,
+   "D5": 104.20219456811002,
+   "D6": 118.02210281633766,
+   "E1": 71.16418591715721,
+   "E2": 44.91877089287528,
+   "E3": 51.47438850545199,
+   "E4": 82.37227321703082,
+   "E5": 58.8669671127451,
+   "E6": 80.01400565515559,
+   "F1": 119.0683988396122,
+   "F2": 117.64233309047324,
+   "F3": 109.23465782748917,
+   "F4": 91.72842381200991,
+   "F5": 77.79767379412307,
+   "F6": 69.60550190772659,
+   "G1": 84.73473313005158,
+   "G2": 111.10557037489124,
+   "G3": 116.57487582203751,
+   "G4": 94.97385599015733,
+   "G5": 97.56545205142731,
+   "G6": 94.0149821279976,
+   "H1": 139.21338589510867,
+   "H2": 139.85000180955547,
+   "H3": 132.9573277807123
+  },
+  "fit": {
+   "iterations": 8,
+   "max_abs_gradient": 4.996003610813204e-16,
+   "objective": 1828.2296517799061
+  }
+ },
+ "joint": {
+  "assigned": 15056,
+  "scored": 13341,
+  "unknown_encoder_ids": 8,
+  "scored_on_unknown": 15,
+  "planned": {
+   "fit": {
+    "iterations": 9,
+    "max_abs_gradient": 1.253120870958746e-15,
+    "objective": 5501.033475512713
+   },
+   "astra": {
+    "openai/gpt-6-astra": {
+     "enc": 112.2150546365056,
+     "dec": 110.29184647452207,
+     "pst": 111.24929473079631
+    },
+    "openai/gpt-6-astra@high": {
+     "enc": 122.31356031943776,
+     "dec": 123.19392965692388,
+     "pst": 122.75295575292976
+    },
+    "openai/gpt-6-astra@xhigh": {
+     "enc": 124.37571406156496,
+     "dec": 119.71301815628036,
+     "pst": 122.02209683353446
+    },
+    "openai/gpt-6.2-astra": {
+     "enc": 102.37592170168307,
+     "dec": 108.67785753933123,
+     "pst": 105.47983614963212
+    },
+    "openai/gpt-6.2-astra@high": {
+     "enc": 113.23611228267694,
+     "dec": 120.91946409490602,
+     "pst": 117.0147427182229
+    },
+    "openai/gpt-6.2-astra@max": {
+     "enc": 118.64430861008492,
+     "dec": null,
+     "pst": null
+    },
+    "openai/gpt-6.2-astra@medium": {
+     "enc": 105.60405469197075,
+     "dec": 115.43359771829994,
+     "pst": 110.40949219489372
+    },
+    "openai/gpt-6.2-astra@xhigh": {
+     "enc": 126.04206891899874,
+     "dec": 129.05398958449675,
+     "pst": 127.53913850062217
+    }
+   },
+   "carbon": {
+    "google/gemini-4-carbon": {
+     "enc": 115.74496150672151,
+     "dec": 116.4713550276715,
+     "pst": 116.10759020974268
+    },
+    "google/gemini-4-carbon@high": {
+     "enc": null,
+     "dec": 127.02769114500592,
+     "pst": null
+    }
+   },
+   "ratings": {
+    "anthropic/claude-fable-5": {
+     "enc": 106.30719617272764,
+     "dec": 101.22198966104449,
+     "pst": 103.73343680747527
+    },
+    "anthropic/claude-fable-5.1": {
+     "enc": 113.1186631730826,
+     "dec": 109.31749572813017,
+     "pst": 111.20183891552897
+    },
+    "anthropic/claude-fable-5.1@high": {
+     "enc": 109.84887990749827,
+     "dec": 108.93900645724477,
+     "pst": 109.39299720532416
+    },
+    "anthropic/claude-fable-5.2": {
+     "enc": 120.93830860250063,
+     "dec": 116.56244152145759,
+     "pst": 118.7302174013969
+    },
+    "anthropic/claude-fable-5.2@high": {
+     "enc": 133.69404109466598,
+     "dec": 130.33643209006934,
+     "pst": 132.00456169383645
+    },
+    "anthropic/claude-fable-5.2@max": {
+     "enc": null,
+     "dec": 139.6689818955425,
+     "pst": null
+    },
+    "anthropic/claude-fable-5.2@xhigh": {
+     "enc": 142.82531844687878,
+     "dec": 123.86737782918823,
+     "pst": 133.00901354281845
+    },
+    "anthropic/claude-fable-5@high": {
+     "enc": 124.07425907068938,
+     "dec": 108.75617775535346,
+     "pst": 116.16299830133376
+    },
+    "anthropic/claude-haiku-4.5": {
+     "enc": 71.99066165841309,
+     "dec": 57.098975138981956,
+     "pst": 64.11390644994728
+    },
+    "anthropic/claude-haiku-4.5@high": {
+     "enc": 70.27435205021385,
+     "dec": 57.961980520067456,
+     "pst": 63.821944694555164
+    },
+    "anthropic/claude-haiku-5.5": {
+     "enc": 66.9994352902101,
+     "dec": 48.58778615264725,
+     "pst": 57.05571167051425
+    },
+    "anthropic/claude-haiku-5.5@high": {
+     "enc": 70.35294747294776,
+     "dec": 47.0099850486063,
+     "pst": 57.50905153824621
+    },
+    "anthropic/claude-haiku-5.5@max": {
+     "enc": 91.86580372925184,
+     "dec": 93.61849546033321,
+     "pst": 92.73800908681847
+    },
+    "anthropic/claude-haiku-5.5@xhigh": {
+     "enc": 80.33551886841563,
+     "dec": 55.282401077930295,
+     "pst": 66.64188153771913
+    },
+    "anthropic/claude-opus-4.6": {
+     "enc": 92.5256447564512,
+     "dec": 88.40421724529695,
+     "pst": 90.44145730698109
+    },
+    "anthropic/claude-opus-4.6@high": {
+     "enc": 107.9448189650108,
+     "dec": 99.67008240418633,
+     "pst": 103.72496807108499
+    },
+    "anthropic/claude-opus-4.7": {
+     "enc": 89.5506712312775,
+     "dec": 87.34852769334881,
+     "pst": 88.44274580768746
+    },
+    "anthropic/claude-opus-4.7@high": {
+     "enc": 95.98229248589188,
+     "dec": 91.78274209502342,
+     "pst": 93.8590325803634
+    },
+    "anthropic/claude-opus-4.8": {
+     "enc": 74.66093506163372,
+     "dec": 95.49067891099571,
+     "pst": 84.43591284024333
+    },
+    "anthropic/claude-opus-4.8@high": {
+     "enc": 87.93826449471807,
+     "dec": 94.02511155035536,
+     "pst": 90.93077107701507
+    },
+    "anthropic/claude-opus-5": {
+     "enc": 84.69740411298226,
+     "dec": 94.52481686882183,
+     "pst": 89.47629078724846
+    },
+    "anthropic/claude-opus-5.5": {
+     "enc": 96.7085157778093,
+     "dec": 102.06431987937827,
+     "pst": 99.35033411824155
+    },
+    "anthropic/claude-opus-5.5@high": {
+     "enc": 107.78382839083615,
+     "dec": 107.77782547808441,
+     "pst": 107.78082689266834
+    },
+    "anthropic/claude-opus-5.5@max": {
+     "enc": null,
+     "dec": 97.83571141810614,
+     "pst": null
+    },
+    "anthropic/claude-opus-5.5@xhigh": {
+     "enc": 127.14422342305832,
+     "dec": 109.06103866210535,
+     "pst": 117.75602348247637
+    },
+    "anthropic/claude-opus-5@high": {
+     "enc": 103.76163090237239,
+     "dec": 99.53624688803095,
+     "pst": 101.62698121563623
+    },
+    "anthropic/claude-sonnet-5.5": {
+     "enc": 83.08452365036379,
+     "dec": 74.99018332293292,
+     "pst": 78.93366620042006
+    },
+    "anthropic/claude-sonnet-5.5@high": {
+     "enc": 89.01059052001125,
+     "dec": 89.05930372807185,
+     "pst": 89.0349437925173
+    },
+    "anthropic/claude-sonnet-5.5@xhigh": {
+     "enc": 87.76348819373679,
+     "dec": 85.85076872426954,
+     "pst": 86.80186016068814
+    },
+    "google/gemini-4-argon": {
+     "enc": 111.75089874927366,
+     "dec": 113.53612706963474,
+     "pst": 112.63997620979605
+    },
+    "google/gemini-4-argon@high": {
+     "enc": 130.8898145005795,
+     "dec": 128.96154077792139,
+     "pst": 129.92210031450017
+    },
+    "google/gemini-4-carbon": {
+     "enc": 115.74496150672151,
+     "dec": 116.4713550276715,
+     "pst": 116.10759020974268
+    },
+    "google/gemini-4-carbon@high": {
+     "enc": null,
+     "dec": 127.02769114500592,
+     "pst": null
+    },
+    "google/gemini-4-hydrogen": {
+     "enc": 101.13747455008098,
+     "dec": 103.33481358069997,
+     "pst": 102.23024052918689
+    },
+    "google/gemini-4-hydrogen@high": {
+     "enc": 128.09644630814986,
+     "dec": 120.16521294575594,
+     "pst": 124.0674685331067
+    },
+    "google/gemini-4-hydrogen@xhigh": {
+     "enc": null,
+     "dec": 124.23911054144732,
+     "pst": null
+    },
+    "moonshotai/kimi-k3": {
+     "enc": 70.72189549003431,
+     "dec": 83.98166591667133,
+     "pst": 77.06713047751165
+    },
+    "moonshotai/kimi-k3.1-pro": {
+     "enc": 94.96591529461907,
+     "dec": 90.02939587260465,
+     "pst": 92.46471750058777
+    },
+    "moonshotai/kimi-k3.1-pro@high": {
+     "enc": 107.93731112407893,
+     "dec": 101.41124901993794,
+     "pst": 104.62340816923566
+    },
+    "moonshotai/kimi-k3.1-pro@max": {
+     "enc": 111.38684856788554,
+     "dec": 105.0083526475275,
+     "pst": 108.15058702898135
+    },
+    "moonshotai/kimi-k3@high": {
+     "enc": 71.72432562775666,
+     "dec": 91.12966862510844,
+     "pst": 80.84685539225899
+    },
+    "moonshotai/kimi-k3@max": {
+     "enc": 96.74943049670574,
+     "dec": 102.38662273434046,
+     "pst": 99.52812386470723
+    },
+    "openai/gpt-5.5": {
+     "enc": 98.25199494959385,
+     "dec": 97.86854393097704,
+     "pst": 98.06008201113468
+    },
+    "openai/gpt-5.5@high": {
+     "enc": 111.19565583572651,
+     "dec": 111.11987095076215,
+     "pst": 111.15775693468852
+    },
+    "openai/gpt-5.6-luna": {
+     "enc": 73.67398135136776,
+     "dec": 70.74227693176695,
+     "pst": 72.19324893246107
+    },
+    "openai/gpt-5.6-luna@high": {
+     "enc": 85.83697224409354,
+     "dec": 86.3625409143394,
+     "pst": 86.09935555736492
+    },
+    "openai/gpt-5.6-luna@max": {
+     "enc": 90.81330477255037,
+     "dec": 103.3737174583581,
+     "pst": 96.890189952427
+    },
+    "openai/gpt-5.6-luna@xhigh": {
+     "enc": 93.55157261605184,
+     "dec": 85.29116939375041,
+     "pst": 89.3259370342535
+    },
+    "openai/gpt-5.6-sol": {
+     "enc": 96.9693225040453,
+     "dec": 92.51699226655286,
+     "pst": 94.71699984796619
+    },
+    "openai/gpt-5.6-sol@high": {
+     "enc": 117.43120377167915,
+     "dec": 102.32722507123404,
+     "pst": 109.61938340791085
+    },
+    "openai/gpt-5.6-sol@xhigh": {
+     "enc": 110.8941480607915,
+     "dec": 104.86556433911393,
+     "pst": 107.83773652251867
+    },
+    "openai/gpt-5.6-terra": {
+     "enc": 87.7254029150824,
+     "dec": 86.76705033587645,
+     "pst": 87.2449107425069
+    },
+    "openai/gpt-5.6-terra@high": {
+     "enc": 90.50867054502078,
+     "dec": 94.9144324041304,
+     "pst": 92.68537690721813
+    },
+    "openai/gpt-6-astra": {
+     "enc": 112.2150546365056,
+     "dec": 110.29184647452207,
+     "pst": 111.24929473079631
+    },
+    "openai/gpt-6-astra@high": {
+     "enc": 122.31356031943776,
+     "dec": 123.19392965692388,
+     "pst": 122.75295575292976
+    },
+    "openai/gpt-6-astra@xhigh": {
+     "enc": 124.37571406156496,
+     "dec": 119.71301815628036,
+     "pst": 122.02209683353446
+    },
+    "openai/gpt-6-luna": {
+     "enc": 67.49648512486833,
+     "dec": 74.53182590512064,
+     "pst": 70.92697849573356
+    },
+    "openai/gpt-6-luna@high": {
+     "enc": 79.69477437205238,
+     "dec": 77.11081948622268,
+     "pst": 78.39215114154335
+    },
+    "openai/gpt-6-luna@max": {
+     "enc": 78.03232044513528,
+     "dec": 83.23226729940289,
+     "pst": 80.59036513927803
+    },
+    "openai/gpt-6-luna@xhigh": {
+     "enc": 81.0602012925522,
+     "dec": 71.60592564410797,
+     "pst": 76.18655226777832
+    },
+    "openai/gpt-6.1-sol": {
+     "enc": 114.73381877184161,
+     "dec": 107.97706975005346,
+     "pst": 111.30418479202449
+    },
+    "openai/gpt-6.1-sol@high": {
+     "enc": 124.96996843014983,
+     "dec": 115.43272288638887,
+     "pst": 120.10671810901442
+    },
+    "openai/gpt-6.1-sol@max": {
+     "enc": 125.8603416636129,
+     "dec": 122.16035500358976,
+     "pst": 123.99654841365566
+    },
+    "openai/gpt-6.1-sol@xhigh": {
+     "enc": 128.16165135218876,
+     "dec": 111.62126874901989,
+     "pst": 119.60587832084529
+    },
+    "openai/gpt-6.1-terra": {
+     "enc": 88.32379869413342,
+     "dec": 103.92156590306263,
+     "pst": 95.80577992376672
+    },
+    "openai/gpt-6.1-terra@high": {
+     "enc": 106.12587955820132,
+     "dec": 114.00743287404691,
+     "pst": 109.99608670280422
+    },
+    "openai/gpt-6.1-terra@max": {
+     "enc": 119.98232928708794,
+     "dec": 116.43693599597336,
+     "pst": 118.1963400272972
+    },
+    "openai/gpt-6.1-terra@xhigh": {
+     "enc": 116.11173921823715,
+     "dec": 108.02116743376351,
+     "pst": 111.99341776693254
+    },
+    "openai/gpt-6.2-astra": {
+     "enc": 102.37592170168307,
+     "dec": 108.67785753933123,
+     "pst": 105.47983614963212
+    },
+    "openai/gpt-6.2-astra@high": {
+     "enc": 113.23611228267694,
+     "dec": 120.91946409490602,
+     "pst": 117.0147427182229
+    },
+    "openai/gpt-6.2-astra@max": {
+     "enc": 118.64430861008492,
+     "dec": null,
+     "pst": null
+    },
+    "openai/gpt-6.2-astra@medium": {
+     "enc": 105.60405469197075,
+     "dec": 115.43359771829994,
+     "pst": 110.40949219489372
+    },
+    "openai/gpt-6.2-astra@xhigh": {
+     "enc": 126.04206891899874,
+     "dec": 129.05398958449675,
+     "pst": 127.53913850062217
+    },
+    "openai/gpt-6.2-sol": {
+     "enc": 92.41964508600564,
+     "dec": 99.9289820294505,
+     "pst": 96.10099402694881
+    },
+    "openai/gpt-6.2-sol@high": {
+     "enc": 105.0865122764129,
+     "dec": 115.8885260603503,
+     "pst": 110.3554303898834
+    },
+    "openai/gpt-6.2-sol@max": {
+     "enc": 116.38356469385921,
+     "dec": 117.93301511661366,
+     "pst": 117.15572838903901
+    },
+    "openai/gpt-6.2-sol@medium": {
+     "enc": 96.3314479157145,
+     "dec": 109.51175056771774,
+     "pst": 102.71039624094934
+    },
+    "openai/gpt-6.2-sol@xhigh": {
+     "enc": 113.2064335841999,
+     "dec": 108.25051949927231,
+     "pst": 110.70074636672287
+    },
+    "x-ai/grok-4.6": {
+     "enc": 67.7796969458545,
+     "dec": 82.93190130594137,
+     "pst": 74.97398974084426
+    },
+    "x-ai/grok-4.6@high": {
+     "enc": 72.2440116350964,
+     "dec": 92.01873393081321,
+     "pst": 81.53405720767554
+    },
+    "x-ai/grok-4.6@xhigh": {
+     "enc": 69.82943387370034,
+     "dec": 88.1712000412658,
+     "pst": 78.46620280634443
+    },
+    "x-ai/grok-4.7": {
+     "enc": 88.89343722900088,
+     "dec": 91.53332283727528,
+     "pst": 90.20372324908325
+    },
+    "x-ai/grok-4.7@high": {
+     "enc": 101.25009568169415,
+     "dec": 98.05657531506394,
+     "pst": 99.64054211449009
+    },
+    "x-ai/grok-4.7@xhigh": {
+     "enc": 92.07584835994007,
+     "dec": 102.94912203392963,
+     "pst": 97.36081218429244
+    }
+   },
+   "scored_reads": {
+    "anthropic/claude-fable-5": 122,
+    "anthropic/claude-fable-5.1": 124,
+    "anthropic/claude-fable-5.1@high": 66,
+    "anthropic/claude-fable-5.2": 223,
+    "anthropic/claude-fable-5.2@high": 382,
+    "anthropic/claude-fable-5.2@max": 16,
+    "anthropic/claude-fable-5.2@xhigh": 24,
+    "anthropic/claude-fable-5@high": 38,
+    "anthropic/claude-haiku-4.5": 198,
+    "anthropic/claude-haiku-4.5@high": 180,
+    "anthropic/claude-haiku-5.5": 191,
+    "anthropic/claude-haiku-5.5@high": 558,
+    "anthropic/claude-haiku-5.5@max": 21,
+    "anthropic/claude-haiku-5.5@xhigh": 123,
+    "anthropic/claude-opus-4.6": 134,
+    "anthropic/claude-opus-4.6@high": 220,
+    "anthropic/claude-opus-4.7": 88,
+    "anthropic/claude-opus-4.7@high": 83,
+    "anthropic/claude-opus-4.8": 45,
+    "anthropic/claude-opus-4.8@high": 47,
+    "anthropic/claude-opus-5": 153,
+    "anthropic/claude-opus-5.5": 223,
+    "anthropic/claude-opus-5.5@high": 167,
+    "anthropic/claude-opus-5.5@max": 1,
+    "anthropic/claude-opus-5.5@xhigh": 29,
+    "anthropic/claude-opus-5@high": 83,
+    "anthropic/claude-sonnet-5.5": 200,
+    "anthropic/claude-sonnet-5.5@high": 202,
+    "anthropic/claude-sonnet-5.5@xhigh": 47,
+    "google/gemini-4-argon": 234,
+    "google/gemini-4-argon@high": 380,
+    "google/gemini-4-carbon": 203,
+    "google/gemini-4-carbon@high": 72,
+    "google/gemini-4-hydrogen": 229,
+    "google/gemini-4-hydrogen@high": 369,
+    "google/gemini-4-hydrogen@xhigh": 71,
+    "moonshotai/kimi-k3": 198,
+    "moonshotai/kimi-k3.1-pro": 201,
+    "moonshotai/kimi-k3.1-pro@high": 124,
+    "moonshotai/kimi-k3.1-pro@max": 102,
+    "moonshotai/kimi-k3@high": 98,
+    "moonshotai/kimi-k3@max": 78,
+    "openai/gpt-5.5": 197,
+    "openai/gpt-5.5@high": 48,
+    "openai/gpt-5.6-luna": 197,
+    "openai/gpt-5.6-luna@high": 223,
+    "openai/gpt-5.6-luna@max": 114,
+    "openai/gpt-5.6-luna@xhigh": 77,
+    "openai/gpt-5.6-sol": 212,
+    "openai/gpt-5.6-sol@high": 97,
+    "openai/gpt-5.6-sol@xhigh": 16,
+    "openai/gpt-5.6-terra": 202,
+    "openai/gpt-5.6-terra@high": 128,
+    "openai/gpt-6-astra": 208,
+    "openai/gpt-6-astra@high": 164,
+    "openai/gpt-6-astra@xhigh": 19,
+    "openai/gpt-6-luna": 204,
+    "openai/gpt-6-luna@high": 437,
+    "openai/gpt-6-luna@max": 302,
+    "openai/gpt-6-luna@xhigh": 168,
+    "openai/gpt-6.1-sol": 215,
+    "openai/gpt-6.1-sol@high": 173,
+    "openai/gpt-6.1-sol@max": 235,
+    "openai/gpt-6.1-sol@xhigh": 81,
+    "openai/gpt-6.1-terra": 237,
+    "openai/gpt-6.1-terra@high": 271,
+    "openai/gpt-6.1-terra@max": 246,
+    "openai/gpt-6.1-terra@xhigh": 94,
+    "openai/gpt-6.2-astra": 184,
+    "openai/gpt-6.2-astra@high": 220,
+    "openai/gpt-6.2-astra@max": 0,
+    "openai/gpt-6.2-astra@medium": 186,
+    "openai/gpt-6.2-astra@xhigh": 87,
+    "openai/gpt-6.2-sol": 184,
+    "openai/gpt-6.2-sol@high": 258,
+    "openai/gpt-6.2-sol@max": 160,
+    "openai/gpt-6.2-sol@medium": 186,
+    "openai/gpt-6.2-sol@xhigh": 76,
+    "x-ai/grok-4.6": 203,
+    "x-ai/grok-4.6@high": 131,
+    "x-ai/grok-4.6@xhigh": 190,
+    "x-ai/grok-4.7": 199,
+    "x-ai/grok-4.7@high": 69,
+    "x-ai/grok-4.7@xhigh": 96
+   },
+   "scored_writes": {
+    "anthropic/claude-fable-5": 179,
+    "anthropic/claude-fable-5.1": 193,
+    "anthropic/claude-fable-5.1@high": 139,
+    "anthropic/claude-fable-5.2": 231,
+    "anthropic/claude-fable-5.2@high": 247,
+    "anthropic/claude-fable-5.2@max": 0,
+    "anthropic/claude-fable-5.2@xhigh": 105,
+    "anthropic/claude-fable-5@high": 93,
+    "anthropic/claude-haiku-4.5": 180,
+    "anthropic/claude-haiku-4.5@high": 182,
+    "anthropic/claude-haiku-5.5": 198,
+    "anthropic/claude-haiku-5.5@high": 186,
+    "anthropic/claude-haiku-5.5@max": 94,
+    "anthropic/claude-haiku-5.5@xhigh": 114,
+    "anthropic/claude-opus-4.6": 175,
+    "anthropic/claude-opus-4.6@high": 50,
+    "anthropic/claude-opus-4.7": 192,
+    "anthropic/claude-opus-4.7@high": 121,
+    "anthropic/claude-opus-4.8": 184,
+    "anthropic/claude-opus-4.8@high": 175,
+    "anthropic/claude-opus-5": 182,
+    "anthropic/claude-opus-5.5": 197,
+    "anthropic/claude-opus-5.5@high": 244,
+    "anthropic/claude-opus-5.5@max": 0,
+    "anthropic/claude-opus-5.5@xhigh": 30,
+    "anthropic/claude-opus-5@high": 123,
+    "anthropic/claude-sonnet-5.5": 183,
+    "anthropic/claude-sonnet-5.5@high": 189,
+    "anthropic/claude-sonnet-5.5@xhigh": 17,
+    "google/gemini-4-argon": 342,
+    "google/gemini-4-argon@high": 261,
+    "google/gemini-4-carbon": 147,
+    "google/gemini-4-carbon@high": 0,
+    "google/gemini-4-hydrogen": 213,
+    "google/gemini-4-hydrogen@high": 157,
+    "google/gemini-4-hydrogen@xhigh": 0,
+    "moonshotai/kimi-k3": 190,
+    "moonshotai/kimi-k3.1-pro": 180,
+    "moonshotai/kimi-k3.1-pro@high": 208,
+    "moonshotai/kimi-k3.1-pro@max": 151,
+    "moonshotai/kimi-k3@high": 183,
+    "moonshotai/kimi-k3@max": 115,
+    "openai/gpt-5.5": 191,
+    "openai/gpt-5.5@high": 105,
+    "openai/gpt-5.6-luna": 191,
+    "openai/gpt-5.6-luna@high": 188,
+    "openai/gpt-5.6-luna@max": 143,
+    "openai/gpt-5.6-luna@xhigh": 119,
+    "openai/gpt-5.6-sol": 207,
+    "openai/gpt-5.6-sol@high": 148,
+    "openai/gpt-5.6-sol@xhigh": 18,
+    "openai/gpt-5.6-terra": 203,
+    "openai/gpt-5.6-terra@high": 186,
+    "openai/gpt-6-astra": 269,
+    "openai/gpt-6-astra@high": 219,
+    "openai/gpt-6-astra@xhigh": 49,
+    "openai/gpt-6-luna": 205,
+    "openai/gpt-6-luna@high": 189,
+    "openai/gpt-6-luna@max": 144,
+    "openai/gpt-6-luna@xhigh": 120,
+    "openai/gpt-6.1-sol": 308,
+    "openai/gpt-6.1-sol@high": 293,
+    "openai/gpt-6.1-sol@max": 211,
+    "openai/gpt-6.1-sol@xhigh": 194,
+    "openai/gpt-6.1-terra": 196,
+    "openai/gpt-6.1-terra@high": 239,
+    "openai/gpt-6.1-terra@max": 146,
+    "openai/gpt-6.1-terra@xhigh": 141,
+    "openai/gpt-6.2-astra": 203,
+    "openai/gpt-6.2-astra@high": 195,
+    "openai/gpt-6.2-astra@max": 39,
+    "openai/gpt-6.2-astra@medium": 163,
+    "openai/gpt-6.2-astra@xhigh": 40,
+    "openai/gpt-6.2-sol": 203,
+    "openai/gpt-6.2-sol@high": 194,
+    "openai/gpt-6.2-sol@max": 149,
+    "openai/gpt-6.2-sol@medium": 159,
+    "openai/gpt-6.2-sol@xhigh": 150,
+    "x-ai/grok-4.6": 173,
+    "x-ai/grok-4.6@high": 182,
+    "x-ai/grok-4.6@xhigh": 120,
+    "x-ai/grok-4.7": 164,
+    "x-ai/grok-4.7@high": 121,
+    "x-ai/grok-4.7@xhigh": 114
+   }
+  },
+  "request_checked": {
+   "fit": {
+    "iterations": 9,
+    "max_abs_gradient": 6.746990119377294e-15,
+    "objective": 5500.4237934643315
+   },
+   "astra": {
+    "openai/gpt-6-astra": {
+     "enc": 112.05516226400337,
+     "dec": 110.27596973133402,
+     "pst": 111.16200646832962
+    },
+    "openai/gpt-6-astra@high": {
+     "enc": 122.14364476403591,
+     "dec": 123.20841179606127,
+     "pst": 122.67487306844528
+    },
+    "openai/gpt-6-astra@xhigh": {
+     "enc": 124.22372428264647,
+     "dec": 119.73292170609831,
+     "pst": 121.95765434598214
+    },
+    "openai/gpt-6.2-astra": {
+     "enc": 102.2144637886108,
+     "dec": 108.66055435235955,
+     "pst": 105.38823605175119
+    },
+    "openai/gpt-6.2-astra@high": {
+     "enc": 113.06525128617982,
+     "dec": 120.93083015348309,
+     "pst": 116.93192335521509
+    },
+    "openai/gpt-6.2-astra@max": {
+     "enc": 124.7323439595726,
+     "dec": null,
+     "pst": null
+    },
+    "openai/gpt-6.2-astra@medium": {
+     "enc": 105.45319793313988,
+     "dec": 115.42101551312756,
+     "pst": 110.324590162619
+    },
+    "openai/gpt-6.2-astra@unverified": {
+     "enc": 106.57346833955759,
+     "dec": null,
+     "pst": null
+    },
+    "openai/gpt-6.2-astra@xhigh": {
+     "enc": 125.87673755201146,
+     "dec": 129.0821597809563,
+     "pst": 127.46937337805598
+    }
+   },
+   "carbon": {
+    "google/gemini-4-carbon": {
+     "enc": 115.59791232497206,
+     "dec": 116.45953165419553,
+     "pst": 116.02792219793045
+    },
+    "google/gemini-4-carbon@high": {
+     "enc": null,
+     "dec": 127.05022116892644,
+     "pst": null
+    }
+   },
+   "ratings": {
+    "anthropic/claude-fable-5": {
+     "enc": 106.150882692612,
+     "dec": 101.20419450262926,
+     "pst": 103.64803219863312
+    },
+    "anthropic/claude-fable-5.1": {
+     "enc": 112.96361439667174,
+     "dec": 109.30802934564235,
+     "pst": 111.12079048252501
+    },
+    "anthropic/claude-fable-5.1@high": {
+     "enc": 109.68096064978629,
+     "dec": 108.94690066073278,
+     "pst": 109.31331448769636
+    },
+    "anthropic/claude-fable-5.2": {
+     "enc": 120.81378363675671,
+     "dec": 116.55356415488372,
+     "pst": 118.66455697427503
+    },
+    "anthropic/claude-fable-5.2@high": {
+     "enc": 133.54585183373015,
+     "dec": 130.2472984740666,
+     "pst": 131.8862632110006
+    },
+    "anthropic/claude-fable-5.2@max": {
+     "enc": null,
+     "dec": 139.70821106462225,
+     "pst": null
+    },
+    "anthropic/claude-fable-5.2@xhigh": {
+     "enc": 142.71618682061546,
+     "dec": 123.87814667308085,
+     "pst": 132.9639677641541
+    },
+    "anthropic/claude-fable-5@high": {
+     "enc": 123.90346068007945,
+     "dec": 108.7584852559188,
+     "pst": 116.08424829205612
+    },
+    "anthropic/claude-haiku-4.5": {
+     "enc": 71.83610215610496,
+     "dec": 57.08368787697641,
+     "pst": 64.03647112214794
+    },
+    "anthropic/claude-haiku-4.5@high": {
+     "enc": 70.10085965580983,
+     "dec": 57.96560280613838,
+     "pst": 63.74510637827442
+    },
+    "anthropic/claude-haiku-5.5": {
+     "enc": 66.84828756228171,
+     "dec": 48.57359439562471,
+     "pst": 56.9829940077946
+    },
+    "anthropic/claude-haiku-5.5@high": {
+     "enc": 70.17394719223736,
+     "dec": 47.011889786646876,
+     "pst": 57.43700785465274
+    },
+    "anthropic/claude-haiku-5.5@max": {
+     "enc": 91.69664354425478,
+     "dec": 93.6180680781577,
+     "pst": 92.65237513342335
+    },
+    "anthropic/claude-haiku-5.5@xhigh": {
+     "enc": 80.16887671992342,
+     "dec": 55.28680427134474,
+     "pst": 66.57537830059978
+    },
+    "anthropic/claude-opus-4.6": {
+     "enc": 92.37271846047133,
+     "dec": 88.38990821929006,
+     "pst": 90.35937199143973
+    },
+    "anthropic/claude-opus-4.6@high": {
+     "enc": 107.77929960905516,
+     "dec": 99.67592394898881,
+     "pst": 103.64845040379264
+    },
+    "anthropic/claude-opus-4.7": {
+     "enc": 89.39986751434944,
+     "dec": 87.33529996341395,
+     "pst": 88.36155411747336
+    },
+    "anthropic/claude-opus-4.7@high": {
+     "enc": 95.80995396036883,
+     "dec": 91.78339352665814,
+     "pst": 93.7750644260804
+    },
+    "anthropic/claude-opus-4.8": {
+     "enc": 74.50957468422283,
+     "dec": 95.47716832224826,
+     "pst": 84.34431340490401
+    },
+    "anthropic/claude-opus-4.8@high": {
+     "enc": 87.76444901086445,
+     "dec": 94.03959207528086,
+     "pst": 90.84785624159483
+    },
+    "anthropic/claude-opus-5": {
+     "enc": 84.54568393649927,
+     "dec": 94.50957493222202,
+     "pst": 89.38890675689315
+    },
+    "anthropic/claude-opus-5.5": {
+     "enc": 96.55527772902367,
+     "dec": 102.04913639019944,
+     "pst": 99.26420657096254
+    },
+    "anthropic/claude-opus-5.5@high": {
+     "enc": 107.61642060234807,
+     "dec": 107.78523723813527,
+     "pst": 107.70079584359178
+    },
+    "anthropic/claude-opus-5.5@max": {
+     "enc": null,
+     "dec": 97.84363478244178,
+     "pst": null
+    },
+    "anthropic/claude-opus-5.5@xhigh": {
+     "enc": 126.99259827259448,
+     "dec": 109.07815904002831,
+     "pst": 117.69502466665482
+    },
+    "anthropic/claude-opus-5@high": {
+     "enc": 103.59503606185183,
+     "dec": 99.5423022854204,
+     "pst": 101.54845343449541
+    },
+    "anthropic/claude-sonnet-5.5": {
+     "enc": 82.93452179908452,
+     "dec": 74.9752601239239,
+     "pst": 78.85453281289287
+    },
+    "anthropic/claude-sonnet-5.5@high": {
+     "enc": 88.84134721993419,
+     "dec": 89.05967931302874,
+     "pst": 88.9504462785026
+    },
+    "anthropic/claude-sonnet-5.5@xhigh": {
+     "enc": 87.60388185577065,
+     "dec": 85.8372858966665,
+     "pst": 86.71608531588346
+    },
+    "google/gemini-4-argon": {
+     "enc": 111.59647895402165,
+     "dec": 113.52628832389999,
+     "pst": 112.55724785932844
+    },
+    "google/gemini-4-argon@high": {
+     "enc": 130.7452122197932,
+     "dec": 129.11103096773266,
+     "pst": 129.9255523128245
+    },
+    "google/gemini-4-carbon": {
+     "enc": 115.59791232497206,
+     "dec": 116.45953165419553,
+     "pst": 116.02792219793045
+    },
+    "google/gemini-4-carbon@high": {
+     "enc": null,
+     "dec": 127.05022116892644,
+     "pst": null
+    },
+    "google/gemini-4-hydrogen": {
+     "enc": 100.98682270642234,
+     "dec": 103.32351137405261,
+     "pst": 102.14848566932582
+    },
+    "google/gemini-4-hydrogen@high": {
+     "enc": 127.94085100821412,
+     "dec": 120.25114038286713,
+     "pst": 124.03641898769992
+    },
+    "google/gemini-4-hydrogen@xhigh": {
+     "enc": null,
+     "dec": 124.24512275874602,
+     "pst": null
+    },
+    "moonshotai/kimi-k3": {
+     "enc": 70.57114288397315,
+     "dec": 83.96625260290683,
+     "pst": 76.97788260189755
+    },
+    "moonshotai/kimi-k3.1-pro": {
+     "enc": 94.81290495102732,
+     "dec": 90.01263343091648,
+     "pst": 92.38159588293085
+    },
+    "moonshotai/kimi-k3.1-pro@high": {
+     "enc": 107.76828310599456,
+     "dec": 101.4150848711438,
+     "pst": 104.54343392873552
+    },
+    "moonshotai/kimi-k3.1-pro@max": {
+     "enc": 111.22864890232152,
+     "dec": 105.01185666832662,
+     "pst": 108.0755612335287
+    },
+    "moonshotai/kimi-k3@high": {
+     "enc": 71.55123377827168,
+     "dec": 91.13537227615399,
+     "pst": 80.75176980847488
+    },
+    "moonshotai/kimi-k3@max": {
+     "enc": 96.58596867343054,
+     "dec": 102.39056156829615,
+     "pst": 99.44592285302808
+    },
+    "openai/gpt-5.5": {
+     "enc": 98.09978020020417,
+     "dec": 97.85267442066097,
+     "pst": 97.97614940723575
+    },
+    "openai/gpt-5.5@high": {
+     "enc": 111.02762680878465,
+     "dec": 111.11776663749342,
+     "pst": 111.07268757914
+    },
+    "openai/gpt-5.6-luna": {
+     "enc": 73.52370713212136,
+     "dec": 70.72670784939429,
+     "pst": 72.11164784095544
+    },
+    "openai/gpt-5.6-luna@high": {
+     "enc": 85.66244147003842,
+     "dec": 86.36509368974234,
+     "pst": 86.013050075276
+    },
+    "openai/gpt-5.6-luna@max": {
+     "enc": 90.64580122540701,
+     "dec": 103.37095437851248,
+     "pst": 96.79949887822384
+    },
+    "openai/gpt-5.6-luna@xhigh": {
+     "enc": 93.38374317591952,
+     "dec": 85.29219405217331,
+     "pst": 89.24631277693686
+    },
+    "openai/gpt-5.6-sol": {
+     "enc": 96.81612585733752,
+     "dec": 92.50264186633962,
+     "pst": 94.63481081012291
+    },
+    "openai/gpt-5.6-sol@high": {
+     "enc": 117.26404409711179,
+     "dec": 102.32717281801929,
+     "pst": 109.54130775951597
+    },
+    "openai/gpt-5.6-sol@xhigh": {
+     "enc": 110.7542449973144,
+     "dec": 104.86741918125773,
+     "pst": 107.77064459414301
+    },
+    "openai/gpt-5.6-terra": {
+     "enc": 87.57497618382378,
+     "dec": 86.75182397158807,
+     "pst": 87.16242836345886
+    },
+    "openai/gpt-5.6-terra@high": {
+     "enc": 90.33369132716365,
+     "dec": 94.91996819228865,
+     "pst": 92.59844009197128
+    },
+    "openai/gpt-6-astra": {
+     "enc": 112.05516226400337,
+     "dec": 110.27596973133402,
+     "pst": 111.16200646832962
+    },
+    "openai/gpt-6-astra@high": {
+     "enc": 122.14364476403591,
+     "dec": 123.20841179606127,
+     "pst": 122.67487306844528
+    },
+    "openai/gpt-6-astra@xhigh": {
+     "enc": 124.22372428264647,
+     "dec": 119.73292170609831,
+     "pst": 121.95765434598214
+    },
+    "openai/gpt-6-luna": {
+     "enc": 67.34543612212448,
+     "dec": 74.51670181334899,
+     "pst": 70.84038242416744
+    },
+    "openai/gpt-6-luna@high": {
+     "enc": 79.52206558153644,
+     "dec": 77.11263461360089,
+     "pst": 78.30808379029477
+    },
+    "openai/gpt-6-luna@max": {
+     "enc": 77.86239143479588,
+     "dec": 83.23171962980102,
+     "pst": 80.50230266027644
+    },
+    "openai/gpt-6-luna@xhigh": {
+     "enc": 80.89253478711707,
+     "dec": 71.60551170427965,
+     "pst": 76.1074986219345
+    },
+    "openai/gpt-6.1-sol": {
+     "enc": 114.57672089929339,
+     "dec": 107.96431319765337,
+     "pst": 111.22138724333296
+    },
+    "openai/gpt-6.1-sol@high": {
+     "enc": 124.7975887451603,
+     "dec": 115.43090484966069,
+     "pst": 120.02290861293807
+    },
+    "openai/gpt-6.1-sol@max": {
+     "enc": 125.69635037817577,
+     "dec": 122.16851176435529,
+     "pst": 123.91987758189842
+    },
+    "openai/gpt-6.1-sol@xhigh": {
+     "enc": 127.99232410702706,
+     "dec": 111.62568729139942,
+     "pst": 119.52920624880952
+    },
+    "openai/gpt-6.1-terra": {
+     "enc": 88.17107110531417,
+     "dec": 103.89642016169276,
+     "pst": 95.71132978735699
+    },
+    "openai/gpt-6.1-terra@high": {
+     "enc": 105.9594604109906,
+     "dec": 114.0102540957638,
+     "pst": 109.91116870139751
+    },
+    "openai/gpt-6.1-terra@max": {
+     "enc": 119.82113158290944,
+     "dec": 116.43954850439157,
+     "pst": 118.11823933160902
+    },
+    "openai/gpt-6.1-terra@xhigh": {
+     "enc": 115.94625132945612,
+     "dec": 108.02432850063849,
+     "pst": 111.91521765171508
+    },
+    "openai/gpt-6.2-astra": {
+     "enc": 102.2144637886108,
+     "dec": 108.66055435235955,
+     "pst": 105.38823605175119
+    },
+    "openai/gpt-6.2-astra@high": {
+     "enc": 113.06525128617982,
+     "dec": 120.93083015348309,
+     "pst": 116.93192335521509
+    },
+    "openai/gpt-6.2-astra@max": {
+     "enc": 124.7323439595726,
+     "dec": null,
+     "pst": null
+    },
+    "openai/gpt-6.2-astra@medium": {
+     "enc": 105.45319793313988,
+     "dec": 115.42101551312756,
+     "pst": 110.324590162619
+    },
+    "openai/gpt-6.2-astra@unverified": {
+     "enc": 106.57346833955759,
+     "dec": null,
+     "pst": null
+    },
+    "openai/gpt-6.2-astra@xhigh": {
+     "enc": 125.87673755201146,
+     "dec": 129.0821597809563,
+     "pst": 127.46937337805598
+    },
+    "openai/gpt-6.2-sol": {
+     "enc": 92.2524089473913,
+     "dec": 99.91437133504537,
+     "pst": 96.00698643391593
+    },
+    "openai/gpt-6.2-sol@high": {
+     "enc": 104.91133439533225,
+     "dec": 115.89491537182326,
+     "pst": 110.26645102338281
+    },
+    "openai/gpt-6.2-sol@max": {
+     "enc": 116.21767047008824,
+     "dec": 117.94445538873045,
+     "pst": 117.0778794228077
+    },
+    "openai/gpt-6.2-sol@medium": {
+     "enc": 96.17947690049127,
+     "dec": 109.49567458305077,
+     "pst": 102.62181397862854
+    },
+    "openai/gpt-6.2-sol@xhigh": {
+     "enc": 113.03456387862931,
+     "dec": 108.25916447465664,
+     "pst": 110.62109854027672
+    },
+    "x-ai/grok-4.6": {
+     "enc": 67.63040279982954,
+     "dec": 82.9165005951981,
+     "pst": 74.88441983487321
+    },
+    "x-ai/grok-4.6@high": {
+     "enc": 72.06740713206364,
+     "dec": 92.02374178920616,
+     "pst": 81.4365548469397
+    },
+    "x-ai/grok-4.6@xhigh": {
+     "enc": 69.66058830837989,
+     "dec": 88.17125512998285,
+     "pst": 78.3713053626317
+    },
+    "x-ai/grok-4.7": {
+     "enc": 88.74017224788469,
+     "dec": 91.5169305963323,
+     "pst": 90.11785719110412
+    },
+    "x-ai/grok-4.7@high": {
+     "enc": 101.08535309126262,
+     "dec": 98.05865417648734,
+     "pst": 99.560502615667
+    },
+    "x-ai/grok-4.7@xhigh": {
+     "enc": 91.9075709340172,
+     "dec": 102.94687888943332,
+     "pst": 97.2707436692363
+    }
+   },
+   "scored_reads": {
+    "anthropic/claude-fable-5": 122,
+    "anthropic/claude-fable-5.1": 124,
+    "anthropic/claude-fable-5.1@high": 66,
+    "anthropic/claude-fable-5.2": 223,
+    "anthropic/claude-fable-5.2@high": 382,
+    "anthropic/claude-fable-5.2@max": 16,
+    "anthropic/claude-fable-5.2@xhigh": 24,
+    "anthropic/claude-fable-5@high": 38,
+    "anthropic/claude-haiku-4.5": 198,
+    "anthropic/claude-haiku-4.5@high": 180,
+    "anthropic/claude-haiku-5.5": 191,
+    "anthropic/claude-haiku-5.5@high": 558,
+    "anthropic/claude-haiku-5.5@max": 21,
+    "anthropic/claude-haiku-5.5@xhigh": 123,
+    "anthropic/claude-opus-4.6": 134,
+    "anthropic/claude-opus-4.6@high": 220,
+    "anthropic/claude-opus-4.7": 88,
+    "anthropic/claude-opus-4.7@high": 83,
+    "anthropic/claude-opus-4.8": 45,
+    "anthropic/claude-opus-4.8@high": 47,
+    "anthropic/claude-opus-5": 153,
+    "anthropic/claude-opus-5.5": 223,
+    "anthropic/claude-opus-5.5@high": 167,
+    "anthropic/claude-opus-5.5@max": 1,
+    "anthropic/claude-opus-5.5@xhigh": 29,
+    "anthropic/claude-opus-5@high": 83,
+    "anthropic/claude-sonnet-5.5": 200,
+    "anthropic/claude-sonnet-5.5@high": 202,
+    "anthropic/claude-sonnet-5.5@xhigh": 47,
+    "google/gemini-4-argon": 234,
+    "google/gemini-4-argon@high": 380,
+    "google/gemini-4-carbon": 203,
+    "google/gemini-4-carbon@high": 72,
+    "google/gemini-4-hydrogen": 229,
+    "google/gemini-4-hydrogen@high": 369,
+    "google/gemini-4-hydrogen@xhigh": 71,
+    "moonshotai/kimi-k3": 198,
+    "moonshotai/kimi-k3.1-pro": 201,
+    "moonshotai/kimi-k3.1-pro@high": 124,
+    "moonshotai/kimi-k3.1-pro@max": 102,
+    "moonshotai/kimi-k3@high": 98,
+    "moonshotai/kimi-k3@max": 78,
+    "openai/gpt-5.5": 197,
+    "openai/gpt-5.5@high": 48,
+    "openai/gpt-5.6-luna": 197,
+    "openai/gpt-5.6-luna@high": 223,
+    "openai/gpt-5.6-luna@max": 114,
+    "openai/gpt-5.6-luna@xhigh": 77,
+    "openai/gpt-5.6-sol": 212,
+    "openai/gpt-5.6-sol@high": 97,
+    "openai/gpt-5.6-sol@xhigh": 16,
+    "openai/gpt-5.6-terra": 202,
+    "openai/gpt-5.6-terra@high": 128,
+    "openai/gpt-6-astra": 208,
+    "openai/gpt-6-astra@high": 164,
+    "openai/gpt-6-astra@xhigh": 19,
+    "openai/gpt-6-luna": 204,
+    "openai/gpt-6-luna@high": 437,
+    "openai/gpt-6-luna@max": 302,
+    "openai/gpt-6-luna@xhigh": 168,
+    "openai/gpt-6.1-sol": 215,
+    "openai/gpt-6.1-sol@high": 173,
+    "openai/gpt-6.1-sol@max": 235,
+    "openai/gpt-6.1-sol@xhigh": 81,
+    "openai/gpt-6.1-terra": 237,
+    "openai/gpt-6.1-terra@high": 271,
+    "openai/gpt-6.1-terra@max": 246,
+    "openai/gpt-6.1-terra@xhigh": 94,
+    "openai/gpt-6.2-astra": 184,
+    "openai/gpt-6.2-astra@high": 220,
+    "openai/gpt-6.2-astra@max": 0,
+    "openai/gpt-6.2-astra@medium": 186,
+    "openai/gpt-6.2-astra@unverified": 0,
+    "openai/gpt-6.2-astra@xhigh": 87,
+    "openai/gpt-6.2-sol": 184,
+    "openai/gpt-6.2-sol@high": 258,
+    "openai/gpt-6.2-sol@max": 160,
+    "openai/gpt-6.2-sol@medium": 186,
+    "openai/gpt-6.2-sol@xhigh": 76,
+    "x-ai/grok-4.6": 203,
+    "x-ai/grok-4.6@high": 131,
+    "x-ai/grok-4.6@xhigh": 190,
+    "x-ai/grok-4.7": 199,
+    "x-ai/grok-4.7@high": 69,
+    "x-ai/grok-4.7@xhigh": 96
+   },
+   "scored_writes": {
+    "anthropic/claude-fable-5": 179,
+    "anthropic/claude-fable-5.1": 193,
+    "anthropic/claude-fable-5.1@high": 139,
+    "anthropic/claude-fable-5.2": 231,
+    "anthropic/claude-fable-5.2@high": 247,
+    "anthropic/claude-fable-5.2@max": 0,
+    "anthropic/claude-fable-5.2@xhigh": 105,
+    "anthropic/claude-fable-5@high": 93,
+    "anthropic/claude-haiku-4.5": 180,
+    "anthropic/claude-haiku-4.5@high": 182,
+    "anthropic/claude-haiku-5.5": 198,
+    "anthropic/claude-haiku-5.5@high": 186,
+    "anthropic/claude-haiku-5.5@max": 94,
+    "anthropic/claude-haiku-5.5@xhigh": 114,
+    "anthropic/claude-opus-4.6": 175,
+    "anthropic/claude-opus-4.6@high": 50,
+    "anthropic/claude-opus-4.7": 192,
+    "anthropic/claude-opus-4.7@high": 121,
+    "anthropic/claude-opus-4.8": 184,
+    "anthropic/claude-opus-4.8@high": 175,
+    "anthropic/claude-opus-5": 182,
+    "anthropic/claude-opus-5.5": 197,
+    "anthropic/claude-opus-5.5@high": 244,
+    "anthropic/claude-opus-5.5@max": 0,
+    "anthropic/claude-opus-5.5@xhigh": 30,
+    "anthropic/claude-opus-5@high": 123,
+    "anthropic/claude-sonnet-5.5": 183,
+    "anthropic/claude-sonnet-5.5@high": 189,
+    "anthropic/claude-sonnet-5.5@xhigh": 17,
+    "google/gemini-4-argon": 342,
+    "google/gemini-4-argon@high": 261,
+    "google/gemini-4-carbon": 147,
+    "google/gemini-4-carbon@high": 0,
+    "google/gemini-4-hydrogen": 213,
+    "google/gemini-4-hydrogen@high": 157,
+    "google/gemini-4-hydrogen@xhigh": 0,
+    "moonshotai/kimi-k3": 190,
+    "moonshotai/kimi-k3.1-pro": 180,
+    "moonshotai/kimi-k3.1-pro@high": 208,
+    "moonshotai/kimi-k3.1-pro@max": 151,
+    "moonshotai/kimi-k3@high": 183,
+    "moonshotai/kimi-k3@max": 115,
+    "openai/gpt-5.5": 191,
+    "openai/gpt-5.5@high": 105,
+    "openai/gpt-5.6-luna": 191,
+    "openai/gpt-5.6-luna@high": 188,
+    "openai/gpt-5.6-luna@max": 143,
+    "openai/gpt-5.6-luna@xhigh": 119,
+    "openai/gpt-5.6-sol": 207,
+    "openai/gpt-5.6-sol@high": 148,
+    "openai/gpt-5.6-sol@xhigh": 18,
+    "openai/gpt-5.6-terra": 203,
+    "openai/gpt-5.6-terra@high": 186,
+    "openai/gpt-6-astra": 269,
+    "openai/gpt-6-astra@high": 219,
+    "openai/gpt-6-astra@xhigh": 49,
+    "openai/gpt-6-luna": 205,
+    "openai/gpt-6-luna@high": 189,
+    "openai/gpt-6-luna@max": 144,
+    "openai/gpt-6-luna@xhigh": 120,
+    "openai/gpt-6.1-sol": 308,
+    "openai/gpt-6.1-sol@high": 293,
+    "openai/gpt-6.1-sol@max": 211,
+    "openai/gpt-6.1-sol@xhigh": 194,
+    "openai/gpt-6.1-terra": 196,
+    "openai/gpt-6.1-terra@high": 239,
+    "openai/gpt-6.1-terra@max": 146,
+    "openai/gpt-6.1-terra@xhigh": 141,
+    "openai/gpt-6.2-astra": 203,
+    "openai/gpt-6.2-astra@high": 195,
+    "openai/gpt-6.2-astra@max": 24,
+    "openai/gpt-6.2-astra@medium": 163,
+    "openai/gpt-6.2-astra@unverified": 15,
+    "openai/gpt-6.2-astra@xhigh": 40,
+    "openai/gpt-6.2-sol": 203,
+    "openai/gpt-6.2-sol@high": 194,
+    "openai/gpt-6.2-sol@max": 149,
+    "openai/gpt-6.2-sol@medium": 159,
+    "openai/gpt-6.2-sol@xhigh": 150,
+    "x-ai/grok-4.6": 173,
+    "x-ai/grok-4.6@high": 182,
+    "x-ai/grok-4.6@xhigh": 120,
+    "x-ai/grok-4.7": 164,
+    "x-ai/grok-4.7@high": 121,
+    "x-ai/grok-4.7@xhigh": 114
+   }
+  }
+ },
+ "source_sha256": {
+  "runs/lowgrid-20261117/games.csv": "a8ba328af123ebff2ea8047f621c4d2ced676bb0e4b66b1d392548b9111f2139",
+  "runs/lowgrid-20261117/ratings.csv": "37b6cdeb1557c6b6fe5b87f4eec26edb793ce61987b03ac4ad5e793f02bb769e",
+  "runs/highgrid-20261117/games.csv": "74f1b7eabe1f38908b1380ffbd73227199058f51a1c2ec05027f0ba1f905cc1f",
+  "runs/highgrid-20261117/ratings.csv": "660f38405f8d3e258566806b9c6cc1060949168b625750218630bcd66d900695",
+  "results/kimi-cot-free-v1/plan.json": "c7bcbed48321de98d1b56f8c124895d25ab2954b197668bfc288d0f6c2e84190",
+  "runs/lowgrid-20261117/encodings.jsonl": "6ea862477b715330e8c65ae1bb8399ca159cacb9e9d118f3af4c468c0203f0a0",
+  "docs/experiments/grids/levels/games.csv": "15d455c114fdc7bb8197c3af7554bcb5d75daa232d89a5dc5ef69ef41fe0ffcc",
+  "docs/audits/astra-ncri-2026-11-25/request-checked-fit.json": "727780c2449ec25782ffb5a649d9be9c4ae155bda31307aaec37dc9531e02fe4"
+ }
+}

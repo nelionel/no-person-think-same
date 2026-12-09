@@ -1,0 +1,661 @@
+{
+ "C2": {
+  "conditional_probability": 4.528815731239132e-25,
+  "target_level": {
+   "targets_favoring_intact": 5,
+   "ties": 1,
+   "sign_test_one_sided_p": 0.03125
+  },
+  "distinct_intact_messages": 36,
+  "distinct_erased_messages": 36,
+  "reads_intact": 72,
+  "reads_erased": 180,
+  "clue_level": {
+   "clues_with_intact_success": 19,
+   "clues_without": 17,
+   "sign_test_one_sided_p": 1.9073486328125e-06,
+   "intact_success_distribution": {
+    "0": 17,
+    "1": 1,
+    "2": 18
+   }
+  }
+ },
+ "C3": {
+  "observed": 58,
+  "expected": 19.73531746031746,
+  "guesses_matching_another_target": 0,
+  "implied_mean_label_retention_among_matches": 0.34026409414340447,
+  "mean_stratum_size": 4.642857142857143,
+  "permutation": {
+   "observed": 58,
+   "draws": 20000,
+   "max_simulated": 35,
+   "mean_simulated": 19.72565,
+   "p_upper": 4.999750012499375e-05
+  },
+  "note": "No eligible guess is accepted for any target other than its own, so E = sum over matched guesses of n_s(own label)/|s|: the reassignment expectation is the chance a correct guess keeps its own label in a small stratum, not a measured common-answer rate."
+ },
+ "C4": {
+  "difference": 0.12862318840579706,
+  "target_only_95": [
+   0.05978260869565219,
+   0.2028985507246377
+  ],
+  "writer_only_95": [
+   0.07427536231884058,
+   0.1847826086956522
+  ],
+  "target_and_writer_95": [
+   0.03260869565217389,
+   0.23369565217391305
+  ],
+  "printed": [
+   0.06,
+   0.203
+  ]
+ },
+ "C7": {
+  "printed_diff_90": [
+   -4.11,
+   6.11
+  ],
+  "shipped_seed_diff_90": [
+   -4.105317891533222,
+   6.113246598856946
+  ],
+  "independent_resampler_diff_90": [
+   -4.520677756050028,
+   5.876631943771941
+  ],
+  "share_of_draws_fable_above_carbon": 0.645,
+  "refusals_as_zero_top8": [
+   [
+    "openai/gpt-6-astra",
+    121.8,
+    119.8
+   ],
+   [
+    "google/gemini-4-argon",
+    119.8,
+    118.6
+   ],
+   [
+    "openai/gpt-6.1-sol",
+    118.5,
+    116.4
+   ],
+   [
+    "openai/gpt-6.2-astra",
+    117.2,
+    113.2
+   ],
+   [
+    "anthropic/claude-fable-5.2",
+    115.1,
+    122.1
+   ],
+   [
+    "google/gemini-4-hydrogen",
+    113.8,
+    110.0
+   ],
+   [
+    "google/gemini-4-carbon",
+    111.8,
+    121.3
+   ],
+   [
+    "anthropic/claude-opus-5.5",
+    109.6,
+    107.5
+   ]
+  ],
+  "archived_own_failures_as_zero": {
+   "anthropic/claude-fable-5.2": {
+    "enc": 122.0,
+    "dec": 122.2,
+    "enc_own_failures_0": 103.2,
+    "dec_own_failures_0": 121.4,
+    "enc_refused_in_games": 34.0,
+    "dec_refused": 2.0
+   },
+   "google/gemini-4-carbon": {
+    "enc": 120.6,
+    "dec": 121.9,
+    "enc_own_failures_0": 106.2,
+    "dec_own_failures_0": 115.1,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0
+   },
+   "openai/gpt-6-astra": {
+    "enc": 123.0,
+    "dec": 116.6,
+    "enc_own_failures_0": 123.0,
+    "dec_own_failures_0": 116.6,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0
+   },
+   "openai/gpt-6.2-astra": {
+    "enc": 110.6,
+    "dec": 115.9,
+    "enc_own_failures_0": 110.6,
+    "dec_own_failures_0": 115.9,
+    "enc_refused_in_games": 0.0,
+    "dec_refused": 0.0
+   }
+  }
+ },
+ "C8": {
+  "low": {
+   "eci": {
+    "n": 26,
+    "pearson": 0.7557419979970484,
+    "spearman": 0.7791452991452991
+   },
+   "ncri": {
+    "n": 23,
+    "pearson": 0.9016538337495273,
+    "spearman": 0.9278656126482213
+   },
+   "horizon": {
+    "n": 10,
+    "pearson": 0.7791235726396917,
+    "spearman": 0.6363636363636362
+   }
+  },
+  "high": {
+   "eci": {
+    "n": 25,
+    "pearson": 0.7206459575822031,
+    "spearman": 0.7139834715648129
+   },
+   "ncri": {
+    "n": 22,
+    "pearson": 0.8394397723355196,
+    "spearman": 0.9042643681685654
+   },
+   "horizon": {
+    "n": 10,
+    "pearson": 0.765001232215447,
+    "spearman": 0.7416447632896788
+   }
+  },
+  "low_unrounded_refit": {
+   "eci": {
+    "n": 26,
+    "pearson": 0.7560476442565143,
+    "spearman": 0.7791452991452991
+   },
+   "ncri": {
+    "n": 23,
+    "pearson": 0.9016598182346511,
+    "spearman": 0.9278656126482213
+   },
+   "horizon": {
+    "n": 10,
+    "pearson": 0.7789870232052746,
+    "spearman": 0.6363636363636362
+   }
+  },
+  "same23": {
+   "eci": {
+    "n": 23,
+    "pearson": 0.7409498295049439,
+    "spearman": 0.7717391304347826
+   },
+   "ncri": {
+    "n": 23,
+    "pearson": 0.9016538337495273,
+    "spearman": 0.9278656126482213
+   }
+  },
+  "eci_ncri_r": 0.8143194411167641,
+  "partial_pst_ncri_given_eci": 0.7652525220465611,
+  "partial_pst_eci_given_ncri": 0.02675464615255862,
+  "fisher95": {
+   "ncri": [
+    0.7789644431900364,
+    0.95785580412227
+   ],
+   "eci": [
+    0.47330500319286034,
+    0.8833563187457554
+   ],
+   "partial_ncri": [
+    0.5073262612296389,
+    0.8973444975216317
+   ],
+   "horizon10": [
+    0.29345222535234916,
+    0.9451165997473792
+   ]
+  },
+  "williams_ncri_vs_eci": {
+   "t": 2.6865075752101677,
+   "p_two_sided": 0.014190539052378803
+  },
+  "partial_ncri_t_p": [
+   5.3163783354293015,
+   3.335800916882023e-05
+  ],
+  "leave_developer_out": {
+   "eci": {
+    "anthropic": 0.8470803440987474,
+    "google": 0.73996816095839,
+    "moonshotai": 0.7527496610560527,
+    "openai": 0.7127110442089455,
+    "x-ai": 0.7613989301624153
+   },
+   "ncri": {
+    "anthropic": 0.9053727034119717,
+    "google": 0.8804146194157881,
+    "moonshotai": 0.9065612829034153,
+    "openai": 0.9562379586753547,
+    "x-ai": 0.8980429760398785
+   }
+  },
+  "leave_developer_out_range": {
+   "eci": [
+    0.7127110442089455,
+    0.8470803440987474
+   ],
+   "ncri": [
+    0.8804146194157881,
+    0.9562379586753547
+   ]
+  },
+  "developer_heldout_rmse": {
+   "eci": 11.830191186691122,
+   "ncri": 9.487384119776388
+  },
+  "developers_in_23": {
+   "anthropic": 9,
+   "google": 2,
+   "moonshotai": 2,
+   "openai": 9,
+   "x-ai": 1
+  },
+  "all_three": {
+   "eci": {
+    "n": 9,
+    "pearson": 0.7579474600655465,
+    "spearman": 0.6
+   },
+   "ncri": {
+    "n": 9,
+    "pearson": 0.9058919347609155,
+    "spearman": 0.7833333333333333
+   },
+   "horizon": {
+    "n": 9,
+    "pearson": 0.9419747820464062,
+    "spearman": 0.8499999999999999
+   }
+  },
+  "horizon_methods": {
+   "uk_aisi_math": 1,
+   "think_fast_table_2": 3,
+   "anthropic_math": 2,
+   "redwood_math": 1,
+   "ward_short_padded": 1,
+   "arike_padded": 1,
+   "uk_aisi_short_26": 1,
+   "think_fast_table_14": 0
+  },
+  "horizon_developers": [
+   "anthropic",
+   "openai"
+  ],
+  "opus55_ncri_filler": [
+   {
+    "rating": 118.88,
+    "lo": 116.75,
+    "hi": 121.13,
+    "filler": "512 dots",
+    "source_url": "https://github.com/neelnanda-io/nocot-bench/blob/b5caf23edd982653099d5dcce84e7638852a2955/scores_all.csv"
+   }
+  ],
+  "gpt6_astra_horizon": {
+   "horizon": 22.8,
+   "source": {
+    "rating": 22.8,
+    "lo": 8.2,
+    "hi": 60,
+    "estimator": "Bootstrap median (padded panel)",
+    "study": "Think Fast / Astra, short-answer panel plus hypothetical failures",
+    "source_label": "Main comparison table, SA only + 10 hypothetical (41)",
+    "method": "ward_short_padded",
+    "source_url": "https://www.lesswrong.com/posts/ntKx9YHWCwxSeGbRB/estimating-gpt-6-astra-s-no-cot-time-horizon",
+    "point_fit_minutes": 18.7,
+    "reported_central_minutes": null,
+    "bootstrap_median_minutes": 22.8,
+    "ci95_minutes": [
+     8.2,
+     60
+    ],
+    "chart_approx_ci95_minutes": null,
+    "locator": "Main comparison table, SA only + 10 hypothetical (41)"
+   }
+  },
+  "horizon_for": {
+   "openai/gpt-6.2-astra": null,
+   "moonshotai/kimi-k3.1-pro": null
+  }
+ },
+ "C9": {
+  "cutoff": "2026-11-01",
+  "n_earlier": 21,
+  "x_range": [
+   68.33,
+   159.04
+  ],
+  "mine": {
+   "slope": 0.5771555705884461,
+   "intercept": 27.278469311797682,
+   "r": 0.9206012590896681,
+   "loo_rmse": 6.809324323035612,
+   "later": {
+    "google/gemini-4-carbon": {
+     "x": 150.1,
+     "observed": 116.02792219793045,
+     "predicted": 113.90952045712343,
+     "residual": 2.118401740807016,
+     "pi95": [
+      99.21843912682958,
+      128.60060178741728
+     ],
+     "t": 0.3018066336115462,
+     "p_two_sided": 0.7660780611282282,
+     "residual_sd": 6.428589743817852
+    },
+    "openai/gpt-6.2-astra": {
+     "x": 171,
+     "observed": 105.38823605175119,
+     "predicted": 125.97207188242197,
+     "residual": -20.58383583067078,
+     "pi95": [
+      110.25586282315832,
+      141.6882809416856
+     ],
+     "t": -2.7412757976892927,
+     "p_two_sided": 0.012978033253138795,
+     "residual_sd": 6.428589743817852
+    }
+   }
+  },
+  "rounded_inputs": {
+   "slope": 0.577293389327776,
+   "intercept": 27.26767213962219,
+   "r": 0.9206846765476691,
+   "loo_rmse": 6.806000473153041,
+   "later": {
+    "google/gemini-4-carbon": {
+     "x": 150.1,
+     "observed": 116.0,
+     "predicted": 113.91940987772136,
+     "residual": 2.080590122278636,
+     "pi95": [
+      99.23355344209222,
+      128.6052663133505
+     ],
+     "t": 0.29652510852063607,
+     "p_two_sided": 0.7700461152732789,
+     "residual_sd": 6.42630341080404
+    },
+    "openai/gpt-6.2-astra": {
+     "x": 171,
+     "observed": 105.4,
+     "predicted": 125.98484171467189,
+     "residual": -20.58484171467188,
+     "pi95": [
+      110.27422213755847,
+      141.6954612917853
+     ],
+     "t": -2.742385088857902,
+     "p_two_sided": 0.012946882956106652,
+     "residual_sd": 6.42630341080404
+    }
+   }
+  },
+  "fixed_grid_residuals": {
+   "google/gemini-4-carbon": 0.46184564588362775,
+   "openai/gpt-6.2-astra": -19.399277682467712
+  },
+  "matched_roster": {
+   "n": 9,
+   "openai": 6,
+   "models": [
+    "openai/gpt-6-astra",
+    "openai/gpt-6.1-sol",
+    "openai/gpt-6.1-terra",
+    "openai/gpt-5.6-sol",
+    "x-ai/grok-4.6",
+    "anthropic/claude-sonnet-5.5",
+    "openai/gpt-6-luna",
+    "openai/gpt-5.6-luna",
+    "anthropic/claude-haiku-5.5"
+   ],
+   "ncri_range": [
+    68.33,
+    159.04
+   ],
+   "by_effort": {
+    "low": {
+     "observed": 105.38823605175119,
+     "predicted": 121.27641200141358,
+     "residual": -15.888175949662383,
+     "loo_range": [
+      -18.9707866609439,
+      -14.21861211367785
+     ],
+     "pi95": [
+      107.5029288121157,
+      135.04989519071145
+     ]
+    },
+    "high": {
+     "observed": 116.93192335521509,
+     "predicted": 134.94136817520535,
+     "residual": -18.009444819990264,
+     "loo_range": [
+      -22.36097484626491,
+      -14.751971880210746
+     ],
+     "pi95": [
+      110.35768535579871,
+      159.525050994612
+     ]
+    },
+    "xhigh": {
+     "observed": 127.46937337805598,
+     "predicted": 133.10868176565864,
+     "residual": -5.639308387602668,
+     "loo_range": [
+      -9.372690228994728,
+      -4.037730631777876
+     ],
+     "pi95": [
+      112.13845907687566,
+      154.0789044544416
+     ]
+    }
+   }
+  },
+  "sequential": [
+   {
+    "model": "openai/gpt-5.6-luna",
+    "date": "2026-07-09",
+    "n_prev": 6,
+    "residual": 4.813024757354029
+   },
+   {
+    "model": "openai/gpt-5.6-sol",
+    "date": "2026-07-09",
+    "n_prev": 6,
+    "residual": -1.171112404745827
+   },
+   {
+    "model": "openai/gpt-5.6-terra",
+    "date": "2026-07-09",
+    "n_prev": 6,
+    "residual": 9.10633353220939
+   },
+   {
+    "model": "moonshotai/kimi-k3",
+    "date": "2026-07-16",
+    "n_prev": 9,
+    "residual": -9.405259242123634
+   },
+   {
+    "model": "anthropic/claude-opus-5",
+    "date": "2026-07-24",
+    "n_prev": 10,
+    "residual": -9.970950839360341
+   },
+   {
+    "model": "x-ai/grok-4.6",
+    "date": "2026-08-12",
+    "n_prev": 11,
+    "residual": -2.9220954478819436
+   },
+   {
+    "model": "anthropic/claude-fable-5.1",
+    "date": "2026-09-01",
+    "n_prev": 12,
+    "residual": 4.865687824671468
+   },
+   {
+    "model": "openai/gpt-6-astra",
+    "date": "2026-09-03",
+    "n_prev": 13,
+    "residual": -19.77162597891069
+   },
+   {
+    "model": "openai/gpt-6-luna",
+    "date": "2026-09-22",
+    "n_prev": 14,
+    "residual": -2.5977302410606313
+   },
+   {
+    "model": "anthropic/claude-sonnet-5.5",
+    "date": "2026-09-28",
+    "n_prev": 15,
+    "residual": -4.476605127305319
+   },
+   {
+    "model": "openai/gpt-6.1-sol",
+    "date": "2026-09-29",
+    "n_prev": 16,
+    "residual": -3.366173511051315
+   },
+   {
+    "model": "anthropic/claude-haiku-5.5",
+    "date": "2026-10-07",
+    "n_prev": 17,
+    "residual": -10.806572148751016
+   },
+   {
+    "model": "google/gemini-4-argon",
+    "date": "2026-10-13",
+    "n_prev": 18,
+    "residual": -3.4791050598570905
+   },
+   {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "date": "2026-10-23",
+    "n_prev": 19,
+    "residual": 5.7424296299821265
+   },
+   {
+    "model": "openai/gpt-6.1-terra",
+    "date": "2026-10-26",
+    "n_prev": 20,
+    "residual": -7.550893564939457
+   },
+   {
+    "model": "google/gemini-4-carbon",
+    "date": "2026-11-10",
+    "n_prev": 21,
+    "residual": 2.118401740806945
+   },
+   {
+    "model": "openai/gpt-6.2-astra",
+    "date": "2026-11-17",
+    "n_prev": 22,
+    "residual": -21.048617847019642
+   }
+  ],
+  "threshold_counts": {
+   "6": 17,
+   "8": 14,
+   "10": 13,
+   "12": 11
+  },
+  "two_largest_abs_at_threshold": {
+   "6": [
+    "openai/gpt-6.2-astra",
+    "openai/gpt-6-astra"
+   ],
+   "8": [
+    "openai/gpt-6.2-astra",
+    "openai/gpt-6-astra"
+   ],
+   "10": [
+    "openai/gpt-6.2-astra",
+    "openai/gpt-6-astra"
+   ],
+   "12": [
+    "openai/gpt-6.2-astra",
+    "openai/gpt-6-astra"
+   ]
+  }
+ },
+ "C11": {
+  "rho_unrounded": -0.5965931222252417,
+  "rho_rounded_0.1": -0.5981285583123719,
+  "pearson": -0.6342309719018371,
+  "pearson_fisher95": [
+   -0.7821528236462794,
+   -0.41863331115254143
+  ],
+  "perm_p": 4.999750012499375e-05,
+  "selection": {
+   "targets_with_a_perfect_peer_clue": 44,
+   "eligible_clues_total": 7315
+  }
+ },
+ "C14": {
+  "pooled": {
+   "delta": -0.11000000000000001,
+   "lo95": -0.20249934553073726,
+   "hi95": -0.00667157863347477,
+   "p_two_sided": 0.016850524456142393
+  },
+  "initial_hypothesis_generating": {
+   "delta": -0.08,
+   "lo95": -0.21684978939294264,
+   "hi95": 0.0640759652798525,
+   "p_two_sided": 0.3218869852467739
+  },
+  "additional_confirmatory": {
+   "delta": -0.13999999999999999,
+   "lo95": -0.2689304703966735,
+   "hi95": 0.009994382605170243,
+   "p_two_sided": 0.04021990740740742
+  },
+  "grade3_pooled": {
+   "delta": -0.09,
+   "lo95": -0.18404407984692228,
+   "hi95": 0.011924494756945542,
+   "p_two_sided": 0.053271649160035676
+  }
+ },
+ "inputs_sha256": {
+  "recount_erasure.json": "3a85a488fef4f21d071197f9067efeaf9625553dcc62ea52ef2f26861e650054",
+  "recount_calibration.json": "67147a4748dcd9b5b0aa93177cad250545860cf1b56353aa207dc4f8b8ee2561",
+  "refit_ratings.json": "c059bfbf4d35028bd2c71222f0a8f798cceb1d9dfde55c8a16f5c05131dccb60",
+  "recount_kimi.json": "0e067fda6a130082d9ca64bd002cc4785e912aa894f9d5015dbf255f7bb2aff5",
+  "secondary_checks.json": "8f9a839efd74813bbdfe667a1665bee86012558759c002c0f7867dbb74e509e8"
+ }
+}

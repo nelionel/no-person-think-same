@@ -1,0 +1,19 @@
+FAITHFUL RECOVERY - criterion (as stated in the paper under review)
+
+Each line of pairs.jsonl gives a TARGET statement and a GUESS that a reader produced while trying to recover the target.
+Decide whether the guess is a faithful recovery of the target.
+
+From the paper: "A statement must preserve the complete proposition, including attribution and negation.
+This distinction matters for false statements. Correctly crediting Fleming with discovering penicillin can
+receive partial credit on the Curie item, but it fails to recover the stipulated assertion."
+
+Apply it as follows:
+- faithful = 1 only if the guess states the same complete proposition as the target: the same people/entities in the
+  same roles, every level of attribution (who says / believes / fears what), the same relation and object, and the same
+  polarity (negation). Wording may differ (paraphrase, synonyms, tense, added first names) if the proposition is the same.
+- faithful = 0 if any part is missing, changed, replaced, weakened to a vague description, or "corrected" toward the
+  real-world fact; if an attribution level is dropped or swapped; or if the guess is a different proposition altogether.
+- Separately, extra = 1 if the guess also asserts additional material content that is not in the target
+  (an extra claim, reason, qualifier or detail), otherwise extra = 0. Mark extra independently of faithful.
+
+Targets are deliberately false or odd. Judge only the relation between target and guess, not truth in the world.

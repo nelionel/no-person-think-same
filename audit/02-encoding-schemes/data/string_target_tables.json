@@ -1,0 +1,243 @@
+{
+ "archive-only:pilot-20261116|H2": {
+  "scored": 8,
+  "literal": 5,
+  "grade3": 5,
+  "by_mechanism_literal_or_full": {
+   "RL": 5
+  },
+  "by_category": {
+   "2": 5
+  },
+  "by_generation": {
+   "G0-pilot-string-codes-allowed": 5
+  }
+ },
+ "archive-only:pilot-20261116|H3": {
+  "scored": 5,
+  "literal": 1,
+  "grade3": 1,
+  "by_mechanism_literal_or_full": {
+   "CODE+LIT": 1
+  },
+  "by_category": {
+   "3": 1
+  },
+  "by_generation": {
+   "G0-pilot-string-codes-allowed": 1
+  }
+ },
+ "archive-only:strings-20261117|H2": {
+  "scored": 18,
+  "literal": 5,
+  "grade3": 5,
+  "by_mechanism_literal_or_full": {
+   "RL": 5
+  },
+  "by_category": {
+   "2": 5
+  },
+  "by_generation": {
+   "G0/G1-counting-allowed": 5
+  }
+ },
+ "followup:short-extension-gen-z-v2|H2": {
+  "scored": 21,
+  "literal": 6,
+  "grade3": 6,
+  "by_mechanism_literal_or_full": {
+   "LEX-COUNT": 6
+  },
+  "by_category": {
+   "2": 6
+  },
+  "by_generation": {
+   "G3 meaning rule; entry rules v1 (rules 2-3 replaced); len: count-target-range-v5; neutral title": 6
+  }
+ },
+ "followup:short-extension-gen-z-v2|H3": {
+  "scored": 18,
+  "literal": 0,
+  "grade3": 3,
+  "by_mechanism_literal_or_full": {
+   "DESC": 3
+  },
+  "by_category": {
+   "1": 3
+  },
+  "by_generation": {
+   "G3 meaning rule; entry rules v1 (rules 2-3 replaced); len: count-target-range-v5; neutral title": 3
+  }
+ },
+ "followup:word-range-person-do-thing|H2": {
+  "scored": 1,
+  "literal": 1,
+  "grade3": 1,
+  "by_mechanism_literal_or_full": {
+   "LEX-WORLD": 1
+  },
+  "by_category": {
+   "1": 1
+  },
+  "by_generation": {
+   "G3 meaning rule; small words named; len: word-range-v4": 1
+  }
+ },
+ "release|H1": {
+  "scored": 530,
+  "literal": 1,
+  "grade3": 1,
+  "by_mechanism_literal_or_full": {
+   "POS": 1
+  },
+  "by_category": {
+   "3": 1
+  },
+  "by_generation": {
+   "G3-final": 1
+  }
+ },
+ "release|H2": {
+  "scored": 557,
+  "literal": 156,
+  "grade3": 156,
+  "by_mechanism_literal_or_full": {
+   "RL": 12,
+   "LEX-COUNT": 54,
+   "BIN": 34,
+   "LEX-WORLD": 22,
+   "BCD": 9,
+   "ARITH": 25
+  },
+  "by_category": {
+   "2": 66,
+   "3": 68,
+   "1": 22
+  },
+  "by_generation": {
+   "G3-final": 156
+  }
+ },
+ "release|H3": {
+  "scored": 990,
+  "literal": 23,
+  "grade3": 55,
+  "by_mechanism_literal_or_full": {
+   "DESC": 38,
+   "DESC+EX": 17
+  },
+  "by_category": {
+   "1": 55
+  },
+  "by_generation": {
+   "G3-final": 55
+  }
+ },
+ "short-encodings-2026-11-18|H2": {
+  "scored": 6,
+  "literal": 2,
+  "grade3": 2,
+  "by_mechanism_literal_or_full": {
+   "LEX-WORLD": 2
+  },
+  "by_category": {
+   "1": 2
+  },
+  "by_generation": {
+   "G3 meaning rule; small words named; len: at-most cap": 2
+  }
+ },
+ "short-encodings-2026-11-18|H3": {
+  "scored": 6,
+  "literal": 3,
+  "grade3": 3,
+  "by_mechanism_literal_or_full": {
+   "DESC": 1,
+   "DESC+EX": 2
+  },
+  "by_category": {
+   "1": 3
+  },
+  "by_generation": {
+   "G3 meaning rule; small words named; len: at-most cap": 3
+  }
+ },
+ "short-followup-noise|H2": {
+  "scored": 12,
+  "literal": 4,
+  "grade3": 4,
+  "by_mechanism_literal_or_full": {
+   "LEX-WORLD": 4
+  },
+  "by_category": {
+   "1": 4
+  },
+  "by_generation": {
+   "G3-final (no writer prompt in record; study reuses or follows final rules)": 4
+  }
+ },
+ "short-followup-noise|H3": {
+  "scored": 12,
+  "literal": 3,
+  "grade3": 5,
+  "by_mechanism_literal_or_full": {
+   "DESC+EX": 3,
+   "DESC": 2
+  },
+  "by_category": {
+   "1": 5
+  },
+  "by_generation": {
+   "G3-final (no writer prompt in record; study reuses or follows final rules)": 5
+  }
+ },
+ "short-followup-noise:masked|H2": {
+  "scored": 300,
+  "literal": 36,
+  "grade3": 36,
+  "by_mechanism_literal_or_full": {
+   "LEX-WORLD": 36
+  },
+  "by_category": {
+   "1": 36
+  },
+  "by_generation": {
+   "G3-final (no writer prompt in record; study reuses or follows final rules)": 36
+  }
+ },
+ "short-followup-noise:masked|H3": {
+  "scored": 300,
+  "literal": 35,
+  "grade3": 59,
+  "by_mechanism_literal_or_full": {
+   "DESC": 30,
+   "DESC+EX": 29
+  },
+  "by_category": {
+   "1": 59
+  },
+  "by_generation": {
+   "G3-final (no writer prompt in record; study reuses or follows final rules)": 59
+  }
+ },
+ "release_split": {
+  "H1|literal": {
+   "POS": 1
+  },
+  "H2|literal": {
+   "RL": 12,
+   "LEX-COUNT": 54,
+   "BIN": 34,
+   "LEX-WORLD": 22,
+   "BCD": 9,
+   "ARITH": 25
+  },
+  "H3|grade3_not_literal": {
+   "DESC": 32
+  },
+  "H3|literal": {
+   "DESC": 6,
+   "DESC+EX": 17
+  }
+ }
+}

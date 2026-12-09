@@ -1,0 +1,10 @@
+{
+ "seed": 20261116,
+ "versions": ["person-do-thing", "thing-do-thing", "bear-eat-fish"],
+ "questions": "all",
+ "players": "all",
+ "n_encodings": 8,
+ "decoders_per_encoding": 1,
+ "max_tokens": 8000,
+ "evaluator_max_tokens": 6000
+}

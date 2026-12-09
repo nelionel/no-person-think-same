@@ -1,0 +1,98 @@
+decoder_model,provider,calls,median_excess_tokens,p05,p95,min,max
+anthropic/claude-fable-5,Claude Platform on AWS,514,187.5,157,274,149,626
+anthropic/claude-fable-5.1,Anthropic,228,197.0,161,300,153,953
+anthropic/claude-fable-5.1,Azure,226,199.5,162,312,155,620
+anthropic/claude-fable-5.1,Google,314,193.0,161,309,148,671
+anthropic/claude-fable-5.1,None,1,221,221,221,221,221
+anthropic/claude-fable-5.2,Anthropic,428,204.0,160,352,150,1169
+anthropic/claude-fable-5.2,Azure,323,208,162,347,149,427
+anthropic/claude-fable-5.2,Google,456,206.0,161,343,149,443
+anthropic/claude-fable-5.2,None,1,236,236,236,236,236
+anthropic/claude-haiku-4.5,Amazon Bedrock,835,64,61,111,28,501
+anthropic/claude-haiku-4.5,None,1,65,65,65,65,65
+anthropic/claude-haiku-5.5,Azure,2,172.5,171,171,171,174
+anthropic/claude-haiku-5.5,Claude Platform on AWS,1848,194.0,158,343,148,1017
+anthropic/claude-haiku-5.5,None,1,606,606,606,606,606
+anthropic/claude-opus-4.6,Claude Platform on AWS,1002,34.0,32,79,-118,250
+anthropic/claude-opus-4.6,None,1,66,66,66,66,66
+anthropic/claude-opus-4.7,Claude Platform on AWS,930,196.0,163,330,153,686
+anthropic/claude-opus-4.7,None,1,194,194,194,194,194
+anthropic/claude-opus-4.8,Claude Platform on AWS,985,190,159,317,151,1057
+anthropic/claude-opus-4.8,None,1,261,261,261,261,261
+anthropic/claude-opus-5,Claude Platform on AWS,743,191,159,338,151,609
+anthropic/claude-opus-5,None,1,188,188,188,188,188
+anthropic/claude-opus-5.5,Claude Platform on AWS,957,198,159,325,150,700
+anthropic/claude-opus-5.5,None,1,192,192,192,192,192
+anthropic/claude-sonnet-5.5,Claude Platform on AWS,1134,198.0,159,340,148,1064
+anthropic/claude-sonnet-5.5,None,1,184,184,184,184,184
+google/gemini-4-argon,Google,1051,118,112,119,82,135
+google/gemini-4-argon,Google AI Studio,162,118.0,112,119,87,144
+google/gemini-4-argon,None,1,118,118,118,118,118
+google/gemini-4-carbon,Google,482,118.0,112,119,-37,142
+google/gemini-4-carbon,Google AI Studio,139,118,114,119,104,130
+google/gemini-4-carbon,None,1,119,119,119,119,119
+google/gemini-4-hydrogen,Google,973,118,110,119,76,135
+google/gemini-4-hydrogen,Google AI Studio,23,118,114,119,113,119
+moonshotai/kimi-k2.6,Baidu,1,42,42,42,42,42
+moonshotai/kimi-k2.6,Cloudflare,5,16,16,16,16,17
+moonshotai/kimi-k2.6,CoreWeave,14,16.0,12,17,12,17
+moonshotai/kimi-k2.6,Crusoe,6,13.5,6,16,6,16
+moonshotai/kimi-k2.6,Inceptron,9,16,14,16,14,17
+moonshotai/kimi-k2.6,Parasail,4,15.0,6,16,6,17
+moonshotai/kimi-k2.6,StreamLake,1,16,16,16,16,16
+moonshotai/kimi-k2.6,Venice,1,16,16,16,16,16
+moonshotai/kimi-k3,DeepInfra,4,143.5,137,144,137,144
+moonshotai/kimi-k3,DigitalOcean,1,144,144,144,144,144
+moonshotai/kimi-k3,Fireworks,5,143,135,144,135,144
+moonshotai/kimi-k3,InferenceNet,100,141.0,106,142,61,142
+moonshotai/kimi-k3,Io Net,7,132,39,144,39,145
+moonshotai/kimi-k3,KT,22,76.0,72,76,72,77
+moonshotai/kimi-k3,Makora,7,141,40,141,40,141
+moonshotai/kimi-k3,Modal,40,141.0,115,142,114,142
+moonshotai/kimi-k3,Nebius,118,141.0,119,142,-27,142
+moonshotai/kimi-k3,Parasail,7,143,137,144,137,144
+moonshotai/kimi-k3,River,138,141.0,118,142,-16,142
+moonshotai/kimi-k3,Together,12,141.0,136,141,136,142
+moonshotai/kimi-k3,Wafer,135,141,126,142,40,142
+moonshotai/kimi-k3.1-pro,AkashML,13,141,134,141,134,142
+moonshotai/kimi-k3.1-pro,Decart,30,144.0,98,145,78,145
+moonshotai/kimi-k3.1-pro,DeepInfra,6,144.0,65,144,65,144
+moonshotai/kimi-k3.1-pro,DigitalOcean,82,144.0,124,145,68,156
+moonshotai/kimi-k3.1-pro,Fireworks,45,144,122,145,46,179
+moonshotai/kimi-k3.1-pro,InferenceNet,121,141,109,142,-114,152
+moonshotai/kimi-k3.1-pro,Modal,103,141,123,142,57,142
+moonshotai/kimi-k3.1-pro,Moonshot AI,3,141,131,141,131,147
+moonshotai/kimi-k3.1-pro,Morph,3,144,125,144,125,144
+moonshotai/kimi-k3.1-pro,Nebius,32,144.0,123,144,120,145
+moonshotai/kimi-k3.1-pro,None,1,131,131,131,131,131
+moonshotai/kimi-k3.1-pro,Parasail,51,143,124,144,86,145
+moonshotai/kimi-k3.1-pro,PrimaLabs,44,144.0,130,144,64,145
+moonshotai/kimi-k3.1-pro,Relace,37,141,96,142,72,142
+moonshotai/kimi-k3.1-pro,River,77,141,124,142,-12,142
+moonshotai/kimi-k3.1-pro,Sail Research,21,140,132,141,128,141
+moonshotai/kimi-k3.1-pro,Together,23,141,134,154,131,160
+moonshotai/kimi-k3.1-pro,Wafer,98,141.0,109,142,1,143
+openai/gpt-5.5,None,1,12,12,12,12,12
+openai/gpt-5.5,OpenAI,753,12,-9,13,-121,35
+openai/gpt-5.6-luna,None,1,12,12,12,12,12
+openai/gpt-5.6-luna,OpenAI,1383,12,-19,13,-155,33
+openai/gpt-5.6-sol,Amazon Bedrock,3,11,-102,11,-102,12
+openai/gpt-5.6-sol,OpenAI,831,12,-16,13,-145,34
+openai/gpt-5.6-terra,None,1,12,12,12,12,12
+openai/gpt-5.6-terra,OpenAI,806,12.0,-12,13,-122,66
+openai/gpt-6-astra,None,1,12,12,12,12,12
+openai/gpt-6-astra,OpenAI,856,12.0,-27,13,-243,31
+openai/gpt-6-luna,None,1,12,12,12,12,12
+openai/gpt-6-luna,OpenAI,1895,12,-20,13,-229,37
+openai/gpt-6.1-sol,OpenAI,1335,12,-28,13,-155,32
+openai/gpt-6.1-terra,None,1,3,3,3,3,3
+openai/gpt-6.1-terra,OpenAI,1524,12.0,-33,13,-243,31
+openai/gpt-6.2-astra,Amazon Bedrock,331,12,-55,13,-243,13
+openai/gpt-6.2-astra,Azure,254,11.0,-29,13,-139,13
+openai/gpt-6.2-astra,OpenAI,148,11.0,-63,13,-243,13
+openai/gpt-6.2-sol,Azure,618,12.0,-42,13,-243,13
+openai/gpt-6.2-sol,OpenAI,444,12.0,-24,13,-421,13
+x-ai/grok-4.6,xAI,739,231,226,232,189,233
+x-ai/grok-4.7,Amazon Bedrock,10,56.0,55,56,55,62
+x-ai/grok-4.7,None,1,1266,1266,1266,1266,1266
+x-ai/grok-4.7,xAI,701,1267,1257,1268,1174,1278

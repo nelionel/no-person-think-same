@@ -1,0 +1,10 @@
+{
+ "seed": 20261116,
+ "versions": ["person-do-thing"],
+ "questions": "all",
+ "players": {"efforts": ["low"]},
+ "n_encodings": "all",
+ "decodings_per_player": 25,
+ "max_tokens": 8000,
+ "evaluator_max_tokens": 6000
+}

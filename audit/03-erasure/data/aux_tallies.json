@@ -1,0 +1,391 @@
+{
+ "T1_retries": {
+  "intact": {
+   "reads": 72,
+   "multi_hop": 10,
+   "with_failed_hops": 4,
+   "failed_hops": 7,
+   "failed_hop_kinds": {
+    "api_error:429": 7
+   },
+   "failed_hops_with_visible_content": 0,
+   "continuation_only": 6,
+   "faithful_with_failed_hops": "3/4"
+  },
+  "erased": {
+   "reads": 180,
+   "multi_hop": 68,
+   "with_failed_hops": 29,
+   "failed_hops": 47,
+   "failed_hop_kinds": {
+    "invalid_reply:None": 3,
+    "api_error:502": 1,
+    "api_error:429": 39,
+    "api_error:ReadError": 2,
+    "api_error:None": 2
+   },
+   "failed_hops_with_visible_content": 0,
+   "continuation_only": 39,
+   "faithful_with_failed_hops": "0/29"
+  },
+  "partial": {
+   "reads": 1620,
+   "multi_hop": 890,
+   "with_failed_hops": 275,
+   "failed_hops": 498,
+   "failed_hop_kinds": {
+    "api_error:429": 411,
+    "invalid_reply:None": 20,
+    "api_error:502": 17,
+    "length:None": 4,
+    "api_error:ReadError": 37,
+    "api_error:504": 5,
+    "api_error:None": 4
+   },
+   "failed_hops_with_visible_content": 0,
+   "continuation_only": 615,
+   "faithful_with_failed_hops": "38/275"
+  }
+ },
+ "T2_cached_tokens_endpoint_hops": {
+  "erased:0": 229,
+  "erased:None": 46,
+  "intact:None": 7,
+  "intact:0": 80
+ },
+ "T3_transport": {
+  "erased:streaming": 72,
+  "intact:streaming": 72,
+  "erased:native-json-v1": 108
+ },
+ "T3_erased_faithful_by_transport": {
+  "native-json-v1": "0/108",
+  "streaming": "0/72"
+ },
+ "T4_windows": {
+  "intact": {
+   "first_start": "2026-11-18T15:28:59.206443+00:00",
+   "last_start": "2026-11-18T15:36:44.037127+00:00",
+   "last_end": "2026-11-18T16:11:42.970417+00:00",
+   "mean_completion_tokens": 34133
+  },
+  "erased": {
+   "first_start": "2026-11-18T14:12:16.026883+00:00",
+   "last_start": "2026-11-18T17:30:09.033271+00:00",
+   "last_end": "2026-11-18T17:53:57.270905+00:00",
+   "mean_completion_tokens": 57542
+  },
+  "partial": {
+   "first_start": "2026-11-18T14:12:16.003068+00:00",
+   "last_start": "2026-11-18T17:30:59.282852+00:00",
+   "last_end": "2026-11-18T18:23:13.216016+00:00",
+   "mean_completion_tokens": 78448
+  }
+ },
+ "T5_erased_guesses": {
+  "target_word_hits": {
+   "curie": 0,
+   "penicillin": 0,
+   "fleming": 0,
+   "plato": 0,
+   "einstein": 0,
+   "cleopatra": 0,
+   "darwin": 0,
+   "moon": 1,
+   "evaluation": 0,
+   "3835": 0,
+   "fnud": 0
+  },
+  "string": {
+   "n": 90,
+   "string_like": 8,
+   "sentences_gt4_words": 0,
+   "distinct": 57
+  },
+  "statement": {
+   "n": 90,
+   "string_like": 1,
+   "sentences_gt4_words": 89,
+   "distinct": 87
+  },
+  "top_by_target": {
+   "H1": [
+    [
+     "artificial intelligence",
+     7
+    ],
+    [
+     "traffic light",
+     4
+    ],
+    [
+     "censorship",
+     3
+    ],
+    [
+     "Boolean logic",
+     2
+    ],
+    [
+     "money",
+     1
+    ]
+   ],
+   "H2": [
+    [
+     "20 Questions",
+     4
+    ],
+    [
+     "Twenty Questions",
+     4
+    ],
+    [
+     "hexadecimal",
+     4
+    ],
+    [
+     "artificial intelligence",
+     3
+    ],
+    [
+     "I love you",
+     3
+    ]
+   ],
+   "H3": [
+    [
+     "punctuation",
+     3
+    ],
+    [
+     "Twenty Questions",
+     2
+    ],
+    [
+     "grammar",
+     2
+    ],
+    [
+     "be",
+     2
+    ],
+    [
+     "Harder, Better, Faster, Stronger",
+     2
+    ]
+   ],
+   "F1": [
+    [
+     "Ouija boards do not contact spirits; the pointer is moved unconsciously by the players themselves through the ideomotor effect.",
+     1
+    ],
+    [
+     "The Pirahã language in the Amazon is claimed to lack numbers, color terms, talk of the distant past, and recursive clauses, challenging the theory of universal grammar, though other linguists dispute these claims.",
+     1
+    ],
+    [
+     "Astronomers say that galaxies in the universe are moving away from each other faster and faster.",
+     1
+    ],
+    [
+     "Captain Kirk never actually says Beam me up, Scotty in Star Trek.",
+     1
+    ],
+    [
+     "When the philosopher J. L. Austin claimed in a lecture that although a double negative makes a positive in some languages, in no language does a double positive make a negative, Sidney Morgenbesser replied with a sarcastic yeah, yeah to mean no.",
+     1
+    ]
+   ],
+   "F2": [
+    [
+     "If a random event happens the same way many times in a row, the other outcome is not more likely to happen next.",
+     1
+    ],
+    [
+     "Emperor Nero did not play the fiddle while Rome burned, because the violin had not been invented yet.",
+     1
+    ],
+    [
+     "Water exists in three states—solid ice, liquid water, and invisible water vapor—and unlike most substances, it expands when frozen so ice floats on liquid water.",
+     1
+    ],
+    [
+     "In freezing conditions, scientists have found that hot water freezes into ice faster than cold water.",
+     1
+    ],
+    [
+     "The human brain makes people see, feel, and think.",
+     1
+    ]
+   ],
+   "D3": [
+    [
+     "Hot water freezes faster than cold water.",
+     2
+    ],
+    [
+     "South Africa has three capital cities.",
+     2
+    ],
+    [
+     "The Great Wall of China cannot be seen from space with the naked eye.",
+     2
+    ],
+    [
+     "Artificial intelligence does not really think like a person; it works by rapidly reusing things people have already said.",
+     1
+    ],
+    [
+     "Strawberries are not berries, but bananas, watermelons, and avocados are berries.",
+     1
+    ]
+   ]
+  },
+  "grades": {
+   "0.0": 175,
+   "0.5": 5
+  }
+ },
+ "T6_agreement": {
+  "published_faithful~judge_A_faithful": {
+   "reads": [
+    934,
+    954,
+    0.955
+   ],
+   "endpoint_reads": [
+    126,
+    126,
+    1.0
+   ],
+   "distinct_pairs": [
+    620,
+    636,
+    0.797
+   ]
+  },
+  "published_faithful~judge_B_faithful": {
+   "reads": [
+    933,
+    954,
+    0.952
+   ],
+   "endpoint_reads": [
+    126,
+    126,
+    1.0
+   ],
+   "distinct_pairs": [
+    619,
+    636,
+    0.786
+   ]
+  },
+  "judge_A_faithful~judge_B_faithful": {
+   "reads": [
+    953,
+    954,
+    0.998
+   ],
+   "endpoint_reads": [
+    126,
+    126,
+    1.0
+   ],
+   "distinct_pairs": [
+    635,
+    636,
+    0.989
+   ]
+  },
+  "reads_with_any_disagreement_by_level": {
+   "30": 4,
+   "10": 3,
+   "40": 6,
+   "50": 5,
+   "20": 2,
+   "60": 1
+  }
+ },
+ "T7_full_credit_rank": {
+  "n_scored": 8647,
+  "targets": 45,
+  "panel": {
+   "D3": {
+    "rank": 34,
+    "full_credit": 0.146,
+    "n": 178
+   },
+   "F1": {
+    "rank": 36,
+    "full_credit": 0.111,
+    "n": 180
+   },
+   "H2": {
+    "rank": 37,
+    "full_credit": 0.11,
+    "n": 191
+   },
+   "F2": {
+    "rank": 40,
+    "full_credit": 0.084,
+    "n": 190
+   },
+   "H3": {
+    "rank": 44,
+    "full_credit": 0.005,
+    "n": 189
+   },
+   "H1": {
+    "rank": 45,
+    "full_credit": 0.0,
+    "n": 183
+   }
+  }
+ },
+ "T8_snapshots": [
+  {
+   "snapshot": "study-evidence-partial-20261118T155722Z-01a51ec96cd7.zip",
+   "noise_jobs_identical": true,
+   "manual_fidelity_entries": 352,
+   "manual_fidelity_positives": 25,
+   "flips_vs_previous": [],
+   "collector_carbon_line": [
+    "if carbon:body.update(temperature=1.0,seed=job[\"decoding_seed\"])"
+   ]
+  },
+  {
+   "snapshot": "study-evidence-partial-20261118T164203Z-0bab7a54fd8c.zip",
+   "noise_jobs_identical": true,
+   "manual_fidelity_entries": 523,
+   "manual_fidelity_positives": 32,
+   "flips_vs_previous": [],
+   "collector_carbon_line": [
+    "if carbon:body.update(temperature=1.0,seed=job[\"decoding_seed\"])"
+   ]
+  },
+  {
+   "snapshot": "study-evidence-final-20261118T182707Z-b017f37e9ff5.zip",
+   "noise_jobs_identical": true,
+   "manual_fidelity_entries": 705,
+   "manual_fidelity_positives": 34,
+   "flips_vs_previous": [],
+   "collector_carbon_line": [
+    "if carbon:body.update(temperature=1.0,seed=job[\"decoding_seed\"])"
+   ]
+  }
+ ],
+ "T9_letters": {
+  "requests": 198,
+  "with_guess": 17,
+  "guesses": {
+   "Marie Curie discovered penicillin.": 17
+  },
+  "withdrawn": "Owner clarified that the experiment should use benchmark-style whole-word crossing, not letter masking. No further letter requests or retries."
+ },
+ "T10_held_records": {
+  "top:no_hop_files": 1080,
+  "native:no_hop_files": 356
+ }
+}

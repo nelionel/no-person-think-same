@@ -1,0 +1,29 @@
+HTTP/2 401 
+date: Tue, 01 Dec 2026 01:56:39 GMT
+content-type: application/json
+content-length: 160
+set-cookie: __cf_bm=9cxk7oPGaEezV08zLSPr9w8Zm30h1NGUTyak1zyy37o-1796090199.1768289-1.0.1.1-ugmHaAHMeF8_bXYYocgKfm0hY.WsTpyDvsmgFBezY0PBecvaT4VYqV175II2nRCi.vjhOAoYqwTXlWJ0TijCiNZ2FX2bYc34VYcEYi0dFLLh.z7dbLQXMnxx5_kERnFM; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=api.openai.com; Expires=Tue, 01 Dec 2026 02:26:39 GMT
+set-cookie: _cfuvid=EjIQTmswHHbnJ5ykSG9T6mwOTavR0o29quNs7q1Z_yE-1796090199.1768289-1.0.1.1-bRtWI9Evi2pgovy_hyXqYwY4iZajcG1hflu41kA_yVs; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.openai.com
+cf-ray: a62e7a00da37f542-IAD
+cf-cache-status: DYNAMIC
+access-control-allow-origin: *
+server: cloudflare
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+www-authenticate: Bearer realm="OpenAI API"
+x-content-type-options: nosniff
+access-control-expose-headers: X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason
+access-control-expose-headers: CF-Ray
+access-control-expose-headers: CF-Ray
+openai-processing-ms: 0
+openai-version: 2020-10-01
+x-request-id: req_f900dd39b3214c6884695b98e1288857
+alt-svc: h3=":443"; ma=86400
+
+{
+  "error": {
+    "code": null,
+    "message": "Missing bearer or basic authentication in header",
+    "param": null,
+    "type": "invalid_request_error"
+  }
+}

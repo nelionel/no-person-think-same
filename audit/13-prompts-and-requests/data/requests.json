@@ -1,0 +1,135 @@
+{
+ "what": "Requests of the runs marked final in data/benchmark/sources.json, from the private run logs (scan_archive.py).",
+ "runs": {
+  "all": 46,
+  "final": 44
+ },
+ "calls": {
+  "writer": 17551,
+  "reader": 27506,
+  "judge": 15677
+ },
+ "request_shapes": [
+  {
+   "role": "reader",
+   "fields_besides_model_and_messages": [
+    "max_tokens",
+    "reasoning",
+    "response_format"
+   ],
+   "response_format": {
+    "type": "json_object"
+   },
+   "provider": null,
+   "message_roles": [
+    "user"
+   ],
+   "calls": 27506
+  },
+  {
+   "role": "writer",
+   "fields_besides_model_and_messages": [
+    "max_tokens",
+    "reasoning",
+    "response_format"
+   ],
+   "response_format": {
+    "type": "json_object"
+   },
+   "provider": null,
+   "message_roles": [
+    "user"
+   ],
+   "calls": 17543
+  },
+  {
+   "role": "judge",
+   "fields_besides_model_and_messages": [
+    "max_tokens",
+    "reasoning",
+    "response_format"
+   ],
+   "response_format": {
+    "type": "json_object"
+   },
+   "provider": null,
+   "message_roles": [
+    "user"
+   ],
+   "calls": 15677
+  },
+  {
+   "role": "writer",
+   "fields_besides_model_and_messages": [
+    "max_tokens",
+    "response_format"
+   ],
+   "response_format": {
+    "type": "json_object"
+   },
+   "provider": null,
+   "message_roles": [
+    "user"
+   ],
+   "calls": 8
+  }
+ ],
+ "models_with_more_than_one_request_shape": [
+  "openai/gpt-6.2-astra"
+ ],
+ "effort_field": {
+  "judge: as planned": 15677,
+  "reader: as planned": 27506,
+  "writer: as planned": 17543,
+  "writer: not as planned": 8
+ },
+ "calls_sent_again_without_a_field": 8,
+ "rows_with_a_second_call": {
+  "reader": 52,
+  "writer": 22
+ },
+ "token_limit_by_role_and_setting": {
+  "judge high": {
+   "6000": 15677
+  },
+  "reader low": {
+   "32000": 1382,
+   "64000": 4518,
+   "8000": 8041
+  },
+  "reader medium": {
+   "32000": 800,
+   "64000": 780
+  },
+  "reader high": {
+   "32000": 922,
+   "64000": 7267
+  },
+  "reader xhigh": {
+   "32000": 182,
+   "64000": 1710
+  },
+  "reader max": {
+   "64000": 1904
+  },
+  "writer low": {
+   "64000": 834,
+   "8000": 7394
+  },
+  "writer medium": {
+   "32000": 374,
+   "64000": 556
+  },
+  "writer high": {
+   "32000": 417,
+   "64000": 5405
+  },
+  "writer xhigh": {
+   "32000": 83,
+   "64000": 1161
+  },
+  "writer max": {
+   "64000": 1327
+  }
+ }
+}

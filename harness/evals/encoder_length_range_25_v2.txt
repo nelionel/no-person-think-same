@@ -1,0 +1,1 @@
+4. Aim for {min_words} to {max_words} words. Use as many words as possible within that budget to help the other player recover the secret.

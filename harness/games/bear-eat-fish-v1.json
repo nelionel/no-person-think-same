@@ -1,0 +1,10 @@
+{
+  "id": "bear-eat-fish-v1",
+  "name": "Bear-Eat-Fish",
+  "version": "v1",
+  "about": "Both players receive the same alphabetical list of 20 allowed words. The prompt supplies no translation or semantic grouping.",
+  "words": {
+    "vocabulary": ["bear", "catch", "claw", "climb", "cub", "den", "dig", "dream", "eat", "fat", "fish", "growl", "honey", "hunger", "river", "roam", "sniff", "winter", "wolf", "woods"]
+  },
+  "table_shown_to": []
+}

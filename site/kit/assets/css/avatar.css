@@ -1,0 +1,141 @@
+/* UST launch kit: how the characters stand and move.
+ *
+ *   <ust-avatar who="grok" pose="read">      poses: idle | talk | think | read | cheer | oops, and bang for the judge
+ *
+ * Inside a character one CSS pixel is one unit (one cell of Clawd), whatever its size on screen.
+ *
+ * Two clocks, one set of rules:
+ *   - By default every animation simply runs.
+ *   - Inside a .ust-stage (assets/js/timeline.js) the animations are paused and the stage's --t (seconds) picks the
+ *     frame, so a scene can be scrubbed, replayed and rendered to video frame by frame. A pose that starts at a given
+ *     moment reads that moment from --pose-t0 on the character.
+ */
+ust-avatar {
+  display: inline-flex; flex-direction: column; align-items: center; vertical-align: bottom;
+  --av-unit: 8px;
+  --av-clock: var(--t, 0);                       /* the stage's clock, in seconds; 0 when there is no stage */
+  --av-loop: var(--motion-t, var(--av-clock));
+  --av-loop-since: calc((var(--av-loop) - var(--motion-pose-t0, var(--pose-t0, 0))) * -1s);
+  --av-run: var(--t-run, running);               /* a stage sets --t-run: paused */
+  --av-since: calc((var(--av-clock) - var(--pose-t0, 0)) * -1s);        /* minus the time since the pose began */
+  --av-think: var(--ink, #1c1c1c);
+}
+ust-avatar .av-stand { display: block; width: calc(var(--av-w) * var(--av-unit)); height: calc(var(--av-h) * var(--av-unit)); }
+ust-avatar[flip] .av-stand { transform: scaleX(-1); }
+ust-avatar .av-svg { display: block; width: 100%; height: 100%; overflow: visible; }
+/* the judge's name stands under the judge, not under the judge and its table (the figure's middle is 2.5 cells left of the picture's) */
+ust-avatar[who="judge"] .av-name { transform: translateX(calc(var(--av-unit) * -2.5)); }
+ust-avatar .av-name { margin-top: 4px; font: 600 16px/18px var(--sans, system-ui, sans-serif); white-space: nowrap; color: var(--ink, #1c1c1c); }
+
+ust-avatar .av-all, ust-avatar .av-upper { transform-box: view-box; transform-origin: 50% 100%; }
+ust-avatar .av-eye, ust-avatar .av-dot { transform-box: fill-box; transform-origin: 50% 50%; }
+/* the shorthand `animation` below would set the play state back to running, hence !important */
+ust-avatar .av-svg * { animation-play-state: var(--av-run) !important; }
+
+/* ---- always: breathing and blinking, each character on its own rhythm (--av-seed is 0 to 1) ----
+        Nothing is ever scaled: a scaled sprite puts its cells between pixels and they come out uneven (Clawd's
+        legs did). Breathing is the body dipping an eighth of a unit over its planted legs, and back. */
+ust-avatar .av-upper { animation: av-breathe 2.6s steps(1, end) infinite; animation-delay: calc((var(--av-loop) + var(--av-seed, 0) * 2.6) * -1s); }
+@keyframes av-breathe { 0%, 100% { transform: none; } 55% { transform: translateY(-0.125px); } }   /* up, not down: going down, the body covered the top of the legs, and Gemini's short legs looked cut off (25 November 2026) */
+ust-avatar .av-eye { animation: av-blink 4.4s linear infinite; animation-delay: calc((var(--av-loop) + var(--av-seed, 0) * 4.4) * -1s); }
+@keyframes av-blink { 0%, 93%, 100% { transform: none; } 95%, 98% { transform: scaleY(0.12); } }
+/* a slanted eye (Grok's) closes along its own length, not straight down */
+ust-avatar .av-eye.av-bar { animation-name: av-blink-bar; }
+@keyframes av-blink-bar { 0%, 93%, 100% { transform: none; } 95%, 98% { transform: scaleX(0.16); } }
+
+/* ---- props are put away until a pose asks for them ---- */
+ust-avatar .av-glasses { opacity: 0; transform: translateY(-3.5px); }
+ust-avatar .av-doc { opacity: 0; transform: translateY(2.5px); }
+ust-avatar .av-dots, ust-avatar .av-drop, ust-avatar .av-sparks { opacity: 0; }
+
+/* ---- talk: a quick hop (and Clawd's arms flap in turn) ---- */
+ust-avatar[pose="talk"] .av-all { animation: av-hop 0.36s steps(1, end) infinite; animation-delay: var(--av-loop-since); }
+@keyframes av-hop { 0%, 100% { transform: none; } 50% { transform: translateY(-0.5px); } }
+/* only Clawd moves its arms when it hops or jumps: on the user, the robots and the judge a lifted arm looks wrong */
+ust-avatar[who="claude"][pose="talk"] .av-arm-l { animation: av-flap 0.72s steps(1, end) infinite; animation-delay: var(--av-loop-since); }
+ust-avatar[who="claude"][pose="talk"] .av-arm-r { animation: av-flap 0.72s steps(1, end) infinite; animation-delay: calc(var(--av-loop-since) - 0.36s); }
+@keyframes av-flap { 0%, 100% { transform: none; } 50% { transform: translateY(-0.5px); } }
+
+/* ---- think: three squares above the head go up and down one after the other, then come to rest on one line;
+        the eyes look up. Used while a model writes its explanation or works out its guess. ---- */
+ust-avatar[pose="think"] .av-face { transform: translate(0.15px, -0.25px); }
+ust-avatar[pose="think"] .av-dots { opacity: 1; }
+/* The squares come in a moment after the pose begins. A reader that starts to think still wears its glasses for 0.3 s
+   and its letter is still closing beside it (0.4 s times the stage's pace of placing things): shown at once, the
+   squares stood on the letter's edge for that moment. Where the squares stand is DOTS in assets/js/avatars.js. */
+ust-avatar[pose="think"] .av-dots { animation: av-dots-in 0.15s linear both; animation-delay: calc(var(--av-since) + 0.4s * var(--place, 1)); }
+@keyframes av-dots-in { from { opacity: 0; } to { opacity: 1; } }
+ust-avatar[pose="think"] .av-dot { animation: av-think 1.5s ease-in-out infinite; animation-delay: calc(var(--av-loop-since) + var(--i, 0) * 0.17s); animation-fill-mode: both; }
+@keyframes av-think { 0%, 44%, 100% { transform: none; } 13% { transform: translateY(-0.75px); } 29% { transform: translateY(0.35px); } }
+
+/* ---- read: the glasses drop on, the paper comes up, the arms take hold, the eyes run along the lines ---- */
+ust-avatar[pose="read"] .av-glasses, ust-avatar[glasses] .av-glasses { animation: av-glasses-on 0.55s both; animation-delay: var(--av-since); }
+@keyframes av-glasses-on {
+  0% { opacity: 0; transform: translateY(-3.5px); } 15% { opacity: 1; }
+  60% { opacity: 1; transform: translateY(0.25px); } 80% { opacity: 1; transform: translateY(-0.12px); } 100% { opacity: 1; transform: none; }
+}
+ust-avatar[pose="read"] .av-doc { animation: av-doc-up 0.4s both; animation-delay: calc(var(--av-since) + 0.35s); }
+@keyframes av-doc-up { 0% { opacity: 0; transform: translateY(2.5px); } 30% { opacity: 1; } 75% { opacity: 1; transform: translateY(-0.2px); } 100% { opacity: 1; transform: none; } }
+ust-avatar[pose="read"] .av-arm-l { animation: av-hold-l 0.3s both; animation-delay: calc(var(--av-since) + 0.4s); }
+ust-avatar[pose="read"] .av-arm-r { animation: av-hold-r 0.3s both; animation-delay: calc(var(--av-since) + 0.4s); }
+@keyframes av-hold-l { from { transform: none; } to { transform: translate(var(--arm-lx, 0px), var(--arm-ly, 0px)); } }
+@keyframes av-hold-r { from { transform: none; } to { transform: translate(var(--arm-rx, 0px), var(--arm-ry, 0px)); } }
+/* the eyes stay well inside the lenses while they run along a line and drop to the next */
+ust-avatar[pose="read"] .av-face { animation: av-scan 2.8s steps(1, end) infinite; animation-delay: calc(var(--av-loop-since) + 0.75s); animation-fill-mode: both; }
+@keyframes av-scan {
+  0% { transform: translate(-0.16px, 0.1px); } 25% { transform: translate(-0.05px, 0.1px); } 50% { transform: translate(0.06px, 0.1px); }
+  75% { transform: translate(0.16px, 0.1px); } 100% { transform: translate(-0.16px, 0.1px); }
+}
+ust-avatar[pose="read"] .av-line { animation: av-line 4.4s steps(1, end) infinite; animation-delay: calc(var(--av-loop-since) + 0.75s + var(--i, 0) * 0.52s); animation-fill-mode: both; }
+/* a line is dark only while it is being read: before its turn (and after) it keeps the paper's grey */
+@keyframes av-line { 0% { fill: var(--av-paper-line, #a9a69c); } 0.5% { fill: var(--accent, #064d49); } 12%, 100% { fill: var(--av-paper-line, #a9a69c); } }
+/* taking them off again */
+ust-avatar[data-prev="read"]:not([pose="read"]):not([glasses]) .av-glasses { animation: av-glasses-off 0.3s both; animation-delay: var(--av-since); }
+@keyframes av-glasses-off { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(-3px); } }
+ust-avatar[data-prev="read"]:not([pose="read"]) .av-doc { animation: av-doc-down 0.25s both; animation-delay: var(--av-since); }
+@keyframes av-doc-down { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(2.5px); } }
+
+/* ---- cheer: jumps, sparks beside the head (and Clawd's arms go up) ---- */
+ust-avatar[pose="cheer"] .av-all { animation: av-jump 0.7s steps(1, end) infinite; animation-delay: var(--av-loop-since); }
+@keyframes av-jump { 0%, 100% { transform: none; } 12% { transform: translateY(-0.875px); } 28% { transform: translateY(-1.625px); } 44% { transform: translateY(-0.875px); } 58% { transform: none; } }
+ust-avatar[who="claude"][pose="cheer"] .av-arm { transform: translateY(-1px); }
+ust-avatar[pose="cheer"] .av-sparks { opacity: 1; }
+ust-avatar[pose="cheer"] .av-spark { animation: av-spark 0.7s steps(1, end) infinite; animation-delay: calc(var(--av-loop-since) - var(--i, 0) * 0.35s); }
+@keyframes av-spark { 0%, 100% { opacity: 0; } 20%, 70% { opacity: 1; } }
+
+/* ---- oops: sinks a little, half-closed eyes, a drop runs down ---- */
+ust-avatar[pose="oops"] .av-upper { animation: none; transform: translateY(0.375px); }
+ust-avatar[pose="oops"] .av-eye { animation: none; transform: scaleY(0.45); }
+ust-avatar[pose="oops"] .av-eye.av-bar { transform: scaleX(0.45); }
+ust-avatar[pose="oops"] .av-drop { animation: av-drop 1.8s steps(1, end) infinite; animation-delay: var(--av-loop-since); }
+@keyframes av-drop { 0% { opacity: 1; transform: none; } 33% { opacity: 1; transform: translateY(0.5px); } 66% { opacity: 1; transform: translateY(1px); } 90%, 100% { opacity: 0; transform: translateY(1.5px); } }
+
+/* ---- the judge: its gavel rests on the table. bang: the arm swings up from the shoulder and brings the gavel
+        down on the table top, twice, with sparks where it lands. The shoulder is at (10, 5) of its grid. ---- */
+ust-avatar[who="judge"] .av-arm-r { transform-box: view-box; transform-origin: 10px 5px; }
+ust-avatar[who="judge"] .av-hit { opacity: 0; }
+ust-avatar[who="judge"][pose="bang"] .av-arm-r { shape-rendering: geometricPrecision; animation: av-bang 1s both; animation-delay: var(--av-since); }
+@keyframes av-bang {
+  0% { transform: none; animation-timing-function: ease-out; }
+  22% { transform: rotate(-44deg); animation-timing-function: ease-in; }
+  34% { transform: none; animation-timing-function: ease-out; }
+  47% { transform: rotate(-20deg); animation-timing-function: ease-in; }
+  57%, 100% { transform: none; }
+}
+ust-avatar[who="judge"][pose="bang"] .av-hit { animation: av-hit 1s steps(1, end) both; animation-delay: var(--av-since); }
+@keyframes av-hit { 0% { opacity: 0; } 34% { opacity: 1; } 43% { opacity: 0; } 57% { opacity: 1; } 68%, 100% { opacity: 0; } }
+/* strike: one quick blow, for a judge that scores many guesses one quickly after the other (every reader at once,
+   assets/js/scenes.js; the owner: "when the judge is hitting the answers, it should do it faster"): the arm is up at
+   0.15 s and down at 0.22 s, and stays down */
+ust-avatar[who="judge"][pose="strike"] .av-arm-r { shape-rendering: geometricPrecision; animation: av-strike 0.4s both; animation-delay: var(--av-since); }
+@keyframes av-strike {
+  0% { transform: none; animation-timing-function: ease-out; }
+  36.7% { transform: rotate(-44deg); animation-timing-function: ease-in; }
+  56.7%, 100% { transform: none; }
+}
+ust-avatar[who="judge"][pose="strike"] .av-hit { animation: av-strike-hit 0.4s steps(1, end) both; animation-delay: var(--av-since); }
+@keyframes av-strike-hit { 0% { opacity: 0; } 56.7% { opacity: 1; } 80%, 100% { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  ust-avatar:not(.ust-stage ust-avatar) .av-svg * { animation-duration: 0.01s !important; animation-iteration-count: 1 !important; }
+}

@@ -1,0 +1,86 @@
+{
+ "controls": [
+  {
+   "control": "lexical_control",
+   "perturbation": "flipped faithful on one of 252 endpoint rows",
+   "check": "anc/lexical_control.py",
+   "exit": 1,
+   "stderr_tail": "AssertionError",
+   "detected": true
+  },
+  {
+   "control": "target_alignment",
+   "perturbation": "removed the matcher acceptance of one matched guess",
+   "check": "anc/target_alignment.py",
+   "exit": 1,
+   "stderr_tail": "AssertionError",
+   "detected": true
+  },
+  {
+   "control": "ratings_point_fit",
+   "perturbation": "set 20 of Fable 5.2's low-grid writer scores to 0",
+   "check": "anc/ratings.py",
+   "exit": 1,
+   "stderr_tail": "AssertionError",
+   "detected": true
+  },
+  {
+   "control": "check_results",
+   "perturbation": "played outcomes +1",
+   "check": "anc/check_results.py",
+   "exit": 1,
+   "stderr_tail": "AssertionError",
+   "detected": true
+  },
+  {
+   "control": "kimi_depth",
+   "perturbation": "changed one Kimi grade",
+   "check": "anc/kimi_depth.py",
+   "exit": 1,
+   "stderr_tail": "AssertionError",
+   "detected": true
+  },
+  {
+   "control": "indices",
+   "perturbation": "NCRI of one model +5",
+   "check": "anc/indices.py",
+   "exit": 1,
+   "stderr_tail": "AssertionError",
+   "detected": true
+  },
+  {
+   "control": "astra_requests",
+   "perturbation": "dropped one of 1,584 Astra calls",
+   "check": "anc/astra_requests.py",
+   "exit": 1,
+   "stderr_tail": "AssertionError",
+   "detected": true
+  },
+  {
+   "control": "claims_auto_check",
+   "perturbation": "printed 28,469 replaced by 28,470 in one row",
+   "check": "scripts/build_claims.py auto-check",
+   "exit": 1,
+   "stderr_tail": "auto-check failed but status reproduced: line 30 'comprises 28,469 reader assignments' printed=[28470] rec=[28469]",
+   "detected": true
+  },
+  {
+   "control": "calibration_matcher",
+   "perturbation": "one exact-matched cross-developer guess replaced by 'photosynthesis'",
+   "check": "scripts/recount_calibration.py matcher-vs-recorded-method and C3 counts",
+   "exit": 0,
+   "matcher_disagreements": 1,
+   "observed_matches": 57,
+   "detected": true
+  },
+  {
+   "control": "refit_penalty_scale",
+   "perturbation": "Gaussian penalty scale 20 instead of 30",
+   "check": "scripts/refit_ratings.py vs runs/lowgrid-20261117/ratings.csv (max |diff|)",
+   "max_abs_diff_sd30": 0.051707956806765765,
+   "max_abs_diff_sd20": 2.42876621064687,
+   "detected": true
+  }
+ ],
+ "all_detected": true
+}

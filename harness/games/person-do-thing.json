@@ -1,0 +1,14 @@
+{
+  "id": "person-do-thing",
+  "name": "Person-Do-Thing",
+  "version": "v0",
+  "about": "The standard game: the 33 words on persondothing.com, read on 2026-11-16.",
+  "words": {
+    "world": ["person", "place", "thing"],
+    "do": ["do", "feel", "go", "have", "like", "make", "say", "see", "think", "use", "want"],
+    "how": ["big", "far", "fast", "good", "hard", "hot", "many", "real"],
+    "glue": ["before", "more", "other", "in", "up", "same", "again", "and", "but", "yes", "no"]
+  },
+  "stands_for": null,
+  "table_shown_to": []
+}

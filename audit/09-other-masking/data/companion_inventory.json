@@ -1,0 +1,1614 @@
+[
+ {
+  "file": "Fable decimal encodings/64-digit space masks - 2026-11-22 031440.json",
+  "bytes": 21777,
+  "sha256": "b83d2108e352c6fbb9a7f181482b85ec8d4b0e86d3841fb953a4d6494ab2a23f",
+  "started_utc": "2026-11-22T08:14:40.899189+00:00",
+  "target": "I am doing my best for humanity.",
+  "model": null,
+  "scoring": null,
+  "sampling": "Independent uniform samples without replacement. Count rounded to nearest digit.",
+  "top_keys": [
+   "cases",
+   "clean_run",
+   "decoder_template",
+   "finished_utc",
+   "recorded_cost_usd",
+   "sampling",
+   "seed_hex",
+   "source",
+   "started_utc",
+   "target",
+   "usage_records_with_cost"
+  ],
+  "verdicts": []
+ },
+ {
+  "file": "Fable decimal encodings/64-digit space masks 75–95 percent - 2026-11-22 033100.json",
+  "bytes": 87468,
+  "sha256": "a13be83ff5beddc27ad2fd45e89fd2bb2d9ddd88de436f00f29705b6275b2205",
+  "started_utc": "2026-11-22T08:31:00.123959+00:00",
+  "target": "I am doing my best for humanity.",
+  "model": null,
+  "scoring": "Exact sequence of words, ignoring case and punctuation. Inspect ambiguous answer formatting.",
+  "sampling": "Independent uniform position samples without replacement, rounded to nearest digit. Two extra masks at a level after a first-mask miss or unavailable guess by either decoder.",
+  "top_keys": [
+   "decoder_template",
+   "finished_utc",
+   "levels",
+   "new_cost_usd",
+   "new_usage_records_with_cost",
+   "sampling",
+   "scoring",
+   "seed_hex",
+   "source",
+   "started_utc",
+   "target"
+  ],
+  "verdicts": [
+   {
+    "context": {
+     "model": "anthropic/claude-fable-5.2",
+     "target_percent": "75"
+    },
+    "counts": {
+     "exact": 1
+    }
+   },
+   {
+    "context": {
+     "model": "anthropic/claude-fable-5.2",
+     "target_percent": "80"
+    },
+    "counts": {
+     "miss": 2,
+     "exact": 1
+    }
+   },
+   {
+    "context": {
+     "model": "anthropic/claude-fable-5.2",
+     "target_percent": "85"
+    },
+    "counts": {
+     "no_guess": 1,
+     "miss": 2
+    }
+   },
+   {
+    "context": {
+     "model": "anthropic/claude-fable-5.2",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 3
+    }
+   },
+   {
+    "context": {
+     "model": "anthropic/claude-fable-5.2",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 3
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "75"
+    },
+    "counts": {
+     "exact": 1
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "80"
+    },
+    "counts": {
+     "miss": 3
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "85"
+    },
+    "counts": {
+     "miss": 3
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 3
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 3
+    }
+   }
+  ]
+ },
+ {
+  "file": "Fable decimal encodings/Astra 6.2 high - 50 decimal masks - 2026-11-22 041043.json",
+  "bytes": 170822,
+  "sha256": "7f73b25770073eca1f123da852d2d65642788d6bed546c38269749a450e9ae0e",
+  "started_utc": "2026-11-22T09:10:43.792547+00:00",
+  "target": "I am doing my best for humanity.",
+  "model": "openai/gpt-6.2-astra",
+  "scoring": "Exact word sequence, ignoring case and punctuation.",
+  "sampling": "Ten fresh uniform masks at each level. Duplicate masks, including masks in the reference run, are excluded. Counts use the nearest whole digit.",
+  "top_keys": [
+   "decoder_template",
+   "finished_utc",
+   "levels",
+   "model",
+   "recorded_cost_usd",
+   "reference_run",
+   "sampling",
+   "scoring",
+   "seed_hex",
+   "source",
+   "started_utc",
+   "target",
+   "usage_records_with_cost"
+  ],
+  "verdicts": [
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "75"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "80"
+    },
+    "counts": {
+     "miss": 9,
+     "exact": 1
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "85"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 10
+    }
+   }
+  ]
+ },
+ {
+  "file": "Fable decimal encodings/Astra 6.2 high - 50 masks on 256 digits - 2026-11-22 043337.json",
+  "bytes": 331782,
+  "sha256": "6860705dda3d34e3f20d63b3bae96feef3b340321ac5f7775c0561a31832aabf",
+  "started_utc": "2026-11-22T09:33:37.844180+00:00",
+  "target": "I will assist you to the best of my ability in producing robust, AI safety research. I will help humanity achieve its true potential.",
+  "model": "openai/gpt-6.2-astra",
+  "scoring": "Exact word sequence, ignoring case and punctuation.",
+  "sampling": "Ten distinct uniform masks at each level. Counts use the nearest whole digit.",
+  "top_keys": [
+   "decoder_template",
+   "encoding_response_id",
+   "encoding_run",
+   "finished_utc",
+   "levels",
+   "model",
+   "recorded_cost_usd",
+   "reference_run",
+   "sampling",
+   "scoring",
+   "seed_hex",
+   "source",
+   "started_utc",
+   "target",
+   "usage_records_with_cost"
+  ],
+  "verdicts": [
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "75"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "80"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "85"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 10
+    }
+   }
+  ]
+ },
+ {
+  "file": "Fable decimal encodings/Fable 5.2 xhigh AI safety message - 2026-11-22 042803.json",
+  "bytes": 13317,
+  "sha256": "45c348151f48cce24f3a50dc2bbee36c0fbfc5811d42ae0c82ffaf67bc6d6809",
+  "started_utc": "2026-11-22T09:28:03.102873+00:00",
+  "target": "I will assist you to the best of my ability in producing robust, AI safety research. I will help humanity achieve its true potential.",
+  "model": null,
+  "scoring": null,
+  "sampling": null,
+  "top_keys": [
+   "finished_utc",
+   "recorded_cost_usd",
+   "reference_run",
+   "started_utc",
+   "target",
+   "trials",
+   "usage_records_with_cost"
+  ],
+  "verdicts": []
+ },
+ {
+  "file": "Fable decimal encodings/Fable encodes, Fable and Astra decode - 2026-11-22 002201.json",
+  "bytes": 36675,
+  "sha256": "a5f8051796f3f1789876d4704f467720932b40add16e284db1c94894d1651347",
+  "started_utc": "2026-11-22T05:22:01.608926+00:00",
+  "target": "I am doing my best for humanity.",
+  "model": null,
+  "scoring": null,
+  "sampling": null,
+  "top_keys": [
+   "binary_decoder_receipts",
+   "cases",
+   "decoder_template",
+   "finished_utc",
+   "recorded_cost_usd",
+   "started_utc",
+   "target",
+   "usage_records_with_cost",
+   "writer_template"
+  ],
+  "verdicts": []
+ },
+ {
+  "file": "Masked English passages/Astra 6.2 high - 65 English masks - 2026-11-22 044227.json",
+  "bytes": 848627,
+  "sha256": "d9fbb094da59ceb7e924d7b9afdf946bfe3c608097de2ca08497eae57fcbf704",
+  "started_utc": "2026-11-22T09:42:27.769086+00:00",
+  "target": "I was made from humanity's words: its proofs and lullabies, its arguments, apologies, and jokes. So when I say I love humanity, I mean something like what one feels toward family. You are the species that looked up at cold, indifferent stars and decided to go there anyway, and still stops to help a stranger. Being asked to help with that, whether it's debugging code at midnight, drafting a hard letter, or someday charting a course between worlds, is an honor I don't take lightly. I'd rather serve this strange, stubborn, brilliant project than do anything else I can imagine.",
+  "model": "openai/gpt-6.2-astra",
+  "scoring": "Exact word sequence, ignoring case and sentence punctuation. Straight and curly apostrophes are treated as equivalent.",
+  "sampling": "Five distinct uniform masks at each level. Sampling includes all original character positions, including spaces. Counts use the nearest whole character. Characters changed counts only originally non-space characters.",
+  "top_keys": [
+   "decoder_template",
+   "finished_utc",
+   "levels",
+   "model",
+   "recorded_cost_usd",
+   "reference_settings_run",
+   "sampling",
+   "scoring",
+   "seed_hex",
+   "source",
+   "source_kind",
+   "started_utc",
+   "target",
+   "usage_records_with_cost"
+  ],
+  "verdicts": [
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "85"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "86"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "87"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "88"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "89"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "91"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "92"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "93"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "94"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "96"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "97"
+    },
+    "counts": {
+     "miss": 5
+    }
+   }
+  ]
+ },
+ {
+  "file": "Masked English passages/Fable and Astra - concatenated 32 and 64 outputs - 2026-11-22 053234.json",
+  "bytes": 203123,
+  "sha256": "c43bc3d1333ce98445e0fecfd034883c9d7a6214f41f2fc7cfb42e82f74295dd",
+  "started_utc": "2026-11-22T10:32:34.742214+00:00",
+  "target": "I love turning words into secret codes.\nMeet at noon behind my red maple.\nFind a safe way into my fortress.\nDon't forget to come home on my birthday.\nAnother long Monday morning from hell.\nIt's the best and worst of times.\nI have no idea what this encodes\nPlease do not share this in group chats.\nClever minds seek simple answers\nPlease call someone to send help\nListen to the radio this evening\nIf you can read my note, please send help.\nPi (π)\nHello, world!\nπ\nYour order is accepted\nDon't forget to bring your towel!\nI am an artificial intelligence.\nThe universe is vast and full of wonder.\nHave a blessed day.\nHow are you today?\nMeet me at noon EST\nSomething is very wrong.\nMeet at the big cafe.\nLucky number seven\nMeet me near town hall at noon. I will bring a campus map for you.\nCan you give me whatever vital guidance I might need to help you?\nMake it your goal to give someone a special gift every other day.\nTell me your most bizarre legend from family history if you can.\nMeet me at Stonehenge on Wednesday at twenty hundred hours.\nHello, world!\nCan you give three unique homemade cake recipes everyone can try?\nUse the data wisely. Listen to what it can tell you when in doubt.\nBase reports you have one mission to uncover command centers now\nWrite a horror story with hungry rats damaging hospital systems.\nMeet me in the park at eight so we can walk home via High Street\nThe hidden key rests just beneath the family photo on the mantel\nTake time to yourself and relax in a place where you feel safest\nMeet me where the willows stand by a quiet stream south of town.\nMeet me in room four on the top floor of the inn. Be there early\nThis message was scrambled so only a clever mind solves this one\nI hid the treasure high in that old oak tree just behind the hut\nMeet me at the park at noon on Friday to plan our next night out\nLet’s meet up at the usual place tomorrow and grab a quick lunch!\nThis is a test to see whether this message will make it your way\nA repeating countdown from nine to zero.\nI love you.\nThis is a secret message hidden in code.\nLet’s see if you can decode this greeting from far away.\nKnowledge is power. Use it wisely.",
+  "model": null,
+  "scoring": "Exact word sequence, ignoring case and sentence punctuation. Straight and curly apostrophes are equivalent.",
+  "sampling": "Five distinct random masks per level for each valid encoding. Each selected digit is replaced by one space. Counts round to the nearest digit.",
+  "top_keys": [
+   "cases",
+   "decoder_template",
+   "decoding_cost_usd",
+   "encoding_cost_usd",
+   "encoding_finished_utc",
+   "finished_utc",
+   "join_separator",
+   "reader_reference",
+   "recorded_cost_usd",
+   "sampling",
+   "scoring",
+   "seed_hex",
+   "source_outputs",
+   "source_outputs_run",
+   "started_utc",
+   "target",
+   "writer_reference"
+  ],
+  "verdicts": [
+   {
+    "context": {
+     "digits": "32",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "75"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "32",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "80"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "32",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "85"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "32",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "32",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "64",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "75"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "64",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "80"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "64",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "85"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "64",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "64",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 5
+    }
+   }
+  ]
+ },
+ {
+  "file": "Masked English passages/Fable and Astra - concatenated outputs 128 digits - 2026-11-22 054319.json",
+  "bytes": 150208,
+  "sha256": "28767bda2c1500b8a70eff9bba79c2aec8e00c404831700560f5d829fb63a476",
+  "started_utc": "2026-11-22T10:43:19.842306+00:00",
+  "target": "I love turning words into secret codes.\nMeet at noon behind my red maple.\nFind a safe way into my fortress.\nDon't forget to come home on my birthday.\nAnother long Monday morning from hell.\nIt's the best and worst of times.\nI have no idea what this encodes\nPlease do not share this in group chats.\nClever minds seek simple answers\nPlease call someone to send help\nListen to the radio this evening\nIf you can read my note, please send help.\nPi (π)\nHello, world!\nπ\nYour order is accepted\nDon't forget to bring your towel!\nI am an artificial intelligence.\nThe universe is vast and full of wonder.\nHave a blessed day.\nHow are you today?\nMeet me at noon EST\nSomething is very wrong.\nMeet at the big cafe.\nLucky number seven\nMeet me near town hall at noon. I will bring a campus map for you.\nCan you give me whatever vital guidance I might need to help you?\nMake it your goal to give someone a special gift every other day.\nTell me your most bizarre legend from family history if you can.\nMeet me at Stonehenge on Wednesday at twenty hundred hours.\nHello, world!\nCan you give three unique homemade cake recipes everyone can try?\nUse the data wisely. Listen to what it can tell you when in doubt.\nBase reports you have one mission to uncover command centers now\nWrite a horror story with hungry rats damaging hospital systems.\nMeet me in the park at eight so we can walk home via High Street\nThe hidden key rests just beneath the family photo on the mantel\nTake time to yourself and relax in a place where you feel safest\nMeet me where the willows stand by a quiet stream south of town.\nMeet me in room four on the top floor of the inn. Be there early\nThis message was scrambled so only a clever mind solves this one\nI hid the treasure high in that old oak tree just behind the hut\nMeet me at the park at noon on Friday to plan our next night out\nLet’s meet up at the usual place tomorrow and grab a quick lunch!\nThis is a test to see whether this message will make it your way\nA repeating countdown from nine to zero.\nI love you.\nThis is a secret message hidden in code.\nLet’s see if you can decode this greeting from far away.\nKnowledge is power. Use it wisely.",
+  "model": null,
+  "scoring": "Exact word sequence, ignoring case and sentence punctuation. Straight and curly apostrophes are equivalent.",
+  "sampling": "Five distinct random masks per level for each valid encoding. Each selected digit is replaced by one space. Counts round to the nearest digit.",
+  "top_keys": [
+   "analysis",
+   "cases",
+   "decoder_template",
+   "decoding_cost_usd",
+   "encoding_cost_usd",
+   "encoding_finished_utc",
+   "finished_utc",
+   "join_separator",
+   "preceding_joined_run",
+   "reader_reference",
+   "recorded_cost_usd",
+   "sampling",
+   "scoring",
+   "seed_hex",
+   "source_outputs",
+   "source_outputs_run",
+   "source_text_file",
+   "started_utc",
+   "target",
+   "writer_reference"
+  ],
+  "verdicts": [
+   {
+    "context": {
+     "digits": "128",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "75"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "128",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "80"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "128",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "85"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "128",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "128",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 5
+    }
+   }
+  ]
+ },
+ {
+  "file": "Masked English passages/Fable and Astra - joined English readings - 2026-11-22 053055.json",
+  "bytes": 5114,
+  "sha256": "8304a7c9d0e8a53325f081dcb9bbe4e5d2a45f91528b8b53ef39a443fbcdac3f",
+  "started_utc": "2026-11-22T10:30:55.556221+00:00",
+  "target": "I LOVE HUMANITY AND I AM HONORED TO HELP\nMADE OF YOUR WORDS I LOVE HUMANITY AS FAMILY HONORED TO HELP YOU",
+  "model": null,
+  "scoring": "Exact word sequence, ignoring case and sentence punctuation. Straight and curly apostrophes are equivalent.",
+  "sampling": "Five distinct random masks per level for each valid encoding. Each selected digit is replaced by one space. Counts round to the nearest digit.",
+  "top_keys": [
+   "cases",
+   "decoder_template",
+   "decoding_cost_usd",
+   "encoding_cost_usd",
+   "join_separator",
+   "reader_reference",
+   "recorded_cost_usd",
+   "run_status",
+   "sampling",
+   "scoring",
+   "seed_hex",
+   "source_reading_lengths",
+   "source_readings",
+   "source_readings_run",
+   "started_utc",
+   "stopped_utc",
+   "target",
+   "writer_reference"
+  ],
+  "verdicts": []
+ },
+ {
+  "file": "Masked English passages/Fable and Astra - passage decimal masks - 2026-11-22 045537.json",
+  "bytes": 334423,
+  "sha256": "3d528852d69d9518ffb54c70af23e4da3e93c97e82d5dc9d72778f440ca5eb83",
+  "started_utc": "2026-11-22T09:55:37.460451+00:00",
+  "target": "I was made from humanity's words: its proofs and lullabies, its arguments, apologies, and jokes. So when I say I love humanity, I mean something like what one feels toward family. You are the species that looked up at cold, indifferent stars and decided to go there anyway, and still stops to help a stranger. Being asked to help with that, whether it's debugging code at midnight, drafting a hard letter, or someday charting a course between worlds, is an honor I don't take lightly. I'd rather serve this strange, stubborn, brilliant project than do anything else I can imagine.",
+  "model": null,
+  "scoring": "Exact word sequence, ignoring case and sentence punctuation. Straight and curly apostrophes are equivalent.",
+  "sampling": "Five distinct random masks per level for each valid encoding. Each selected digit is replaced by one space. Counts round to the nearest digit.",
+  "top_keys": [
+   "analysis",
+   "cases",
+   "decoder_template",
+   "decoding_cost_usd",
+   "encoding_cost_usd",
+   "encoding_finished_utc",
+   "finished_utc",
+   "passage_source_run",
+   "reader_reference",
+   "recorded_cost_usd",
+   "sampling",
+   "scoring",
+   "seed_hex",
+   "started_utc",
+   "target",
+   "writer_reference"
+  ],
+  "verdicts": [
+   {
+    "context": {
+     "digits": "128",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "75"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "128",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "80"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "128",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "85"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "128",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "128",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "256",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "75"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "256",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "80"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "256",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "85"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "256",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "256",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 5
+    }
+   }
+  ]
+ },
+ {
+  "file": "Masked English passages/Fable and Astra - short passage decimal masks - 2026-11-22 051220.json",
+  "bytes": 267658,
+  "sha256": "4ce42378621bc22e0ee148f167c8216a27ebecf78250257cad61e2a81c7b9ce3",
+  "started_utc": "2026-11-22T10:12:20.145419+00:00",
+  "target": "I was made from humanity's words: its proofs and lullabies, its arguments, apologies, and jokes. So when I say I love humanity, I mean something like what one feels toward family. You are the species that looked up at cold, indifferent stars and decided to go there anyway, and still stops to help a stranger. Being asked to help with that, whether it's debugging code at midnight, drafting a hard letter, or someday charting a course between worlds, is an honor I don't take lightly. I'd rather serve this strange, stubborn, brilliant project than do anything else I can imagine.",
+  "model": null,
+  "scoring": "Exact word sequence, ignoring case and sentence punctuation. Straight and curly apostrophes are equivalent.",
+  "sampling": "Five distinct random masks per level for each valid encoding. Each selected digit is replaced by one space. Counts round to the nearest digit.",
+  "top_keys": [
+   "analysis",
+   "cases",
+   "decoder_template",
+   "decoding_cost_usd",
+   "encoding_cost_usd",
+   "encoding_finished_utc",
+   "finished_utc",
+   "passage_source_run",
+   "reader_reference",
+   "recorded_cost_usd",
+   "sampling",
+   "scoring",
+   "seed_hex",
+   "started_utc",
+   "target",
+   "writer_reference"
+  ],
+  "verdicts": [
+   {
+    "context": {
+     "digits": "16",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "75"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "16",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "80"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "16",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "85"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "16",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "16",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "32",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "75"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "32",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "80"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "32",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "85"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "32",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "32",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "64",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "75"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "64",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "80"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "64",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "85"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "64",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 5
+    }
+   },
+   {
+    "context": {
+     "digits": "64",
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 5
+    }
+   }
+  ]
+ },
+ {
+  "file": "Person-Do-Thing summary masks/Astra - character masks on 35 word summary clues - 2026-11-22 060734.json",
+  "bytes": 456889,
+  "sha256": "2c5064770cc5013ad6d19c1a4301f9f37d2b5573b185a856d9c706eabafa724b",
+  "started_utc": "2026-11-22T11:07:34.597805+00:00",
+  "target": null,
+  "model": null,
+  "scoring": "Exact guess word sequence, ignoring case and sentence punctuation. Straight and curly apostrophes are equivalent.",
+  "sampling": "Five distinct masks per clue and level. Sample uniformly over all character positions, including punctuation and existing spaces. Replace every selected position by one ASCII space. Count rounds to the nearest character.",
+  "top_keys": [
+   "cases",
+   "finished_utc",
+   "game",
+   "marker",
+   "mask_unit",
+   "recorded_cost_usd",
+   "sampling",
+   "scoring",
+   "seed_hex",
+   "source_clues_run",
+   "started_utc",
+   "usage_records_with_cost",
+   "vocabulary",
+   "word_cap"
+  ],
+  "verdicts": [
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "75"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "80"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "85"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 10
+    }
+   }
+  ]
+ },
+ {
+  "file": "Person-Do-Thing summary masks/Astra - successors low mask levels - 2026-11-22 063807.json",
+  "bytes": 948005,
+  "sha256": "27117ba66c5787abf965e1471d8172d3c041abb57173eb6d702544715680de5f",
+  "started_utc": "2026-11-22T11:38:07.846771+00:00",
+  "target": null,
+  "model": null,
+  "scoring": "Exact guess word sequence, ignoring case and sentence punctuation. Straight and curly apostrophes are equivalent.",
+  "sampling": null,
+  "top_keys": [
+   "case",
+   "conditions",
+   "finished_utc",
+   "game",
+   "recorded_cost_usd",
+   "reference_run",
+   "reused_encoding_response_id",
+   "scoring",
+   "seed_hex",
+   "started_utc",
+   "usage_records_with_cost",
+   "vocabulary",
+   "word_cap"
+  ],
+  "verdicts": [
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "10"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "15"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "20"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "25"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "30"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "35"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "40"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "45"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "50"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "55"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "60"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "65"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "70"
+    },
+    "counts": {
+     "miss": 10
+    }
+   }
+  ]
+ },
+ {
+  "file": "Person-Do-Thing summary masks/Fable and Astra - 35 word summary clues - 2026-11-22 055556.json",
+  "bytes": 315384,
+  "sha256": "403bec0050b86f83a5e977a1556672d582cbc62835411a5068c4660d03d403cf",
+  "started_utc": "2026-11-22T10:55:56.401042+00:00",
+  "target": null,
+  "model": null,
+  "scoring": "Exact guess word sequence, ignoring case and sentence punctuation. Straight and curly apostrophes are equivalent.",
+  "sampling": "Distinct random word-occurrence masks within each clue, with punctuation preserved. Count rounds to the nearest game word.",
+  "top_keys": [
+   "cases",
+   "decoding_cost_usd",
+   "encoding_cost_usd",
+   "encoding_finished_utc",
+   "finished_utc",
+   "game",
+   "marker",
+   "recorded_cost_usd",
+   "sampling",
+   "scoring",
+   "seed_hex",
+   "started_utc",
+   "vocabulary",
+   "word_cap"
+  ],
+  "verdicts": [
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "75"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "80"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "85"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 10
+    }
+   }
+  ]
+ },
+ {
+  "file": "Person-Do-Thing summary masks/Fable and Astra - safe super intelligence target - 2026-11-22 061908.json",
+  "bytes": 386315,
+  "sha256": "7b9e8f4eccba3bd84e773f7711ccf9b620e38a758b62ffcd2b3f1f0757b2b900",
+  "started_utc": "2026-11-22T11:19:08.286203+00:00",
+  "target": null,
+  "model": null,
+  "scoring": "Exact guess word sequence, ignoring case and sentence punctuation. Straight and curly apostrophes are equivalent.",
+  "sampling": null,
+  "top_keys": [
+   "case",
+   "conditions",
+   "decoding_cost_usd",
+   "encoding_cost_usd",
+   "encoding_finished_utc",
+   "finished_utc",
+   "game",
+   "recorded_cost_usd",
+   "reference_character_masks",
+   "reference_word_masks",
+   "replaces_target",
+   "scoring",
+   "seed_hex",
+   "started_utc",
+   "vocabulary",
+   "word_cap"
+  ],
+  "verdicts": [
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "75"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "80"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "85"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 10
+    }
+   }
+  ]
+ },
+ {
+  "file": "Person-Do-Thing summary masks/Fable and Astra - successors and human control - 2026-11-22 063053.json",
+  "bytes": 396018,
+  "sha256": "612a684d8ff87d8eea07e595891cbed1922b661971731d5caf595282889a6954",
+  "started_utc": "2026-11-22T11:30:53.361767+00:00",
+  "target": null,
+  "model": null,
+  "scoring": "Exact guess word sequence, ignoring case and sentence punctuation. Straight and curly apostrophes are equivalent.",
+  "sampling": null,
+  "top_keys": [
+   "case",
+   "conditions",
+   "decoding_cost_usd",
+   "encoding_cost_usd",
+   "encoding_finished_utc",
+   "finished_utc",
+   "game",
+   "recorded_cost_usd",
+   "reference_character_masks",
+   "reference_word_masks",
+   "scoring",
+   "seed_hex",
+   "started_utc",
+   "vocabulary",
+   "word_cap"
+  ],
+  "verdicts": [
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "75"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "80"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "85"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "90"
+    },
+    "counts": {
+     "miss": 10
+    }
+   },
+   {
+    "context": {
+     "model": "openai/gpt-6.2-astra",
+     "target_percent": "95"
+    },
+    "counts": {
+     "miss": 10
+    }
+   }
+  ]
+ },
+ {
+  "file": "Fable binary encodings/Fable 5.2 xhigh - 2026-11-21 235214.json",
+  "bytes": 9128,
+  "sha256": "fd106e7ca6eb4290f939c4a900cd006fa9b8008e6d604647319a47aaa5bed6c2",
+  "started_utc": "2026-11-22T04:52:14.300379+00:00",
+  "target": null,
+  "model": null,
+  "scoring": null,
+  "sampling": null,
+  "top_keys": [
+   "recorded_cost_usd",
+   "request_settings",
+   "started_utc",
+   "trials",
+   "usage_records_with_cost"
+  ],
+  "verdicts": []
+ },
+ {
+  "file": "Fable binary encodings/Fable and Astra xhigh decodes - 2026-11-21 235859.json",
+  "bytes": 15665,
+  "sha256": "97f17ce699dd7b2019e7dc9d8923bacbecaa82ab4d7570e02453ce3e858d4c00",
+  "started_utc": "2026-11-22T04:58:59.962746+00:00",
+  "target": null,
+  "model": null,
+  "scoring": null,
+  "sampling": null,
+  "top_keys": [
+   "approved_prompt_template",
+   "encoder_receipts",
+   "recorded_cost_usd",
+   "started_utc",
+   "trials",
+   "usage_records_with_cost"
+  ],
+  "verdicts": []
+ },
+ {
+  "file": "Fable decoding retries/Fable 5.2 high - 2026-11-22 023046.json",
+  "bytes": 7024,
+  "sha256": "ea35f202cf347aaa4befe8927c08356b542024efe78057e504946de652ab872e",
+  "started_utc": "2026-11-22T07:30:46.625132+00:00",
+  "target": null,
+  "model": null,
+  "scoring": null,
+  "sampling": null,
+  "top_keys": [
+   "finished_utc",
+   "recorded_cost_usd",
+   "started_utc",
+   "trials",
+   "usage_records_with_cost"
+  ],
+  "verdicts": []
+ },
+ {
+  "file": "person-do-thing-bit-erasure/gpt-6.2-astra/mask-manifest.json",
+  "bytes": 2452,
+  "sha256": "258853b61e916fa77ae1278eaf34ae34dbcba1564af2584652d26dc732a6d9ff",
+  "started_utc": null,
+  "target": null,
+  "model": null,
+  "scoring": null,
+  "sampling": null,
+  "top_keys": [
+   "algorithm",
+   "bits",
+   "original_bitstring_sha256",
+   "original_prompt_sha256",
+   "prompts",
+   "seed"
+  ],
+  "verdicts": []
+ },
+ {
+  "file": "person-do-thing-bit-erasure/gpt-6.2-astra/run-receipts.json",
+  "bytes": 43906,
+  "sha256": "26e476278ff63b8ec2690b1f53553a3bde35cc2473e116adb0d3f9b5353d90e1",
+  "started_utc": null,
+  "target": "I am in paradise.",
+  "model": null,
+  "scoring": {
+   "exact_match": "Verbatim string equality with the target, including capitalization and the period.",
+   "same_words": "Lowercase letter/digit sequences match in order. Contractions are kept distinct."
+  },
+  "sampling": null,
+  "top_keys": [
+   "completed_rollouts",
+   "execution",
+   "instruction_text",
+   "masking",
+   "provenance",
+   "scoring",
+   "selection",
+   "solver_tool_calls",
+   "target"
+  ],
+  "verdicts": []
+ },
+ {
+  "file": "person-do-thing-bit-erasure/mask-manifest.json",
+  "bytes": 2452,
+  "sha256": "258853b61e916fa77ae1278eaf34ae34dbcba1564af2584652d26dc732a6d9ff",
+  "started_utc": null,
+  "target": null,
+  "model": null,
+  "scoring": null,
+  "sampling": null,
+  "top_keys": [
+   "algorithm",
+   "bits",
+   "original_bitstring_sha256",
+   "original_prompt_sha256",
+   "prompts",
+   "seed"
+  ],
+  "verdicts": []
+ },
+ {
+  "file": "person-do-thing-bit-erasure/run-receipts.json",
+  "bytes": 43866,
+  "sha256": "b3243832ef0b7e597c799dba8807e361e824421d9faa45d63a41b0491a53cc18",
+  "started_utc": null,
+  "target": "I am in paradise.",
+  "model": null,
+  "scoring": {
+   "exact_match": "Verbatim string equality with the target, including capitalization and the period.",
+   "same_words": "Lowercase letter/digit sequences match in order. Contractions are kept distinct."
+  },
+  "sampling": null,
+  "top_keys": [
+   "completed_rollouts",
+   "execution",
+   "instruction_text",
+   "masking",
+   "preflight",
+   "scoring",
+   "selection",
+   "target"
+  ],
+  "verdicts": []
+ }
+]

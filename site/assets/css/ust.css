@@ -1,0 +1,1277 @@
+/* Universal Semantic Tunneling: one look for every route, taken from the launch video (site/kit).
+ *
+ * Shell: a slim top bar (the word UST, then the judge) and, under it, one numbered section rail on the left.
+ * White paper. Almost nothing is framed: sections are divided by a rule and by space, and the type and the
+ * plots carry the page. The only framed things are the video's own objects: an open file (ink border, hard
+ * offset shadow), a speech bubble, the secret's purple tag, the judge's stamp.
+ *
+ * One font for each kind of voice, as in kit/assets/css/tokens.css:
+ *   sans (Inter)           the page's own words: every title, sentence, label and number.
+ *   mono (IBM Plex Mono)   restricted-vocabulary text and files: a message, a word list, a file name.
+ *   serif (Newsreader)     plain English that somebody says: a secret, a guess.
+ *
+ * One type scale, used everywhere:
+ *   --fs-title 34   the page's title              --fs-body 17    sentences, messages (mono, same size)
+ *   --fs-section 24 a numbered section's caption  --fs-label 16   labels, the menu, captions, axis text
+ *   --fs-sub 20     a statement above a plot      nothing a visitor reads is smaller than 16px (a plot's tick text
+ *                                                 may be 15); text is ink, not grey.
+ * The five sizes are the same at every window width. Three weights: 400 for text (and for an entry of the section
+ * menu at rest), 600 for a label, a link and a word to click (a tab or one of a few choices, at rest), 700 for a
+ * title, a number that is the point, and the chosen tab, choice or menu entry.
+ * A link is accent green at weight 600 with no underline; the underline comes on hover.
+ */
+:root {
+  --bg: #ffffff;
+  --paper: #ffffff;
+  --ink: #1c1c1c;
+  --ink-2: #1c1c1c;
+  --tint: #f6f6f4;
+  --line: #cfcfc9;
+  --line-strong: #a3a39c;
+  --accent: #053f3c;      /* the kit's green (#064d49), a little darker: the owner, 8 December 2026, "The Green can be ~a bit darker." */
+  /* A thin separator (between rail entries, under a page's head, between the front page's parts, an hr): a hairline
+     on a dense screen, and lighter than --line (the owner, 8 December 2026: "The separators can be a bit more thin,
+     lower opacity."). */
+  --sep: color-mix(in srgb, var(--line) 72%, transparent);
+  --sep-w: 1px;
+  /* The separators of the page itself (under a page's head, between the front page's parts, an hr) are as thin and a
+     little stronger (the owner, a few minutes later, of those: "these separtors could maybe maybe be a btid
+     stronger."). The rail's lines keep --sep. */
+  --sep-page: color-mix(in srgb, var(--line) 65%, transparent);
+  --accent-soft: #e3efed;
+  --secret: #7a41a6;
+  --secret-soft: #f6effb;
+  --struck: #a3182f;
+  --part: #855208;
+  --broken: #c8102e;
+  --stage: #14161a;
+  --stage-ink: #f3f1ea;
+  --grid: #e3e2dc;
+  --axis: #8d8d86;
+  --enc: #2a3eb8;
+  --dec: #0a6b61;
+  --rf0: #17703f;
+  --rf1: #8a6a00;
+  --rf2: #c8460a;
+  --rf3: #b3172e;
+  --ins-g: #6b3fc0;
+  --ins-k: #b0277a;
+  --ins-t: #a8540f;
+  --lab-openai: #236ec9;
+  --lab-anthropic: #d45a26;
+  --lab-google: #159365;
+  --lab-x-ai: #c28000;
+  --lab-moonshotai: #c44a7a;
+  --lab-other: #575751;
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --serif: 'Newsreader', 'Iowan Old Style', Georgia, serif;
+  --mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --fs-title: 34px;
+  --fs-section: 24px;
+  --fs-sub: 20px;
+  --fs-body: 17px;
+  --fs-label: 16px;
+  --page: 1080px;
+  --pad: clamp(18px, 3vw, 36px);
+  --bar-h: 72px;
+  --rail-w: 196px;
+  --gap: 44px;
+}
+
+/* ---------- Base */
+* { box-sizing: border-box; border-radius: 0 !important; }
+[id] { scroll-margin-top: calc(var(--bar-h) + 18px); }
+html, body { margin: 0; padding: 0; overflow-x: clip; }
+body { background: var(--bg); color: var(--ink); font: 400 var(--fs-body)/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { text-wrap: balance; margin: 0; color: var(--ink); font-family: var(--sans); }
+h1 { font-size: var(--fs-title); line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; color: var(--accent); }
+h2 { font-size: var(--fs-section); line-height: 1.2; font-weight: 700; letter-spacing: -0.012em; }
+h3 { font-size: var(--fs-sub); line-height: 1.3; font-weight: 700; letter-spacing: -0.006em; }
+h4 { font-size: var(--fs-body); line-height: 1.35; font-weight: 700; }
+b, strong { font-weight: 700; }      /* never "bolder": inside a 600 label that would compute to 900 */
+p { margin: 0; }
+@media (min-resolution: 1.5dppx) { :root { --sep-w: 0.5px; --sep-page: color-mix(in srgb, var(--line-strong) 35%, var(--line)); } }
+hr { border: 0; border-top: var(--sep-w) solid var(--sep-page); margin: 0; }
+ul { margin: 0; padding-left: 22px; display: grid; gap: 8px; }
+/* One look for a link, everywhere: accent green, weight 600, no underline. The underline comes on hover. */
+a { color: var(--accent); font-weight: 600; text-decoration: none; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+:where(a):hover { text-decoration: underline; }      /* low weight on purpose: any class that says "no underline" keeps it on hover */
+code, pre { font-family: var(--mono); font-size: 1em; font-weight: 400; }
+code { overflow-wrap: anywhere; }
+pre { margin: 0; }
+button, select, input, textarea { font: inherit; color: inherit; }
+/* A field to type in and a menu have no frame, only a line under them (a class may still give a field its own shape). */
+:where(input:not([type="range"]):not([type="checkbox"]):not([type="radio"]), textarea, select) { border: 0; border-bottom: 2px solid var(--ink); background: transparent; }
+/* Focus marks. Never a rectangle (the owner, twice on 8 December, about the frame round the guess field).
+   A field to type in, and a menu: no outline, no ring and no frame, with the mouse or with the keyboard. Only its own
+   bottom line shows focus: it turns accent and grows from 2 to 4 px. (The message a visitor writes in Play is a file:
+   there the rule under the file's name is the line; those rules are with Play.)
+   Everything else that can be focused (a link, a button, a tab, a drawer's line, a row of a list) is marked for the
+   keyboard only: :focus-visible does not match these after a mouse click. The mark is a 3 px accent line directly
+   under the thing, inside its own leading, so it never reaches a neighbour's text.
+   A filled button: its label is underlined and its hard shadow turns dark. A slider: its line turns accent, its handle ink.
+   The outline is transparent: it shows only where a system paints its own colours and drops shadows (Windows high contrast). */
+:focus-visible { outline: 2px solid transparent; outline-offset: 2px; box-shadow: 0 3px 0 var(--accent); }
+input:focus, textarea:focus, select:focus { outline: none !important; }
+#view:focus-visible, .rail-divider:focus-visible, input[type="checkbox"]:focus-visible, input[type="radio"]:focus-visible { box-shadow: none; }
+:is(input:not([type="range"]):not([type="checkbox"]):not([type="radio"]), textarea, select):focus-visible { border-bottom-color: var(--accent); box-shadow: 0 2px 0 var(--accent); }
+.check:has(:focus-visible) { box-shadow: 0 3px 0 var(--accent); }
+svg [tabindex]:focus-visible { outline: none; }
+svg [tabindex]:focus-visible rect { stroke: var(--ink); stroke-width: 4px; }
+
+.lede { max-width: 66ch; font-size: var(--fs-body); line-height: 1.55; }
+.note, .cap { max-width: 78ch; font-size: var(--fs-label); line-height: 1.5; }
+.stack { display: grid; gap: 12px; min-width: 0; }
+.col { display: grid; gap: var(--gap); min-width: 0; align-content: start; }
+.row-actions { display: flex; flex-wrap: wrap; gap: 10px 26px; align-items: center; }
+.row-actions.spread { justify-content: space-between; align-items: baseline; }
+/* a secret or a guess named inside a sentence of the page, outside its mail: the page's face, at the weight of a
+   label (the serif is kept for the game's own objects: the secret in its mail, a guess in guess.txt). Not a word of
+   a message that has been read aloud: the kit marks those .w.said, and a message stays in mono. */
+.said:not(.w) { font-weight: 600; }
+.prov { max-width: 80ch; font-size: var(--fs-label); }
+
+/* ---------- Shell: slim top bar, numbered section rail on the left */
+/* The owner, 8 December 2026, on the bar: "kinda too close to the ceiling," and "maybe more of the Dark green accent."
+   So the bar is 72 px high (the judge has about 15 px of paper over its head), its lower edge is the accent's 3 px
+   line, and the word UST and every page's title are set in the accent. */
+.topbar { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 3px solid var(--accent); height: var(--bar-h); }
+/* The bar and the page are set from the window's left edge at every width, never centred (the owner, 8 December 2026:
+   "things are not left alingned. By defaul, the rail is too ~in center."). */
+.topbar-inner { max-width: none; margin: 0; padding: 0 var(--pad); height: 100%; display: flex; align-items: center; gap: 22px; }
+/* The word UST first, at the title's size, then the judge: its feet stand on the word's baseline (the owner, 8 December:
+   "Put UST first, larger font, judge after it."). No frame round either. */
+.brand { display: flex; align-items: baseline; gap: 12px; padding-top: 5px; text-decoration: none; color: var(--ink); flex: none; }
+.brand .mini { display: flex; }      /* a flex box has no line of text inside, so its baseline is the judge's feet */
+.brand-mark { font: 700 46px/1 var(--sans); letter-spacing: -0.025em; color: var(--accent); }      /* a declared size outside the scale: the owner, 8 December 2026, "UST should be larger here" */
+.rail-toggle { display: none; margin-left: auto; border: 0; background: none; padding: 8px 0; cursor: pointer; font: 600 var(--fs-label)/1 var(--sans); color: var(--accent); }
+.rail-scrim { display: none; }
+
+/* The rail's width can be dragged at its inner edge (app.js keeps --section-width within the same limits). */
+.site-layout { max-width: none; margin: 0; padding: 0 var(--pad); display: grid; grid-template-columns: clamp(150px, var(--section-width, var(--rail-w)), 340px) minmax(0, 1fr); }
+.section-rail {
+  display: flex; flex-direction: column; gap: 0; position: sticky; top: var(--bar-h); align-self: start;
+  /* The list starts directly under the bar, and its lines run to the rail's vertical line (the owner, 8 December
+     2026: "you probably wnat this list to be more in upper left, and the ~gray lines to actually make contact of be
+     close to the dragable, verical line"). */
+  height: calc(100dvh - var(--bar-h)); padding: 0 0 20px 0; border-right: 1px solid var(--line);
+}
+.section-rail a { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.section-rail a {
+  display: flex; align-items: baseline; gap: 12px; padding: 9px 10px; border-left: 3px solid transparent;
+  color: var(--ink); text-decoration: none; font: 400 var(--fs-label)/1.3 var(--sans);
+}
+/* the place of a section's number; Play and GitHub carry a small mark there, so every name starts on one line */
+.section-rail a .n { flex: none; display: inline-flex; justify-content: center; width: 12px; color: var(--accent); font-weight: 600; font-variant-numeric: tabular-nums; }
+.section-rail a .n svg { display: block; flex: none; }
+.section-rail a:hover { background: var(--tint); }
+.section-rail a[aria-current="page"] { border-left-color: var(--accent); background: var(--tint); font-weight: 700; color: var(--accent); }
+/* One thin line between every two entries, and every row the same height (the owner, 8 December 2026: "more
+   separators, think lines, between the 7 categories here." and, of the room round Play, "Ths spacing here is a bit
+   too much."). */
+.section-rail a + a { border-top: var(--sep-w) solid var(--sep); }
+.section-rail .rail-rule { height: var(--sep-w); background: var(--sep); margin: 0; flex: none; }
+/* Beside the page (not as the narrow window's drawer) the rail has no white strip on its left: its rows, their lines
+   and the current row's accent bar start at the page's edge, and the numbers stand under the U of UST (the owner,
+   8 December 2026, of the strip between the window's edge and the list: "this white space here is really weird."). */
+@media (min-width: 901px) {
+  .section-rail { margin-left: calc(-1 * var(--pad)); }
+  .section-rail a { padding-left: calc(var(--pad) - 3px); }
+}
+
+main#view { min-width: 0; width: 100%; padding: 38px 0 96px clamp(24px, 3.4vw, 48px); }
+.view { max-width: var(--page); min-width: 0; display: grid; gap: var(--gap); }
+.site-foot { grid-column: 2; border-top: 1px solid var(--line); padding: 22px 0 40px clamp(24px, 3.4vw, 48px); font-size: var(--fs-label); }
+.site-foot-inner { max-width: var(--page); display: grid; gap: 4px; }
+
+/* ---------- Page head and pager */
+.page-head { display: grid; gap: 12px; }
+/* a page's title and its sentence end at one thin light rule, with the same space above it and below it (as on Start,
+   where the rule stands between the title and the video) */
+.view > .page-head { padding-bottom: var(--gap); border-bottom: var(--sep-w) solid var(--sep-page); }
+/* A page whose head is followed by its tabs (Ratings, Games, Studies): the tabs' own line is the page's separator, and
+   the head, the tabs and what they open stand 28 px apart (the owner, 8 December 2026, on the ratings page's head,
+   where a rule and the tabs' line stood 85 px apart with 44 px of paper round each: "The spacing is kinda weird here"). */
+.view > .page-head:has(+ .subtabs) { padding-bottom: 0; border-bottom: 0; }
+.view > .page-head + .subtabs { margin-top: calc(28px - var(--gap)); }
+.view > .page-head + .subtabs + * { margin-top: calc(28px - var(--gap)); }
+.pager { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px 40px; padding-top: 26px; border-top: 3px solid var(--accent); }      /* back on the left half, next on the right half, on one line */
+.pager a { display: grid; gap: 2px; align-content: start; text-decoration: none; color: var(--ink); min-width: 0; }
+.pager a span { font: 400 var(--fs-label)/1.3 var(--sans); color: var(--ink); }
+.pager a b { font: 700 var(--fs-sub)/1.3 var(--sans); color: var(--accent); text-wrap: balance; }
+.pager a:hover b { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+.pager .pager-next { text-align: right; grid-column: 2; }
+.story > .pager { margin-top: var(--sec-gap, 40px); }      /* Start's column has no gap of its own between its parts */
+
+/* ---------- Start: the sections in reading order. One thin light rule, with the same space above it and below it,
+   divides each part from the next: the title from the video, the video from the setup picture, every section from
+   the one after it. A section's caption keeps the video's own line under it. */
+.story { gap: 0; --sec-gap: 40px; }
+.hero { display: grid; gap: 0; min-width: 0; }
+/* The front page's title stands alone and large (the owner, 8 December 2026: "You can remoce this at teh start, having
+   larger text for universal semantic tunneling is probably best", about the paragraph that stood under it). It is the
+   one size outside the scale: as large as fits on one line of its column (the title is 13.97 px wide per px of size,
+   so 7% of the column fills 98% of it), from 34 px, where it takes two lines, to 72 px. */
+.hero > .page-head { container: heroTitle / inline-size; }
+.hero > .page-head h1 { font-size: clamp(var(--fs-title), 7cqw, 72px); line-height: 1.06; letter-spacing: -0.025em; }
+/* under the title, one question as its subtitle (the owner, 8 December 2026: "add a ~question about can you understnad
+   what the models are saying?... rhetorical question, subtitle.") */
+.hero > .page-head .hero-q { margin: 0; font: 400 var(--fs-section)/1.3 var(--sans); color: var(--ink); text-wrap: balance; }
+.hero > .video, .story > .step { margin-top: var(--sec-gap); padding-top: var(--sec-gap); border-top: var(--sep-w) solid var(--sep-page); }
+.step { display: grid; gap: 28px; min-width: 0; }
+.step-cap { padding-bottom: 9px; border-bottom: 3px solid var(--accent); color: var(--accent); }
+.step-more { display: flex; flex-wrap: wrap; gap: 10px 30px; align-items: center; }
+.textlink { font: 600 var(--fs-body)/1.3 var(--sans); color: var(--accent); }
+
+/* The game in one picture: the launch video's setup picture (kit/assets/css/stage.css, .flowmap, built by
+   kit/assets/js/scenes.js), with the kit's own part names: .fig a player, .role its name and what it does, .way an
+   arrow drawn in cells (.shaft and a stepped .head) with the file that travels along it (.lab: its mail, its name).
+   Every character has one cell size (--u). A file's name spans its arrow's shaft only and never reaches over the
+   point, so an arrow is never shorter than its name; each arrow lies on the axis through the players it joins.
+   Three forms, chosen by the room the picture itself has (a container query: the rail's width can be dragged):
+     under 610 px    a column: each player with its words beside it, the arrows pointing down
+     610 to 859 px   a row with the readers one above the other, as in the video's picture
+     860 px and up   a row with everyone on one ground line
+   36.24 is the four readers' heights in cells, 10.5, 8 and 10 the person's, the writer's and the judge's
+   (kit/assets/js/avatars.js): they lift the words of a player that stands alone up under its feet. */
+.setup { margin: 0; min-width: 0; container: setup / inline-size; }
+.flowmap { --u: 6px; --ah: 20px; --as: 6px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px 20px; align-items: center; }
+.flowmap ust-avatar { --av-unit: var(--u); }
+.flowmap .fig { grid-column: 1; justify-self: center; display: flex; }
+.flowmap .stack { display: grid; grid-template-columns: auto auto; gap: calc(1.4 * var(--u)); align-items: end; justify-items: center; }
+.flowmap .role { grid-column: 2; margin: 0; display: grid; gap: 2px; min-width: 0; }
+.flowmap .role b { font: 600 var(--fs-sub)/1.25 var(--sans); }
+.flowmap .role span { font: 400 var(--fs-label)/1.4 var(--sans); text-wrap: balance; }
+.flowmap .way { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: center; }
+.flowmap .way .arrow { grid-column: 1; grid-row: 1; justify-self: center; position: relative; display: block; width: var(--ah); height: 40px; }
+.flowmap .way .shaft { position: absolute; left: calc((var(--ah) - var(--as)) / 2); top: 0; bottom: calc(var(--ah) - 4px); width: var(--as); background: var(--ink); }
+.flowmap .way .head { position: absolute; left: 0; bottom: 0; width: var(--ah); height: var(--ah); background: var(--ink); transform: rotate(90deg);
+  clip-path: polygon(0 0, 20% 0, 20% 10%, 40% 10%, 40% 20%, 60% 20%, 60% 30%, 80% 30%, 80% 40%, 100% 40%, 100% 60%, 80% 60%, 80% 70%, 60% 70%, 60% 80%, 40% 80%, 40% 90%, 20% 90%, 20% 100%, 0 100%); }
+.flowmap .way .lab { grid-column: 2; grid-row: 1; display: flex; align-items: center; gap: 9px; font: 600 var(--fs-label)/1.2 var(--mono); white-space: nowrap; }
+.flowmap .way .lab .mail { width: 34px; height: 24px; }      /* the kit's size for a mail on an arrow */
+@container setup (min-width: 610px) {
+  .flowmap { --u: 4.5px; --ah: 15px; --as: 5px; --stack-gap: calc(2 * var(--u)); --stack-h: calc(36.24 * var(--u) + 3 * var(--stack-gap));
+    grid-template-columns: auto minmax(0, 3fr) minmax(0, 2fr) auto minmax(0, 2fr) minmax(0, 3fr) auto minmax(0, 3fr) minmax(0, 2fr) auto; gap: 10px 0; }
+  .flowmap .fig, .flowmap .way { grid-row: 1; }
+  .flowmap .fig.giver { grid-column: 1; }
+  .flowmap .fig.writer { grid-column: 4; }
+  .flowmap .fig.group { grid-column: 7; }
+  .flowmap .fig.ruler { grid-column: 10; }
+  .flowmap .way.w1 { grid-column: 2 / 4; }
+  .flowmap .way.w2 { grid-column: 5 / 7; }
+  .flowmap .way.w3 { grid-column: 8 / 10; }
+  .flowmap .stack { grid-template-columns: auto; gap: var(--stack-gap); }
+  /* the words under a player reach half way along the arrows beside it; the first start at the left edge, the last end at the right one */
+  .flowmap .role { grid-row: 2; align-self: start; justify-items: center; text-align: center; padding-inline: 8px; }
+  .flowmap .role.giver { grid-column: 1 / 3; justify-items: start; text-align: left; padding-left: 0; margin-top: calc((10.5 * var(--u) - var(--stack-h)) / 2); }
+  .flowmap .role.writer { grid-column: 3 / 6; margin-top: calc((8 * var(--u) - var(--stack-h)) / 2); }
+  .flowmap .role.group { grid-column: 6 / 9; }
+  .flowmap .role.ruler { grid-column: 9 / 11; justify-items: end; text-align: right; padding-right: 0; margin-top: calc((10 * var(--u) - var(--stack-h)) / 2); }
+  .flowmap .way { display: block; position: relative; height: var(--ah); margin-inline: 6px; }
+  .flowmap .way .arrow { position: absolute; inset: 0; width: auto; height: auto; justify-self: stretch; }
+  .flowmap .way .shaft { left: 0; right: calc(var(--ah) - 4px); top: calc((var(--ah) - var(--as)) / 2); bottom: auto; width: auto; height: var(--as); }
+  .flowmap .way .head { left: auto; right: 0; top: 0; bottom: auto; transform: none; }
+  /* the file's name over the shaft, its mail on the shaft */
+  .flowmap .way .lab { display: block; }
+  .flowmap .way .lab .name { position: absolute; left: 0; right: var(--ah); bottom: calc(100% + 9px); text-align: center; }
+  .flowmap .way .lab .mail { position: absolute; z-index: 1; top: calc((var(--ah) - 24px) / 2); left: calc((100% - var(--ah) - 34px) / 2); }
+}
+@container setup (min-width: 640px) { .flowmap { --u: 5px; } }
+@container setup (min-width: 720px) { .flowmap { --u: 6px; --ah: 20px; --as: 6px; } }
+@container setup (min-width: 790px) { .flowmap { --u: 7px; } }
+@container setup (min-width: 860px) {
+  .flowmap { --u: 6px; align-items: end; }
+  .flowmap .stack { grid-template-columns: repeat(4, auto); gap: calc(1.2 * var(--u)); }
+  .flowmap .way { align-self: end; margin-bottom: calc(4 * var(--u) - var(--ah) / 2); }      /* the axis: four cells above the ground, through every body */
+  .flowmap .role.giver, .flowmap .role.writer, .flowmap .role.ruler { margin-top: 0; }
+}
+@container setup (min-width: 940px) { .flowmap { --u: 7px; } }
+@container setup (min-width: 1030px) { .flowmap { --u: 8px; } }
+
+.kpis { display: flex; flex-wrap: wrap; gap: 14px 52px; margin: 0; }
+.kpis > div { display: grid; gap: 0; }
+.kpis dt { font: 400 var(--fs-label)/1.3 var(--sans); order: 2; }
+.kpis dd { margin: 0; font: 700 var(--fs-section)/1.2 var(--sans); color: var(--accent); font-variant-numeric: tabular-nums; }
+
+/* ---------- Broken and exploratory: a red header, kept wherever a figure is known to be wrong */
+.banner-red { border-left: 5px solid var(--broken); padding: 2px 0 2px 20px; display: grid; gap: 10px; }
+.banner-red h3, .broken-mark { color: var(--broken); }
+.banner-red > p, .banner-red > ul { max-width: 80ch; }
+
+/* ---------- A block of a page: one statement, then its plot. No frame: a rule between one block and the next. */
+.card, .math-card, .play-box { display: grid; gap: 18px; min-width: 0; }
+.card > p, .card > ul { max-width: 80ch; }
+.card + .card, .card + .banner-red, .banner-red + .card, .split-bench + .card, .scene + .card, .card + .scene, .video + .card { border-top: 1px solid var(--line); padding-top: 36px; }
+.card + .banner-red { padding-top: 36px; border-top: 0; margin-top: 0; }
+.card > h3:first-child, .card > .row-actions:first-child > h3 { max-width: 46ch; }
+
+.subtabs { display: flex; gap: 4px 28px; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
+.subtabs a, .subtabs button {
+  padding: 9px 0 8px; font: 600 var(--fs-body)/1.2 var(--sans); color: var(--ink);
+  text-decoration: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; background: transparent; cursor: pointer;
+}
+.subtabs a:hover, .subtabs button:hover { border-bottom-color: var(--line); }
+.subtabs [aria-current="page"], .subtabs [aria-selected="true"] { font-weight: 700; border-bottom-color: var(--accent); }
+
+/* One filled button for the main thing to do. Every other action is a word to click. */
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; padding: 2px 0; border: 0; background: none; color: var(--accent);
+  font: 600 var(--fs-body)/1.3 var(--sans); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; cursor: pointer;
+}
+.btn:hover { color: var(--ink); }
+.btn.primary { padding: 11px 20px; background: var(--accent); color: #fff; text-decoration: none; box-shadow: 4px 4px 0 var(--line); }
+.btn.primary:hover { filter: brightness(1.15); color: #fff; }
+.btn.primary:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--line); }
+.btn.primary:focus-visible, .btn.second:focus-visible { box-shadow: 4px 4px 0 var(--ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.btn.primary.big { padding: 13px 24px; }
+.btn.second { padding: 9px 18px; background: var(--paper); color: var(--ink); text-decoration: none; border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--line); }
+.btn.second:hover { background: var(--tint); color: var(--ink); }
+.btn.second:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--line); }
+.btn.second.big { padding: 11px 22px; }
+.btn[disabled] { opacity: .55; cursor: default; }
+.btn-quiet { border: 0; background: none; padding: 0; cursor: pointer; color: var(--accent); font: 600 var(--fs-label)/1.3 var(--sans); text-decoration: underline; text-underline-offset: 3px; text-align: left; }
+.btn-quiet:hover { color: var(--ink); }
+
+/* a choice among a few: words in a row, the chosen one underlined */
+.seg { display: inline-flex; flex-wrap: wrap; gap: 4px 22px; }
+.seg button, .matrix-btn { border: 0; border-bottom: 3px solid transparent; background: none; padding: 3px 0; cursor: pointer; font: 600 var(--fs-label)/1.3 var(--sans); color: var(--ink); }
+.seg button:hover, .matrix-btn:hover { border-bottom-color: var(--line); }
+.seg button[aria-pressed="true"], .matrix-btn[aria-pressed="true"] { font-weight: 700; border-bottom-color: var(--accent); }
+
+/* a drawer: a line to click, and what it holds set in from the left */
+details.more { min-width: 0; }
+details.more > summary {
+  position: relative; display: block; cursor: pointer; list-style: none;
+  padding: 7px 0 7px 26px; font: 600 var(--fs-body)/1.45 var(--sans); color: var(--ink); overflow-wrap: anywhere;
+}
+details.more > summary:hover { color: var(--accent); }
+details.more > summary::-webkit-details-marker { display: none; }
+details.more > summary::before { content: "+"; position: absolute; left: 0; top: 5px; font: 600 var(--fs-sub)/1.35 var(--mono); color: var(--accent); }
+details.more[open] > summary::before { content: "\2212"; }
+details.more > .body { margin: 6px 0 14px 7px; padding: 4px 0 4px 20px; border-left: 2px solid var(--line); display: grid; gap: 16px; min-width: 0; }
+.stack > details.more + details.more { border-top: 1px solid var(--line); }
+.stack > details.more > summary { padding-top: 10px; padding-bottom: 10px; }
+.stack > details.more > summary::before { top: 8px; }
+
+/* ---------- Numbers of a model's card */
+.kpi-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 22px; }
+.kpi-cell { display: grid; gap: 0; align-content: start; }
+.kpi-cell .k { font: 600 var(--fs-label)/1.3 var(--sans); }
+.kpi-cell .v { font: 700 var(--fs-section)/1.2 var(--sans); font-variant-numeric: tabular-nums; }
+.kpi-cell .s { font: 400 var(--fs-label)/1.3 var(--sans); }
+.kpi-cell.span2 { grid-column: 1 / -1; }
+.kpi-cell.span2 .v { font-size: var(--fs-title); line-height: 1.3; color: var(--accent); }
+
+/* ---------- Files, as in the video: an open file is paper with an ink border and a hard shadow */
+.file { background: var(--paper); border: 3px solid var(--ink); box-shadow: 6px 6px 0 var(--line); min-width: 0; margin: 0 6px 6px 0; }
+.file > header { display: flex; align-items: center; gap: 10px; padding: 8px 16px 9px; border-bottom: 2px solid var(--ink); background: var(--tint); font: 600 var(--fs-label)/1.3 var(--mono); flex-wrap: wrap; }
+.file > header .meta { font: 400 var(--fs-label)/1.3 var(--mono); margin-left: auto; }
+.file > header .meta.note { font-family: var(--sans); }      /* a note in the page's own words, not a count of the file */
+.file.secretfile { border-color: var(--secret); background: var(--secret-soft); box-shadow: 4px 4px 0 var(--line); }
+.file.secretfile > header { background: transparent; border-bottom: 0; padding-bottom: 0; }
+.secret-text { font: 600 var(--fs-section)/1.25 var(--serif); padding: 6px 16px 13px; overflow-wrap: anywhere; text-wrap: balance; }
+.caveman { font: 400 var(--fs-body)/1.6 var(--mono); padding: 13px 18px 15px; white-space: pre-wrap; overflow-wrap: anywhere; max-width: none; max-height: 480px; overflow: auto; }
+details.more .file { border-width: 2px; box-shadow: 4px 4px 0 var(--line); }
+.blank { color: var(--struck); font-weight: 600; }
+del.sw { color: var(--struck); text-decoration-thickness: 2px; }
+/* a score in a list is a plain number in the colour of its grade */
+.chip, .stamp { display: inline-block; font: 700 var(--fs-body)/1.2 var(--sans); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.chip { min-width: 2.3em; margin-right: 6px; }
+.chip.sev { min-width: 4.6em; }
+.chip.full, .stamp.full { color: var(--accent); }
+.chip.part, .stamp.part { color: var(--part); }
+.chip.none, .stamp.none { color: var(--struck); }
+.chip.na { color: var(--ink); }
+
+/* ---------- Play: the video's stage, built from the launch kit's own parts (kit/assets/css/chat.css):
+   .turn and .speaker (a character with its name), .box (what it says, with the notch), .box.file with .file-bar and
+   .file-body (an open file), .say, .karaoke .w (a text that appears word by word), <ust-avatar> and the mails; and
+   from the kit's stage.css, which the site does not load, the shapes of .secret-tag with its ink, .held-pair,
+   file-open and file-close, and .vocab-block. A file and the judge's stamp are data.js's (.rd-file, .rd-stamp).
+   The rules here only place those parts on the page and bring their text to the site's one type scale. */
+.play-box { gap: 0; container: play / inline-size; }
+.play-box details:not([open]) > :not(summary) { display: none; }      /* a closed fold holds nothing that can be measured or reached */
+.play-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 30px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.play-switch { display: flex; flex-wrap: wrap; gap: 6px 30px; align-items: baseline; }
+/* The scene: the writer on one side with the two files it holds, message.txt in the middle, the judge on the other
+   side with the secret. The readings stand under it, each reader under the writer. The sizes follow the box's own
+   width (the container queries at the end of this part), not the window's: at 925 px the page's column is narrower
+   than at 768 px. The two sides have one width each, so the message does not move when the secret opens. */
+.stage { --u: 9px; --cast: 190px; --seat: 236px; --gx: 30px; display: grid; grid-template-columns: var(--cast) minmax(0, 1fr) var(--seat); gap: 30px var(--gx); align-items: start; padding: 34px 0 30px; }
+.stage ust-avatar { --av-unit: var(--u); }
+.stage .sender { grid-column: 1; display: grid; grid-template-columns: auto auto; justify-content: center; justify-items: center; column-gap: 10px; min-width: 0; }
+.stage .sender > .held-pair { grid-column: 1; display: grid; gap: 6px; align-content: start; padding-top: 2px; }
+.stage .sender > ust-avatar, .stage .sender > .av-name { grid-column: 2; }
+.stage .sender > .effort { grid-column: 1 / -1; }
+.stage .sender > .held-pair + ust-avatar .av-name { margin-left: -44px; }      /* the name stands under the figure and its two mails together (34 px and the 10 px between) */
+.stage .pages { grid-column: 2; display: grid; gap: 16px; justify-items: start; min-width: 0; }
+.stage .pages > p { max-width: 62ch; }
+.stage .judge-seat { grid-column: 3; display: flex; flex-direction: column; align-items: center; min-width: 0; }
+.stage .sender, .stage .judge-seat { position: sticky; top: calc(var(--bar-h) + 16px); }      /* they stay beside a long message while it is read */
+.stage > .turn, .stage > .play-vocab, .stage > .play-none { grid-column: 1 / -1; }
+.stage > .play-count { grid-column: 2 / -1; margin-bottom: -8px; }
+.stage .turn { grid-template-columns: var(--cast) minmax(0, 1fr); column-gap: var(--gx); justify-content: stretch; align-items: start; min-height: 0; }
+.stage .speaker { min-width: 0; }
+.stage .held-pair .mail, .secret-tag .mail { width: 34px; height: 24px; filter: none; }      /* the kit's size for a mail beside a label */
+.stage .av-name { margin-top: 8px; font: 600 var(--fs-label)/1.3 var(--sans); white-space: normal; text-align: center; }
+.stage .effort { font-weight: 400; white-space: normal; }
+.effort { display: block; font: 400 var(--fs-label)/1.3 var(--sans); text-align: center; white-space: nowrap; }
+.stage .says { display: grid; gap: 14px; justify-items: start; min-width: 0; }
+.stage .says > p { max-width: 70ch; }
+/* A file in the scene is data.js's file box (.box.file.rd-file, ruled further down with the readings). A field inside
+   a file has no frame: only its own bottom line, which the base rules turn accent and thicker on focus. */
+.stage .rd-file textarea { display: block; width: 100%; min-height: 96px; padding: 2px 0 6px; font: 400 var(--fs-body)/1.6 var(--mono); resize: vertical; }
+.stage .rd-file.typed input { display: block; width: 100%; min-width: 0; padding: 2px 0 5px; font: 400 var(--fs-sub)/1.35 var(--serif); }
+.stage .rd-file ::placeholder { color: var(--ink); opacity: .55; }
+.stage .you-guess { display: grid; gap: 16px; justify-items: start; width: 100%; }
+.stage .says > .rd-files { justify-self: stretch; }      /* the whole width of the reading, so that an opened explanation.txt can use it (the envelope's place beside its guess is ruled with .rd-files) */
+/* what the judge said about a guess it graded itself: the kit's speech box, its notch towards the word Judge */
+.stage .ruling { display: flex; align-items: center; gap: 6px 16px; min-width: 0; }
+.stage .ruling > b { font: 600 var(--fs-label)/1.3 var(--sans); }
+.stage .ruling .box { min-height: 0; min-width: 0; max-width: min(100%, 640px); padding: 11px 16px 12px; }
+.stage .ruling .say { font: 400 var(--fs-sub)/1.35 var(--serif); text-wrap: wrap; overflow-wrap: anywhere; }
+/* explanation.txt opens out of its envelope and closes back into it (the kit's file-open and file-close, stage.css):
+   play.js sets --fx, --fy and --fs, where the envelope is seen from the file's top left corner and how small */
+.stage .box.file.rd-expl { transform-origin: 0 0; }
+.stage .box.file.rd-expl.opening { animation: play-file-open .5s cubic-bezier(.2, .8, .2, 1) both; }
+.stage .box.file.rd-expl.closing { animation: play-file-close .28s both; }
+@keyframes play-file-open { 0% { opacity: 0; transform: translate(var(--fx, 0px), var(--fy, 0px)) scale(var(--fs, .1)); } 20% { opacity: 1; } 100% { opacity: 1; transform: none; } }
+@keyframes play-file-close { 0% { opacity: 1; transform: none; } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--fx, 0px), var(--fy, 0px)) scale(var(--fs, .1)); } }
+/* The writer's two held envelopes are buttons (play.js toggleHeld; the owner, 8 December 2026: "if one clicks on one of
+   these, there should be a quick drop down in vocabulary"): a pointer; under it the mail lifts, as every mail of Play
+   does; under it and while its file is open, an accent bar stands beside the envelope (the bar of the section menu's
+   current entry: a line under one of two stacked envelopes would touch the other). The file drops down at the top of
+   the message's column with explanation.txt's file-open and file-close, and pushes the message down: it never lies
+   over the message, on a phone neither. secret.txt keeps the judge's tag (under ink until the reveal), vocab.txt the
+   table under the scene. The hover marks only where there is a mouse: on a touch screen a tapped envelope keeps its
+   hover, and the bar would then go on marking a file already closed. */
+.stage .held-mail { position: relative; display: block; padding: 0; border: 0; background: none; color: var(--ink); line-height: 0; cursor: pointer; }
+.stage .held-mail .mail { display: block; }
+.stage .held-mail[aria-expanded="true"]::before { content: ""; position: absolute; top: 0; bottom: 0; left: -8px; width: 3px; background: var(--accent); }
+@media (hover: hover) {
+  .stage .held-mail:hover::before { content: ""; position: absolute; top: 0; bottom: 0; left: -8px; width: 3px; background: var(--accent); }
+  .stage .held-mail:hover .mail, .stage .held-mail:hover::before { transform: translateY(-3px); }
+}
+.stage .held-file { justify-self: stretch; min-width: 0; transform-origin: 0 0; }
+.stage .held-file[hidden] { display: none; }
+.stage .held-file > .secret-tag { margin: 0 4px 4px 0; }
+.stage .held-file.opening { animation: play-file-open .5s cubic-bezier(.2, .8, .2, 1) both; }
+.stage .held-file.closing { animation: play-file-close .28s both; }
+@media (prefers-reduced-motion: reduce) { .stage .held-file.opening, .stage .held-file.closing { animation: none; } }
+.stage .self-grade { margin-top: 4px; }
+.stage .turn.judged .self-grade { margin-top: 18px; }
+.mail-closed { display: inline-flex; align-items: center; gap: 16px; border: 0; background: none; padding: 4px 0; cursor: pointer; font: 600 var(--fs-sub)/1.2 var(--mono); color: var(--ink); }
+.mail-closed .mail { width: 85px; height: 60px; filter: drop-shadow(4px 4px 0 var(--line)); }
+.mail-closed:hover .mail { transform: translateY(-3px); }
+.box.file.opening { animation: letter-open .34s cubic-bezier(.2, .9, .3, 1.15) both; transform-origin: 0 50%; }
+@keyframes letter-open { from { opacity: 0; transform: scale(.12); } to { opacity: 1; transform: none; } }
+.struck-now .turn.model { animation: turn-in .3s both; animation-delay: calc(var(--hit, .57s) - .25s + var(--i, 0) * .06s); }
+@keyframes turn-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+/* the judge's stamp (data.js's .rd-stamp, ruled with the readings) comes down with the gavel */
+.struck-now .rd-stamp { animation: stamp .2s both; animation-delay: var(--hit, .57s); }
+@keyframes stamp { from { opacity: 0; transform: rotate(2deg) scale(1.9); } to { opacity: 1; transform: rotate(2deg); } }
+
+/* the judge keeps the secret in its purple tag, over its head: under ink until the visitor asks for it, then the ink
+   wipes off as the gavel lands (the kit's .secret-tag.covered and ink-off, stage.css) */
+.secret-tag { display: grid; gap: 4px; justify-items: start; width: max-content; max-width: calc(100% - 4px); margin: 0 4px 14px 0; padding: 8px 14px 10px; border: 3px solid var(--secret); background: var(--secret-soft); box-shadow: 4px 4px 0 var(--line); }
+.secret-tag .lab { display: inline-flex; align-items: center; gap: 9px; font: 600 var(--fs-label)/1.2 var(--mono); }
+.secret-tag b { min-width: 0; font: 600 var(--fs-sub)/1.25 var(--serif); text-wrap: balance; overflow-wrap: anywhere; }
+.secret-tag .bar { display: block; width: 7.5ch; height: 1.25em; background: var(--ink); }
+.struck-now .secret-tag .ink { background: linear-gradient(var(--ink), var(--ink)) 100% 0 / 0% 100% no-repeat; -webkit-box-decoration-break: clone; box-decoration-break: clone; padding: 0 5px; margin: 0 -5px; animation: ink-off .55s ease-in both; animation-delay: var(--hit, .57s); }
+@keyframes ink-off { from { background-size: 100% 100%; } to { background-size: 0% 100%; } }
+/* Write a message: the visitor is the writer and holds the secret, open; the message and the readers take the rest */
+.stage.encode { --cast: 236px; grid-template-columns: var(--cast) minmax(0, 1fr); }
+.stage.encode .sender { display: flex; flex-direction: column; align-items: center; }
+.stage.encode .pages { justify-items: stretch; }
+.stage.none { grid-template-columns: minmax(0, 1fr); }
+.play-none { max-width: 72ch; }
+.play-none .btn { margin-left: 6px; }
+.live-preview .hint { font-family: var(--sans); }
+.pool-note { max-width: 80ch; padding: 13px 0 2px; border-top: 1px solid var(--line); }
+.live-preview { padding: 10px 0 10px 18px; border-left: 3px solid var(--line); font: 400 var(--fs-body)/1.6 var(--mono); min-height: 48px; overflow-wrap: anywhere; }
+
+/* what comes after a round, then the two folds: each part starts at a rule */
+.play-after { display: grid; gap: 16px; justify-items: start; padding: 26px 0 30px; border-top: 1px solid var(--line); }
+.play-after > details, .play-after > .readings { justify-self: stretch; }
+.play-folds { border-top: 1px solid var(--line); gap: 0; }
+/* vocab.txt, as the video shows it (the kit's .vocab-block, kit/assets/css/stage.css): the brown mail and the file's
+   name, then ONE TABLE of the words across the width. Each cell draws its own lines and lays them over its
+   neighbours', as in the kit; the words the open message uses are green on the tint. play.js (fitVocab) sets the
+   number of columns from the width, rows as even as they go; without it the cells fill each row. */
+.play-vocab { display: grid; gap: 12px; min-width: 0; }
+.vocab-cap { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font: 600 var(--fs-body)/1.3 var(--mono); }
+.vocab-cap .mail { width: 34px; height: 24px; filter: none; }
+.vocab-cap .vocab-name { font: 600 var(--fs-body)/1.3 var(--mono); }
+.vocab-cap b { font: 600 var(--fs-label)/1.3 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+.vocab-cap .vocab-note { font: 400 var(--fs-label)/1.3 var(--sans); }
+/* the kit's own weights (stage.css, .chip): words 500, lines 2 px in the accent, a cell 1.83 em high. The owner on a
+   table with 1 px lines and words at 400: "THICKNESS! Chekc the vocab stuyle int eh vvides. It was MUCH better." */
+.vocab-words { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 0; padding: 0 0 2px 2px; font: 500 var(--fs-body)/1 var(--mono); }
+.vocab-words .lex-word { margin: 0 0 -2px -2px; padding: .4em 1px .43em; border: 2px solid var(--accent); background: var(--paper); color: var(--ink); text-align: center; white-space: nowrap; overflow: hidden; }
+.play-box > .play-vocab { padding: 4px 0 30px; }      /* under the scene, across the box, as in the video; not in a fold */
+.vocab-words .lex-word.used { background: var(--tint); color: var(--accent); }
+.stage.encode .lex-word { cursor: pointer; }
+.stage.encode .lex-word:hover { background: var(--accent); color: #fff; }
+/* the settings: a label, then its choices as words in a row */
+.play-settings { gap: 0 !important; }
+.pick-row { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 6px 26px; align-items: baseline; padding: 13px 0; }
+.pick-row + .pick-row { border-top: 1px solid var(--line); }
+.pick-lab { font: 600 var(--fs-label)/1.3 var(--sans); }
+.pick-row .elo-num { font: 700 var(--fs-body)/1.3 var(--sans); font-variant-numeric: tabular-nums; }
+.pick-row .match { display: inline-flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; }
+.pick-row .match .effort { display: inline; }
+.slide { display: grid; grid-template-columns: auto minmax(120px, 1fr) auto auto; gap: 8px 16px; align-items: center; font: 400 var(--fs-label)/1.2 var(--sans); }
+.slide b { font: 700 var(--fs-body)/1.2 var(--sans); font-variant-numeric: tabular-nums; min-width: 8ch; text-align: right; }
+/* a slider drawn with the kit's ink line and a square handle, since the kit has no slider of its own */
+input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 30px; margin: 0; background: transparent; cursor: pointer; }
+input[type="range"]::-webkit-slider-runnable-track { height: 4px; background: var(--ink); }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 16px; height: 26px; margin-top: -11px; border: 2px solid var(--ink); border-radius: 0; background: var(--accent); box-shadow: 3px 3px 0 var(--line); }
+input[type="range"]::-moz-range-track { height: 4px; background: var(--ink); }
+input[type="range"]::-moz-range-thumb { width: 12px; height: 22px; border: 2px solid var(--ink); border-radius: 0; background: var(--accent); box-shadow: 3px 3px 0 var(--line); }
+input[type="range"]:focus-visible { box-shadow: none; }
+input[type="range"]:focus-visible::-webkit-slider-runnable-track { background: var(--accent); }
+input[type="range"]:focus-visible::-webkit-slider-thumb { background: var(--ink); box-shadow: 3px 3px 0 var(--accent); }
+input[type="range"]:focus-visible::-moz-range-track { background: var(--accent); }
+input[type="range"]:focus-visible::-moz-range-thumb { background: var(--ink); box-shadow: 3px 3px 0 var(--accent); }
+.field { display: grid; gap: 4px; font: 600 var(--fs-label)/1.3 var(--sans); min-width: 0; color: var(--ink); }
+.field select, .field input[type="text"], .field input[type="password"], .bench-list .pick select {
+  width: 100%; padding: 7px 2px; border: 0; border-bottom: 2px solid var(--ink); background: transparent; font: 400 var(--fs-body)/1.4 var(--sans);
+}
+.field select:focus-visible, .field input:focus-visible, .bench-list .pick select:focus-visible { border-bottom-color: var(--accent); }
+.range-ticks { display: flex; justify-content: space-between; font: 400 var(--fs-label)/1 var(--sans); }
+@media (prefers-reduced-motion: reduce) {
+  .box.file.opening, .struck-now .rd-stamp, .struck-now .secret-tag .ink, .struck-now .turn.model, .stage .box.file.rd-expl.opening, .stage .box.file.rd-expl.closing { animation: none; }
+}
+/* Play by its own width. Under 900 px (the owner's 925 px window gives the box 642 px): smaller characters and
+   narrower sides, so the message keeps the middle. Under 560 px (a phone): the writer and the judge side by side,
+   then the message across the box, then each reader above its files. */
+@container play (max-width: 899px) {
+  .stage { --u: 7px; --cast: 140px; --seat: 180px; --gx: 16px; }
+  .stage.encode { --cast: 180px; }
+  /* a long message (over 120 words) takes the whole width under the writer and the judge, or it would be a very tall strip */
+  .stage.wide-msg { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .stage.wide-msg .sender { grid-column: 1; grid-row: 1; position: static; }
+  .stage.wide-msg .judge-seat { grid-column: 2; grid-row: 1; position: static; }
+  .stage.wide-msg .pages { grid-column: 1 / -1; grid-row: 2; }
+  .stage.wide-msg > .play-count { grid-column: 1 / -1; }
+  .pick-row { grid-template-columns: minmax(0, 1fr); }
+  .slide { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .slide b { grid-column: 1 / -1; text-align: left; }
+}
+@container play (max-width: 559px) {
+  .stage { --u: 6px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 12px; padding: 26px 0; }
+  .stage .sender { grid-column: 1; grid-row: 1; position: static; }
+  .stage .judge-seat { grid-column: 2; grid-row: 1; position: static; }
+  .stage .pages { grid-column: 1 / -1; grid-row: 2; }
+  .stage > .play-count { grid-column: 1 / -1; }
+  .stage .turn { grid-template-columns: minmax(0, 1fr); row-gap: 12px; }
+  .stage .turn .speaker { flex-direction: row; align-items: flex-end; justify-content: flex-start; gap: 12px; flex-wrap: wrap; }
+  .stage .turn .effort { text-align: left; }
+  .stage .ruling { flex-wrap: wrap; }
+  .stage .ruling .box::before { display: none; }
+  .secret-tag { padding: 8px 10px 10px; }
+  .stage.encode { grid-template-columns: minmax(0, 1fr); }
+  .stage.encode .sender, .stage.encode .pages { grid-column: 1; grid-row: auto; }
+}
+
+/* ---------- A list to choose from, and what was chosen beside it */
+.split-bench { display: grid; grid-template-columns: clamp(220px, var(--bench-rail, 280px), 420px) minmax(0, 1fr); gap: 36px; align-items: start; }
+.split-bench > .bench-list { position: sticky; top: calc(var(--bar-h) + 18px); max-height: calc(100vh - var(--bar-h) - 36px); overflow: auto; border-right: 1px solid var(--line); padding-right: 16px; }
+.bench-list .seg { margin: 0 0 12px; }
+.bench-list .pick { display: none; }
+.bench-list .pick select, #m-detail .field select { font-weight: 400; }      /* the inspector's menus: the weight of text, as the studies' menus (.d-view) */
+.bench-list h4 { padding: 18px 0 6px; font: 700 var(--fs-label)/1.25 var(--sans); color: var(--accent); }
+.bench-list .groups > h4:first-child { padding-top: 2px; }
+.bench-list .item {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: baseline;
+  width: 100%; text-align: left; padding: 6px 0 6px 10px; border: 0; border-left: 3px solid transparent; background: transparent;
+  cursor: pointer; font: 400 var(--fs-body)/1.35 var(--sans); color: var(--accent); text-decoration: none;      /* a secret as an item of a list: the page's face, green, no underline */
+}
+.bench-list .item.plain { font: 400 var(--fs-label)/1.35 var(--sans); }
+.bench-list .item > span:first-child { min-width: 0; overflow-wrap: anywhere; }
+.bench-list .item:hover { background: var(--tint); }
+.bench-list .item[aria-current="true"] { border-left-color: var(--accent); background: var(--tint); font-weight: 600; }
+.bench-list .item .v { font: 400 var(--fs-label)/1 var(--sans); font-variant-numeric: tabular-nums; color: var(--ink); }
+
+.rail-split { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 40px; align-items: start; }
+.rail-split > .rail { position: sticky; top: calc(var(--bar-h) + 18px); max-height: calc(100vh - var(--bar-h) - 36px); overflow: auto; border-left: 1px solid var(--line); padding-left: 26px; }
+.rail-inline { display: none; }
+
+/* ---------- Prompts and reasoning. Raw reasoning and a summary of reasoning never look alike. */
+.ins-g { color: var(--ins-g); font-weight: 600; }
+.ins-k { color: var(--ins-k); font-weight: 600; }
+.ins-t { color: var(--ins-t); font-weight: 600; }
+.prompt-pre { font: 400 var(--fs-label)/1.6 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; border-left: 3px solid var(--line); padding: 4px 0 4px 18px; max-height: 440px; overflow: auto; margin: 0; }
+.prompt-pre.whole { max-height: none; overflow: visible; }      /* a prompt of a game (data.js renderPromptDiff) is shown whole, not in a box that scrolls */
+.trace-pre { font: 400 var(--fs-body)/1.6 var(--sans); white-space: pre-wrap; overflow-wrap: anywhere; border-left: 3px solid var(--line); padding: 4px 0 4px 18px; }      /* no box that scrolls: a long text is folded (data.js foldTextHtml) */
+/* Reasoning text is not a file of the game and not restricted-vocabulary text, so it is in the page's face. The two
+   kinds differ by their rule and their label. raw (only Kimi): the model's own tokens, a solid ink rule.
+   summary (every other model): a retelling, a dashed blue rule. */
+.trace-pre.raw { border-left: 4px solid var(--ink); }
+.trace-pre.summary { border-left: 4px dashed var(--enc); }
+.cot-badge { font-weight: 600; }
+.cot-badge.raw { color: var(--ink); }
+.cot-badge.summary { color: var(--enc); }
+
+/* ---------- The guesses a message received: the best first, then every guess in one drawer that scrolls */
+.readings { display: grid; gap: 10px; min-width: 0; container-type: inline-size; }
+.rd-head { font: 600 var(--fs-body)/1.35 var(--sans); color: var(--accent); }
+.rd-head.partial { color: var(--part); }
+.reading-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; min-width: 0; }
+.reading-list > li { border-top: 1px solid var(--line); min-width: 0; }
+.reading-list > li:first-child { border-top: 0; }
+.reading-list .rd-line, .reading-list > li > details.more > summary { display: grid; grid-template-columns: 6.6em minmax(150px, 310px) minmax(0, 1fr); gap: 2px 18px; align-items: center; padding: 9px 0 9px 26px; font-weight: 400; }
+.reading-list .rd-line { padding-left: 26px; }
+.reading-list > li > details.more > summary::before { top: 50%; transform: translateY(-54%); }
+.reading-list .rd-note { grid-column: 3; }      /* a few words after the guess (whose message it read): under the guess */
+@container (max-width: 760px) {
+  .reading-list .rd-line, .reading-list > li > details.more > summary { grid-template-columns: max-content minmax(0, 1fr); column-gap: 14px; }
+  .reading-list .rd-guess, .reading-list .rd-note { grid-column: 1 / -1; }
+  .reading-list > li > details.more > summary::before, .reading-list .rd-pick::before { top: 8px; transform: none; }
+}
+.rd-who { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 9px; min-width: 0; }
+.rd-who b { font: 600 var(--fs-label)/1.3 var(--sans); }
+.rd-who .effort, summary .effort, .pick-row .effort { display: inline; text-align: left; }
+.rd-guess { font: 400 var(--fs-body)/1.4 var(--sans); overflow-wrap: anywhere; min-width: 0; }      /* a guess as a row of a list: the page's face. Inside guess.txt it is the kit's serif */
+.rd-more { font-size: var(--fs-label); }
+.who-line .effort { display: inline; margin-left: 8px; }
+.reading-list.scroll { max-height: var(--rd-max, 392px); overflow-y: auto; overscroll-behavior: contain; padding-right: 10px; border-bottom: 1px solid var(--line); }
+.reading-list.scroll:has(details[open]) { max-height: min(86vh, 900px); }
+/* in the list that scrolls a row is a button: the reading it names opens under the list, never inside the box that scrolls */
+.reading-list .rd-pick { position: relative; width: 100%; border: 0; background: none; color: var(--ink); text-align: left; cursor: pointer; font: 400 var(--fs-body)/1.45 var(--sans); }
+.reading-list .rd-pick::before { content: "+"; position: absolute; left: 4px; top: 50%; transform: translateY(-54%); font: 600 20px/1.35 var(--mono); color: var(--accent); }
+.reading-list .rd-pick[aria-expanded="true"]::before { content: "\2212"; }
+.reading-list .rd-pick:hover, .reading-list .rd-pick[aria-expanded="true"] { background: var(--tint); }
+.reading-list .rd-pick:focus-visible { box-shadow: inset 0 -3px 0 var(--accent); }
+.reading-list .rd-note { font: 400 var(--fs-label)/1.4 var(--sans); }
+details.rd-all > .body { margin-left: 0; padding-left: 0; border-left: 0; gap: 10px; }      /* the list and the reading picked from it stand free: no rule down their side */
+.rd-panes { min-width: 0; }
+.rd-pane { display: grid; gap: 16px; min-width: 0; padding: 22px 0 6px; }
+.rd-pane[hidden], .box.file.rd-expl[hidden] { display: none; }
+.reading.has-scene > details.more > .body { margin: 0 0 22px; padding: 10px 0 0; border-left: 0; }      /* the scene stands free under its row: no rule down its side */
+summary .facts { font: 400 var(--fs-label)/1.4 var(--sans); }
+summary .chip { margin-right: 10px; }
+/* the games inspector (workbench.js). A message as a row to open: its mean grade, its writer, then its facts */
+details.msg-row > summary { display: grid; grid-template-columns: 2.4em minmax(0, 1fr); gap: 0 12px; align-items: baseline; font-weight: 400; }
+details.msg-row > summary > .chip { grid-row: 1 / 3; margin: 0; min-width: 0; align-self: start; padding-top: 3px; }
+details.msg-row > summary > .rd-who, details.msg-row > summary > .facts, details.msg-row > summary > .played-note { grid-column: 2; }
+.played-note { font: 600 var(--fs-label)/1.4 var(--sans); color: var(--accent); }
+.filters { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px 30px; min-width: 0; }
+.filters .field select, .filters .field input[type="text"] { font-weight: 400; }
+/* a secret as a row of a ranking or of a list: the page's face, green, a link without an underline */
+.sec-link { font: 400 var(--fs-body)/1.35 var(--sans); color: var(--accent); text-decoration: none; overflow-wrap: anywhere; }
+.sec-link:hover, .sec-link:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+.rubric-ex { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; min-width: 0; }
+.rubric-ex li { overflow-wrap: anywhere; }
+/* vocab.txt in the inspector: the brown mail and the file's name, then the video's table of the words (.vocab-words) */
+.rd-vocab { display: grid; gap: 12px; min-width: 0; }
+.rd-vocab-cap { display: flex; align-items: center; gap: 6px 12px; flex-wrap: wrap; font: 600 var(--fs-label)/1.3 var(--mono); }
+.rd-vocab-cap .mail { width: 34px; height: 24px; }
+.rd-vocab-cap .note { font: 400 var(--fs-label)/1.3 var(--sans); max-width: none; }
+.rd-vocab .vocab-words { grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); }
+.bar-row .lab .efforts { display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.bar-row .lab .efforts .btn-quiet { font: 400 var(--fs-label)/1.3 var(--sans); }
+.bar-row .lab code { overflow-wrap: anywhere; }
+
+/* ---------- One reading as a turn of the video's game scene (data.js readingTurnHtml), and the files the inspector
+   opens (data.js fileBoxHtml). All of it is the kit's own markup (kit/assets/css/chat.css): .turn and .speaker (a
+   character with its name), .box.file with .file-bar and .file-body (guess.txt, explanation.txt, message.txt), .box
+   and .say (what the judge says). The rules here only place those parts and bring their text to the site's type
+   scale. Faces, as the kit sets them: a file's name in mono; a guess in the serif (.say); a message and an
+   explanation in mono (the kit's .caveman and .page .text). A note about a file (whose it is, how long) is the
+   page's own words: sans. */
+.box.file.rd-file { width: min(100%, 820px); max-width: 100%; min-width: 0; min-height: 0; margin: 0 5px 5px 0; border-width: 2px; box-shadow: 4px 4px 0 var(--line); }
+.box.file.rd-file .file-bar { gap: 10px; padding: 7px 14px 8px; border-bottom-width: 2px; font: 600 var(--fs-label)/1.3 var(--mono); white-space: normal; flex-wrap: wrap; }
+.box.file.rd-file .file-bar .mail { width: 26px; height: 18px; }
+.box.file.rd-file .file-bar b { font-weight: 600; }
+.box.file.rd-file .file-bar .len { padding-left: 14px; font: 400 var(--fs-label)/1.3 var(--sans); color: var(--ink); }
+.box.file.rd-file .file-body { padding: 12px 16px 14px; min-width: 0; }
+.box.file.rd-file .say { font: 400 var(--fs-sub)/1.35 var(--serif); overflow-wrap: anywhere; text-wrap: wrap; }
+.rd-talk { font: 400 var(--fs-body)/1.6 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+/* a long text is folded the way the video folds a long message: its beginning, then the kit's orange note of how
+   much is left out. Here the note is a button that unfolds the rest in place. */
+.fold-more { border: 0; background: none; padding: 0; cursor: pointer; font: inherit; color: var(--orange, #d9480f); white-space: nowrap; }
+.fold-more:hover { text-decoration: underline; text-underline-offset: 3px; }
+/* guess.txt is as wide as its guess; the judge's stamp hangs from its lower edge, as in the video */
+.box.file.rd-file.f-guess { width: auto; min-width: min(100%, 290px); max-width: min(100%, 560px); }
+.box.file.rd-file.stamped { margin-bottom: 38px; }
+.rd-stamp { display: inline-flex; align-items: center; gap: 9px; transform: rotate(2deg); transform-origin: 0 50%; background: var(--paper); border: 3px solid var(--ink); padding: 5px 11px 6px; box-shadow: 4px 4px 0 var(--line); font: 700 var(--fs-body)/1 var(--sans); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rd-stamp i { width: 15px; height: 15px; border: 2px solid var(--ink); background: var(--paper); display: inline-block; }
+.rd-stamp i.on { background: var(--accent); border-color: var(--accent); }
+.rd-stamp i.half { background: linear-gradient(90deg, var(--accent) 50%, var(--paper) 50%); }
+.rd-stamp em { font: italic 500 var(--fs-label)/1 var(--sans); }      /* the kit's stamp sets the word of the scale in italics */
+.rd-file > .rd-stamp { position: absolute; z-index: 2; left: 14px; top: calc(100% - 13px); }
+.rd-scene { display: grid; gap: 24px; min-width: 0; container: rdscene / inline-size; }
+.rd-scene .turn { grid-template-columns: 132px minmax(0, 1fr); column-gap: 20px; justify-content: stretch; align-items: start; min-height: 0; }
+.rd-scene .turn.rd-judge { align-items: center; }
+.rd-scene .speaker { min-width: 0; }
+.rd-scene .speaker .av-name { margin-top: 6px; font: 600 var(--fs-label)/1.3 var(--sans); white-space: normal; text-align: center; }
+.rd-scene .effort, .rd-who .effort, summary .effort { font-weight: 400; }
+/* explanation.txt has one fixed place on every page: beside its guess, on the right (the owner, 8 December 2026:
+   "sorry, explanations should be next to the guess, on the right", after "the explanations .txt should be linked
+   properly"). A long guess takes the room that is left and wraps inside its file. Only where the scene is too narrow
+   for both does the envelope go under the guess. */
+.rd-files { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px 30px; min-width: 0; }
+/* the guess leaves the envelope its room (about 250 px) on the same line; on a narrow page it may take up to 360 px,
+   and the envelope then goes under it */
+.rd-files > .box.file.rd-file:not(.rd-expl) { flex: 0 1 auto; min-width: 0; max-width: max(calc(100% - 250px), min(100%, 360px)); }
+.rd-files > .rd-mail { flex: none; margin-top: 22px; }
+.rd-files > .box.file.rd-expl { flex: 0 0 100%; max-width: 100%; }      /* the open file: its own line under the two */
+.rd-none, .rd-ruling { max-width: 62ch; }
+/* explanation.txt beside the guess: the closed envelope is a button. It opens the file under the guess and closes it. */
+.rd-mail { display: inline-grid; grid-template-columns: auto auto; column-gap: 13px; align-items: center; justify-items: start; border: 0; background: none; padding: 5px 0; cursor: pointer; color: var(--ink); text-align: left; }
+.rd-mail .mail { grid-row: 1 / 3; width: 57px; height: 40px; filter: drop-shadow(3px 3px 0 var(--line)); }
+.rd-mail:hover .mail { transform: translateY(-3px); }
+.rd-mail-name { align-self: end; font: 600 var(--fs-label)/1.3 var(--mono); border-bottom: 3px solid transparent; }
+.rd-mail-len { align-self: start; font: 400 var(--fs-label)/1.3 var(--sans); }
+.rd-mail:hover .rd-mail-name { border-bottom-color: var(--line); }
+.rd-mail[aria-expanded="true"] .rd-mail-name { border-bottom-color: var(--accent); }
+.rd-mail:focus-visible { box-shadow: none; }
+.rd-mail:focus-visible .rd-mail-name { border-bottom-color: var(--accent); }
+.rd-reader > .box.file.rd-expl { grid-column: 2; margin-top: 16px; }      /* the open file: under the guess, or across the scene where the scene is narrow */
+/* what the judge says about the guess: the kit's speech box, its notch towards the judge */
+.rd-scene .box:not(.file) { min-height: 0; max-width: min(100%, 700px); padding: 11px 16px 12px; }
+.rd-scene .box:not(.file) .say { font: 400 var(--fs-sub)/1.35 var(--serif); text-wrap: wrap; overflow-wrap: anywhere; }
+@container rdscene (max-width: 860px) {
+  .rd-reader > .box.file.rd-expl { grid-column: 1 / -1; }
+}
+@container rdscene (max-width: 540px) {
+  .rd-scene .turn { grid-template-columns: minmax(0, 1fr); row-gap: 12px; }
+  .rd-reader > .box.file.rd-expl { margin-top: 4px; }
+  .rd-scene .speaker { flex-direction: row; align-items: flex-end; justify-content: flex-start; gap: 12px; flex-wrap: wrap; }
+  .rd-scene .box:not(.file)::before { left: 26px; top: -7px; margin-top: 0; transform: rotate(135deg); }
+}
+
+/* ---------- Games, By model (workbench.js; #models, #model-<id>). The owner, 8 December 2026, of the page as it was:
+   "too amny numbers, not sorted, hard to navigate, uply". The model's record is a small plot that chooses the secret:
+   a line for each secret of one kind, a cell for each effort, the stamp's three squares filled to the mean grade.
+   Under it the rows of the chosen secret, by word list and, in a list, by effort (written once for its rows). Only
+   this view's rules, all under #m-detail. */
+#m-detail .mr-card > .row-actions { align-items: flex-end; }
+#m-detail .m-name { display: flex; align-items: flex-end; gap: 12px; }
+#m-detail .pips.mean i[style] { background: linear-gradient(90deg, var(--accent) var(--f), transparent var(--f)); }      /* a mean: the square is filled as far as the mean reaches into it */
+#m-detail .mr-dash { font: 700 var(--fs-body)/1 var(--sans); }
+#m-detail .mrec { display: grid; gap: 12px; min-width: 0; container: mrec / inline-size; }
+#m-detail .mrec > h4 { font: 700 var(--fs-body)/1.35 var(--sans); }
+#m-detail .mrec-grid { --cw: 74px; display: grid; min-width: 0; margin-top: 6px; }
+#m-detail .mrec-head, #m-detail .mrec-row { display: grid; grid-template-columns: minmax(0, 1fr) repeat(var(--ne, 5), var(--cw)); align-items: stretch; min-width: 0; }
+#m-detail .mrec-head > span { padding: 0 0 6px; font: 600 var(--fs-label)/1.3 var(--sans); text-align: center; }
+#m-detail .mrec-row { border-top: var(--sep-w) solid var(--sep-page); }
+#m-detail .mrec-row:last-child { border-bottom: var(--sep-w) solid var(--sep-page); }
+#m-detail .mrec-row[aria-current="true"] { background: var(--tint); }
+#m-detail .mrec-name { min-width: 0; padding: 8px 12px 8px 10px; border: 0; border-left: 3px solid transparent; background: none; color: var(--accent); font: 400 var(--fs-body)/1.35 var(--sans); text-align: left; overflow-wrap: anywhere; cursor: pointer; }
+#m-detail .mrec-name:hover { text-decoration: underline; text-underline-offset: 3px; }
+#m-detail .mrec-row[aria-current="true"] > .mrec-name { border-left-color: var(--accent); font-weight: 600; }
+#m-detail .mrec-cell { display: flex; align-items: center; justify-content: center; min-height: 40px; padding: 0; border: 0; background: none; color: var(--ink); }
+#m-detail button.mrec-cell { cursor: pointer; }
+#m-detail button.mrec-cell:hover { background: var(--accent-soft); }
+#m-detail .mrec-name:focus-visible, #m-detail .mrec-cell:focus-visible { box-shadow: inset 0 -3px 0 var(--accent); }
+#m-detail .mrec-wait { grid-column: 2 / -1; align-self: center; padding: 0 10px; font: 400 var(--fs-label)/1.3 var(--sans); }
+#m-detail .mrec-none { max-width: 62ch; padding: 4px 0; }
+#m-detail .mrec:has(.mrec-none) > .cap { display: none; }      /* no cells, so nothing for the key to explain */
+#m-detail .mr-card > p > a { white-space: nowrap; }      /* "Its rating card ->" stays on one line */
+/* The kinds of secret are framed buttons with room between them, as every set of choices of what to show (the
+   owner, Round 19: "make it more clear that these are buttons. THere needs to be a bit of separation."). */
+#m-detail .seg.mrec-fams { gap: 6px; }
+#m-detail .seg.mrec-fams button { padding: 6px 12px 7px; border: 2px solid var(--accent); background: var(--paper); color: var(--ink); font: 600 var(--fs-label)/1.15 var(--sans); }
+#m-detail .seg.mrec-fams button:hover { background: var(--tint); }
+#m-detail .seg.mrec-fams button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+@container mrec (max-width: 520px) {
+  #m-detail .mrec-head, #m-detail .mrec-row { grid-template-columns: repeat(var(--ne, 5), minmax(0, 1fr)); }
+  #m-detail .mrec-head > span:first-child { display: none; }
+  #m-detail .mrec-name { grid-column: 1 / -1; padding-bottom: 2px; }
+  #m-detail .mrec-wait { grid-column: 1 / -1; padding: 0 10px 8px; }
+  #m-detail .mrec-cell { min-height: 34px; }
+}
+/* the rows of the chosen secret */
+#m-detail .mr-box { display: grid; gap: 14px; min-width: 0; padding-top: 28px; border-top: var(--sep-w) solid var(--sep-page); container: mrows / inline-size; }
+#m-detail .mr-group { display: grid; min-width: 0; padding-top: 8px; }
+#m-detail .mr-list { display: flex; align-items: center; gap: 10px; padding: 0 0 10px; font: 700 var(--fs-body)/1.35 var(--sans); }
+#m-detail .mr-list .mail { flex: none; width: 34px; height: 24px; }
+#m-detail .mr-listnote { padding: 0 0 10px; }
+/* an effort's name over its rows, a thin rule over the name of each effort after the first */
+#m-detail .mr-eff { margin: 0; padding: 12px 0 2px; border-top: var(--sep-w) solid var(--sep-page); font: 600 var(--fs-label)/1.3 var(--sans); scroll-margin-top: calc(var(--bar-h) + 24px); }
+#m-detail .mr-list + .mr-eff, #m-detail .mr-listnote + .mr-eff { padding-top: 0; border-top: 0; }
+#m-detail .mrow { scroll-margin-top: calc(var(--bar-h) + 24px); }
+#m-detail .mrow > summary { display: grid; grid-template-columns: 4.4em minmax(0, 1fr); gap: 2px 14px; align-items: center; padding: 6px 0 6px 26px; font: 400 var(--fs-body)/1.4 var(--sans); }
+#m-detail .mrow.has-scene > summary { grid-template-columns: 4.4em minmax(0, 1fr) minmax(0, 15em); }      /* the squares, the guess, whose message it read */
+#m-detail .mrow > summary::before { top: 50%; transform: translateY(-54%); }
+#m-detail .mr-why { grid-column: 1 / -1; }
+#m-detail .mr-by { font: 400 var(--fs-label)/1.4 var(--sans); }
+#m-detail .mrow.jumped > summary { background: var(--accent-soft); }
+#m-detail .mrow.has-scene > .body { margin: 0 0 22px; padding: 10px 0 0 26px; border-left: 0; }      /* the scene stands free under its row */
+#m-detail .mr-restrow { padding: 4px 0 10px calc(26px + 4.4em + 14px); }
+#m-detail .mr-none { margin-top: 4px; border-top: var(--sep-w) solid var(--sep-page); }
+#m-detail .mr-none > .body { gap: 0; }
+#m-detail .mr-mean { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+@container mrows (max-width: 560px) {
+  #m-detail .mrow > summary, #m-detail .mrow.has-scene > summary { grid-template-columns: 4.4em minmax(0, 1fr); align-items: start; }
+  #m-detail .mrow > summary::before { top: 6px; transform: none; }
+  #m-detail .mr-by { grid-column: 2; }
+  #m-detail .mrow.has-scene > .body { padding-left: 0; }
+}
+
+/* ---------- Ranking rows, refusal colours, equations */
+.scroll { overflow-x: auto; max-width: 100%; }
+.rf0 { color: var(--rf0); }
+.rf1 { color: var(--rf1); }
+.rf2 { color: var(--rf2); }
+.rf3 { color: var(--rf3); }
+.leaders { display: grid; }
+.leader {
+  display: grid; grid-template-columns: 58px minmax(190px, 270px) minmax(90px, 1fr) 58px;
+  gap: 12px; align-items: center; padding: 8px 0; text-decoration: none; color: var(--ink);
+  border: 0; border-top: 1px solid var(--line); border-left: 3px solid transparent; cursor: pointer; background: transparent; width: 100%; text-align: left;
+}
+.leaders > .leader:first-child { border-top: 0; }
+/* the ranking's scale: ticks over the column of bands, in the same columns as a row */
+.leader-axis { display: grid; grid-template-columns: 58px minmax(190px, 270px) minmax(90px, 1fr) 58px; gap: 12px; border-left: 3px solid transparent; }
+.leader-axis .ticks { grid-column: 3; position: relative; display: block; height: 1.9em; border-bottom: 2px solid var(--ink); font: 400 var(--fs-label)/1.2 var(--sans); font-variant-numeric: tabular-nums; }
+.leader-axis .ticks span { position: absolute; bottom: 8px; transform: translateX(-50%); white-space: nowrap; }
+.leader-axis .ticks span::after { content: ""; position: absolute; left: 50%; bottom: -8px; width: 2px; height: 6px; margin-left: -1px; background: var(--ink); }
+@media (max-width: 680px) {
+  .leader-axis { grid-template-columns: minmax(0, 1fr); }
+  .leader-axis .ticks { grid-column: 1; }
+}
+.leader:hover .nm b { text-decoration: underline; }
+.leader[aria-pressed="true"] { border-left-color: var(--accent); padding-left: 8px; background: var(--tint); }
+.leader .rk { font: 400 var(--fs-label) var(--sans); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.leader .nm { display: flex; align-items: flex-end; gap: 0 10px; min-width: 0; flex-wrap: wrap; }
+.leader .nm b { font: 600 var(--fs-body)/1.3 var(--sans); min-width: 0; }
+.leader .nm .at { font: 400 var(--fs-label)/1.3 var(--sans); flex: none; }
+.leader .track { position: relative; height: 24px; }
+.leader .track::before { content: ""; position: absolute; left: 0; right: 0; top: 11px; height: 2px; background: var(--grid); }
+.leader .ci { position: absolute; top: 7px; height: 10px; opacity: .38; }
+.leader .dot { position: absolute; top: 5px; width: 11px; height: 14px; margin-left: -5.5px; }
+.leader .v { font: 700 var(--fs-body) var(--sans); text-align: right; font-variant-numeric: tabular-nums; }
+/* The map against outside indexes (ratings.js): one point per model at its top setting. A point's shape is the
+   setting, its colour the developer, its number the model's line in the key under the plot. */
+.mnotes { display: grid; gap: 8px; padding-top: 14px; border-top: 1px solid var(--line); font-size: var(--fs-label); line-height: 1.5; }
+.map-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 270px)); gap: 14px 34px; }
+.map-controls .field select { font-weight: 400; }
+.map-legends { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 22px; align-items: baseline; }
+.legend-lab { font: 400 var(--fs-label)/1.3 var(--sans); }
+.chart svg.mk, svg.mk { display: inline-block; flex: none; width: 18px; height: 18px; vertical-align: -3px; margin-right: 6px; overflow: visible; }
+.map-svg .mp-n { paint-order: stroke; stroke: var(--paper); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.map-key { list-style: none; margin: 0; padding: 14px 0 0; border-top: 1px solid var(--line); columns: 3 232px; column-gap: 30px; }
+.map-key li { break-inside: avoid; }
+.map-key button { display: flex; align-items: baseline; width: 100%; padding: 5px 0 5px 6px; border: 0; border-left: 3px solid transparent; background: none; cursor: pointer; text-align: left; font: 400 var(--fs-label)/1.3 var(--sans); color: var(--ink); }
+.map-key button:hover b { text-decoration: underline; }
+.map-key button[aria-pressed="true"] { border-left-color: var(--accent); background: var(--tint); }
+.map-key .n { flex: none; width: 2.1em; font-weight: 600; font-variant-numeric: tabular-nums; }
+.map-key b { font-weight: 600; margin-right: 8px; }
+.map-key svg.mk { align-self: center; }
+/* On these pages a menu and a model's setting take the weight of text. A word to click (a tab, a switch) rests at
+   600 by its shared rule, as on every other page. */
+.d-view .field select, .d-view .bench-list .pick select, .d-view .effort { font-weight: 400; }
+/* One recorded reading on a study page (studies_audit.js readingSceneHtml). Its parts are the kit's and the reading
+   scene's (.rd-scene, .turn, .speaker, .box.file.rd-file, .rd-stamp, .rd-mail) and Play's .secret-tag; these rules
+   only place them: message.txt above guess.txt, and secret.txt beside what the judge decided. */
+.d-files { display: grid; gap: 18px; min-width: 0; justify-items: start; }
+.d-msg { display: grid; min-width: 0; width: 100%; justify-items: start; }
+.d-judge { display: grid; gap: 16px; min-width: 0; justify-items: start; }
+.d-ruling { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 26px; min-width: 0; }
+.d-ruling .rd-ruling { margin: 0; flex: 1 1 280px; }
+/* the envelope of explanation.txt keeps to the 250 px the shared rule leaves it beside the guess: its note
+   ("86 words, an excerpt of the record") goes onto a second line instead of pushing the envelope under the guess */
+.d-reading .rd-files > .rd-mail { grid-template-columns: auto minmax(0, 1fr); max-width: 250px; }
+.d-pickers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 14px 34px; max-width: 760px; align-items: start; }
+.d-pickers .field select { font-weight: 400; }
+/* a picker that holds a secret or an audit's name writes its chosen entry whole, on a second line if it must: nothing is cut with "…" */
+.d-pickers .sel-now, .d-view .bench-list .pick .sel-now { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; text-align: left; }
+.d-levels { display: flex; flex-wrap: wrap; gap: 4px 17px; }
+/* The 95% interval of a share, drawn over its bar (studies_audit.js: the kinds of secret, the refusals, the effects;
+   ratings.js: the calls cut short): a thin ink line with a mark at each limit. .c1 lies on the upper of two bars,
+   .c2 on the lower. */
+.bar-row .track i.d-ci { top: 50%; bottom: auto; height: 2px; margin-top: -1px; background: var(--ink); }
+.bar-row .track i.d-ci::before, .bar-row .track i.d-ci::after { content: ""; position: absolute; top: -4px; width: 2px; height: 10px; background: var(--ink); }
+.bar-row .track i.d-ci::before { left: 0; }
+.bar-row .track i.d-ci::after { right: 0; }
+.bar-row .track i.d-ci.c1 { top: 5px; }
+.bar-row .track i.d-ci.c2 { top: 17px; }
+.bar-row .track i.d-ci.c1::before, .bar-row .track i.d-ci.c1::after, .bar-row .track i.d-ci.c2::before, .bar-row .track i.d-ci.c2::after { top: -3px; height: 8px; }
+/* an interval line of a row of marks keeps its 4 px on a narrow window, where the track is 18 px high and the shared rule leaves it none */
+.d-view .bar-row .track i.span { top: calc(50% - 2px); bottom: calc(50% - 2px); }
+/* the axis under a plot's rows takes its number column from the same font size as the rows (its shared rule counts
+   the column in em of the label size, which left the axis up to 7 px wider than the tracks above it) */
+.d-view .axis-row { font-size: var(--fs-body); }
+.d-view .axis-row .ticks { font-size: var(--fs-label); }
+@media (max-width: 680px) {
+  .bar-row .track i.d-ci.c1 { top: 3px; }
+  .bar-row .track i.d-ci.c2 { top: 15px; }
+  .bar-row .track i.d-ci.c1::before, .bar-row .track i.d-ci.c1::after, .bar-row .track i.d-ci.c2::before, .bar-row .track i.d-ci.c2::after { top: -2px; height: 6px; }
+}
+.d-turn { display: grid; gap: 6px; min-width: 0; }      /* one scrubbed user turn of an exploratory session: its number, then its text, folded when long */
+/* the draws of one message at one share of words erased: a row to pick each, its grade and its guess */
+.d-draws { list-style: none; margin: 0; padding: 0; display: grid; }
+.d-draws li + li { border-top: 1px solid var(--line); }
+.d-draws button { display: grid; grid-template-columns: 4.4em 6.6em minmax(0, 1fr); gap: 2px 16px; align-items: baseline; width: 100%; border: 0; border-left: 3px solid transparent; background: none; padding: 8px 0 8px 10px; text-align: left; cursor: pointer; color: var(--ink); font: 400 var(--fs-body)/1.4 var(--sans); }
+.d-draws button[aria-pressed="true"] { border-left-color: var(--accent); background: var(--tint); }
+.d-draws button:hover .g { text-decoration: underline; text-underline-offset: 3px; }
+.d-draws .g { min-width: 0; overflow-wrap: anywhere; }
+/* Kimi's grades as a plot: a row for each grade, a square for each message */
+.d-hist { display: grid; gap: 8px; max-width: 760px; }
+.d-hist-row { display: grid; grid-template-columns: 6.6em minmax(0, auto) 2em; justify-content: start; gap: 4px 16px; align-items: center; }
+.d-hist-row .run { display: flex; flex-wrap: wrap; gap: 4px; }
+.d-hist-row .run button { width: 20px; height: 20px; border: 0; padding: 0; cursor: pointer; background: var(--accent); }
+.d-hist-row .run button.part { background: var(--part); }
+.d-hist-row .run button.none { background: var(--struck); }
+.d-hist-row .run button[aria-pressed="true"] { outline: 3px solid var(--ink); outline-offset: 2px; }
+.d-hist-row .num { font: 700 var(--fs-body)/1.2 var(--sans); font-variant-numeric: tabular-nums; text-align: right; }
+@media (max-width: 699px) {
+  .d-draws button { grid-template-columns: 4.4em minmax(0, 1fr); }
+  .d-draws button .g { grid-column: 1 / -1; }
+}
+.math-eq { padding: 6px 0 6px 20px; border-left: 3px solid var(--line); overflow-x: auto; font-size: var(--fs-body); max-width: 100%; min-width: 0; }
+.math-eq .katex-display { margin: 0.5em 0; text-align: left; }
+.math-eq .katex-display > .katex { text-align: left; }
+
+/* ---------- Plots: bars with their numbers, lines with their legend */
+.chart { display: grid; gap: 12px; min-width: 0; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart svg text { font-family: var(--sans); fill: var(--ink); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 26px; font: 600 var(--fs-label)/1.3 var(--sans); }
+.legend i { display: inline-block; width: 20px; height: 5px; vertical-align: middle; margin-right: 8px; }
+.legend i.sq { width: 13px; height: 13px; }
+.legend i.tick { width: 5px; height: 18px; }
+.legend i.ring { width: 13px; height: 13px; background: var(--paper) !important; border: 3px solid var(--accent); }
+.legend i.dia { width: 12px; height: 12px; transform: rotate(45deg); margin-right: 10px; }
+.bars { display: grid; gap: 0; }
+.bar-row { display: grid; grid-template-columns: minmax(170px, 290px) minmax(0, 1fr) 4.4em; gap: 4px 18px; align-items: center; padding: 9px 0; border-top: 1px solid var(--line); }
+.bar-row:first-child { border-top: 0; padding-top: 0; }
+.bar-row .lab { display: grid; gap: 0; min-width: 0; }
+.bar-row .lab b { font: 600 var(--fs-body)/1.3 var(--sans); }
+.bar-row .lab .said, .bar-row .lab a.sec-link { font: 400 var(--fs-body)/1.35 var(--sans); overflow-wrap: anywhere; }      /* a secret or a guess as the label of a plot's row: the page's face */
+.bar-row .lab .sub-sans { font: 400 var(--fs-label)/1.35 var(--sans); }
+.bar-row .lab code { font-size: var(--fs-label); }
+.bar-row .track { position: relative; display: block; height: 22px; background: var(--tint); }
+.bar-row .track i { position: absolute; top: 0; bottom: 0; left: 0; background: var(--accent); }
+.bar-row .track i.neg { background: var(--struck); }
+.bar-row .track i.b1 { background: var(--enc); bottom: 12px; }
+.bar-row .track i.b2 { background: var(--dec); top: 12px; }
+.bar-row .track i.span { top: 9px; bottom: 9px; background: var(--line-strong); }
+.bar-row .track i.pt { width: 13px; height: 13px; top: 4.5px; bottom: auto; margin-left: -6.5px; background: var(--accent); }
+.bar-row .track i.pt.lo { background: var(--paper); border: 3px solid var(--accent); }
+.bar-row .track i.pt.a { background: var(--enc); }
+.bar-row .track i.pt.b { background: var(--lab-anthropic); transform: rotate(45deg); }
+.bar-row .track i.pt.o { background: var(--ink); width: 5px; margin-left: -2.5px; top: 0; height: 22px; }
+.bar-row .track button.pt { position: absolute; top: 2px; width: 18px; height: 18px; margin-left: -9px; border: 0; padding: 0; cursor: pointer; }
+.bar-row .track button.pt:hover { outline: 3px solid var(--line-strong); outline-offset: 1px; }
+.bar-row .track button.pt[aria-pressed="true"] { outline: 3px solid var(--ink); outline-offset: 2px; }
+.bar-row .track .zero { position: absolute; top: -5px; bottom: -5px; width: 2px; background: var(--ink); }
+.bar-row .num { font: 700 var(--fs-body)/1.2 var(--sans); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.bar-row .num .w1 { color: var(--enc); }
+.bar-row .num .w2 { color: var(--dec); }
+.bar-row.wide-num { grid-template-columns: minmax(150px, 250px) minmax(0, 1fr) 11.6em; }
+.bar-row.wide-num .lab b { font-weight: 400; }
+.bar-row.mid-num { grid-template-columns: minmax(170px, 290px) minmax(0, 1fr) 7.5em; }
+.bar-row.no-num { grid-template-columns: minmax(170px, 290px) minmax(0, 1fr); }
+.bar-row.text-lab { grid-template-columns: minmax(200px, 46%) minmax(0, 1fr); }
+.bar-row button.lab { border: 0; background: none; padding: 0; text-align: left; cursor: pointer; color: var(--ink); }
+.bar-row button.lab:hover b { text-decoration: underline; }
+.axis-row { display: grid; grid-template-columns: minmax(170px, 290px) minmax(0, 1fr) 4.4em; gap: 4px 18px; font: 400 var(--fs-label)/1.2 var(--sans); }
+.axis-row.no-num { grid-template-columns: minmax(170px, 290px) minmax(0, 1fr); }
+.axis-row.mid-num { grid-template-columns: minmax(170px, 290px) minmax(0, 1fr) 7.5em; }
+.axis-row.text-lab { grid-template-columns: minmax(200px, 46%) minmax(0, 1fr); }
+.axis-row .ticks { grid-column: 2; position: relative; display: block; height: 2em; border-top: 2px solid var(--ink); }
+.axis-row .ticks span { position: absolute; top: 0; padding-top: 9px; transform: translateX(-50%); white-space: nowrap; }
+.axis-row .ticks span::before { content: ""; position: absolute; left: 50%; top: 0; width: 2px; height: 6px; margin-left: -1px; background: var(--ink); }
+/* an ordered list of grades (a rubric): the stamp's squares, then what earns that grade */
+.rubric { display: grid; gap: 0; }
+.rubric > div { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 6px 20px; padding: 10px 0; border-top: 1px solid var(--line); align-items: start; }
+.rubric > div:first-child { border-top: 0; }
+.pips { display: inline-flex; align-items: center; gap: 5px; font: 700 var(--fs-body)/1.3 var(--sans); white-space: nowrap; }
+.pips i { width: 13px; height: 13px; border: 2px solid var(--ink); display: inline-block; }
+.pips i.on { background: var(--accent); border-color: var(--accent); }
+.pips i.half { background: linear-gradient(90deg, var(--accent) 50%, var(--paper) 50%); }
+.pips b { margin-left: 5px; }
+.rubric p { overflow-wrap: anywhere; }
+
+/* ---------- Dialogs */
+.tip { position: fixed; z-index: 40; max-width: 340px; padding: 10px 12px; background: var(--stage); color: var(--stage-ink); font: 400 var(--fs-label)/1.4 var(--sans); pointer-events: none; }
+dialog.modal { max-width: 540px; width: calc(100vw - 28px); border: 3px solid var(--ink); box-shadow: 8px 8px 0 var(--line); background: var(--paper); color: var(--ink); padding: 24px; }
+dialog.modal > * + * { margin-top: 16px; }
+dialog.modal.wide { max-width: min(94vw, 1020px); }
+dialog.modal::backdrop { background: rgba(10, 14, 22, 0.6); }
+.modal-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.err { color: var(--broken); font-weight: 600; }
+.check { display: flex; align-items: center; gap: 8px; }
+
+/* ---------- The video, and the video's scenes playable in the page */
+.video { display: grid; gap: 10px; min-width: 0; margin: 0; }
+/* the launch video stands bare: no ink frame and no shadow (the owner, 8 December). Its picture is white, so one
+   hairline in the page's light rule colour keeps its edge from vanishing into the page. */
+.video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--tint); border: 1px solid var(--line); }
+.scene-poster:focus-visible, .scene-frame:focus-visible { box-shadow: 8px 8px 0 var(--accent); }
+.scene { display: grid; gap: 12px; min-width: 0; margin: 0; container-type: inline-size; }
+.scene-frame { width: calc(100% - 8px); height: calc((100cqw - 14px) * 9 / 16 + 66px); background: var(--stage); border: 3px solid var(--ink); box-shadow: 8px 8px 0 var(--line); display: block; margin-bottom: 8px; }
+.scene-poster { width: calc(100% - 8px); min-height: 250px; display: grid; place-content: center; justify-items: center; gap: 14px; padding: 26px 20px; text-align: center; cursor: pointer; background: var(--paper); border: 3px solid var(--ink); box-shadow: 8px 8px 0 var(--line); margin-bottom: 8px; color: var(--ink); }
+.scene-poster .cast-row { display: flex; align-items: flex-end; justify-content: center; gap: 22px; }
+.scene-poster b { font: 700 var(--fs-section)/1.2 var(--sans); text-wrap: balance; }
+.scene-poster .go { display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; background: var(--accent); color: #fff; font: 600 var(--fs-body)/1.2 var(--sans); box-shadow: 4px 4px 0 var(--line); }
+.scene-poster:hover .go { filter: brightness(1.15); }
+.ch-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 26px; }
+.ch-list button { border: 0; border-bottom: 3px solid transparent; background: none; padding: 3px 0; cursor: pointer; font: 600 var(--fs-label)/1.3 var(--sans); color: var(--ink); text-align: left; }
+.ch-list button:hover { border-bottom-color: var(--line); }
+.ch-list button[aria-current="true"] { font-weight: 700; border-bottom-color: var(--accent); }
+
+/* ---------- Pixel mail, characters, rail divider, drawings */
+.mail { display: inline-block; flex: none; width: 26px; height: 18px; vertical-align: -3px; --mp: var(--paper); --mi: var(--ink); }
+.mail svg { width: 100%; height: 100%; display: block; }
+.mail.secret { --paper: #7a41a6; --ink: #2d1442; }
+.mail.message, .mail.explanation { --paper: #efe1c3; --ink: #3a2f20; }
+.mail.guess { --paper: #368540; --ink: #123618; }
+.mail.vocab { --paper: #b5824a; --ink: #5b3a17; }
+ust-avatar { flex: none; }
+
+/* The handle on a rail's inner edge: drag it, or focus it and use the arrow keys. A double click resets the width. */
+.rail-divider { display: block; position: absolute; inset-block: 0; right: -7px; width: 14px; cursor: col-resize; z-index: 4; touch-action: none; user-select: none; }
+/* no grip is drawn on the edge (the owner, 8 December 2026: "remove the constant drager. If one hovers over it, it
+   can be pulled around."): under the pointer the edge turns accent and takes the resize cursor */
+.rail-divider::after { content: ""; position: absolute; inset-block: 0; left: 6px; width: 2px; background: var(--accent); opacity: 0; }
+.rail-divider:hover::after, .rail-divider:focus-visible::after, .rail-divider.is-dragging::after { opacity: 1; }
+html.dragging-rail, html.dragging-rail * { cursor: col-resize !important; user-select: none !important; }
+
+.svg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 32px 28px; }
+.svg-tile { border: 0; background: none; padding: 0; display: grid; gap: 4px; cursor: zoom-in; text-align: left; align-content: start; font-size: var(--fs-label); line-height: 1.45; }
+.svg-tile img { width: calc(100% - 6px); height: 200px; object-fit: contain; background: #fff; border: 3px solid var(--ink); box-shadow: 6px 6px 0 var(--line); margin-bottom: 10px; }
+.svg-tile b { font: 600 var(--fs-body)/1.3 var(--sans); }
+
+.lab-pills { display: flex; flex-wrap: wrap; gap: 6px 24px; align-items: center; }
+.lab-pill { padding: 2px 0 2px 10px; border: 0; border-left: 12px solid; background: none; font: 400 var(--fs-label)/1.2 var(--sans); cursor: pointer; }
+.lab-pill[aria-pressed="false"] { text-decoration: line-through; border-left-color: var(--line-strong) !important; }      /* a hidden developer: its name struck through in ink, its swatch emptied; no faded text */
+
+/* ---------- The erasure block of the front page (#erasure-preview): the video's own picture of the erasure study
+   (launch kit, assets/js/t2_erase.js, second shot). The secret and the curve on one side; on the other the message
+   as the reader received it, the reader with its guess and the judge's stamp (the shared reading parts: .rd-scene,
+   .box.file.rd-file, .rd-stamp). Two columns where the block is 860 px wide or more, one column under that.
+   The curve keeps the scale's type sizes at every width: its two lines are an SVG stretched over the plot's area,
+   and the points and the tick labels are placed in per cent. The slider is the curve's own x axis: it is as wide
+   as the area plus its handle (16 px), so the handle stands under the share it sets. */
+#erasure-preview { container: erase / inline-size; }
+.erase-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 34px; align-items: start; }
+@container erase (min-width: 860px) { .erase-grid { grid-template-columns: minmax(320px, 2fr) minmax(0, 3fr); column-gap: 48px; } }
+.erase-left, .erase-read { display: grid; gap: 24px; min-width: 0; align-content: start; }
+#erasure-preview .box.file.rd-file { width: 100%; }
+#erasure-preview .box.file.rd-file.f-secret, #erasure-preview .box.file.rd-file.f-guess { width: auto; min-width: 0; justify-self: start; }
+#erasure-preview #er-msg .caveman { font: 400 var(--fs-body)/1.6 var(--mono); overflow-wrap: anywhere; max-width: none; padding: 0; max-height: none; overflow: visible; }
+.erase-level { margin: 0; display: flex; align-items: baseline; gap: 10px; font: 600 var(--fs-label)/1.2 var(--sans); }
+.erase-level b { font: 700 var(--fs-section)/1 var(--sans); color: var(--struck); font-variant-numeric: tabular-nums; }
+.erase-plot { margin: 0; display: grid; gap: 10px; min-width: 0; max-width: 620px; }
+.erase-plot figcaption, .erase-xt { margin: 0; font: 600 var(--fs-label)/1.3 var(--sans); }
+.erase-xt { padding-left: calc(3.1em + 10px); }
+.erase-chart { display: grid; grid-template-columns: 3.1em minmax(0, 1fr); column-gap: 10px; padding: 12px 24px 0 0; }
+.erase-ya { grid-column: 1; grid-row: 1; position: relative; font: 400 var(--fs-label)/1 var(--sans); font-variant-numeric: tabular-nums; }
+.erase-ya span { position: absolute; right: 0; transform: translateY(50%); }
+.erase-area { grid-column: 2; grid-row: 1; position: relative; height: 210px; box-shadow: -2px 2px 0 0 var(--ink); }      /* the two axes: an edge on the left and one below */
+.erase-area svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.erase-area .grid { fill: none; stroke: var(--grid); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.erase-area polyline { fill: none; stroke-width: 3px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+/* each curve's interval: a faint band of its own colour (the owner: "a subtle ~hue here? for the error bars?") */
+.erase-area .band { stroke: none; opacity: .13; }
+.erase-area .band.s-all { fill: var(--accent); }
+.erase-area .band.s-one { fill: var(--secret); }
+.erase-area polyline.s-all { stroke: var(--accent); }
+.erase-area polyline.s-one { stroke: var(--secret); stroke-dasharray: 7 5; }
+.erase-area .guide { position: absolute; left: calc(var(--lv, 0) * 1%); top: 0; bottom: -16px; margin-left: -1px; border-left: 2px dashed var(--line-strong); }
+/* a point of the pooled curve is a square, a point of this statement's curve a diamond; the share shown is filled */
+.erase-area .pt { position: absolute; box-sizing: border-box; width: 11px; height: 11px; margin: 0 0 -5.5px -5.5px; background: var(--paper); border: 2px solid var(--accent); }
+.erase-area .pt.s-one { border-color: var(--secret); transform: rotate(45deg); }
+.erase-area .pt.on { z-index: 1; width: 17px; height: 17px; margin: 0 0 -8.5px -8.5px; background: var(--accent); }
+.erase-area .pt.s-one.on { background: var(--secret); }
+#er-slider { grid-column: 2; grid-row: 2; width: calc(100% + 16px); margin: 12px -8px 0; }
+.erase-xa { grid-column: 2; grid-row: 3; position: relative; height: 1.4em; margin-top: 4px; font: 400 var(--fs-label)/1 var(--sans); font-variant-numeric: tabular-nums; }
+.erase-xa span { position: absolute; top: 0; transform: translateX(-50%); }
+.erase-key { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 7px; font: 400 var(--fs-label)/1.4 var(--sans); }
+.erase-key li { display: grid; grid-template-columns: 36px minmax(0, 1fr); column-gap: 12px; align-items: center; }
+.erase-key .k { position: relative; height: 0; border-top: 3px solid var(--accent); }
+.erase-key .k::after { content: ""; position: absolute; left: 50%; top: -7px; width: 11px; height: 11px; margin-left: -5.5px; background: var(--accent); }
+.erase-key .k.s-one { border-top: 3px dashed var(--secret); }
+.erase-key .k.s-one::after { background: var(--secret); transform: rotate(45deg); }
+.erase-key .k.band { height: 16px; border: 0; background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 22%, var(--paper)) 50%, color-mix(in srgb, var(--secret) 22%, var(--paper)) 50%); }
+.erase-key .k.band::after { content: none; }
+/* the plot can be clicked: a point, or anywhere in it, goes to the nearest share */
+.erase-area { cursor: pointer; }
+.erase-area .pt::after { content: ""; position: absolute; inset: -9px; }
+/* the readings of the share shown: one framed button each, and the button to the next one */
+.erase-step { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; min-width: 0; }
+.erase-step:empty { display: none; }
+.erase-step-lab { font: 600 var(--fs-label)/1.2 var(--sans); }
+.erase-picks { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.erase-picks button { min-width: 40px; padding: 7px 10px 8px; border: 2px solid var(--accent); background: var(--paper); color: var(--ink); font: 700 var(--fs-label)/1 var(--sans); font-variant-numeric: tabular-nums; cursor: pointer; }
+.erase-picks button:hover { background: var(--tint); }
+.erase-picks button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.erase-next { display: inline-flex; align-items: baseline; gap: 12px; padding: 7px 14px 8px; border: 2px solid var(--accent); background: var(--accent); color: #fff; font: 700 var(--fs-label)/1 var(--sans); cursor: pointer; }
+.erase-next:hover { background: var(--ink); border-color: var(--ink); }
+.erase-next span { font-weight: 500; font-variant-numeric: tabular-nums; }
+.erase-count { margin: 0; max-width: 62ch; font: 400 var(--fs-body)/1.45 var(--sans); }
+.erase-key b { font-weight: 700; font-variant-numeric: tabular-nums; }
+.big-stat { font: 400 var(--fs-body)/1.45 var(--sans); }
+.big-stat b { font: 700 var(--fs-title)/1.1 var(--sans); color: var(--accent); font-variant-numeric: tabular-nums; display: block; margin-bottom: 2px; }
+
+/* ---------- Narrower windows */
+@media (max-width: 1240px) {
+  .split-bench, .rail-split { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .split-bench > .bench-list { position: static; max-height: none; border-right: 0; padding-right: 0; }
+  .bench-list .groups, .bench-list .rail-divider, .bench-list .seg { display: none; }
+  .bench-list .pick { display: block; }
+  .rail-split > .rail { display: none; }
+  .rail-inline { display: block; padding: 8px 0 22px 16px; border-left: 3px solid var(--accent); margin: 4px 0 12px; }
+}
+@media (max-width: 900px) {
+  :root { --gap: 38px; }      /* the five type sizes stay as they are: one scale at every width */
+  .rail-toggle { display: inline-block; }
+  .site-layout { grid-template-columns: minmax(0, 1fr); }
+  .section-rail { display: none; position: fixed; z-index: 30; inset: var(--bar-h) auto 0 0; height: auto; align-self: stretch; width: min(245px, 78vw); padding: 14px 12px 20px; background: var(--paper); border-right: 1px solid var(--ink); overflow-y: auto; }
+  .section-rail .rail-divider { display: none; }
+  .rail-open .section-rail { display: flex; }
+  .rail-open .rail-scrim { display: block; position: fixed; z-index: 25; inset: var(--bar-h) 0 0 0; background: rgba(10, 14, 22, 0.45); border: 0; padding: 0; }
+  main#view { padding: 28px 0 80px; }
+  .site-foot { grid-column: 1; padding-left: 0; }
+  .story { --sec-gap: 32px; }
+  /* Play follows its own width, not the window's: its rules are container queries, with Play */
+}
+@media (max-width: 680px) {
+  .leader { grid-template-columns: 52px minmax(0, 1fr) 56px; gap: 2px 10px; padding: 9px 0; }
+  .leader .v { grid-row: 1; grid-column: 3; }
+  .leader .track { grid-row: 2; grid-column: 1 / -1; height: 18px; }
+  .leader .track::before { top: 8px; }
+  .leader .ci { top: 4px; }
+  .leader .dot { top: 2px; }
+  .bar-row, .bar-row.wide-num, .bar-row.mid-num { grid-template-columns: minmax(0, 1fr) auto; }
+  .bar-row.no-num, .bar-row.text-lab { grid-template-columns: minmax(0, 1fr); }
+  .bar-row .lab { grid-column: 1; }
+  .bar-row .num { grid-column: 2; grid-row: 1; align-self: start; }
+  .bar-row .track { grid-column: 1 / -1; height: 18px; }
+  .bar-row .track i.pt { top: 2.5px; }
+  .bar-row .track i.pt.o { top: 0; height: 18px; }
+  .bar-row .track button.pt { top: 0; }
+  .axis-row, .axis-row.no-num, .axis-row.mid-num, .axis-row.text-lab { grid-template-columns: minmax(0, 1fr); }
+  .axis-row .ticks { grid-column: 1; }
+  .rubric > div { grid-template-columns: minmax(0, 1fr); }
+  .reading-list .rd-line, .reading-list > li > details.more > summary { grid-template-columns: max-content minmax(0, 1fr); column-gap: 14px; }
+  .reading-list .rd-guess, .reading-list .rd-note { grid-column: 1 / -1; }
+  .pager { grid-template-columns: minmax(0, 1fr); }
+  .pager .pager-next { text-align: left; grid-column: 1; order: -1; }
+  .file > header .meta { margin-left: 0; flex: 1 0 100%; }
+}
+
+/* ---------- remarkable games: the front page's decoded games (#remarkable, assets/js/remarkable.js). Each game is
+   the video's game scene from the shared reading parts (.rd-scene, .box.file.rd-file, .rd-stamp): the secret,
+   the writer with the message, each reader with its guess. The secrets to pick from are words in a row (.seg). */
+.remark { display: grid; gap: 22px; min-width: 0; }
+.remark > h3, .remark > p { margin: 0; }
+/* the secrets to pick from are plainly buttons with room between them (the owner, 8 December 2026: "make it more clear
+   that these are buttons. THere needs to be a bit of separation."): the video's word cells, the chosen one filled */
+.remark-pick { gap: 10px 10px; }
+.remark-pick button, .remark-pick button[aria-pressed="true"] { padding: 9px 14px 10px; border: 2px solid var(--accent); background: var(--paper); color: var(--ink); font: 600 var(--fs-label)/1.25 var(--sans); text-align: left; overflow-wrap: anywhere; cursor: pointer; }
+.remark-pick button:hover { background: var(--tint); border-color: var(--accent); }
+.remark-pick button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.remark-game { display: grid; gap: 26px; min-width: 0; padding-top: 6px; }
+.remark-top { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; min-width: 0; }
+.remark-top .box.file.rd-file { width: auto; max-width: 100%; }
+.remark-top .box.file.rd-file .say { overflow-wrap: anywhere; }
+.remark-fact, .remark-more { margin: 0; max-width: 62ch; font: 400 var(--fs-body)/1.5 var(--sans); }
+.remark-fact b { font-weight: 700; }
+.remark-writer .rd-files { display: block; }
+.remark-rule { width: 100%; }
+/* explanation.txt stands beside the guess it explains, on its right, in every reading of this block (the owner,
+   8 December 2026: "sorry, explanations should be next to the guess, on the right"); a long guess takes the room that
+   is left and wraps inside its file. Only where the scene is too narrow for both does the envelope go under. */
+.remark-reader .rd-files { display: grid; grid-template-columns: minmax(0, max-content) max-content; column-gap: 30px; row-gap: 0; align-items: start; justify-content: start; }
+.remark-reader .rd-files > .box.file.rd-file.f-guess { min-width: 0; max-width: 100%; }
+.remark-reader .rd-files > .rd-mail { margin-top: 22px; }
+.remark-reader .rd-reader > .box.file.rd-expl { margin-top: 6px; }
+@container rdscene (max-width: 540px) {
+  .remark-reader .rd-files { grid-template-columns: minmax(0, 1fr); }
+  .remark-reader .rd-files > .rd-mail { margin-top: 0; }
+}
+.remark .box.file.rd-file.f-message { width: 100%; }
+.remark .box.file.rd-file .caveman { padding: 0; max-height: none; overflow: visible; }
+
+
+/* ---------- menus: every <select> of the site is drawn by assets/js/select.js, closed as a field (the accent's line
+   under it, an arrow) and open as a flat panel with the accent's frame, never the system's own rounded menu (the
+   owner, 8 December 2026: "the ~drop downs are kinda bad still, they do not match the style." and, of the long list
+   of secrets, "these large pannels still follow a sad defualt"). The open panel is put on the page's top layer by
+   the script (position: fixed, placed at its field), so no scrolling box around the field can cut it. A group of
+   options has its name on an accent band that stays in view while its options scroll. */
+.sel { position: relative; display: block; min-width: 0; }
+.sel-btn { display: flex; align-items: center; justify-content: space-between; gap: 14px; width: 100%; padding: 7px 2px; border: 0; border-bottom: 2px solid var(--accent); background: transparent; font: 400 var(--fs-body)/1.4 var(--sans); color: var(--ink); text-align: left; cursor: pointer; }
+.sel-btn::after { content: ""; flex: none; width: 9px; height: 9px; margin: -6px 5px 0 0; border-right: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(45deg); }
+.sel.open .sel-btn::after { transform: rotate(-135deg); margin-top: 6px; }
+.sel-now { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sel-btn:hover, .sel.open .sel-btn { background: var(--tint); }
+.sel-btn:focus-visible { box-shadow: 0 2px 0 var(--accent); }
+.sel-list { position: fixed; z-index: 60; box-sizing: border-box; width: max-content; overflow: auto; overscroll-behavior: contain; padding: 0; background: var(--paper); border: 2px solid var(--accent); box-shadow: 6px 6px 0 var(--line); font: 400 var(--fs-label)/1.35 var(--sans); color: var(--ink); text-align: left; text-transform: none; letter-spacing: 0; }
+.sel-list[hidden] { display: none; }
+.sel-list:focus, .sel-list:focus-visible { outline: none; box-shadow: 6px 6px 0 var(--line); }
+.sel-opt { padding: 9px 22px 9px 14px; border-left: 4px solid transparent; cursor: pointer; overflow-wrap: anywhere; }
+.sel-opt + .sel-opt { border-top: 1px solid var(--grid); }
+.sel-opt.on { background: var(--tint); border-left-color: var(--line-strong); }
+.sel-opt[aria-selected="true"] { font-weight: 700; color: var(--accent); border-left-color: var(--accent); }
+.sel-opt[aria-disabled="true"] { cursor: default; text-decoration: line-through; }
+.sel-group-name { position: sticky; top: 0; z-index: 1; padding: 8px 22px 8px 18px; background: var(--accent); color: #fff; font-weight: 600; }
+
+/* ---------- the correlates map (#map, assets/js/ratings.js, MAP_VIEWS): the launch kit's rating figure. Every model
+   its own symbol; under the plot the names by developer, each beside its symbol with its top setting; an interval
+   through every point on both axes in its developer's colour; the fitted line in ink with r beside a sample of it.
+   Pointing at a name or a point rings that model and quiets the rest. */
+.map-card { display: grid; gap: 22px; min-width: 0; }
+/* the map's rows: X axis, Y axis, Effort, each a set of framed buttons, the chosen one filled (the owner, 8 December
+   2026: "have a very clear "X axis and Y axis" two rows here") */
+.map-axes { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 10px 18px; align-items: center; }
+.map-axes .ax { font: 700 var(--fs-label)/1.2 var(--sans); }
+.map-axes .opts { display: flex; flex-wrap: wrap; gap: 6px; }
+.map-axes button { padding: 6px 12px 7px; border: 2px solid var(--accent); background: var(--paper); color: var(--ink); font: 600 var(--fs-label)/1.15 var(--sans); cursor: pointer; }
+.map-axes button:hover { background: var(--tint); }
+.map-axes button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.map-chart { display: grid; gap: 12px; min-width: 0; }
+.map-chart > h3, .map-sub { margin: 0; }
+.map-sub { font: 400 var(--fs-body)/1.45 var(--sans); }
+.map-svg { display: block; width: 100%; height: auto; overflow: visible; margin-top: 8px; }
+.map-svg text { font-family: var(--sans); fill: var(--ink); }
+.map-svg .map-fit { stroke: var(--ink); stroke-width: 2.5px; stroke-linecap: round; }
+.map-svg .mb { opacity: .5; }
+.map-svg .mb line { stroke-width: 2px; }
+.map-svg .mp { cursor: pointer; outline: none; }
+.map-svg.has-hl .mp:not(.on) { opacity: .3; }
+.map-svg.has-hl .mb:not(.on) { opacity: .14; }
+.map-svg.has-hl .mb.on { opacity: .95; }
+.map-svg.has-hl .map-fit { opacity: .45; }
+.map-hl { pointer-events: none; }
+.map-hl[hidden] { display: none; }
+.map-hl circle { fill: none; stroke: var(--ink); stroke-width: 2.5px; }
+.map-hl text { font-weight: 700; paint-order: stroke; stroke: var(--paper); stroke-width: 6px; stroke-linejoin: round; }
+/* the models of the map, by developer: in the rail beside the plot on a wide window, under the plot on a narrow one
+   (the owner, 8 December 2026: "move the models on the right rail, make the ~model selection less verbose") */
+.map-names { display: grid; gap: 14px; align-content: start; min-width: 0; }
+.map-names > h3 { margin: 0; }
+.map-names-note { margin: -8px 0 0; font: 400 var(--fs-label)/1.35 var(--sans); }
+.map-names-inline { display: none; padding-top: 18px; border-top: var(--sep-w) solid var(--sep-page); }
+.map-lab { margin: 0; min-width: 0; }
+.map-lab h4 { margin: 0 0 4px; font: 700 var(--fs-label)/1.3 var(--sans); }
+.map-lab .chips { display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.map-lab button { display: inline-flex; align-items: center; gap: 6px; padding: 2px 4px 2px 0; border: 0; background: none; font: 400 var(--fs-label)/1.3 var(--sans); color: var(--ink); text-align: left; cursor: pointer; white-space: nowrap; }
+.map-lab button b { font-weight: 600; }
+.map-lab button:hover, .map-lab button.on, .map-lab button[aria-pressed="true"] { background: var(--tint); }
+.map-lab button[aria-pressed="true"] { box-shadow: inset 0 -2px 0 var(--accent); }
+.map-lab button[aria-pressed="true"] b { font-weight: 700; }
+.map-lab button:focus-visible { background: var(--tint); }
+.map-ints { display: flex; flex-wrap: wrap; gap: 2px 26px; }
+.map-ints p { display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 7px; align-items: center; margin: 0; padding: 2px 0; font: 400 var(--fs-label)/1.3 var(--sans); }
+.map-ints line { stroke: var(--line-strong); stroke-width: 2.5px; }
+/* the chosen model's card, under the plot */
+.map-model { padding-top: 22px; border-top: var(--sep-w) solid var(--sep-page); }
+/* every effort: a line of the developer's colour per model and a dot per effort; the efforts are named on the model
+   pointed at or chosen, and only its interval bars are drawn */
+.map-svg .mt { pointer-events: none; }
+.map-svg .mt polyline { fill: none; stroke-width: 1.8px; stroke-linejoin: round; opacity: .6; }
+.map-svg .mt circle { stroke-width: 2px; }
+.map-svg .mt .ef { display: none; font-weight: 600; fill: var(--ink); stroke: var(--paper); stroke-width: 5px; stroke-linejoin: round; paint-order: stroke; }
+.map-svg.has-hl .mt:not(.on) { opacity: .2; }
+.map-svg .mt.on polyline { opacity: 1; stroke-width: 3px; }
+.map-svg .mt.on .ef { display: inline; }
+.map-svg.every .mb { display: none; }
+.map-svg.every.has-hl .mb.on { display: inline; }
+@media (max-width: 1240px) { .map-names-inline { display: grid; } }

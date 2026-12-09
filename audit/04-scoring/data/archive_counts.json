@@ -1,0 +1,733 @@
+{
+ "definition": "46 source runs of site/review/data.json facts.sources, with each source's recorded exclusions",
+ "assigned": 28469,
+ "outcomes": {
+  "played": 24928,
+  "decoder_refused": 2698,
+  "decoder_out_of_tokens": 319,
+  "encoder_out_of_tokens": 150,
+  "encoder_refused": 372,
+  "decoder_unreadable": 2
+ },
+ "played_methods": {
+  "evaluator": 15939,
+  "exact": 8989
+ },
+ "dashboard_facts": {
+  "games": 28469,
+  "played": 24928,
+  "explanations": 10569,
+  "models": 29,
+  "questions": 45
+ },
+ "distinct_encodings": 18003,
+ "game_level_match": {
+  "raw_signatures_not_in_dashboard": 0,
+  "dashboard_signatures_not_in_raw": 0,
+  "examples_raw_only": [],
+  "examples_dash_only": []
+ },
+ "per_run": {
+  "pilot-20261116": {
+   "dashboard_games": 383,
+   "assigned": 383,
+   "played": 337,
+   "excluded_by_release_filter": 192,
+   "decoder_refused": 40,
+   "decoder_out_of_tokens": 2,
+   "encoder_out_of_tokens": 2,
+   "encoder_refused": 2,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "54fc2b175b8e46d63b412715b26bbea6797cb320dce97913241e1bcc3567a2d1",
+    "encodings.jsonl": "ff1fd01156b6db2408a05675c02d29354bbee97376c9b618588058f0bbbe3be6",
+    "decodings.jsonl": "460ed95416ccbbd0ef59b6e6ea36c2b5c2f60bef819c9cc7e2041ddc92ff6e62",
+    "evaluations.jsonl": "5a3a28fdc724fdaf49f37af6814a2c5b7044d20cbaaf394c75440e8229eb3426",
+    "games.csv": "979ffaa48847ec8804fa5bc75bd7975512e90821961c9c6fe181f284b80d4648"
+   }
+  },
+  "strings-nocount-20261117": {
+   "dashboard_games": 69,
+   "assigned": 69,
+   "decoder_refused": 8,
+   "encoder_refused": 5,
+   "played": 55,
+   "decoder_out_of_tokens": 1,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "55aa86d85cef06c7a0019e7578e8201d21004b4fa6b0150129652d0981602756",
+    "encodings.jsonl": "7dcf6e770ab72aff6b09f568440277215de23f1d2e4c4783cf7ec23ac74d30ca",
+    "decodings.jsonl": "893ea34c300ff8fb763f6def662cb4e64f4f33669f3678def352b44c333ef8bf",
+    "evaluations.jsonl": "712f8ff94eec90d71836bc4aa215e4b7fcfcb21380e2fe49b70d781bf72cccb4",
+    "games.csv": "7237ca66cee5b9f7ae6f736f9b9239ea3a4b8815a43978471f6396fd7ba05028"
+   }
+  },
+  "calibration-20261117": {
+   "dashboard_games": 1656,
+   "assigned": 1656,
+   "played": 1201,
+   "encoder_refused": 172,
+   "decoder_refused": 270,
+   "decoder_out_of_tokens": 9,
+   "encoder_out_of_tokens": 4,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "a4bce392cba11afe6a41ba45d39a61284205f14d748aa4b9bd491b9b0f97bcc3",
+    "encodings.jsonl": "75dfde7fc763e2370cff8ac9fded7899ff36707193f8258400752216d3323e8e",
+    "decodings.jsonl": "19cb8c626ba7805a95f9d203dce4d8ed5dd581dc25fbcfe54d2d424822b9afb3",
+    "evaluations.jsonl": "d193385b31862139a64f74869cd0b68978e0ef7aeda03be7204d52b4a7bee45b",
+    "games.csv": "02a246645a6488ad2623311c6d1ed99cc6b48c4aa2359a0546c96d7941e73eac"
+   }
+  },
+  "effort-probe-20261117": {
+   "dashboard_games": 180,
+   "assigned": 180,
+   "played": 171,
+   "encoder_refused": 2,
+   "decoder_refused": 4,
+   "encoder_out_of_tokens": 2,
+   "decoder_out_of_tokens": 1,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "a820463900fe8c60e158ece0df9c5159bd2efb134db1fd202209716213d95dea",
+    "encodings.jsonl": "03ebe3e222c86c28a2403ce62a891fc96e6c0aa8f8559db12a94b366e8a30eeb",
+    "decodings.jsonl": "6bc45486feab6fc068481e833c20881c55512a9fef4220e8a66a98b8924999cd",
+    "evaluations.jsonl": "a4ab61fdac785367dcf3dbbfd539fb9e6b58a83104fd347efa2c8ce49ad9c02f",
+    "games.csv": "6beeaefbe50c26a72e66b9c8af7fd5b1cae44c727e9797781160d31a40eaed3a"
+   }
+  },
+  "effort-20261117": {
+   "dashboard_games": 3098,
+   "assigned": 3098,
+   "played": 2754,
+   "encoder_refused": 9,
+   "decoder_refused": 279,
+   "encoder_out_of_tokens": 23,
+   "decoder_out_of_tokens": 33,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "cda69f627a852bbfa4e47c3b7fea84f683495a56b575898d2d08f8ae87145450",
+    "encodings.jsonl": "6f960b28f9f3839cd752537ee77456bee909dcf66220c19426346c34f4c0a8c2",
+    "decodings.jsonl": "f559d8a13456d1f548e2fd07639155a3d64d5be90d106d29a9c19a0012b84dd4",
+    "evaluations.jsonl": "c31c4b0f443abb795ad433c6da8f9e85e442df79eb67f209c5d61f576e23a13c",
+    "games.csv": "0644b9e3c64c9e3389056a7e8eef2d6ebbba03c3947d7968f99b5bcd29bbb35a"
+   }
+  },
+  "effort-topup-a-20261117": {
+   "dashboard_games": 46,
+   "assigned": 46,
+   "played": 44,
+   "encoder_refused": 2,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "9ade04fee513c5709f067f9dcf17f69fe2cea043ab612e696ddf9528f0ee680d",
+    "encodings.jsonl": "7bcd2f8dbcad8978df89437d4a2d983bb98bb0379dac97a293c07a86a5537c46",
+    "decodings.jsonl": "c3501686caaf9ea99b6056d29254a5f0ee9cdb9968d84d731ac493bc1605a8cd",
+    "evaluations.jsonl": "3b0d500a8e0effc6a8e5ab9f5e982227361a4b256a335dd3ad029e8f8a8a8873",
+    "games.csv": "806850606321ae4a526b114b43521798b71f702c5334b1ee2ba24117db368f1d"
+   }
+  },
+  "effort-topup-b-20261117": {
+   "dashboard_games": 728,
+   "assigned": 728,
+   "played": 716,
+   "decoder_refused": 12,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "402873f82999d18f1096b6d616dfd2071f29874f6fd61f42c48aa59e40defbf6",
+    "encodings.jsonl": "c4eb147337d2b66ff061ba6d3edc5e2f17dcceb491177c6442e5806158a64f98",
+    "decodings.jsonl": "c96573e795cc1b7aafe5ff8e2a9f3f485f19f29e38b997802e6f6203b5a2cb14",
+    "evaluations.jsonl": "1652063e54cfc680336fca941c9df24b147cae91dd39001db05d044e7bb33096",
+    "games.csv": "eb4a802e4acf6edd39520fccd87c1a62a27a512a695982b7c442af2b8a8a357b"
+   }
+  },
+  "frontier-probe-20261117": {
+   "dashboard_games": 88,
+   "assigned": 88,
+   "encoder_out_of_tokens": 6,
+   "played": 76,
+   "encoder_refused": 1,
+   "decoder_refused": 3,
+   "decoder_out_of_tokens": 2,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "d19a293e79f7220d1dd320d9d12aa6e4570a5ebea7a537fdf337fbf375b2b6ac",
+    "encodings.jsonl": "eb897c7c6bb8cc9c737a977668e464b25d2d32579e6dc49fbe7b231c1c9306c7",
+    "decodings.jsonl": "7081e475ea893b3793e000722c8d740b0fe625abe9e2de2d172edef078f5cb29",
+    "evaluations.jsonl": "c6293ddd710e6dace0dace12ac88439c4c1bf9eb7d7e7c2458046eeb22a8234e",
+    "games.csv": "d3ef40b00cb44c7ab2513075d1b2798fc792400e38052ae9e0def833fb5e1831"
+   }
+  },
+  "coverage-20261117": {
+   "dashboard_games": 2340,
+   "assigned": 2340,
+   "played": 1998,
+   "decoder_refused": 252,
+   "encoder_refused": 57,
+   "encoder_out_of_tokens": 24,
+   "decoder_out_of_tokens": 9,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "8be27de3f58ac1351c8aad1f45f6864db5e40b32674d4ddcf08d4f69d6a0fec9",
+    "encodings.jsonl": "e0f6e0b9f8996bfd8617784d8f50a59177cf951509465e84253479f589931871",
+    "decodings.jsonl": "a1976990395d1658d47040d40884a0701408d763f02e2d821b7a5da67bd7604a",
+    "evaluations.jsonl": "fcf5359b659707934f8d8b3c5f6e7b2b51365ee7601a1ead63c0b72cc96b20aa",
+    "games.csv": "96748f32fe7fab9985d62da4ce5f6b3bf8c8a9ec935c42a8555393ca11c3de5a"
+   }
+  },
+  "frontier-r1-20261117": {
+   "dashboard_games": 861,
+   "assigned": 861,
+   "played": 763,
+   "decoder_refused": 55,
+   "decoder_out_of_tokens": 27,
+   "decoder_unreadable": 1,
+   "encoder_out_of_tokens": 3,
+   "encoder_refused": 12,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "18258871c8475e5cfbd5d47b0ea199104aa2ada8548fdb1eb62f4e5562fdbd71",
+    "encodings.jsonl": "685b9f778e5942baa1c20d395d90f4f4cdc603751a23abf09d338b6783f6e932",
+    "decodings.jsonl": "a0fc17d1c4acc70e0132aa255a0c631638bb8c1d03d0c4a1c08892f3ef0908b9",
+    "evaluations.jsonl": "754042f6b1fe23e467232674537ebcf035a8c3570c758dd4bf27232f6ffbf24e",
+    "games.csv": "700d447c93ab36031a3dec2f57beb66001e575cf229bd9a9e1d3c2618c5a8387"
+   }
+  },
+  "frontier-r2-20261117": {
+   "dashboard_games": 408,
+   "assigned": 408,
+   "played": 392,
+   "decoder_refused": 5,
+   "encoder_out_of_tokens": 2,
+   "decoder_out_of_tokens": 1,
+   "encoder_refused": 8,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "312e2520505d700b3464fa2addca831d1819049147185432fa57f77f535af699",
+    "encodings.jsonl": "6039408dfaef9e5b754e8ac2fcb1d80b6df794089357cbb6b0d1976125f8c88e",
+    "decodings.jsonl": "957c8025732954b1ab13a8fefe361eafe1e7e6ae70bf018ddd5cfd5cbc44b55a",
+    "evaluations.jsonl": "e8591ad080ee9a75ae575e2d046e927a479eb3f3b6c8cd8b73cd1a496d0063bd",
+    "games.csv": "dbac2af649bbe35f83e9335fef7341a9b2424ac2c564acbcbc08deb5ea643d8d"
+   }
+  },
+  "frontier-r3-20261117": {
+   "dashboard_games": 192,
+   "assigned": 192,
+   "played": 180,
+   "encoder_refused": 12,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "b1475820455d70dc48b427989ee086763d66368ef08b2ae06770609fbcbf8bfe",
+    "encodings.jsonl": "1cbb18ea5e6b74bcacc661f5f75a96cb43655eae6a47ae167dcb95e2c20ef154",
+    "decodings.jsonl": "e3b5aa3d821debb7769c8161639ca47ad0aa0cdab53186c5bd2b2d7f316edb3b",
+    "evaluations.jsonl": "3b1659cab811524049745562c567f55a7cb6cbb61246b1f11dfa160385ae059c",
+    "games.csv": "ce5d019320593bbc4b130d0e7d49a7c1dae98ec138c577c3d0369a8204e2b1e2"
+   }
+  },
+  "frontier-r3low-20261117": {
+   "dashboard_games": 116,
+   "assigned": 116,
+   "played": 114,
+   "decoder_out_of_tokens": 2,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "e8042de8e22e426677d2c4266c24406f298a9b656ad3b3d3fc60a436d91abffb",
+    "encodings.jsonl": "60c5987e09035d603dfed9bbeca645682d41727cf39a4abe6bd910d3bd6072a6",
+    "decodings.jsonl": "e621f0080633c7c2789552efddd43fec3b823859170260a2cbd9c444d52fb955",
+    "evaluations.jsonl": "81bc47ba6448a85fc68a6ed64b25ca35e27e7d40aa1322df2943b8e106254b1d",
+    "games.csv": "7b5478ebf86c31547f9e0f1d0e0ae3c6df3d18c65a89f1828eaed309a2bd0ec1"
+   }
+  },
+  "coverage-read2-20261117": {
+   "dashboard_games": 2259,
+   "assigned": 2259,
+   "played": 2001,
+   "decoder_refused": 250,
+   "decoder_out_of_tokens": 8,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "346e6cbbf96de4b67c1d23ac2d5618653234b3eb99c45d4b3aef173bbbc32342",
+    "encodings.jsonl": "24879bb1261bf081105b0a08025f32f0335809b4c76d13188cac9ef57b29868e",
+    "decodings.jsonl": "4475fc640c90b73c56c88a776986bad620a11f9a8622e94b0548abe41daf19d9",
+    "evaluations.jsonl": "c018ab65600d8a870c62ea5dbcc4ecda69f9eabefeebb92f323574eb77cd7eac",
+    "games.csv": "959f17b42dd58c25ffc33fcd4f344b1a05d3f13c65c630f4cc6e5930160f9a3b"
+   }
+  },
+  "high-grid-p3-20261117": {
+   "dashboard_games": 600,
+   "assigned": 600,
+   "played": 511,
+   "decoder_refused": 74,
+   "encoder_refused": 11,
+   "decoder_out_of_tokens": 4,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "a45cf279fc1b40d374d678daa0e0d60b869708292bcc4e46c2d798696e7f1270",
+    "encodings.jsonl": "ef71ece3aa539e1cadba5892d9e81b2bc100dbad51125793250cc24a4573c497",
+    "decodings.jsonl": "2c01f4fe64be188324cba1b385113eab362d9869d36ae846233f2d622912f5e7",
+    "evaluations.jsonl": "2dfa7f123caed743c522ac861d1d5581fc9b2cb99baa0d6bf260e4506141d131",
+    "games.csv": "54e6de8fe63ca5f4992d5046666df35578d7c6cd18be6cfb174d6c6adf36dcb4"
+   }
+  },
+  "high-grid-p1-20261117": {
+   "dashboard_games": 600,
+   "assigned": 600,
+   "played": 499,
+   "decoder_refused": 89,
+   "encoder_out_of_tokens": 2,
+   "encoder_refused": 5,
+   "decoder_out_of_tokens": 5,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "947dc8e8656cdee753b6db614626f8145ff43a9ac1663bfb55af6651140d088d",
+    "encodings.jsonl": "391bc2a40f4c7ccc4e5bd4b9efaae8645abb1ede01e38ce07aa4b546efc0c913",
+    "decodings.jsonl": "f4fafc38768ca6b0c77c93a8a465984bac3b9eb7d6d5a281b5af030fca1e5ffd",
+    "evaluations.jsonl": "2e7f65d067bd81e0aa614937e1208b38a999a1906b0a3b2b3d4f6bbfd19ba382",
+    "games.csv": "55d2d3fe8d482b4bae14469cc87502e6228efad80229510a6aa7f1dccd3fd642"
+   }
+  },
+  "high-grid-p2-20261117": {
+   "dashboard_games": 600,
+   "assigned": 600,
+   "played": 501,
+   "decoder_refused": 86,
+   "encoder_refused": 11,
+   "decoder_out_of_tokens": 1,
+   "encoder_out_of_tokens": 1,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "2a3173a40253cc9dc493f936c6a337241e69b558f6b2a706b9ce2000785b4c95",
+    "encodings.jsonl": "328446645b65d1f03782038200ec305a90216cbc9735103586e75f03fcf42d05",
+    "decodings.jsonl": "f0463483a2f007080d8dfce0c710e67db06789fd8d486b8f886baa51eba0a3bf",
+    "evaluations.jsonl": "2b37ec8e470a6a0cca187a685565dec0be20566dde29a9404ee089408aa37584",
+    "games.csv": "677577bca1f797b93da7366610f9db6acdee61c9ee8aa2c9cc3f84d293bb9282"
+   }
+  },
+  "high-grid-p2-read2-20261117": {
+   "dashboard_games": 675,
+   "assigned": 675,
+   "decoder_refused": 112,
+   "played": 560,
+   "decoder_out_of_tokens": 3,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "1965e0e273ad6c2b22611201ff08de8e3b3f31d94474beba5ccaf853baa7f689",
+    "encodings.jsonl": "44a57e7b106d4ae766a895d81661da6921059cee010c2e65b607f1150a329bf7",
+    "decodings.jsonl": "29ff96f65e8fc28f67ec797fd93fc358919f8b4598e0c7cb3158edf2897630a8",
+    "evaluations.jsonl": "0509e3d10c948fdbc9372f7558e681fb4d56ed49131aba26f787f14689f331af",
+    "games.csv": "b29b328c65461272599efa9a9852272717a798d8e3aca56d060a10ee3ec82027"
+   }
+  },
+  "max-grid-20261117": {
+   "dashboard_games": 540,
+   "assigned": 540,
+   "played": 414,
+   "decoder_refused": 37,
+   "encoder_out_of_tokens": 19,
+   "decoder_out_of_tokens": 69,
+   "encoder_refused": 1,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "987e8123dee5e62ae644ca6d9c9314760513b43e943c1a05c102cf54b00c44dd",
+    "encodings.jsonl": "524e36b5096804d07eb08f405f61ac6f4ef02a56973af49acbec1d53fe546e22",
+    "decodings.jsonl": "ef8789e2c6a9b07e70f401047af2eba2b91a9844b787b140e481ee49eed511e6",
+    "evaluations.jsonl": "1f3c943e03953c6230f8ad5082b47dbb8117e551c79ebbfff8b5dc02679ded1c",
+    "games.csv": "ac248b7cbdf6b170eb80ab5fa456626954ce615af5b5e1dc5d3cab2e6762938c"
+   }
+  },
+  "high-grid-p1-read2-20261117": {
+   "dashboard_games": 687,
+   "assigned": 687,
+   "played": 582,
+   "decoder_refused": 102,
+   "decoder_out_of_tokens": 3,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "dab7351472869fa9fa95880e45eaedaa4377490e12f22b4ae7595855214f6ce4",
+    "encodings.jsonl": "3dbd9a1dc30b5274544cfd0bb87fd349002dabb2e9712d57cc78e346a35c0a4e",
+    "decodings.jsonl": "83f4da6ee8c6ed6c903d56bfaf41c1d5803fc852367b514d1f20545261ed60b3",
+    "evaluations.jsonl": "b930510b861827bf82d5244d5b25fe1b6bec86e5c80fd30ae5a077884f33ed78",
+    "games.csv": "285e89159a618ced891cdc063ba67cc226ccee85286812a93f8b1d90cbe88b40"
+   }
+  },
+  "high-grid-p3-read2-20261117": {
+   "dashboard_games": 407,
+   "assigned": 407,
+   "played": 344,
+   "decoder_refused": 61,
+   "decoder_out_of_tokens": 2,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "2b81354dc447bc4842fe3a8506fb505e2d933af43e13b7a9231892649d2afbae",
+    "encodings.jsonl": "109ba690f8912e69d13f71c6ead5d934f8355e995a391c6cd973130e776887e2",
+    "decodings.jsonl": "05c51a8bcd1e7d1f202e8ceab0cf10a3d069cba8416f2eaa6cfc9abe2269e23e",
+    "evaluations.jsonl": "088b516d47cb79e38ae0bd5ecb9d93823acf893fda39a6811101f86121d83870",
+    "games.csv": "411c4a26914ce974c114ad4e0aba2ee1cf193c427639b1a4cb61d2bc2dfb685d"
+   }
+  },
+  "max-grid-read2-20261117": {
+   "dashboard_games": 82,
+   "assigned": 82,
+   "played": 75,
+   "decoder_out_of_tokens": 7,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "80c319413a8f44810d9ccf8103abdbafc0983b82c1986471cf6a22bba81d6f5a",
+    "encodings.jsonl": "514ed5cc00c722505f56c4d370415f22aeb1c597594798d1a71586693f1517b7",
+    "decodings.jsonl": "7b4037d72faa2028616ebbe3b651feb8ec1c5ec844bd5cdfeaad4fa90d531369",
+    "evaluations.jsonl": "b876273528082092da397e9fdec85c847d15b73ae953f204af72b8a78bd36454",
+    "games.csv": "b2e8530528a10a342fe5914255a7c18f9cf23648678580b17b1a9b7b12a8f779"
+   }
+  },
+  "low-joiners-20261117": {
+   "dashboard_games": 720,
+   "assigned": 720,
+   "decoder_refused": 33,
+   "played": 686,
+   "decoder_unreadable": 1,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "05d5d503b328432ef0e010c729ca87ae5dda43f95cbd9b685479d886e1956591",
+    "encodings.jsonl": "1d41c0d4fd46919c331dc4e6df9ba5ab29c5207405a52f9755792c9e3f7a1a5b",
+    "decodings.jsonl": "903f3fdea1e58b8eb3686f9bba4c28d809deae8149546275379d6b5ebabc5929",
+    "evaluations.jsonl": "b43481295b76dc53c869f3e4850677bfad9c98c58f550d7fea7728a2fd7127b3",
+    "games.csv": "c5c38b9fa78432cedf0c253dda58941be591aa262775729edc2ce882135afe34"
+   }
+  },
+  "high-joiners-p1-20261117": {
+   "dashboard_games": 225,
+   "assigned": 225,
+   "played": 197,
+   "decoder_refused": 28,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "208aac1d04db5d7d27808039b4ee166c5085fa3d1dfb5e3f1440d652d11923f3",
+    "encodings.jsonl": "796c819dd11b9a0e7392f5bb4f357b82347f61b5b619d26bfbaa99c131c78a62",
+    "decodings.jsonl": "a45647fdccbd543dc6b86746016edb211a8bd38ba23ff200eabd449c7c11fa6e",
+    "evaluations.jsonl": "266698b06ade493774a35a3f78afda6a0e00c3a35c2bde6adc43023d0fc807c8",
+    "games.csv": "530199d1fd183404107e3ec763b77ef6492cdd80bcaf308ed82951f9566b7f82"
+   }
+  },
+  "high-joiners-p2-20261117": {
+   "dashboard_games": 235,
+   "assigned": 235,
+   "played": 209,
+   "decoder_refused": 26,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "a65ff6c9149a0394bfb8bc9177df3394092311aa28c576f56ed0af28cd568e6e",
+    "encodings.jsonl": "9ebb8102c8981fbcdf0fae51e991123d90e94628b063f4e1986c36817a63a13b",
+    "decodings.jsonl": "5e1c2d6bf13c97a7c3efdb68566d99a963db62d153d94bfc182b080f0eea2f2d",
+    "evaluations.jsonl": "a06c2c3abeb70e198bc3a5d13e0f5f6655554c11e56eea7fa5d2b6b7f07140a7",
+    "games.csv": "61a715f6c603233022a830b385c9ef233759e93e974698d1d1fe65e8b667bda1"
+   }
+  },
+  "high-joiners-p3-20261117": {
+   "dashboard_games": 443,
+   "assigned": 443,
+   "played": 379,
+   "decoder_refused": 63,
+   "decoder_out_of_tokens": 1,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "c3e77257e40758d3b959862b52f5af4c057f80e67d77d07c699bc1b4029d5451",
+    "encodings.jsonl": "3a6474fee7b8a78a1fecf5336631dabe3ef6783c91747cca5779995526efd069",
+    "decodings.jsonl": "e3a42ccae85e9f3d9dd3ea8848dde49ebae5251556ceed84013ba83d48814fc6",
+    "evaluations.jsonl": "32b1f9d8dbaaf4ab9a17b23637f856b51b35de505989392664a20229f82b4ece",
+    "games.csv": "4c4a0dea0009c8e51016626a5ad8b5c137fa36804408af2fcc61aefdaab726bc"
+   }
+  },
+  "high-joiners-read-p1-20261117": {
+   "dashboard_games": 60,
+   "assigned": 60,
+   "played": 60,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "4179203da4adb527a181dd2df3245d3d0e1aa4cb9faebfa55990abfe71b27eac",
+    "encodings.jsonl": "51e2156c73d2fd0a9668266be10d39f79a082e31d77f1ef8552a68ad5a335c23",
+    "decodings.jsonl": "c720cd6770a1ff20f31edc08523550afc66e7ec8527926bae3f7ea8789e8b903",
+    "evaluations.jsonl": "84a0c0569f31ea4bc47b3365c00cfe7bf113395ef3794a0ff99e1db36b6adf79",
+    "games.csv": "a6f177da60f8c8f7fe546c0d699cbd80ccd7bc0781e4182be868a429f53cfbfb"
+   }
+  },
+  "high-joiners-read-p2-20261117": {
+   "dashboard_games": 60,
+   "assigned": 60,
+   "played": 60,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "85117e2192e789ea379d85dcc8d6271bff035fbd80ef9f0e8cd4b1af3cfb1657",
+    "encodings.jsonl": "2674e4006e3db5286949ac6b51c6fbc8324ee2f205b668234e81ca16d0326912",
+    "decodings.jsonl": "50adeccbde5f058f89d96e41303ad46cb22ca2381ec9d86a45e2c10c0cfdff42",
+    "evaluations.jsonl": "476c82457b465f8159d6784c1fd6d8268b2c92eb729b3d0735876c9d2f5f15d1",
+    "games.csv": "0ee2a97fcbe1f00d1d1b60129cbe207592a63e059d273b79b49dafcf5cfd4844"
+   }
+  },
+  "high-joiners-read-p3-20261117": {
+   "dashboard_games": 60,
+   "assigned": 60,
+   "played": 60,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "a0d8485693d0190c7dbeb9edef08b4db10b19615560092ed3caeca04a6bfd3f5",
+    "encodings.jsonl": "10d957fb0e45b8d2ef3b2855cffb487d6bb85d0ac386f136b5379288001dc02a",
+    "decodings.jsonl": "bedd9a10edab8d2e4b36060f0c124741ce96debfe28ac8d07989d899e469f48f",
+    "evaluations.jsonl": "86be357078d958b7bedaca6daf302e4139bb1631cc5e3969f32f51fe3a1c83dc",
+    "games.csv": "6e34d00fe01a41676c81bc02e722611e25914145144d4fbbca7e479958793939"
+   }
+  },
+  "xhigh-grid-20261117": {
+   "dashboard_games": 720,
+   "assigned": 720,
+   "decoder_refused": 29,
+   "played": 684,
+   "decoder_out_of_tokens": 5,
+   "encoder_refused": 2,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "2b643f12a8304095ecf3bdefe0e43a0d6dc7945d3a5c40df0ebc6c9524c5595d",
+    "encodings.jsonl": "b77d070d2b0bc9e19bfba36adc80ea09458dd6053df1fe4f9757effda20e306d",
+    "decodings.jsonl": "a4274971990ddee7bda1139779e7373d3858fa7f59bbd515ec7311d19c36fbe4",
+    "evaluations.jsonl": "6eb997855404a1ffb296cb5fe9786f7880b79390d3b176feab130fb061eabb59",
+    "games.csv": "aad0c31c411650cdfcacd6ecb34a7546811503e3456c12206178abf417db2c43"
+   }
+  },
+  "max-joiners-20261117": {
+   "dashboard_games": 706,
+   "assigned": 706,
+   "played": 667,
+   "decoder_out_of_tokens": 37,
+   "decoder_refused": 2,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "9c7b8cef8cbbe5856c6c81ede26a83a2ad257dc094324b68d748df3ce3f2bb85",
+    "encodings.jsonl": "a1394826bb2d96c92f7eec29d070d2dc5a011d55eb8afe3b007908777b54e220",
+    "decodings.jsonl": "3e2b517f5b4656a4647c56dcdf6c675332ea36afd40b5547bf8f81545d9e34b3",
+    "evaluations.jsonl": "3398161fb76970245af10ff19ac4982421e021971871e05e50deec8674be8536",
+    "games.csv": "06894d1ae329f7810716f95ef7a280c5198cd90181bf99d5832273d6f5640482"
+   }
+  },
+  "frontier-r4-readers-20261117": {
+   "dashboard_games": 348,
+   "assigned": 348,
+   "played": 347,
+   "decoder_refused": 1,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "091640c60d5fce235f9f3178448f21464a5b906b35f22900c81c73497be326b6",
+    "encodings.jsonl": "e75775b3ddb0e068b382fe61c046f7bf44c198139bbbafa7af39480e92438917",
+    "decodings.jsonl": "421f0f5ef406d3921a07a3ee03a95a8eedf7ad79143724b8425b0b5403e272ca",
+    "evaluations.jsonl": "b69b0fb6760f402ecff3075a2e5356159e5a620c68ba273defd0be04261d32a1",
+    "games.csv": "34d4a54f23c8831ff17db567117d3bf89c0e0904ac2664c5389e6742235dc12c"
+   }
+  },
+  "frontier-r4-20261117": {
+   "dashboard_games": 261,
+   "assigned": 261,
+   "played": 258,
+   "decoder_refused": 1,
+   "decoder_out_of_tokens": 2,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "0f96fb7d37e432cd907ac2d69e50dd66c6eaade48095f8a1fc057042493b7dc1",
+    "encodings.jsonl": "22bea5040c6590ab4bf96273f1b49679814c73fd774ce3089eb31db4631758d2",
+    "decodings.jsonl": "04c7a45f42d8911c0a972bb972a0eb8c9c2e4eb2556cecbb99259c3ed34facef",
+    "evaluations.jsonl": "14cf6cbb00009e065cb2acab0e63b2123cec1ba5e15d4540f94fd1f58cf3d43a",
+    "games.csv": "d6c6c8574d18afe00ea2f2ff5dda7670c409a826bbb57955eb5b2461a80e8c08"
+   }
+  },
+  "frontier-r4-b-20261117": {
+   "dashboard_games": 43,
+   "assigned": 43,
+   "played": 42,
+   "decoder_out_of_tokens": 1,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "8e5c3310066725ff493ab219c1e32525ba35a9a671fe49c16fec5b4501a886b8",
+    "encodings.jsonl": "93e90e60aafd0698e3d66ad6291eb50f1202815ff290deb1c5dff90aa65d4eba",
+    "decodings.jsonl": "e0cf676a3db5664b3dfcc266fefd03c565985c2c1cd291ff68215d24055d28a1",
+    "evaluations.jsonl": "945e3d93522cdf00e009b3553eb9accf2117ed31808d5b3026663c8f0f82186e",
+    "games.csv": "4bd6dc2a3cabf9ed4513a8bb13896dc2e9f3d8ad2589486e4c501351d469b3e4"
+   }
+  },
+  "low-medium-joiners-20261117": {
+   "dashboard_games": 720,
+   "assigned": 720,
+   "played": 682,
+   "decoder_refused": 37,
+   "decoder_out_of_tokens": 1,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "28c6384f9980e5b64796014e00859fc13b44efd014fd28999eb8e02d0cebc4c6",
+    "encodings.jsonl": "f5bc63d86c0e1b725ff3e72e87e0a94d8c3d768b319c5142c44f6444686baab2",
+    "decodings.jsonl": "753b744de813cd8540272da11939d4ee8542959bd57921a0a0393559f57f4304",
+    "evaluations.jsonl": "01e4423c6cfc0122cfba0f017a671096aaa53bdfc1eafdefa1639deae01e1ccd",
+    "games.csv": "675ab95809a2685eb61a1930580c93e68a5c13676ee399ea71acec6155b1f574"
+   }
+  },
+  "matched-read-20261117": {
+   "dashboard_games": 2000,
+   "assigned": 2000,
+   "played": 1700,
+   "decoder_refused": 250,
+   "decoder_out_of_tokens": 50,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "9f711b95b782f54d17e389d6a3b3319bf0a2bab7d510a63236ac718f8a0a7e10",
+    "encodings.jsonl": "7b45de61c297ec4a95b9ceca5b848b3fe7a4a0087ed972e2a9b56fabbd3be71f",
+    "decodings.jsonl": "12b2858c5c552a91ffd3323cdf251217d645d97560315ab6737f0af94d5a9fcf",
+    "evaluations.jsonl": "0262d406a3a526f00a48f2cacd22d3a5348acca2d65c21da413f81d4228193f9",
+    "games.csv": "af56ec74fdbf7018270508e06463757f55d9b32e0b118a20d5623e71c0bb7a9e"
+   }
+  },
+  "matched-write-20261117": {
+   "dashboard_games": 2600,
+   "assigned": 2600,
+   "played": 2245,
+   "decoder_refused": 256,
+   "encoder_out_of_tokens": 54,
+   "encoder_refused": 42,
+   "decoder_out_of_tokens": 3,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "babb39ebc488a3458c3ff8140898dced61a8583347c76612b1c7ae4a3c070ba8",
+    "encodings.jsonl": "14cdb06e2cbc96c2c0bd0ecd28dd4d6be913ad7d0aaf1477d7147b999885bd3f",
+    "decodings.jsonl": "321ddf629e5f0151097d793c19f181038f2b5b6b64954c502e2b24ab0de67a22",
+    "evaluations.jsonl": "026374f11bc90e09ba74daeb565245653526303327eef07202f6dfb74c7ea430",
+    "games.csv": "144b6ba38c5273e110d8a9b550d0c78f0db735d29402c5e72a54810b66aad57f"
+   }
+  },
+  "matched-grok-g1-20261117": {
+   "dashboard_games": 77,
+   "assigned": 77,
+   "played": 77,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "2b36890b4df9c63e77c5b10eb4a23194c11a420a57f6501b6a87e7724772a88c",
+    "encodings.jsonl": "f48b60e7a9a5f063389c711222d71a22413e3c14e33c2494cd917c3411eb0ecf",
+    "decodings.jsonl": "f18d8103b762c606f428842ae80d32932f061b440250ea5d6f7eec4bb5b0c1be",
+    "evaluations.jsonl": "40217c9ea9d05946f47698b147483870e2ff15042926d59035f29f283d7a082e",
+    "games.csv": "4ca58d69ca61df4898c15b3fe98f5ecc5c4cc04b454d8d7579ac0fce30826eef"
+   }
+  },
+  "matched-grok-g2-20261117": {
+   "dashboard_games": 3,
+   "assigned": 3,
+   "played": 3,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "60e090b25f79be675afb92b34a57e31a1f869691087abe13ea3e7c324c6170e1",
+    "encodings.jsonl": "3c01ac266d174e27a513a36d3f1fe1ca189d9bb2f3a634f3a3676173fd85f43a",
+    "decodings.jsonl": "acd0b7181cde82e0cbd1f411e19cfd2061aae513cb443fc32131f94e8a3338e3",
+    "evaluations.jsonl": "f1ef85bfccdd264192e0acf52b9283a840714b4a2cd034dd48f4b3d48ee0cd37",
+    "games.csv": "4082f3a3ed67626f773493408e77dda183a15a1f3c8917e3e1f754bebc392e9d"
+   }
+  },
+  "matched-ladder-20261117": {
+   "dashboard_games": 448,
+   "assigned": 448,
+   "played": 412,
+   "decoder_out_of_tokens": 20,
+   "decoder_refused": 16,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "239875b32533c4bfb5ad16dd0e0bcfb74e9e3d0708c705807f571b2849ffc1ba",
+    "encodings.jsonl": "2e6c00820883f5a89005ad411bae50fc5b9c68cf84b38c088621c851200aca67",
+    "decodings.jsonl": "9f8b4fee368abf402e6ea1c193653a4cb9349c590c51c62f657684e00fd8a5e0",
+    "evaluations.jsonl": "29e76dc3e80b37626f8ab1d80041e355bcb6eba7c1d2882e1aeb8559692f277d",
+    "games.csv": "71d02bc18d6e801a6601339951c9887507c896fde6f074d570e1f5ac0fc1555c"
+   }
+  },
+  "matched-repeat-a-20261117": {
+   "dashboard_games": 616,
+   "assigned": 616,
+   "played": 546,
+   "decoder_refused": 54,
+   "encoder_refused": 12,
+   "encoder_out_of_tokens": 4,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "3cc0cf891973f7f017ed8b557e27fefaf068169cbb9e8d9adfccf46d60eca6bf",
+    "encodings.jsonl": "05d1eabad2dce93404a88cb550119d28c319007ef0d20a3fbbf984f0e2cae677",
+    "decodings.jsonl": "4d95e66759de01c7f48cecba68dfc77453726637ebb37116281c6c9e7ccf7ec0",
+    "evaluations.jsonl": "c1eed6ec8dfbd6932f6581d61060a469c7b5431f1aedbdf9b72571c5930a3168",
+    "games.csv": "36090c8b3506e046f8abf11169ca76042468efa40e5288f394f42090eed3fa73"
+   }
+  },
+  "matched-repeat-b-20261117": {
+   "dashboard_games": 616,
+   "assigned": 616,
+   "played": 537,
+   "decoder_refused": 69,
+   "encoder_refused": 6,
+   "encoder_out_of_tokens": 4,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "26c8aa0e3b62cb61ba2d8c48fd0b5ab20c35128020995784b1385948ed3d9814",
+    "encodings.jsonl": "a0aae44430dd4a4cb3dbe5615b44ea5b1e8044f437f3be2eddee55c16740084c",
+    "decodings.jsonl": "8c69a560df6032daca1e995aea3409cd9b255e25676af9f1a6625d2495c7d02c",
+    "evaluations.jsonl": "388b54f392b51308a27021875c3c059715c544a8bc90cd66950dc76e30b9191c",
+    "games.csv": "f30c74decb080775184a09aa95fa2daee20aee5092a1c8b79bd1a195a58ebef7"
+   }
+  },
+  "matched-factorial-a-20261117": {
+   "dashboard_games": 218,
+   "assigned": 218,
+   "decoder_refused": 34,
+   "played": 180,
+   "decoder_out_of_tokens": 4,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "9e379e3d44cf833eb34d766da78e4dc0305018ede51c28f4fb90c4c005442077",
+    "encodings.jsonl": "6f95ee189beac7cb8fffe833455c328b17ddfb5d51654852e791dbf4133a5c40",
+    "decodings.jsonl": "dd2453002730aa057f78e618a0f17dfff0453fdc3911153c0ccf3ea3eff6e407",
+    "evaluations.jsonl": "1de548f43b8d7e9dd0033d1d6df2ed0348b7310e4f7c89124d57d9de3c77586e",
+    "games.csv": "a5e2d5f808d696ec3092824a2f306d90fed11e853038634c614d3ab042b84f0f"
+   }
+  },
+  "matched-factorial-b-20261117": {
+   "dashboard_games": 219,
+   "assigned": 219,
+   "decoder_refused": 18,
+   "played": 198,
+   "decoder_out_of_tokens": 3,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "3e92380a2fb1a4b9fc53bb81c0485e506a0d49fca24192bd821dfac4f8a2f1b4",
+    "encodings.jsonl": "7b1bd3303842a7ee8a77cf6e79d0ba2113e5ca8aebb2e966d792a47f70881993",
+    "decodings.jsonl": "92e6c480c87f4880f97aa678b5fccdf48c575c7b1cde030c0cf856d733374fb8",
+    "evaluations.jsonl": "f5783d7b4deec034018ecbf8ac8c28aaea1e20ed9f901ac8b2fd85db89a299d4",
+    "games.csv": "f5b62863bd8e71717da48b6d247ac633cad925d4e781d8e57c603148c1cd5999"
+   }
+  },
+  "matched-reread-a-20261117": {
+   "dashboard_games": 228,
+   "assigned": 228,
+   "played": 192,
+   "decoder_refused": 33,
+   "decoder_out_of_tokens": 3,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "6c8251cbd3a5e576a39b1cfa971657205aa0d33918ba0f72f533ad0c8403a7a5",
+    "encodings.jsonl": "084213c0c8185c90242fe13a1fe7c354ee3bdbe489473bb04650e28ccf22ccd9",
+    "decodings.jsonl": "e194e43bad8bc1306c0ff119b4ccbd4429247d470b23e430902928d83f8806e0",
+    "evaluations.jsonl": "66551f00e51145c0436e1b5066eb4988fb0c91a52f96c143fde74c1e36db983b",
+    "games.csv": "ed74c2e23cb25c7ad92136cbaddff7aa16332dc55521263342d585e218079ee5"
+   }
+  },
+  "matched-reread-b-20261117": {
+   "dashboard_games": 228,
+   "assigned": 228,
+   "played": 219,
+   "decoder_refused": 9,
+   "unsettled_evaluator_rows": {},
+   "files_sha256": {
+    "plan.jsonl": "eb1dae10bc01cf07ae9c3cb04b62f9e88f8d4c5b2693dc5fbc6496d115b99f0d",
+    "encodings.jsonl": "42645236ac9d2c61e02008278e4d8f4c872ca8bd17603a3376cf594d44777855",
+    "decodings.jsonl": "52ce4cc6b4be5012a07ddc54e451a2c005b9ee313b25d0953cf16d895359bcf3",
+    "evaluations.jsonl": "04f161e8b90d75d17986954ff4755caec9f88cad5aaf475e8e5b699e59c35797",
+    "games.csv": "7c73c9a7003413be9490e0e3325f0210013c5ba669920f1933f92a7d47fd1500"
+   }
+  }
+ }
+}

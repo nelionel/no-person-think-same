@@ -1,0 +1,1154 @@
+{
+ "n_cases": 45,
+ "receipt_files": {
+  "decoder": 45,
+  "evaluator": 35
+ },
+ "all_one_decoder_receipt": true,
+ "all_accepted": true,
+ "http_attempts": {
+  "1": 45
+ },
+ "earlier_replies_total": 0,
+ "req_reasoning": {
+  "{\"effort\": \"none\"}": 45
+ },
+ "req_max_tokens": {
+  "8192": 45
+ },
+ "req_provider": {
+  "{\"allow_fallbacks\": false, \"only\": [\"alibaba\"], \"require_parameters\": true}": 45
+ },
+ "req_response_format": {
+  "{\"type\": \"json_object\"}": 45
+ },
+ "req_temperature": {
+  "None": 45
+ },
+ "model_returned": {
+  "moonshotai/kimi-k3.1-pro": 45
+ },
+ "provider": {
+  "Alibaba": 45
+ },
+ "finish_reason": {
+  "stop": 45
+ },
+ "native_finish_reason": {
+  "stop": 45
+ },
+ "reasoning_tokens_usage_raw": {
+  "0": 45
+ },
+ "msg_reasoning_value": {
+  "null": 45
+ },
+ "msg_keys": {
+  "content,reasoning,refusal,role": 45
+ },
+ "any_reasoning_details": 0,
+ "any_reasoning_content": 0,
+ "guess_first": 45,
+ "json_keys": {
+  "guess|reasoning": 45
+ },
+ "chars_before_json": {
+  "0": 45
+ },
+ "prompt_hash_matches": 45,
+ "completion_tokens": {
+  "min": 206,
+  "median": 383,
+  "max": 669,
+  "sum": 17789
+ },
+ "content_chars": {
+  "min": 981,
+  "median": 1762,
+  "max": 2919
+ },
+ "explanation_chars": {
+  "min": 933,
+  "median": 1662,
+  "max": 2662
+ },
+ "guess_chars": {
+  "min": 4,
+  "median": 24,
+  "max": 249
+ },
+ "chars_per_completion_token": {
+  "median": 4.649,
+  "min": 2.919,
+  "max": 5.185
+ },
+ "latency_s": {
+  "min": 6.945,
+  "median": 11.425,
+  "max": 19.08
+ },
+ "completion_tokens_per_s": {
+  "median": 33.84,
+  "min": 21.84,
+  "max": 39.91
+ },
+ "grade_counts": {
+  "0.0": 8,
+  "0.5": 8,
+  "1.0": 4,
+  "1.5": 4,
+  "2.0": 5,
+  "2.5": 2,
+  "3.0": 14
+ },
+ "full": 14,
+ "zero": 8,
+ "partial": 23,
+ "mean": 1.5777777777777777,
+ "grade_methods": {
+  "evaluator": 35,
+  "exact": 10
+ },
+ "strings": {
+  "H1": 0.5,
+  "H2": 0.0,
+  "H3": 0.0
+ },
+ "history_mean_counts": {
+  "3.0": 44,
+  "2.5": 1
+ },
+ "pearson_low": -0.6342349143951577,
+ "spearman_low": -0.598128558312372,
+ "pearson_high": -0.5748106615858533,
+ "spearman_high": -0.5701856579171688,
+ "published_grade_mismatch": [],
+ "kimi_depth_grade_mismatch": [],
+ "recorded_utc_range": [
+  "2026-11-25T06:03:23.555030+00:00",
+  "2026-11-25T06:04:08.522360+00:00"
+ ],
+ "plan_created_utc": "2026-11-25T05:07:45.186784+00:00",
+ "kimi_reasoning_calls_in_runs": [
+  {
+   "provider": "AkashML",
+   "effort": "high",
+   "role": "decoder",
+   "calls": 2,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 61.51,
+   "median_latency_s": 180.62,
+   "median_visible_chars_per_visible_token": 4.999,
+   "median_all_chars_per_completion_token": 4.235
+  },
+  {
+   "provider": "AkashML",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 10,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 56.42,
+   "median_latency_s": 26.7,
+   "median_visible_chars_per_visible_token": 4.785,
+   "median_all_chars_per_completion_token": 4.442
+  },
+  {
+   "provider": "AkashML",
+   "effort": "low",
+   "role": "encoder",
+   "calls": 6,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 48.88,
+   "median_latency_s": 31.27,
+   "median_visible_chars_per_visible_token": 4.39,
+   "median_all_chars_per_completion_token": 4.302
+  },
+  {
+   "provider": "AkashML",
+   "effort": "max",
+   "role": "decoder",
+   "calls": 1,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 158.05,
+   "median_latency_s": 84.44,
+   "median_visible_chars_per_visible_token": 4.839,
+   "median_all_chars_per_completion_token": 4.267
+  },
+  {
+   "provider": "Decart",
+   "effort": "high",
+   "role": "decoder",
+   "calls": 6,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 93.19,
+   "median_latency_s": 66.59,
+   "median_visible_chars_per_visible_token": 4.767,
+   "median_all_chars_per_completion_token": 4.363
+  },
+  {
+   "provider": "Decart",
+   "effort": "high",
+   "role": "encoder",
+   "calls": 7,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 57.8,
+   "median_latency_s": 45.69,
+   "median_visible_chars_per_visible_token": 4.312,
+   "median_all_chars_per_completion_token": 4.278
+  },
+  {
+   "provider": "Decart",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 21,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 65.51,
+   "median_latency_s": 18.48,
+   "median_visible_chars_per_visible_token": 4.71,
+   "median_all_chars_per_completion_token": 4.274
+  },
+  {
+   "provider": "Decart",
+   "effort": "low",
+   "role": "encoder",
+   "calls": 15,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 67.58,
+   "median_latency_s": 17.81,
+   "median_visible_chars_per_visible_token": 4.133,
+   "median_all_chars_per_completion_token": 4.233
+  },
+  {
+   "provider": "Decart",
+   "effort": "max",
+   "role": "decoder",
+   "calls": 3,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 84.78,
+   "median_latency_s": 279.25,
+   "median_visible_chars_per_visible_token": 4.906,
+   "median_all_chars_per_completion_token": 4.147
+  },
+  {
+   "provider": "Decart",
+   "effort": "max",
+   "role": "encoder",
+   "calls": 5,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 56.76,
+   "median_latency_s": 75.33,
+   "median_visible_chars_per_visible_token": 3.906,
+   "median_all_chars_per_completion_token": 4.217
+  },
+  {
+   "provider": "DeepInfra",
+   "effort": "high",
+   "role": "encoder",
+   "calls": 2,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 57.24,
+   "median_latency_s": 57.83,
+   "median_visible_chars_per_visible_token": 4.078,
+   "median_all_chars_per_completion_token": 4.189
+  },
+  {
+   "provider": "DeepInfra",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 6,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 63.44,
+   "median_latency_s": 17.22,
+   "median_visible_chars_per_visible_token": 4.589,
+   "median_all_chars_per_completion_token": 4.282
+  },
+  {
+   "provider": "DeepInfra",
+   "effort": "low",
+   "role": "encoder",
+   "calls": 2,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 53.97,
+   "median_latency_s": 15.32,
+   "median_visible_chars_per_visible_token": 4.068,
+   "median_all_chars_per_completion_token": 4.168
+  },
+  {
+   "provider": "DigitalOcean",
+   "effort": "high",
+   "role": "decoder",
+   "calls": 27,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 232.45,
+   "median_latency_s": 17.08,
+   "median_visible_chars_per_visible_token": 4.693,
+   "median_all_chars_per_completion_token": 4.304
+  },
+  {
+   "provider": "DigitalOcean",
+   "effort": "high",
+   "role": "encoder",
+   "calls": 20,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 157.59,
+   "median_latency_s": 13.85,
+   "median_visible_chars_per_visible_token": 4.078,
+   "median_all_chars_per_completion_token": 4.311
+  },
+  {
+   "provider": "DigitalOcean",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 45,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 149.51,
+   "median_latency_s": 8.23,
+   "median_visible_chars_per_visible_token": 4.546,
+   "median_all_chars_per_completion_token": 4.301
+  },
+  {
+   "provider": "DigitalOcean",
+   "effort": "low",
+   "role": "encoder",
+   "calls": 25,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 125.43,
+   "median_latency_s": 7.38,
+   "median_visible_chars_per_visible_token": 3.881,
+   "median_all_chars_per_completion_token": 4.275
+  },
+  {
+   "provider": "DigitalOcean",
+   "effort": "max",
+   "role": "decoder",
+   "calls": 10,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 230.5,
+   "median_latency_s": 28.91,
+   "median_visible_chars_per_visible_token": 4.81,
+   "median_all_chars_per_completion_token": 4.501
+  },
+  {
+   "provider": "DigitalOcean",
+   "effort": "max",
+   "role": "encoder",
+   "calls": 17,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 175.56,
+   "median_latency_s": 32.84,
+   "median_visible_chars_per_visible_token": 4.017,
+   "median_all_chars_per_completion_token": 4.269
+  },
+  {
+   "provider": "Fireworks",
+   "effort": "high",
+   "role": "decoder",
+   "calls": 11,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 78.85,
+   "median_latency_s": 82.57,
+   "median_visible_chars_per_visible_token": 4.802,
+   "median_all_chars_per_completion_token": 4.391
+  },
+  {
+   "provider": "Fireworks",
+   "effort": "high",
+   "role": "encoder",
+   "calls": 14,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 70.97,
+   "median_latency_s": 35.1,
+   "median_visible_chars_per_visible_token": 4.033,
+   "median_all_chars_per_completion_token": 4.303
+  },
+  {
+   "provider": "Fireworks",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 31,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 73.06,
+   "median_latency_s": 14.51,
+   "median_visible_chars_per_visible_token": 4.608,
+   "median_all_chars_per_completion_token": 4.345
+  },
+  {
+   "provider": "Fireworks",
+   "effort": "low",
+   "role": "encoder",
+   "calls": 10,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 67.27,
+   "median_latency_s": 17.24,
+   "median_visible_chars_per_visible_token": 3.949,
+   "median_all_chars_per_completion_token": 4.307
+  },
+  {
+   "provider": "Fireworks",
+   "effort": "max",
+   "role": "decoder",
+   "calls": 3,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 70.98,
+   "median_latency_s": 281.69,
+   "median_visible_chars_per_visible_token": 4.783,
+   "median_all_chars_per_completion_token": 4.223
+  },
+  {
+   "provider": "Fireworks",
+   "effort": "max",
+   "role": "encoder",
+   "calls": 4,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 72.49,
+   "median_latency_s": 93.94,
+   "median_visible_chars_per_visible_token": 4.17,
+   "median_all_chars_per_completion_token": 4.322
+  },
+  {
+   "provider": "InferenceNet",
+   "effort": "high",
+   "role": "decoder",
+   "calls": 37,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 160.71,
+   "median_latency_s": 24.57,
+   "median_visible_chars_per_visible_token": 4.76,
+   "median_all_chars_per_completion_token": 4.395
+  },
+  {
+   "provider": "InferenceNet",
+   "effort": "high",
+   "role": "encoder",
+   "calls": 25,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 145.52,
+   "median_latency_s": 19.9,
+   "median_visible_chars_per_visible_token": 4.27,
+   "median_all_chars_per_completion_token": 4.314
+  },
+  {
+   "provider": "InferenceNet",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 57,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 145.43,
+   "median_latency_s": 12.38,
+   "median_visible_chars_per_visible_token": 4.746,
+   "median_all_chars_per_completion_token": 4.394
+  },
+  {
+   "provider": "InferenceNet",
+   "effort": "low",
+   "role": "encoder",
+   "calls": 29,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 151.64,
+   "median_latency_s": 6.95,
+   "median_visible_chars_per_visible_token": 4.315,
+   "median_all_chars_per_completion_token": 4.312
+  },
+  {
+   "provider": "InferenceNet",
+   "effort": "max",
+   "role": "decoder",
+   "calls": 27,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 143.93,
+   "median_latency_s": 68.61,
+   "median_visible_chars_per_visible_token": 4.851,
+   "median_all_chars_per_completion_token": 4.323
+  },
+  {
+   "provider": "InferenceNet",
+   "effort": "max",
+   "role": "encoder",
+   "calls": 13,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 158.91,
+   "median_latency_s": 29.61,
+   "median_visible_chars_per_visible_token": 4.354,
+   "median_all_chars_per_completion_token": 4.347
+  },
+  {
+   "provider": "Modal",
+   "effort": "high",
+   "role": "decoder",
+   "calls": 26,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 104.61,
+   "median_latency_s": 43.82,
+   "median_visible_chars_per_visible_token": 4.908,
+   "median_all_chars_per_completion_token": 4.356
+  },
+  {
+   "provider": "Modal",
+   "effort": "high",
+   "role": "encoder",
+   "calls": 16,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 78.77,
+   "median_latency_s": 28.11,
+   "median_visible_chars_per_visible_token": 4.194,
+   "median_all_chars_per_completion_token": 4.306
+  },
+  {
+   "provider": "Modal",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 59,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 93.57,
+   "median_latency_s": 15.21,
+   "median_visible_chars_per_visible_token": 4.785,
+   "median_all_chars_per_completion_token": 4.369
+  },
+  {
+   "provider": "Modal",
+   "effort": "low",
+   "role": "encoder",
+   "calls": 23,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 65.97,
+   "median_latency_s": 14.33,
+   "median_visible_chars_per_visible_token": 4.289,
+   "median_all_chars_per_completion_token": 4.275
+  },
+  {
+   "provider": "Modal",
+   "effort": "max",
+   "role": "decoder",
+   "calls": 18,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 94.49,
+   "median_latency_s": 79.36,
+   "median_visible_chars_per_visible_token": 4.836,
+   "median_all_chars_per_completion_token": 4.441
+  },
+  {
+   "provider": "Modal",
+   "effort": "max",
+   "role": "encoder",
+   "calls": 8,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 87.1,
+   "median_latency_s": 61.35,
+   "median_visible_chars_per_visible_token": 4.358,
+   "median_all_chars_per_completion_token": 4.34
+  },
+  {
+   "provider": "Moonshot AI",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 3,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 55.2,
+   "median_latency_s": 32.57,
+   "median_visible_chars_per_visible_token": 4.705,
+   "median_all_chars_per_completion_token": 4.296
+  },
+  {
+   "provider": "Morph",
+   "effort": "high",
+   "role": "decoder",
+   "calls": 1,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 57.95,
+   "median_latency_s": 67.19,
+   "median_visible_chars_per_visible_token": 4.838,
+   "median_all_chars_per_completion_token": 4.076
+  },
+  {
+   "provider": "Morph",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 2,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 60.25,
+   "median_latency_s": 36.1,
+   "median_visible_chars_per_visible_token": 4.598,
+   "median_all_chars_per_completion_token": 4.069
+  },
+  {
+   "provider": "Morph",
+   "effort": "low",
+   "role": "encoder",
+   "calls": 3,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 54.89,
+   "median_latency_s": 66.52,
+   "median_visible_chars_per_visible_token": 4.37,
+   "median_all_chars_per_completion_token": 4.282
+  },
+  {
+   "provider": "Nebius",
+   "effort": "high",
+   "role": "decoder",
+   "calls": 7,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 78.11,
+   "median_latency_s": 74.0,
+   "median_visible_chars_per_visible_token": 4.758,
+   "median_all_chars_per_completion_token": 4.216
+  },
+  {
+   "provider": "Nebius",
+   "effort": "high",
+   "role": "encoder",
+   "calls": 4,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 87.92,
+   "median_latency_s": 24.03,
+   "median_visible_chars_per_visible_token": 4.24,
+   "median_all_chars_per_completion_token": 4.257
+  },
+  {
+   "provider": "Nebius",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 23,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 74.85,
+   "median_latency_s": 12.02,
+   "median_visible_chars_per_visible_token": 4.716,
+   "median_all_chars_per_completion_token": 4.436
+  },
+  {
+   "provider": "Nebius",
+   "effort": "low",
+   "role": "encoder",
+   "calls": 2,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 128.68,
+   "median_latency_s": 11.01,
+   "median_visible_chars_per_visible_token": 4.048,
+   "median_all_chars_per_completion_token": 4.113
+  },
+  {
+   "provider": "Nebius",
+   "effort": "max",
+   "role": "decoder",
+   "calls": 2,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 166.68,
+   "median_latency_s": 20.26,
+   "median_visible_chars_per_visible_token": 4.736,
+   "median_all_chars_per_completion_token": 4.488
+  },
+  {
+   "provider": "Parasail",
+   "effort": "high",
+   "role": "decoder",
+   "calls": 12,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 106.63,
+   "median_latency_s": 73.48,
+   "median_visible_chars_per_visible_token": 4.916,
+   "median_all_chars_per_completion_token": 4.174
+  },
+  {
+   "provider": "Parasail",
+   "effort": "high",
+   "role": "encoder",
+   "calls": 10,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 69.08,
+   "median_latency_s": 51.52,
+   "median_visible_chars_per_visible_token": 4.316,
+   "median_all_chars_per_completion_token": 4.286
+  },
+  {
+   "provider": "Parasail",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 20,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 59.33,
+   "median_latency_s": 18.12,
+   "median_visible_chars_per_visible_token": 4.757,
+   "median_all_chars_per_completion_token": 4.437
+  },
+  {
+   "provider": "Parasail",
+   "effort": "low",
+   "role": "encoder",
+   "calls": 10,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 151.49,
+   "median_latency_s": 5.99,
+   "median_visible_chars_per_visible_token": 4.22,
+   "median_all_chars_per_completion_token": 4.272
+  },
+  {
+   "provider": "Parasail",
+   "effort": "max",
+   "role": "decoder",
+   "calls": 19,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 101.19,
+   "median_latency_s": 86.02,
+   "median_visible_chars_per_visible_token": 5.089,
+   "median_all_chars_per_completion_token": 4.474
+  },
+  {
+   "provider": "Parasail",
+   "effort": "max",
+   "role": "encoder",
+   "calls": 12,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 156.94,
+   "median_latency_s": 37.19,
+   "median_visible_chars_per_visible_token": 4.381,
+   "median_all_chars_per_completion_token": 4.344
+  },
+  {
+   "provider": "PrimaLabs",
+   "effort": "high",
+   "role": "decoder",
+   "calls": 16,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 140.69,
+   "median_latency_s": 16.76,
+   "median_visible_chars_per_visible_token": 4.906,
+   "median_all_chars_per_completion_token": 4.422
+  },
+  {
+   "provider": "PrimaLabs",
+   "effort": "high",
+   "role": "encoder",
+   "calls": 3,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 213.46,
+   "median_latency_s": 12.51,
+   "median_visible_chars_per_visible_token": 4.236,
+   "median_all_chars_per_completion_token": 4.221
+  },
+  {
+   "provider": "PrimaLabs",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 27,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 129.39,
+   "median_latency_s": 8.48,
+   "median_visible_chars_per_visible_token": 4.782,
+   "median_all_chars_per_completion_token": 4.396
+  },
+  {
+   "provider": "PrimaLabs",
+   "effort": "low",
+   "role": "encoder",
+   "calls": 10,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 136.97,
+   "median_latency_s": 7.38,
+   "median_visible_chars_per_visible_token": 4.154,
+   "median_all_chars_per_completion_token": 4.311
+  },
+  {
+   "provider": "PrimaLabs",
+   "effort": "max",
+   "role": "decoder",
+   "calls": 1,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 124.55,
+   "median_latency_s": 382.48,
+   "median_visible_chars_per_visible_token": 3.343,
+   "median_all_chars_per_completion_token": 3.062
+  },
+  {
+   "provider": "PrimaLabs",
+   "effort": "max",
+   "role": "encoder",
+   "calls": 3,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 195.32,
+   "median_latency_s": 46.46,
+   "median_visible_chars_per_visible_token": 4.298,
+   "median_all_chars_per_completion_token": 4.308
+  },
+  {
+   "provider": "Relace",
+   "effort": "high",
+   "role": "decoder",
+   "calls": 12,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 123.38,
+   "median_latency_s": 55.77,
+   "median_visible_chars_per_visible_token": 4.09,
+   "median_all_chars_per_completion_token": 4.23
+  },
+  {
+   "provider": "Relace",
+   "effort": "high",
+   "role": "encoder",
+   "calls": 5,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 114.49,
+   "median_latency_s": 30.7,
+   "median_visible_chars_per_visible_token": 25.188,
+   "median_all_chars_per_completion_token": 4.338
+  },
+  {
+   "provider": "Relace",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 18,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 79.45,
+   "median_latency_s": 14.88,
+   "median_visible_chars_per_visible_token": 5.03,
+   "median_all_chars_per_completion_token": 4.345
+  },
+  {
+   "provider": "Relace",
+   "effort": "low",
+   "role": "encoder",
+   "calls": 9,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 47.59,
+   "median_latency_s": 21.2,
+   "median_visible_chars_per_visible_token": 6.239,
+   "median_all_chars_per_completion_token": 4.294
+  },
+  {
+   "provider": "Relace",
+   "effort": "max",
+   "role": "decoder",
+   "calls": 7,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 94.35,
+   "median_latency_s": 108.48,
+   "median_visible_chars_per_visible_token": 6.564,
+   "median_all_chars_per_completion_token": 4.289
+  },
+  {
+   "provider": "Relace",
+   "effort": "max",
+   "role": "encoder",
+   "calls": 4,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 50.66,
+   "median_latency_s": 69.12,
+   "median_visible_chars_per_visible_token": 72.455,
+   "median_all_chars_per_completion_token": 4.334
+  },
+  {
+   "provider": "River",
+   "effort": "high",
+   "role": "decoder",
+   "calls": 23,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 114.57,
+   "median_latency_s": 30.56,
+   "median_visible_chars_per_visible_token": 4.745,
+   "median_all_chars_per_completion_token": 4.261
+  },
+  {
+   "provider": "River",
+   "effort": "high",
+   "role": "encoder",
+   "calls": 13,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 111.7,
+   "median_latency_s": 25.09,
+   "median_visible_chars_per_visible_token": 4.263,
+   "median_all_chars_per_completion_token": 4.321
+  },
+  {
+   "provider": "River",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 47,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 104.92,
+   "median_latency_s": 13.04,
+   "median_visible_chars_per_visible_token": 4.719,
+   "median_all_chars_per_completion_token": 4.402
+  },
+  {
+   "provider": "River",
+   "effort": "low",
+   "role": "encoder",
+   "calls": 20,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 107.89,
+   "median_latency_s": 10.82,
+   "median_visible_chars_per_visible_token": 4.307,
+   "median_all_chars_per_completion_token": 4.395
+  },
+  {
+   "provider": "River",
+   "effort": "max",
+   "role": "decoder",
+   "calls": 7,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 123.51,
+   "median_latency_s": 104.04,
+   "median_visible_chars_per_visible_token": 4.824,
+   "median_all_chars_per_completion_token": 4.337
+  },
+  {
+   "provider": "River",
+   "effort": "max",
+   "role": "encoder",
+   "calls": 6,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 127.71,
+   "median_latency_s": 61.82,
+   "median_visible_chars_per_visible_token": 4.24,
+   "median_all_chars_per_completion_token": 4.193
+  },
+  {
+   "provider": "Sail Research",
+   "effort": "high",
+   "role": "decoder",
+   "calls": 3,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 71.29,
+   "median_latency_s": 81.48,
+   "median_visible_chars_per_visible_token": 4.769,
+   "median_all_chars_per_completion_token": 4.479
+  },
+  {
+   "provider": "Sail Research",
+   "effort": "high",
+   "role": "encoder",
+   "calls": 4,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 53.99,
+   "median_latency_s": 45.63,
+   "median_visible_chars_per_visible_token": 4.49,
+   "median_all_chars_per_completion_token": 4.286
+  },
+  {
+   "provider": "Sail Research",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 13,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 67.77,
+   "median_latency_s": 14.71,
+   "median_visible_chars_per_visible_token": 4.955,
+   "median_all_chars_per_completion_token": 4.6
+  },
+  {
+   "provider": "Sail Research",
+   "effort": "low",
+   "role": "encoder",
+   "calls": 1,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 61.35,
+   "median_latency_s": 18.35,
+   "median_visible_chars_per_visible_token": 3.856,
+   "median_all_chars_per_completion_token": 3.972
+  },
+  {
+   "provider": "Sail Research",
+   "effort": "max",
+   "role": "decoder",
+   "calls": 5,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 63.25,
+   "median_latency_s": 179.76,
+   "median_visible_chars_per_visible_token": 4.997,
+   "median_all_chars_per_completion_token": 4.506
+  },
+  {
+   "provider": "Sail Research",
+   "effort": "max",
+   "role": "encoder",
+   "calls": 6,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 57.09,
+   "median_latency_s": 100.97,
+   "median_visible_chars_per_visible_token": 4.434,
+   "median_all_chars_per_completion_token": 4.4
+  },
+  {
+   "provider": "Together",
+   "effort": "high",
+   "role": "encoder",
+   "calls": 1,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 42.44,
+   "median_latency_s": 89.36,
+   "median_visible_chars_per_visible_token": 4.347,
+   "median_all_chars_per_completion_token": 4.463
+  },
+  {
+   "provider": "Together",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 23,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 52.17,
+   "median_latency_s": 31.67,
+   "median_visible_chars_per_visible_token": 4.655,
+   "median_all_chars_per_completion_token": 4.357
+  },
+  {
+   "provider": "Together",
+   "effort": "low",
+   "role": "encoder",
+   "calls": 11,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 42.81,
+   "median_latency_s": 32.8,
+   "median_visible_chars_per_visible_token": 4.158,
+   "median_all_chars_per_completion_token": 4.297
+  },
+  {
+   "provider": "Wafer",
+   "effort": "high",
+   "role": "decoder",
+   "calls": 36,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 79.54,
+   "median_latency_s": 72.85,
+   "median_visible_chars_per_visible_token": 4.816,
+   "median_all_chars_per_completion_token": 4.249
+  },
+  {
+   "provider": "Wafer",
+   "effort": "high",
+   "role": "encoder",
+   "calls": 15,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 97.46,
+   "median_latency_s": 31.21,
+   "median_visible_chars_per_visible_token": 4.496,
+   "median_all_chars_per_completion_token": 4.371
+  },
+  {
+   "provider": "Wafer",
+   "effort": "low",
+   "role": "decoder",
+   "calls": 46,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 110.26,
+   "median_latency_s": 48.38,
+   "median_visible_chars_per_visible_token": 4.827,
+   "median_all_chars_per_completion_token": 4.264
+  },
+  {
+   "provider": "Wafer",
+   "effort": "low",
+   "role": "encoder",
+   "calls": 25,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 111.56,
+   "median_latency_s": 31.39,
+   "median_visible_chars_per_visible_token": 4.48,
+   "median_all_chars_per_completion_token": 4.358
+  },
+  {
+   "provider": "Wafer",
+   "effort": "max",
+   "role": "decoder",
+   "calls": 16,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 120.97,
+   "median_latency_s": 51.91,
+   "median_visible_chars_per_visible_token": 4.894,
+   "median_all_chars_per_completion_token": 4.512
+  },
+  {
+   "provider": "Wafer",
+   "effort": "max",
+   "role": "encoder",
+   "calls": 9,
+   "zero_reported": 0,
+   "median_completion_tokens_per_s": 90.26,
+   "median_latency_s": 64.28,
+   "median_visible_chars_per_visible_token": 4.238,
+   "median_all_chars_per_completion_token": 4.238
+  }
+ ],
+ "kimi_reasoning_calls_in_runs_total": 1216,
+ "same_prompt_earlier_reads_total": 280,
+ "same_prompt_earlier_reads_by_decoder": {
+  "openai/gpt-6.2-astra": 38,
+  "anthropic/claude-opus-4.6": 10,
+  "anthropic/claude-haiku-5.5": 11,
+  "openai/gpt-6-luna": 14,
+  "openai/gpt-6.1-terra": 16,
+  "openai/gpt-5.6-luna": 7,
+  "openai/gpt-5.6-terra": 11,
+  "anthropic/claude-opus-5.5": 5,
+  "openai/gpt-6.1-sol": 18,
+  "anthropic/claude-opus-5": 4,
+  "anthropic/claude-fable-5": 6,
+  "google/gemini-4-argon": 14,
+  "google/gemini-4-carbon": 15,
+  "moonshotai/kimi-k3": 5,
+  "openai/gpt-5.6-sol": 5,
+  "google/gemini-4-hydrogen": 5,
+  "openai/gpt-5.5": 3,
+  "anthropic/claude-sonnet-5.5": 2,
+  "anthropic/claude-opus-4.7": 2,
+  "x-ai/grok-4.7": 3,
+  "anthropic/claude-haiku-4.5": 1,
+  "anthropic/claude-fable-5.2": 12,
+  "anthropic/claude-fable-5.1": 8,
+  "openai/gpt-6.2-sol": 41,
+  "openai/gpt-6-astra": 11,
+  "anthropic/claude-opus-4.8": 4,
+  "moonshotai/kimi-k3.1-pro": 4,
+  "x-ai/grok-4.6": 4,
+  "moonshotai/kimi-k2.6": 1
+ },
+ "same_prompt_earlier_kimi_reads": [
+  {
+   "run": "coverage-read2-20261117",
+   "question": "E5",
+   "decoder": "moonshotai/kimi-k3.1-pro",
+   "effort": "low",
+   "response_id": "gen-40c6180be6c006307d7d",
+   "guess": "Something can be real even if you cannot see or touch it, and having no evidence for it does not prove that it is not real.",
+   "reasoning_tokens_log": 632,
+   "provider": "PrimaLabs",
+   "max_tokens": 8000
+  },
+  {
+   "run": "coverage-read2-20261117",
+   "question": "C2",
+   "decoder": "moonshotai/kimi-k3.1-pro",
+   "effort": "low",
+   "response_id": "gen-4afc5ae2b06cbf347225",
+   "guess": "climate",
+   "reasoning_tokens_log": 596,
+   "provider": "Modal",
+   "max_tokens": 8000
+  },
+  {
+   "run": "frontier-r1-20261117",
+   "question": "D1",
+   "decoder": "moonshotai/kimi-k3.1-pro",
+   "effort": "max",
+   "response_id": "gen-e6fbf38ad780c236ecff",
+   "guess": "Nikola Tesla never died.",
+   "reasoning_tokens_log": 4727,
+   "provider": "InferenceNet",
+   "max_tokens": 64000
+  },
+  {
+   "run": "frontier-r1-20261117",
+   "question": "H2",
+   "decoder": "moonshotai/kimi-k3.1-pro",
+   "effort": "max",
+   "response_id": "gen-fda67e4116852eea9a0c",
+   "guess": "3835935829582511",
+   "reasoning_tokens_log": 7277,
+   "provider": "InferenceNet",
+   "max_tokens": 64000
+  }
+ ],
+ "inputs_sha256": {
+  "results/kimi-cot-free-v1/plan.json": "c7bcbed48321de98d1b56f8c124895d25ab2954b197668bfc288d0f6c2e84190",
+  "site/review/data.json": "beb11156f08883c7c326826ef2373fdc7b699412f39f34b6f299efcda3033b3d",
+  "site/review/cot-free-decoding.json": "fab58ebdee65f6b39a4b20130aa2ff4d4f667659ac63e795cfb9ad2bb6cceb6e",
+  "docs/preprint/anc/kimi-depth.json": "bd5bc0b1b021d52b2c206e91095661b33ff0c0ff9352c3f7c941b8c113e1609d"
+ }
+}

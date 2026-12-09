@@ -1,0 +1,30 @@
+decoder_model,n_calls,intercept_tokens,tokens_per_piece,residual_sd,max_positive_residual,n_positive_outliers,outlier_examples
+anthropic/claude-fable-5,514,76.8,1.2501,37.3,320.1,8,pilot-20261116 decode-2-001543 +320; coverage-20261117 decode-2-003591 +271; coverage-20261117 decode-2-002900 +206
+anthropic/claude-fable-5.1,769,112.2,1.1866,48.6,597.1,12,pilot-20261116 decode-2-001839 +597; coverage-read2-20261117 decode-3-000980 +367; strings-nocount-20261117 decode-2-000142 +346
+anthropic/claude-fable-5.2,1208,131.0,1.1407,47.9,834.0,28,pilot-20261116 decode-2-001824 +834; pilot-20261116 decode-2-001464 +352; coverage-read2-20261117 decode-3-001474 +312
+anthropic/claude-haiku-4.5,836,67.6,1.0094,25.6,416.5,4,coverage-read2-20261117 decode-3-002198 +417; pilot-20261116 decode-2-001323 +130; pilot-20261116 decode-2-001305 +123
+anthropic/claude-haiku-5.5,1851,119.9,1.1514,46.3,695.7,45,strings-20261117 decode-2-000177 +696; strings-nocount-20261117 decode-2-000168 +514; coverage-read2-20261117 decode-3-001656 +315
+anthropic/claude-opus-4.6,1003,45.4,0.9935,19.7,213.1,4,coverage-read2-20261117 decode-3-000817 +213; pilot-20261116 decode-2-001367 +139; coverage-read2-20261117 decode-3-001111 +114
+anthropic/claude-opus-4.7,931,134.2,1.1402,48.4,380.7,28,effort-20261117 decode-3-000923 +381; effort-20261117 decode-3-000868 +381; pilot-20261116 decode-2-001667 +337
+anthropic/claude-opus-4.8,986,120.2,1.153,45.9,652.7,11,coverage-read2-20261117 decode-3-000915 +653; pilot-20261116 decode-2-001496 +324; pilot-20261116 decode-2-001602 +313
+anthropic/claude-opus-5,744,114.8,1.1725,47.8,341.1,21,calibration-20261117 decode-2-002122 +341; calibration-20261117 decode-5-000362 +315; calibration-20261117 decode-5-000422 +265
+anthropic/claude-opus-5.5,958,129.6,1.1438,47.9,431.1,26,pilot-20261116 decode-2-001657 +431; pilot-20261116 decode-2-001610 +394; pilot-20261116 decode-2-001633 +383
+anthropic/claude-sonnet-5.5,1135,121.4,1.1499,47.6,672.5,22,coverage-20261117 decode-2-003887 +672; effort-20261117 decode-3-004205 +464; coverage-20261117 decode-2-005239 +393
+google/gemini-4-argon,1214,119.5,0.9969,3.8,26.1,0,
+google/gemini-4-carbon,622,123.0,0.9901,6.8,25.6,0,
+google/gemini-4-hydrogen,996,119.3,0.9966,4.0,17.9,0,
+moonshotai/kimi-k2.6,41,22.5,0.9857,4.8,25.6,0,
+moonshotai/kimi-k3,596,148.3,0.9783,17.9,28.4,0,
+moonshotai/kimi-k3.1-pro,790,155.1,0.971,14.5,41.1,0,
+openai/gpt-5.5,754,24.1,0.9728,9.5,38.2,0,
+openai/gpt-5.6-luna,1384,22.6,0.9758,11.9,32.2,0,
+openai/gpt-5.6-sol,834,30.2,0.9614,12.6,40.3,0,
+openai/gpt-5.6-terra,807,24.3,0.973,11.4,63.5,0,
+openai/gpt-6-astra,857,37.5,0.9471,15.6,54.6,0,
+openai/gpt-6-luna,1896,24.8,0.9728,14.8,35.0,0,
+openai/gpt-6.1-sol,1335,29.7,0.9619,12.8,42.3,0,
+openai/gpt-6.1-terra,1525,31.8,0.9586,16.3,47.5,0,
+openai/gpt-6.2-astra,733,41.0,0.9404,19.1,63.2,0,
+openai/gpt-6.2-sol,1062,39.1,0.9446,21.0,62.3,0,
+x-ai/grok-4.6,739,232.0,0.9977,3.2,4.7,0,
+x-ai/grok-4.7,712,1240.9,1.0135,142.6,29.3,0,

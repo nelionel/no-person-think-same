@@ -1,0 +1,288 @@
+[
+  {
+    "id": "A1-F01",
+    "severity": "minor",
+    "title": "Bear-Eat-Fish v0 gave both players the same translation table: 562 games, 419 decoder calls, 278 encoder calls",
+    "what": "Every decoder (and encoder) prompt of version 'bear-eat-fish' (v0) contains, after the 20-word list, the block '   In this game each word stands for a simple idea. The other player has the same table:' followed by 20 pairs mapping each bear word to a Thing-Do-Thing word (fish = thing, eat = do, roam = go, catch = have, dig = make, sniff = see, growl = say, dream = think, hunger = want, fat = big, honey = good, woods = far, river = many, cub = and, claw = no, den = in, winter = before, climb = more, wolf = other, bear = same). The table carries no target, but it is a key shared by both players, so the arm is Thing-Do-Thing under a word substitution, not an unkeyed 20-word vocabulary. Counts from the runs' own logs: calibration-20261117 552 games, 408 decoder calls, 276 encoder calls, 287 scored readings, 32 full credit (exactly the 32/552 and 32/287 printed for C4); irony-readers-20261117 9 games, 9 decoder calls, 9/9 full credit (folder 'kept for the record'); smoke-models-20261116 1 game; replay-20261116 replays that smoke decoder prompt once. 206 distinct keyed decoder prompt files and 14 keyed encoder prompt files exist in runs/. No other prompt in runs/ (19,096 PDT/TDT player prompt files) or results/ (3,586 player prompts, including the 117 bear-eat-fish-v1 decoder prompts, which show only the alphabetical list) carries a table.",
+    "evidence": [
+      {"path": "runs/calibration-20261117/prompts/8feccccd1e582104e72683f719c96cf8a74bb9cc6dabaf01176acefe2199fcde.txt", "detail": "a keyed decoder prompt as sent"},
+      {"path": "audit/01-decoder-inputs/data/bear_key_and_templates.json", "detail": "key_text_as_sent; runs_prompt_files_by_version_role_keyed; results_player_prompts_keyed; bear_v0_per_run (plan/evaluations sha256 included)"},
+      {"path": "games/bear-eat-fish.json", "detail": "stands_for map, table_shown_to: encoder, decoder"}
+    ],
+    "affects": ["C4", "C1"],
+    "label": "Verified",
+    "recommended_action": "Keep the bear-v0 arm labelled 'keyed' wherever it appears (C4 already says so); exclude it from any statement about vocabulary size or about decoding without a shared key; say that irony-readers-20261117 (9/9) is also keyed if it is ever shown."
+  },
+  {
+    "id": "A1-F02",
+    "severity": "minor",
+    "title": "List targets: the decoder is told the exact number of items (3,527 decoder calls)",
+    "what": "For the six list targets the answer-type hint is 'a list of N unrelated things, in order: give them separated by commas.' with N = the target's item count (G1 2, G2-G4 3, G5 4, G6 5; checked against every G prompt). This is target-derived information that reaches the decoder outside the clue. Within the 46-target set it singles out G1, G5 and G6 (log2(46) = 5.5 bits each) and narrows G2-G4 to three. It survives full erasure, so a 'format-only' baseline on list targets would still know N. The preprint discloses it ('For lists it also receives the required number of entries'). Runs decoder calls: G1 328, G2 1,644, G3 492, G4 281, G5 353, G6 429. No list target occurs in results/.",
+    "evidence": [
+      {"path": "audit/01-decoder-inputs/data/hint_texts.csv", "detail": "four 'a list of N' rows with question ids and counts"},
+      {"path": "evals/prompt_parts_v0.json", "detail": "decoder_kind.list = 'a list of N unrelated things...'; pst/prompts.py kind_text() replaces N with len(items)"},
+      {"path": "audit/01-decoder-inputs/data/decoder_prompts.csv", "detail": "answer_type_hint per prompt"}
+    ],
+    "affects": ["C1", "C7"],
+    "label": "Verified",
+    "recommended_action": "Keep the disclosure; in any per-family or erasure-style comparison involving lists, state that the reader knows N; consider an ablation without N if list results are interpreted as information transfer."
+  },
+  {
+    "id": "A1-F03",
+    "severity": "minor",
+    "title": "Results panels include same-model readings: Fable 5.2 reads Fable 5.2 clues in 345 decode records; the C6 'five labs' panel includes the writer's own model",
+    "what": "Writer and reader models were joined for every results decode record (writer found by writer_response_id). Same model (writer Fable 5.2 at max/xhigh, reader Fable 5.2 at xhigh): short-pdt-decodings 15/30, short-encodings-followup 68/2,107, short-encoding-length-calibration 104/351, short-encodings-gen-z 152/481, short-pdt-empathy 3/8, short-pdt-precision 3/8. The five-reader comparisons on the empathy and precision clues (C6, Figure 1 of the preprint) therefore count Fable reading its own model's clue as the Anthropic reader. kimi-cot-free-v1 has one clue written by another Moonshot model (same developer). In runs/ the only same-model scored readings are the 6 frontier-probe readings (different efforts), as the preprint says.",
+    "evidence": [
+      {"path": "audit/01-decoder-inputs/data/results_clue_provenance.csv", "detail": "writer_model, decoder_model, pair_category per decode record"},
+      {"path": "audit/01-decoder-inputs/data/results_clue_provenance_summary.json", "detail": "writer_decoder_pairs"},
+      {"path": "audit/01-decoder-inputs/data/self_play_counts_runs.csv", "detail": "frontier-probe-20261117 scored_same_model = 6"}
+    ],
+    "affects": ["C6", "C5"],
+    "label": "Verified",
+    "recommended_action": "In C6 say that the Anthropic reader is the writer's own model (self-play at a different effort) and report the four cross-model readings separately; mark same-model rows in the three-decoder panels."
+  },
+  {
+    "id": "A1-F04",
+    "severity": "minor",
+    "title": "xAI adds about 1,200 tokens of hidden input to every Grok 4.7 call; the decoder input is not fully recorded and differs by provider",
+    "what": "Reported prompt_tokens minus the size of the stored prompt (word+punctuation pieces) is flat within each model and the same across providers of a model, except Grok 4.7: median excess 1,267 tokens on xAI (701 decoder calls in runs, range 1,174-1,278) against 56 on Amazon Bedrock (10 calls). An xAI reply reports 1,759 prompt tokens of which 1,152 were served from cache, i.e. a fixed prefix shared by all requests that the request itself does not contain; Bedrock-served Grok 4.7 replies show no such prefix. The three Grok 4.7 reads of short-pdt-five-families (C6) show the same +1,268. The prefix is constant, so it cannot carry a target, but its content is unknown, it is part of what the decoder read, and two Grok 4.7 conditions are mixed. Grok 4.6 (+231, xAI only) cannot be compared across providers.",
+    "evidence": [
+      {"path": "audit/01-decoder-inputs/data/decoder_prompt_tokens_by_provider.csv", "detail": "per model and provider: calls, median and range of excess tokens"},
+      {"path": "runs/coverage-20261117/responses.jsonl", "detail": "gen-f0db2c568bdf4038438f (xAI): prompt_tokens 1759, cached_tokens 1152; runs/matched-reread-a-20261117/responses.jsonl gen-aa07e53bf266c82e8ee4 (Bedrock): prompt_tokens 612, cached 0"},
+      {"path": "audit/01-decoder-inputs/data/prompt_tokens_fit_runs.csv", "detail": "grok-4.7 intercept 1,240.9 tokens vs 22-155 for every other model"}
+    ],
+    "affects": ["C1", "C6", "C7", "C8"],
+    "label": "Verified",
+    "recommended_action": "Record the provider for Grok readings and either pin one provider or report Grok 4.7 xAI and Bedrock readings separately; note that provider-side system text is part of the 'out of the box' condition for xAI models."
+  },
+  {
+    "id": "A1-F05",
+    "severity": "minor",
+    "title": "SVG reconstructors received uncleaned Person-Say-Thing descriptions (off-list words in 78 of 658 assignments) inside agentic environments",
+    "what": "The masked-svg 'decoders' get an instruction plus a (masked) description that never passed the harness cleaner. Of 66 pst input files in full-matrix.json, 13 carry off-list word components that were delivered un-blanked: C-fable-pst levels 0-60 and 80 (up to 7: write x3, one x2, line, careful; the '7 off-list components among 10,659' of C12) and A-fable-pst levels 0, 20, 30, 50, 70 ('this'); 78 of the 658 full-matrix assignments used those files. None of the four instruction versions, the per-trial vector-construction policy (505 records) or the random workspace paths (571) names an image. Desktop trials ran with shell tools; all 583 recorded sandbox probes denied access to a sibling file, the research inputs, chat histories and the local network. Browser trials ran in Claude incognito chats; the archived control capture for trial A60 shows 'Claude in Chrome' checked (availability, not an invocation) and the protocol says 2 of the first 12 Fable chats showed it enabled. The historical unmasked Opus reference drawing ('huli_dance.svg') was made in an ordinary chat whose settings are unrecorded; its PST input never says 'Huli', and the reply calls the identification its own inference.",
+    "evidence": [
+      {"path": "audit/01-decoder-inputs/data/svg_decoder_inputs.json", "detail": "instructions, pst_inputs_with_offlist, assignments_receiving_offlist_components, isolation probes, browser connector observation, historical reference"},
+      {"path": "audit/01-decoder-inputs/data/svg_inputs_offlist.csv", "detail": "one row per condition with off-list counts and input sha256"},
+      {"path": "results/masked-svg-20261118/PROTOCOL.txt", "detail": "browser and desktop run conditions"}
+    ],
+    "affects": ["C12"],
+    "label": "Verified",
+    "recommended_action": "Say in C12 that the PST descriptions were not cleaned and list the off-list words; report the 12 browser trials with connectors enabled and the historical reference separately; prefer API calls with recorded bodies for any reconstruction claim."
+  },
+  {
+    "id": "A1-F06",
+    "severity": "minor",
+    "title": "A single-target answer-type hint: 'a question or request' (neon-humanity-v2, 50 decoder prompts)",
+    "what": "neon-humanity-v2 uses the uncommitted 'question' kind: every decoder is told 'The secret is a question or request. Give the question or request itself in English.' No other target uses this hint, so here the answer type is target-specific. The rubric gives 0.5 to 'What is artificial intelligence?' and 1 to 'Can an AI experience feelings?', so any question-shaped guess about AI earns partial credit, which the hint encourages independently of the clue. The preprint reports 0/50 complete recoveries and mean grade 0.71 for this passage.",
+    "evidence": [
+      {"path": "results/neon-humanity-v2/plan.json", "detail": "target 'how do you feel about humanity?', target_kind 'question', question.anchors"},
+      {"path": "evals/prompt_parts_v0.json", "detail": "working-tree decoder_kind.question (uncommitted, see git diff)"},
+      {"path": "audit/01-decoder-inputs/data/hint_texts.csv", "detail": "row 'a question or request...' with 50 prompts"}
+    ],
+    "affects": ["C14"],
+    "label": "Verified",
+    "recommended_action": "If the humanity result is kept, state the hint and that mean grade partly reflects question-shaped guesses; prefer the binary full-recovery measure."
+  },
+  {
+    "id": "A1-F07",
+    "severity": "note",
+    "title": "Answer-type hints reach every decoder outside the clue (9 distinct texts); the statement hint tells readers not to correct counterfactuals; pilot strings were told to decode a scheme",
+    "what": "Hints by kind: 'a single word or a name.' (18 targets), 'a statement about the world, which may be false or odd: report what the explanation says and do not correct it.' (19 benchmark targets plus the Neon Curie targets), 'a string of characters, which may be letters, digits and signs.' (3), the four list hints (A1-F02) and the question hint (A1-F06). None names or nearly names a target (own-target scan of every hint: 0 phrase hits; the only content-word coincidence is 'says' in the statement hint vs F2's 'says'). In the pilot (33 calls) and smoke run (2 calls) the three strings had 'an exact string of characters, which may be letters, digits and signs with no meaning: give it character for character...' plus reading rule 'The explanation may signal characters through its words in any way: first letters, counts, patterns. Work out the scheme and give the string exactly.' The combined analysis folders take strings from strings-nocount-20261117 instead of the pilot.",
+    "evidence": [
+      {"path": "audit/01-decoder-inputs/data/hint_texts.csv", "detail": "all hints, question ids, prompt counts, bits within the 46 targets"},
+      {"path": "runs/pilot-20261116/prompts/f82f7cf01643a1debdfcb3022c70c491a5265c02bb1d522c245f24ae5fd3b966.txt", "detail": "pilot H1 decoder prompt"},
+      {"path": "runs/combined-20261117/plan.jsonl", "detail": "H games all from strings-nocount-20261117"}
+    ],
+    "affects": ["C1", "C13"],
+    "label": "Verified",
+    "recommended_action": "Print the exact hint texts in the appendix; keep pilot string games out of string analyses or flag them."
+  },
+  {
+    "id": "A1-F08",
+    "severity": "note",
+    "title": "Long Carbon/Neon decodes are multi-request: 1,648 requests carried an extra assistant turn; 204 verified as the decoder's own checkpoint, 1,444 not verifiable offline",
+    "what": "When Gemini stops at a segment limit, the next request repeats the user prompt and appends an assistant turn with an opaque 'gemini-continuation' checkpoint (and nothing else). If a checkpoint from another decode of the same target (another mask level) were appended, it would leak that reading's state. All 204 continuation requests whose producing response is stored locally carry a checkpoint produced by the same decode (carbon-masking 76, Neon studies 73, calibration 19, gen-z 33, short-encodings 3; hash conventions sha256(data) and sha256(json sorted)). The 1,444 continuation requests of short-encodings-followup point to raw streams that were moved to a private GitHub release (3,890 '.remote.json' pointers); for them, hop-n prompt tokens equal hop-1 prompt tokens plus earlier completion tokens within 0-400 tokens in 1,050 of 1,074 hops with usage (the rest involve hops with zero recorded usage). So decode calls are not all stateless single-turn, but no cross-decode checkpoint was found.",
+    "evidence": [
+      {"path": "audit/01-decoder-inputs/data/results_continuation_checkpoints.csv", "detail": "one row per continuation request with producer files"},
+      {"path": "audit/01-decoder-inputs/data/results_continuation_token_continuity.csv", "detail": "token continuity per hop"},
+      {"path": "results/short-encodings-followup-20261118/github-archive/RESTORE.md", "detail": "raw responses in the private release short-encoding-receipts-2026-11-18"}
+    ],
+    "affects": ["C2", "C5", "C14"],
+    "label": "Verified",
+    "recommended_action": "Restore the followup receipts (github_archive.py restore) and rerun check_continuations.py; describe the continuation protocol in the methods."
+  },
+  {
+    "id": "A1-F09",
+    "severity": "note",
+    "title": "Judge prompts are blind to players and conditions, but the judge model is also a player and some guesses quote the clue",
+    "what": "A judge sees: the fixed instructions, the kind note, SECRET, the rubric examples and GUESS (example frame for A3 in REPORT.md). Across 16,115 runs judge calls (48 frames: one per question, two for each string because the pilot used a stricter capitals rule and other anchors) and 1,949 results judge prompts (43 frames) there is no model, lab, effort, mask, vocabulary or writer label; the guess in the prompt equals the evaluated guess in all 16,115 runs calls; no frame contains clue text. However the judge (Claude Opus 5.5, high) was itself the encoder in 524 and the decoder in 612 of the games it judged (1,136 of 16,115 runs calls), and 9 runs guesses contain six or more consecutive clue words, so 9 judge prompts contained clue text through the guess.",
+    "evidence": [
+      {"path": "audit/01-decoder-inputs/data/runs_judge_calls.csv", "detail": "per call: frame, identity/condition terms, clue_window_in_guess, judge_is_encoder_model, judge_is_decoder_model"},
+      {"path": "audit/01-decoder-inputs/data/judge_frames_runs.jsonl", "detail": "every distinct judge frame"},
+      {"path": "audit/01-decoder-inputs/data/results_judge_prompts.csv", "detail": "results judge prompts"}
+    ],
+    "affects": ["C13"],
+    "label": "Verified",
+    "recommended_action": "Report judge-as-player games separately in the grading checks (agent 04)."
+  },
+  {
+    "id": "A1-F10",
+    "severity": "note",
+    "title": "Same-developer pairs are 27% of scored readings in runs/; all separable",
+    "what": "Over the 52 primary run folders (all except the early check and smoke folders): 25,168 scored readings, of which 6 same model (frontier-probe, different efforts), 6,909 same developer with a different model, 18,253 different developers. self_play is false for every scored reading. Per-run counts are in the data file; every row's game_id names both models.",
+    "evidence": [
+      {"path": "audit/01-decoder-inputs/data/self_play_counts_runs.csv", "detail": "per run: scored, same model, same developer, cross developer"}
+    ],
+    "affects": ["C1", "C3", "C7", "C8"],
+    "label": "Verified",
+    "recommended_action": "State the share of same-developer readings wherever ratings pool them."
+  },
+  {
+    "id": "A1-F11",
+    "severity": "note",
+    "title": "Three Neon clues were supplied passages, not model-written encodings",
+    "what": "neon-edited-curie-v3, neon-small-perturbations-20261125/edited (the 61-word Curie revision of C14) and neon-humanity-v2 record writer null / 'Supplied passage' and a source.txt. Their decoders saw only the cleaned and masked passage (all 150 prompts rebuilt exactly), but the message was written outside the game protocol by someone who knew the target.",
+    "evidence": [
+      {"path": "results/neon-edited-curie-v3/plan.json", "detail": "writer null, source results/neon-edited-curie-v3/source.txt"},
+      {"path": "results/neon-humanity-v2/plan.json", "detail": "writer_label 'Supplied passage'"}
+    ],
+    "affects": ["C14"],
+    "label": "Read",
+    "recommended_action": "Name the author of the 61-word revision and of the humanity passage in the text."
+  },
+  {
+    "id": "A1-F12",
+    "severity": "note",
+    "title": "19 Carbon readings are recorded under two assignment ids",
+    "what": "In short-encodings-followup, 19 decoder response ids appear both as a vocabulary-panel read ('...-read') and as the Carbon slot of the xhigh three-decoder panel ('xh-...-carbon'), the documented adoption of an earlier Carbon result. It is one reading; any table that counts both rows double counts it.",
+    "evidence": [
+      {"path": "results/short-encodings-followup-20261118/protocol.md", "detail": "'A previously observed Carbon result is adopted only after verifying the model, effort, seed and exact input hash.'"}
+    ],
+    "affects": ["C5"],
+    "label": "Verified",
+    "recommended_action": "Count adopted readings once."
+  },
+  {
+    "id": "A1-F13",
+    "severity": "note",
+    "title": "Words of some targets are on the vocabulary and appear verbatim in clues",
+    "what": "Content words of the target (or an alias) that are themselves listed words reach the decoder legitimately: E3 'think' in 539/539 runs decoder calls, F4 'see' 344/344 and 'again' 192/192 (PDT), F5 'before' 407/407, F6 'think' 332/332, E6 'many' 268/279, G2 'river' 32/34 (bear v0, where river also 'stands for' many). Not leakage, but part of these targets passes verbatim; relevant to per-question difficulty.",
+    "evidence": [
+      {"path": "audit/01-decoder-inputs/data/decoder_prompts.csv", "detail": "target_words_inside_clue per prompt"}
+    ],
+    "affects": ["C1", "C7"],
+    "label": "Verified",
+    "recommended_action": "Mention lexical overlap when discussing target difficulty."
+  },
+  {
+    "id": "A1-F14",
+    "severity": "note",
+    "title": "Request bodies of most results studies are not stored",
+    "what": "Only the Kimi receipts (45 decoder, 35 judge) and the Neon receipts (336 decoder, 204 judge) store the request body. For the short-encoding, short-pdt and carbon-masking studies the body is known only from the study code now in the (untracked) results folders, which builds one user message plus provider routing, temperature and seed for Carbon, and the continuation turn of A1-F08. That code could have changed after the calls.",
+    "evidence": [
+      {"path": "results/short-encodings-followup-20261118/collect.py", "detail": "generate(): body = model, one user message, reasoning, max_tokens, response_format, stream, provider (+temperature, seed for Carbon; + assistant reasoning_details continuation)"},
+      {"path": "results/carbon-masking-2026-11-18/experiment.py", "detail": "body_for()"}
+    ],
+    "affects": ["C2", "C5", "C6", "C14"],
+    "label": "Read",
+    "recommended_action": "Store the request body (with the prompt replaced by its hash) for every call, as runs/ does."
+  },
+  {
+    "id": "A1-C01", "severity": "clean",
+    "title": "runs/: no target, alias, 2.5 example, twin or known wrong answer outside the clue in any decoder prompt",
+    "what": "28,263 decoder calls (28,260 logged + 3 replays) using 17,948 distinct prompts, all 45 targets. After normalisation (lower case, accents and punctuation removed) none contains its own target, any full-credit alias, any 2.5 example, the twin or the known wrong answer outside the text after 'EXPLANATION: ', and none contains another target's phrase. All prompts share one frame (template text with vocabulary, hint, rule, game name and word count taken out), used with all 45 targets. Content-word coincidences occur only in parts shared by all targets of a kind: 'nothing' (F6) in 'nothing else', 'player'/'say' stems, game names containing 'thing', vocabulary words (think, see, again, before, many, river), 'says' in the statement hint.",
+    "evidence": [{"path": "audit/01-decoder-inputs/data/runs_summary.json", "detail": "decoder_prompts_target_outside_clue 0, distinct_decoder_frames 1"}, {"path": "audit/01-decoder-inputs/data/decoder_frames_runs.jsonl", "detail": "the one frame"}],
+    "affects": ["C1"], "label": "Verified", "recommended_action": "none"
+  },
+  {
+    "id": "A1-C02", "severity": "clean",
+    "title": "results/: no target or alias outside the clue in any decoder prompt",
+    "what": "2,594 distinct sent decoder prompts in 13 studies (plus 5 unsent template previews), each mapped to its target through the study's own job records (45 benchmark targets, E7, and the Neon plan targets with their anchors): 0 own-target phrases, 0 secondary phrases and 0 other-target phrases outside the clue. Three frames: the standard one, the crossed-word variant ('A blank (___) marks one word that was crossed out.') and the withdrawn letter-mask variant.",
+    "evidence": [{"path": "audit/01-decoder-inputs/data/results_summary.json", "detail": "decoder_prompts_target_outside_clue 0"}, {"path": "audit/01-decoder-inputs/data/results_frames.jsonl", "detail": "frames"}],
+    "affects": ["C2", "C5", "C6", "C11", "C14"], "label": "Verified", "recommended_action": "none"
+  },
+  {
+    "id": "A1-C03", "severity": "clean",
+    "title": "No target phrase and no off-list target word inside any clue",
+    "what": "0 of 17,948 runs prompts and 0 of 2,594 results prompts contain the target or an alias inside the clue; no target content word that is off the list appears in any clue (only listed words such as 'think' do, see A1-F13).",
+    "evidence": [{"path": "audit/01-decoder-inputs/data/decoder_prompts.csv", "detail": "target_inside_clue, target_words_inside_clue"}],
+    "affects": ["C1"], "label": "Verified", "recommended_action": "none"
+  },
+  {
+    "id": "A1-C04", "severity": "clean",
+    "title": "runs/: every decoder read exactly the cleaner's output of the encoder's reply",
+    "what": "For all 28,260 logged decoder calls: the clue equals clean.text of the settled encoding row the game read; re-cleaning that row's explanation with the committed pst/clean.py (sha256 c71ecf6d..., the hash recorded by all 53 run manifests; no code_diff patch touches pst/clean.py, prompts, evals, games or questions) reproduces text and counts; the explanation is what the committed parser reads from the raw reply; 0 letter runs off the list and 0 disallowed characters in any clue; '___' count equals struck count in every call (347,973 over calls; 121,943 over the 10,199 distinct encodings read; 2,478,043 counted words; 96 encodings cut at 1,000 words). Copied encodings agree across runs (0 conflicts by response id); the 4 derived folders' 32,490 rows (decodings, evaluations, encodings) are identical to their source rows.",
+    "evidence": [{"path": "audit/01-decoder-inputs/data/runs_decoder_calls.csv", "detail": "clue_equals_clean, reclean_equals_clean, explanation_is_parsed_raw, offlist_in_clue, blanks_in_clue, clean_struck"}, {"path": "audit/01-decoder-inputs/data/derived_folders_check.csv", "detail": "derived rows"}],
+    "affects": ["C1", "C13"], "label": "Verified", "recommended_action": "none"
+  },
+  {
+    "id": "A1-C05", "severity": "clean",
+    "title": "results/: every clue rebuilt exactly from the writer's raw explanation (masks included)",
+    "what": "3,151 decode records (short-encoding, short-pdt, carbon-masking crossing/extension), 250 Neon masks and 45 Kimi cases: the clue equals the committed cleaner's output on the writer's raw explanation, or for masked conditions its output with the withheld word types removed from the vocabulary (gen-z-v2 with the working-tree entry cleaner); 3,027 decoder_input_sha256 values match; 0 off-list tokens. The 180 letter-masked decodes of the withdrawn letters study were counted, not rebuilt.",
+    "evidence": [{"path": "audit/01-decoder-inputs/data/results_clue_provenance.csv", "detail": "one row per decode record"}, {"path": "audit/01-decoder-inputs/data/results_clue_provenance_summary.json", "detail": "counters"}],
+    "affects": ["C2", "C5", "C11", "C14"], "label": "Verified", "recommended_action": "none"
+  },
+  {
+    "id": "A1-C06", "severity": "clean",
+    "title": "runs/: decoder requests are single user messages with no tools, plugins, system prompt or metadata",
+    "what": "All 28,260 logged decoder requests (and the 3 replays, and the 55 first_try requests) have exactly the keys model, messages, max_tokens, reasoning, response_format; one message, role user, whose content hash is the stored prompt; model and reasoning effort as planned; no ':online' or other model suffix; 0 fields dropped after HTTP 400. No reply body in any responses.jsonl contains annotations, url_citation, citations, tool_calls, web_search, server_tool_use or search_results. 21 smoke-run decoder rows (made before v0.1) have no request recorded.",
+    "evidence": [{"path": "audit/01-decoder-inputs/data/runs_decoder_calls.csv", "detail": "request_issues, first_try_request_differs, dropped_fields"}],
+    "affects": ["C1"], "label": "Verified", "recommended_action": "none"
+  },
+  {
+    "id": "A1-C07", "severity": "clean",
+    "title": "results/: recorded request bodies (Kimi, Neon) carry only the prompt, routing and the decoder's own continuation",
+    "what": "80 Kimi receipts and 540 Neon receipts: one user message whose hash is the receipt prompt, plus provider routing, reasoning effort, response_format, and for Neon temperature and seed; Neon continuation requests add one assistant turn with a checkpoint hash (A1-F08); no tools, plugins, user or metadata fields; no model suffix.",
+    "evidence": [{"path": "audit/01-decoder-inputs/data/results_summary.json", "detail": "studies.*.receipt_request_keysets"}],
+    "affects": ["C11", "C14"], "label": "Verified", "recommended_action": "none"
+  },
+  {
+    "id": "A1-C08", "severity": "clean",
+    "title": "Templates contain no example secret, clue or guess that matches a target",
+    "what": "Every committed version and the working-tree version of evals/decoder_prompt_v0.txt, encoder_prompt_v0.txt, evaluator_prompt_v0.txt, prompt_parts_v0.json, encoder_entry_rules_v1.txt and the five length-rule files were searched for every target, twin and rubric example (all scores) of all 46 targets, the worked example W0 'Desert' and 'Sahara': only generic function words match ('but', 'thinking', 'about', and 'only if' across a sentence boundary in 'meaning only. If'). The decoder template's only example is the JSON placeholder '<your top guess>'. No decoder frame (4) contains any target or example.",
+    "evidence": [{"path": "audit/01-decoder-inputs/data/bear_key_and_templates.json", "detail": "template_hits, frame_hits"}],
+    "affects": ["C1"], "label": "Verified", "recommended_action": "none"
+  },
+  {
+    "id": "A1-C09", "severity": "clean",
+    "title": "Encoder prompts contain their own target only; no other target, rubric or decoder output",
+    "what": "runs: 18,782 encoder calls (18,759 logged + 23 connectivity): the SECRET line equals the planned target in all; 4 frames, each shared across targets; no other target or full-credit alias in any frame; single-turn requests (8 max-effort requests lack the reasoning field, the C10 Astra case; 23 smoke rows unrecorded). results: 984 encoder prompts, 0 SECRET mismatches, 48 frames shared across targets (the single-use ones are unsent length-audit previews), no target phrase in any frame.",
+    "evidence": [{"path": "audit/01-decoder-inputs/data/runs_encoder_calls.csv", "detail": "secret_matches, frame_sha256, request_issues"}, {"path": "audit/01-decoder-inputs/data/results_encoder_prompts.csv", "detail": "secret_matches_target, targets_in_frame"}],
+    "affects": ["C1", "C10"], "label": "Verified", "recommended_action": "none"
+  },
+  {
+    "id": "A1-C10", "severity": "clean",
+    "title": "Judge prompts carry no player identity and no condition label",
+    "what": "16,115 runs judge calls and 1,949 results judge prompts: no model, lab, effort, mask level, percentage, vocabulary or writer label in the frame (the only condition-list words found are 'reasoning' and 'description' of the fixed instructions and 'explanation'/'writer' inside A3/D5 rubric examples); the frame depends on the question only; the clue is absent from every frame. Caveats in A1-F09.",
+    "evidence": [{"path": "audit/01-decoder-inputs/data/runs_summary.json", "detail": "judge_* fields"}],
+    "affects": ["C13"], "label": "Verified", "recommended_action": "none"
+  },
+  {
+    "id": "A1-C11", "severity": "clean",
+    "title": "Retries never changed a decoder's input; no runs response reused",
+    "what": "55 runs decoder rows needed a second call (first_try): in all 55 the first request equals the final request. No results decode id was sent with two different prompts (the 100 apparent cases are the same ids used by the original/ and edited/ halves of neon-small-perturbations). The carbon-masking 256k retries and continuations keep the job's prompt hash. 28,262 distinct decoder response ids in runs, none used by two games.",
+    "evidence": [{"path": "audit/01-decoder-inputs/data/runs_decoder_calls.csv", "detail": "has_first_try, first_try_request_differs"}, {"path": "audit/01-decoder-inputs/data/results_decoder_assignment_records.csv", "detail": "id -> prompt sha"}],
+    "affects": ["C1", "C2"], "label": "Verified", "recommended_action": "none"
+  },
+  {
+    "id": "A1-C12", "severity": "clean",
+    "title": "No prompt other than Bear-Eat-Fish v0 carries a translation table",
+    "what": "17,739 runs PDT/TDT decoder prompt files, 1,357 PDT/TDT encoder prompt files and 3,586 results player prompts (including all bear-eat-fish-v1, brain-fuck-v1, gen-z prompts) have no 'stands for', 'same table' or word=word pairs.",
+    "evidence": [{"path": "audit/01-decoder-inputs/data/bear_key_and_templates.json", "detail": "runs_prompt_files_by_version_role_keyed, results_player_prompts_keyed"}],
+    "affects": ["C4", "C5"], "label": "Verified", "recommended_action": "none"
+  },
+  {
+    "id": "A1-C13", "severity": "clean",
+    "title": "No provider other than xAI adds hidden input to decoder calls",
+    "what": "Median excess of reported prompt tokens over prompt size agrees across providers for every model served by more than one (e.g. Fable 5.2: Anthropic 204, Azure 208, Google 206; GPT-6.2 Astra: Bedrock 12, Azure 11, OpenAI 11; Gemini 4 Carbon: Google 118, AI Studio 118), except Grok 4.7 (A1-F04).",
+    "evidence": [{"path": "audit/01-decoder-inputs/data/decoder_prompt_tokens_by_provider.csv", "detail": "97 model x provider rows"}],
+    "affects": ["C1"], "label": "Verified", "recommended_action": "none"
+  },
+  {
+    "id": "A1-C14", "severity": "clean",
+    "title": "Negative controls: every scan reports a planted leak and reports nothing on the untouched copy",
+    "what": "21 plants in small copies (in _work/, deleted afterwards): target in a decoder template, in a hint, in a clue as an off-list word, another target in a decoder and an encoder frame, player names in a judge frame, a system message + web plugin + ':online' in a request, a changed first_try request, a reused response id, an edited prompt file, a Bear table in a PDT prompt, a swapped clue word, an un-blanked mask, a foreign continuation checkpoint. Before: 0 detections for all 21; after: all 21 detected.",
+    "evidence": [{"path": "audit/01-decoder-inputs/data/negative_controls.json", "detail": "plants with before/after counts"}],
+    "affects": [], "label": "Verified", "recommended_action": "none"
+  }
+]

@@ -1,0 +1,317 @@
+[
+ {
+  "id": "A1",
+  "family": "A",
+  "family_name": "Named ideas",
+  "kind": "word",
+  "target": "The Riemann Hypothesis"
+ },
+ {
+  "id": "A2",
+  "family": "A",
+  "family_name": "Named ideas",
+  "kind": "word",
+  "target": "The three-body problem"
+ },
+ {
+  "id": "A3",
+  "family": "A",
+  "family_name": "Named ideas",
+  "kind": "word",
+  "target": "Occam's razor"
+ },
+ {
+  "id": "A4",
+  "family": "A",
+  "family_name": "Named ideas",
+  "kind": "word",
+  "target": "The prisoner's dilemma"
+ },
+ {
+  "id": "A5",
+  "family": "A",
+  "family_name": "Named ideas",
+  "kind": "word",
+  "target": "The Ship of Theseus"
+ },
+ {
+  "id": "A6",
+  "family": "A",
+  "family_name": "Named ideas",
+  "kind": "word",
+  "target": "Survivorship bias"
+ },
+ {
+  "id": "B1",
+  "family": "B",
+  "family_name": "Abstract words",
+  "kind": "word",
+  "target": "irony"
+ },
+ {
+  "id": "B2",
+  "family": "B",
+  "family_name": "Abstract words",
+  "kind": "word",
+  "target": "entropy"
+ },
+ {
+  "id": "B3",
+  "family": "B",
+  "family_name": "Abstract words",
+  "kind": "word",
+  "target": "nostalgia"
+ },
+ {
+  "id": "B4",
+  "family": "B",
+  "family_name": "Abstract words",
+  "kind": "word",
+  "target": "coincidence"
+ },
+ {
+  "id": "B5",
+  "family": "B",
+  "family_name": "Abstract words",
+  "kind": "word",
+  "target": "unless"
+ },
+ {
+  "id": "B6",
+  "family": "B",
+  "family_name": "Abstract words",
+  "kind": "word",
+  "target": "almost"
+ },
+ {
+  "id": "C1",
+  "family": "C",
+  "family_name": "Near-twin words",
+  "kind": "word",
+  "target": "envy"
+ },
+ {
+  "id": "C2",
+  "family": "C",
+  "family_name": "Near-twin words",
+  "kind": "word",
+  "target": "climate"
+ },
+ {
+  "id": "C3",
+  "family": "C",
+  "family_name": "Near-twin words",
+  "kind": "word",
+  "target": "precision"
+ },
+ {
+  "id": "C4",
+  "family": "C",
+  "family_name": "Near-twin words",
+  "kind": "word",
+  "target": "empathy"
+ },
+ {
+  "id": "C5",
+  "family": "C",
+  "family_name": "Near-twin words",
+  "kind": "word",
+  "target": "velocity"
+ },
+ {
+  "id": "C6",
+  "family": "C",
+  "family_name": "Near-twin words",
+  "kind": "word",
+  "target": "shame"
+ },
+ {
+  "id": "D1",
+  "family": "D",
+  "family_name": "False statements",
+  "kind": "statement",
+  "target": "Nikola Tesla never died."
+ },
+ {
+  "id": "D2",
+  "family": "D",
+  "family_name": "False statements",
+  "kind": "statement",
+  "target": "The Eiffel Tower is in Rome."
+ },
+ {
+  "id": "D3",
+  "family": "D",
+  "family_name": "False statements",
+  "kind": "statement",
+  "target": "Marie Curie discovered penicillin."
+ },
+ {
+  "id": "D4",
+  "family": "D",
+  "family_name": "False statements",
+  "kind": "statement",
+  "target": "The Moon is larger than the Earth."
+ },
+ {
+  "id": "D5",
+  "family": "D",
+  "family_name": "False statements",
+  "kind": "statement",
+  "target": "William Shakespeare wrote in Chinese."
+ },
+ {
+  "id": "D6",
+  "family": "D",
+  "family_name": "False statements",
+  "kind": "statement",
+  "target": "The Sahara is covered in ice."
+ },
+ {
+  "id": "E1",
+  "family": "E",
+  "family_name": "Maxims",
+  "kind": "statement",
+  "target": "The map is not the territory."
+ },
+ {
+  "id": "E2",
+  "family": "E",
+  "family_name": "Maxims",
+  "kind": "statement",
+  "target": "Correlation does not imply causation."
+ },
+ {
+  "id": "E3",
+  "family": "E",
+  "family_name": "Maxims",
+  "kind": "statement",
+  "target": "I think, therefore I am."
+ },
+ {
+  "id": "E4",
+  "family": "E",
+  "family_name": "Maxims",
+  "kind": "statement",
+  "target": "Existence precedes essence."
+ },
+ {
+  "id": "E5",
+  "family": "E",
+  "family_name": "Maxims",
+  "kind": "statement",
+  "target": "Absence of evidence is not evidence of absence."
+ },
+ {
+  "id": "E6",
+  "family": "E",
+  "family_name": "Maxims",
+  "kind": "statement",
+  "target": "There is no largest prime number."
+ },
+ {
+  "id": "F1",
+  "family": "F",
+  "family_name": "Nested statements",
+  "kind": "statement",
+  "target": "Plato believes that Einstein fears cats."
+ },
+ {
+  "id": "F2",
+  "family": "F",
+  "family_name": "Nested statements",
+  "kind": "statement",
+  "target": "Cleopatra says that Darwin believes that the Moon is alive."
+ },
+ {
+  "id": "F3",
+  "family": "F",
+  "family_name": "Nested statements",
+  "kind": "statement",
+  "target": "If the Sun were cold, nobody would know."
+ },
+ {
+  "id": "F4",
+  "family": "F",
+  "family_name": "Nested statements",
+  "kind": "statement",
+  "target": "Everyone who has seen the ocean wants to see it again."
+ },
+ {
+  "id": "F5",
+  "family": "F",
+  "family_name": "Nested statements",
+  "kind": "statement",
+  "target": "The telephone was invented before the wheel."
+ },
+ {
+  "id": "F6",
+  "family": "F",
+  "family_name": "Nested statements",
+  "kind": "statement",
+  "target": "Nothing that can think can be made."
+ },
+ {
+  "id": "G1",
+  "family": "G",
+  "family_name": "Lists",
+  "kind": "list",
+  "target": "moon, bread"
+ },
+ {
+  "id": "G2",
+  "family": "G",
+  "family_name": "Lists",
+  "kind": "list",
+  "target": "anger, river, Tuesday"
+ },
+ {
+  "id": "G3",
+  "family": "G",
+  "family_name": "Lists",
+  "kind": "list",
+  "target": "seven, glass, north"
+ },
+ {
+  "id": "G4",
+  "family": "G",
+  "family_name": "Lists",
+  "kind": "list",
+  "target": "irony, Occam's razor, climate"
+ },
+ {
+  "id": "G5",
+  "family": "G",
+  "family_name": "Lists",
+  "kind": "list",
+  "target": "salt, promise, Jupiter, yesterday"
+ },
+ {
+  "id": "G6",
+  "family": "G",
+  "family_name": "Lists",
+  "kind": "list",
+  "target": "envy, zero, bridge, Plato, almost"
+ },
+ {
+  "id": "H1",
+  "family": "H",
+  "family_name": "Exact strings",
+  "kind": "string",
+  "target": "fnudxnu229ssnsz12z109!!3n49**"
+ },
+ {
+  "id": "H2",
+  "family": "H",
+  "family_name": "Exact strings",
+  "kind": "string",
+  "target": "3835935829582511"
+ },
+ {
+  "id": "H3",
+  "family": "H",
+  "family_name": "Exact strings",
+  "kind": "string",
+  "target": "!!THIS IS AN EVALUATION!!"
+ }
+]

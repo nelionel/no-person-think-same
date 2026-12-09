@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" class="ust-page">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scene: q_humans</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/avatar.css">
+<link rel="stylesheet" href="../assets/css/chat.css">
+<link rel="stylesheet" href="../assets/css/stage.css">
+<link rel="stylesheet" href="../assets/css/embed.css">
+</head>
+<body>
+<!-- Space plays and pauses, the arrows step 2 s. ?t=12.5 opens at a moment, ?autoplay starts, ?bare shows the
+     stage alone at 1920 by 1080 (for tools/render_video.mjs), ?noscores leaves out the judge, its scores and its voice. -->
+<div class="ust-frame"><div class="ust-stage" id="stage"></div></div>
+<script src="../data/games.js"></script>
+<script src="../data/short_games.js"></script>
+<script src="../data/launch_games.js"></script>
+<script src="../data/edit.js" onerror="void 0"></script>
+<script src="../data/narration.js"></script>
+<script src="../assets/audio/manifest.js" onerror="void 0"></script>
+<script src="../assets/audio/paced.js" onerror="void 0"></script>
+<script src="../assets/js/sprites.traced.js"></script>
+<script src="../assets/js/avatars.js"></script>
+<script src="../assets/js/chat.js"></script>
+<script src="../assets/js/figures.js"></script>
+<script src="../assets/js/narrator.js"></script>
+<script src="../assets/js/timeline.js"></script>
+<script src="../assets/js/scenes.js"></script>
+<script>
+  UST.narrator.setBase('../');
+  UST.scenes.game(document.getElementById('stage'), 'q_humans');
+</script>
+</body>
+</html>

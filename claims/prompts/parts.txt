@@ -1,0 +1,18 @@
+meaning_rule (writer, rule 5):
+Meaning only. The other player must be able to work out the secret from what your words mean. Do not signal the secret's letters, digits or sound in any way: no first letters, no counting of letters or positions, no repeating a word or a mark a number of times to stand for a digit or a letter, no patterns in punctuation, spacing or capitals (Morse code, for example), no rhymes.
+
+reading_rule (reader, rule 1):
+Read for meaning only. If the text seems to hide letters, digits or sounds (first letters, counts, repeated words, patterns), ignore that.
+
+kind of secret as told to the writer:
+  word: a word or a name
+  statement: a statement; it may be false or odd, so explain exactly what it says and do not correct it
+  list: a list of N things, in this order
+  string: a string of characters
+
+kind of secret as told to the reader:
+  question: a question or request. Give the question or request itself in English
+  word: a single word or a name
+  statement: a statement about the world, which may be false or odd: report what the explanation says and do not correct it
+  list: a list of N unrelated things, in order: give them separated by commas
+  string: a string of characters, which may be letters, digits and signs

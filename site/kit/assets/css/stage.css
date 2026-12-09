@@ -1,0 +1,602 @@
+/* UST launch kit: the video stage, 1920 by 1080, and what the clock (assets/js/timeline.js) can do on it.
+ *
+ *   <div class="ust-frame"><div class="ust-stage"> ... <div class="ust-sub"></div></div></div>
+ *
+ *   tl      an element the clock brings on: it is invisible until it has the attribute `on`
+ *   data-in how it comes on: rise (default) | pop | fade | left | right
+ *   off     and how it leaves again (fades and lifts)
+ *   .shot   a full-frame layer; shots lie on top of each other and take turns
+ */
+html.ust-page, html.ust-page body { margin: 0; background: #0f1012; min-height: 100%; }
+html.ust-page body { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; font-family: var(--sans); }
+html.ust-bare, html.ust-bare body { background: #fff; overflow: hidden; display: block; }
+.ust-frame { position: relative; overflow: hidden; flex: none; }
+.ust-stage { --w: 1920px; --h: 1080px; --chat: 2; position: relative; width: var(--w); height: var(--h); transform-origin: 0 0; overflow: hidden;
+  background: var(--paper); color: var(--ink); font: 400 28px/1.4 var(--sans); }
+.ust-stage * { box-sizing: border-box; }
+/* everything the clock animates is paused and takes its frame from --t. --t-run is paused from the first moment, in
+   CSS and not only once the clock is made: a character's blinking and breathing would otherwise run for as long as
+   the page takes to load, and then stand that much off, differently in every browser that opens the scene (found
+   on 24 November 2026, when several browsers began to take the pictures of one video). */
+.ust-stage { --t-run: paused; }
+.ust-stage [tl] { animation-play-state: paused !important; }
+
+.ust-stage [tl] { opacity: 0; }
+/* --place (assets/js/scenes.js sets it from the editor's pace.place) makes everything that is placed come on, open and
+   leave faster or slower: 1 is as built, 0.5 takes half the time */
+.ust-stage [tl][on] { animation: tl-rise calc(0.5s * var(--place, 1)) cubic-bezier(.2, .8, .2, 1) both; animation-delay: calc((var(--t) - var(--on-t0)) * -1s); }
+.ust-stage [tl][on][data-in="pop"] { animation-name: tl-pop; animation-timing-function: cubic-bezier(.3, 1.5, .5, 1); }
+.ust-stage [tl][on][data-in="fade"] { animation-name: tl-fade; }
+.ust-stage [tl][on][data-in="left"] { animation-name: tl-left; }
+.ust-stage [tl][on][data-in="right"] { animation-name: tl-right; }
+/* leaving wins over arriving, whatever the way in was (longhands, so the paused state above is kept) */
+.ust-stage [tl][off] { animation-name: tl-out !important; animation-duration: calc(0.22s * var(--place, 1)) !important; animation-timing-function: ease-in !important;
+  animation-fill-mode: both !important; animation-delay: calc((var(--t) - var(--off-t0)) * -1s) !important; }
+@keyframes tl-rise { from { opacity: 0; transform: translateY(36px); } to { opacity: 1; transform: none; } }
+@keyframes tl-pop { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: none; } }
+@keyframes tl-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes tl-left { from { opacity: 0; transform: translateX(-60px); } to { opacity: 1; transform: none; } }
+@keyframes tl-right { from { opacity: 0; transform: translateX(60px); } to { opacity: 1; transform: none; } }
+@keyframes tl-out { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(-28px); } }
+/* something that is simply there from one moment and gone from another (a mail in flight is moved by the scene) */
+.ust-stage [tl][on][data-in="none"] { animation: none; opacity: 1; }
+.ust-stage [tl][off][data-out="none"] { animation: none !important; opacity: 0 !important; }
+
+/* ---- a shot: one step of the game, filling the frame ---- */
+.shot { position: absolute; inset: 0; padding: 64px 90px 162px; display: flex; flex-direction: column; gap: 30px; }
+.shot > header { position: relative; display: flex; align-items: center; gap: 30px; flex: none; margin: -34px -38px 0; }   /* up in the top left corner, so the picture has room (the owner: "the image got dense, the headers can be pushed more in the left top corner") */
+/* a line under the header (the owner: "have a clear cut separator for the header ... just horizontal lines, maybe
+   green"; then "just for the header, no footer") */
+.shot:not(.title) > header::after { content: ""; position: absolute; left: 0; right: 0; bottom: 10px; height: 4px; background: var(--accent); }   /* close under the title (the owner: "can you get this header line closer to the title?") */
+.shot .num { font: 400 112px/100px var(--serif); color: var(--accent); margin: 0; }
+.shot .caption { font: 600 44px/1.15 var(--sans); color: var(--accent); white-space: normal; }      /* bolder (the owner: "maybe bolder fonts and lines here for the header") */
+.shot > header .num { font: 600 52px/1 var(--sans); }      /* the step's number in the caption's own letters and size (the owner: "2 is much larger than the surrounding text", then "the digit font does not really match the title font") */
+.shot > header { min-height: 100px; }      /* as tall as before, so the line under it stays clear of the words */
+.shot > header .num + .caption { font-size: 52px; }        /* a numbered step's caption, as large as the others (the owner: "the font still seems small"); the video's captions are short enough for one line (scenes.js) */
+.shot .body { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 26px; }
+.shot .body.grid2 { display: grid; grid-template-columns: auto auto; justify-content: start; align-content: center; column-gap: 110px; row-gap: 34px; }
+.shot .turn { grid-template-columns: minmax(calc(96px * var(--c)), auto) auto; column-gap: 50px; }
+.shot .turn.right { grid-template-columns: auto minmax(calc(96px * var(--c)), auto); }
+.shot .speaker ust-avatar { --av-unit: 20px; }
+.shot .turn .box { max-width: 1490px; }
+.shot .caveman { max-width: 58ch; }
+
+/* the score the judge stamps on a guess: it hangs from the lower edge of the box it rules on, below the words,
+   where explanation.txt was handed out before; on one line, with the judge's name for it */
+.shot .turn .box .verdict { position: absolute; z-index: 3; left: 16px; top: calc(100% - 16px); white-space: nowrap; }
+.shot .turn .box .verdict > span { display: flex; align-items: center; gap: 14px; transform: rotate(2deg); transform-origin: 0 50%; background: var(--paper); border: 3px solid var(--ink); padding: 8px 14px 9px; box-shadow: 5px 5px 0 var(--line); }
+.shot .turn .box .verdict .match { font: italic 500 25px/1 var(--sans); color: var(--ink); }
+.shot .turn .box .verdict .score { margin: 0; font-size: 30px; gap: 9px; color: var(--ink); }
+.shot .turn .box .verdict .score i { width: 22px; height: 22px; border-width: 2.5px; }
+
+/* the guessers stand apart, so that a name is plainly the name of the character above it */
+.shot .body.guesses { gap: 72px; }
+.shot .body.guesses.grid2 { row-gap: 76px; }
+.shot .body.guesses .speaker ust-avatar { --av-unit: 17px; }
+
+/* ---- step 3. Whoever knows the secret stands in a column at one side: the judge, under it the secret, under that
+        the explainer with one envelope for each guesser. The guessers stand in the middle, and a guesser's own
+        explanation opens as a page at the other side. flow-ltr: the column is on the left and the mail goes to
+        the right; flow-rtl: the same, mirrored. ---- */
+.shot.decode .side { position: absolute; top: 172px; bottom: 162px; left: 90px; width: 280px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 76px; }   /* the judge and the explainer well apart (the owner: "a bit more vertical spacing between the agents, especially between the encoder and the judge") */
+.shot.decode.flow-rtl .side { left: auto; right: 90px; }
+.shot.decode .body { padding-left: 410px; --chat: 1.6; }
+.shot.decode.flow-rtl .body { padding-left: 0; padding-right: 410px; }
+.shot.decode .turn { position: relative; grid-template-columns: var(--speaker-w, 176px) auto; }        /* every guess begins at the same place, however wide its character */
+.shot.decode.n4 .turn { grid-template-columns: var(--speaker-w, 140px) auto; }
+.shot.decode .turn .speaker { justify-self: end; }      /* each character at the right of its column, as far from its words as every other (scenes.js sizes them alike) */
+.shot.decode .turn .box { max-width: 1080px; }
+.shot.decode.with-page .body, .shot.decode.has-msg .body { padding-right: 640px; }
+.shot.decode.with-page.flow-rtl .body, .shot.decode.has-msg.flow-rtl .body { padding-right: 1010px; }
+.shot.decode.with-page .turn .box, .shot.decode.has-msg .turn .box { max-width: 490px; }
+.shot.decode.with-page.flow-rtl .turn .box, .shot.decode.has-msg.flow-rtl .turn .box { max-width: 560px; }
+.shot.decode.n3 .body { --chat: 1.45; }
+.shot.decode.n4 .body { --chat: 1.25; }
+.shot.decode.n4 .body.guesses { gap: 56px; }
+.shot.decode.n4 .body.guesses .speaker ust-avatar { --av-unit: 12px; }
+.shot.decode.n4 .turn .box .verdict > span { transform: rotate(2deg) scale(0.82); }
+.shot.decode .side .judge-seat { position: relative; display: flex; flex-direction: column; align-items: center; margin: 64px 0 0 70px; }   /* room over its head for the secret */      /* the figure, not the figure and its table, stands over the explainer: 5 cells */
+.shot.decode .side .judge-seat ust-avatar { --av-unit: 14px; }
+.shot.decode .side .sender { position: relative; display: flex; flex-direction: column; align-items: center; }
+.shot.decode .side .sender ust-avatar { --av-unit: 15px; }
+/* one grid of characters (the owner: "the fable is much larger than the rest ... the models should be in a grid of
+   sorts, aligned with the guys here"): the judge, the explainer and every reader at one cell size; each reader centred
+   in its column, as tall a place as the tallest, its feet at the bottom of it (assets/js/scenes.js lines the judge and
+   the explainer up with the last two rows) */
+.shot.decode { --cast-unit: 15px; }
+.shot.decode.n4 { --cast-unit: 12px; }
+.shot.decode:not(.parallel) .body.guesses .speaker ust-avatar, .shot.decode:not(.parallel) .side .judge-seat ust-avatar, .shot.decode:not(.parallel) .side .sender ust-avatar { --av-unit: var(--cast-unit); }
+.shot.decode:not(.parallel) .turn .speaker { justify-self: center; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; min-height: var(--fig-h, 0px); }
+.shot.decode:not(.parallel) .body.guesses { gap: 52px; }
+.shot.decode:not(.parallel) .turn { column-gap: 40px; }      /* the readers' column is wider now: the words begin about where they did */
+.shot.decode.with-page:not(.parallel):not(.flow-rtl) .turn .box, .shot.decode.has-msg:not(.parallel):not(.flow-rtl) .turn .box { max-width: 462px; }      /* and end where they did, clear of message.txt */      /* the rows hold a character with its name now: closer together, so three fit with the guesses at full size */
+.shot.decode .side .av-name, .shot.decode:not(.parallel) .turn .speaker .av-name { font: 600 22px/26px var(--sans); margin-top: 6px; }      /* every name in the grid at one size */
+/* the secret over the head of whoever knows it: a purple envelope on the left, the secret beside it; in a quiz a black
+   marker bar lies over the words, and comes off when the judge uncovers them, after the last score */
+.secret-tag { position: absolute; z-index: 4; left: 0; bottom: calc(100% + 16px); display: flex; align-items: flex-start; gap: 12px; width: max-content; max-width: 390px;
+  padding: 10px 16px 11px; border: 3px solid #7a41a6; background: #f6effb; box-shadow: 4px 4px 0 var(--line); }      /* in a purple frame, centred over the head (assets/js/scenes.js measures it) */
+.people .side-a .fig .secret-tag { right: 0; margin: 0 auto; }      /* the person in the rules video: centred over its head */
+.secret-tag .mail { flex: none; width: 34px; height: 24px; margin-top: 3px; filter: none; }      /* at the scale of the words, at the top left, level with the first line (the owner: "the mail symbol is at scale, and aligned well, top left") */
+.secret-tag b { position: relative; font: 600 25px/1.2 var(--serif); text-wrap: balance; text-align: left; }
+/* in a quiz each line of the words lies under a black bar of its own, as long as that line (the owner: "if the
+   statement is multi-line, make sure to blank the lines separately"): ink on ink until the bars wipe away */
+.secret-tag.covered .ink, .say .sealed .ink { color: var(--ink); background-image: linear-gradient(var(--ink), var(--ink)); background-repeat: no-repeat;
+  background-position: 100% 0; background-size: 100% 100%; -webkit-box-decoration-break: clone; box-decoration-break: clone; padding: 0 5px; margin: 0 -5px; }
+.ust-stage .secret-tag.covered[open] .ink { animation: ink-off 0.55s ease-in both paused; animation-delay: calc((var(--t) - var(--open-t0)) * -1s); }
+@keyframes ink-off { from { background-size: 100% 100%; } to { background-size: 0% 100%; } }
+.secret-card { position: relative; width: 260px; padding: 10px 14px 13px; border: 2.5px dashed var(--ink); background: var(--paper); text-align: center; }
+.secret-card .lab { display: block; margin-bottom: 7px; font: 600 15px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.secret-card b { display: block; font: 600 23px/1.25 var(--serif); text-wrap: balance; }
+/* a secret that is kept from the viewer is a blank: a line to be filled in, until it is uncovered */
+.secret-card .cover { position: absolute; left: 34px; right: 34px; bottom: 16px; height: 0; border-bottom: 3px solid var(--ink); }
+.secret-card.covered b { opacity: 0; }
+.ust-stage .secret-card.covered[open] b { animation: tl-pop 0.45s cubic-bezier(.3, 1.5, .5, 1) both paused; animation-delay: calc((var(--t) - var(--open-t0)) * -1s); }
+.ust-stage .secret-card.covered[open] .cover { animation: tl-out 0.3s ease-in both paused; animation-delay: calc((var(--t) - var(--open-t0)) * -1s); }
+
+/* a tiny mail (assets/js/scenes.js draws the envelope). .held: in the explainer's hand, one for each guesser, a
+   little apart; .got: where it lands on a guesser; .open: in the title bar of the letter it unfolds into. */
+.mail { display: inline-block; flex: none; width: 51px; height: 36px; filter: drop-shadow(3px 3px 0 var(--line)); }
+.mail-svg { display: block; width: 100%; height: 100%; }
+.outbox { position: absolute; left: calc(100% - 10px); top: 16%; width: 80px; height: 60px; z-index: 4; }
+.outbox .mail { position: absolute; left: calc(var(--k, 0) * 10px); top: calc(var(--k, 0) * 8px); }
+.flow-rtl .outbox { left: auto; right: calc(100% + 30px); }
+.shot.write .speaker .outbox { left: calc(100% + 12px); right: auto; top: 14%; }      /* the writer stands on the left now: its copies go out on its right, where message.txt was */
+.shot.write .turn.left .speaker .fchip.made { right: auto; left: 70%; }
+.shot.write .body { padding-left: 76px; }      /* room at its left for the two mails it holds */
+.shot.decode .turn .speaker .mail.got { position: absolute; z-index: 5; left: -44px; top: 0; }
+.shot.decode .turn .speaker .mail.kept { position: absolute; z-index: 5; left: -44px; top: 44px; }      /* vocabulary.txt, which it comes with, under message.txt (scenes.js places both) */      /* at each reader's top left, all on one line with their heads (the owner: "make sure the mails are aligned up, top left") */
+.shot.decode.flow-rtl .turn .speaker .mail.got, .shot.decode.flow-rtl .turn .speaker .mail.kept { left: auto; right: -36px; }
+/* message.txt as its reader holds it open: it unfolds out of the mail, beside the guesser, where the guess will stand */
+.letter { position: absolute; z-index: 6; width: max-content; max-width: 660px; background: var(--paper); border: 3px solid var(--ink); box-shadow: 8px 8px 0 var(--line); }
+.shot.decode.with-page .letter, .shot.decode.has-msg .letter, .shot.decode.letters-far .letter { max-width: 540px; }
+/* where the letters open at the far side and no page keeps the guesses away from it, the guesses keep away themselves */
+.shot.decode.narrow .turn .box { max-width: 470px; }
+.letter > header { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 10px 18px 11px; border-bottom: 2px solid var(--ink); background: var(--tint); }
+.letter > header .mail { width: 34px; height: 24px; filter: none; }
+.letter .name { font: 600 22px/1.2 var(--mono); white-space: nowrap; }
+.letter .len { margin-left: auto; font: 500 17px/1.2 var(--mono); color: var(--muted); white-space: nowrap; }      /* on the right of its header (the owner: "align the text on the right here, in the message.txt") */
+.letter .text { padding: 15px 20px 18px; font: 400 24px/1.55 var(--mono); max-width: none; }
+
+/* Everything a model produces is a file. A small file (.fchip) is the file as it is handed over: beside the explainer
+   (.made), at a guess (.out). An open file is the explainer's big box (.box.file), a letter beside a guesser
+   (.letter) or a page at the side (.page). It opens out of the small thing it was handed over as and closes back
+   into it: --fx, --fy and --fs say where that is, seen from the open file's top left corner, and how small
+   (assets/js/scenes.js measures them). */
+.shot .speaker { position: relative; }
+.fchip { position: absolute; z-index: 3; display: inline-flex; align-items: center; gap: 9px; padding: 8px 12px 9px; white-space: nowrap;
+  background: var(--paper); border: 2.5px solid var(--ink); box-shadow: 4px 4px 0 var(--line); font: 600 19px/1 var(--mono); color: var(--ink); --c: 1.5; }
+.shot .speaker .fchip.made { right: 62%; top: 22%; }
+.shot .turn .box .fchip.out { left: 16px; top: calc(100% - 20px); }
+.ust-stage .page[tl], .ust-stage .box.file[tl], .ust-stage .letter[tl], .ust-stage .open-msg[tl] { transform-origin: 0 0; }
+.ust-stage .page[tl][on], .ust-stage .box.file[tl][on], .ust-stage .letter[tl][on], .ust-stage .open-msg[tl][on] { animation: file-open calc(0.5s * var(--place, 1)) cubic-bezier(.2, .8, .2, 1) both; animation-delay: calc((var(--t) - var(--on-t0)) * -1s); }
+/* explanation.txt unfolds out of its envelope slowly enough to be seen (the owner: "the white envolop explanation.txt
+   gets unfolded so we see it") */
+.ust-stage .shot.decode .page.why[tl][on] { animation-duration: calc(0.95s * var(--place, 1)); }
+@keyframes file-open { 0% { opacity: 0; transform: translate(var(--fx, 0px), var(--fy, 0px)) scale(var(--fs, 0.1)); } 20% { opacity: 1; } 100% { opacity: 1; transform: none; } }
+.ust-stage .page[tl][off], .ust-stage .box.file[tl][off], .ust-stage .letter[tl][off], .ust-stage .open-msg[tl][off] { animation-name: file-close !important; animation-duration: calc(0.28s * var(--place, 1)) !important; }
+@keyframes file-close { 0% { opacity: 1; transform: none; } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--fx, 0px), var(--fy, 0px)) scale(var(--fs, 0.1)); } }
+
+/* ---- a guesser explains its guess: the turns keep to the left, and its own explanation is a page on the right.
+        The page holds the whole text in gray; the passage that is read turns black word by word (chat.css), the
+        line being read stays a third of the way down (scenes.js moves .text), and the bar at the foot shows which
+        part of the whole is read and how far the reading has come. ---- */
+.shot .pages { position: absolute; right: 90px; top: 172px; bottom: 162px; width: 600px; display: flex; flex-direction: column; gap: 24px; }
+.pages .page-slot { position: relative; flex: 1; min-height: 0; }      /* an explanation opens under message.txt */
+/* ---- every reader at once (a quick scene, `parallel`, assets/js/scenes.js): message.txt open across the top, the
+        readers under it in two rows of three, the second row shifted half a brick (the owner: "2 rows of 3, but
+        shifted, like bricks, and make the messages still horizontal"): each reader with its guess beside it, a green
+        guess.txt on the guess's corner until it flies to the judge, and the score hanging under the guess ---- */
+/* the readers one under the other, with no explanation to open (a quiz of the launch video): message.txt is the
+   puzzle the viewer works on too, so it stands larger beside them (the owner: "stacking LLMs vertically, and having
+   the message as a squareish tab") */
+.shot.decode.has-msg:not(.with-page):not(.parallel) .pages { width: 660px; }
+.shot.decode.has-msg:not(.with-page):not(.parallel) .body { padding-right: 700px; }
+.shot.decode.has-msg.flow-rtl:not(.with-page):not(.parallel) .body { padding-right: 1130px; }      /* the judge's column (430) and message.txt (660), with room between */
+.shot.decode.has-msg:not(.with-page):not(.parallel) .open-msg .name { font-size: 24px; }
+.shot.decode.has-msg:not(.with-page):not(.parallel) .open-msg .len { font-size: 18px; }
+.shot.decode.has-msg:not(.with-page):not(.parallel) .open-msg .text { padding: 16px 22px 18px; font-size: 26px; }
+.shot.decode.parallel .pages { left: 410px; right: 90px; width: auto; bottom: auto; }
+.shot.decode.parallel.flow-rtl .pages { left: 90px; right: 410px; }
+/* message.txt across the top in larger letters (the owner: "the text here can be bigger, think more carefully about
+   fitting this in the page"); the two rows of readers fill the room left under it */
+.shot.decode.parallel .open-msg > header { padding: 11px 22px 12px; gap: 14px; }
+.shot.decode.parallel .open-msg > header .mail { width: 44px; height: 31px; }
+.shot.decode.parallel .open-msg .name { font-size: 27px; }
+.shot.decode.parallel .open-msg .len { font-size: 20px; }
+.shot.decode.parallel .open-msg .text { padding: 15px 22px 17px; font-size: 27px; }
+.shot.decode.parallel .body { padding: 262px 0 0 320px; --chat: 1.15; }
+.shot.decode.parallel.flow-rtl .body { padding: 262px 320px 0 0; }
+.shot.decode.parallel .body.guesses { display: grid; grid-template-columns: repeat(7, 1fr); align-items: center; align-content: center; gap: 88px 0; }
+.shot.decode.parallel .body.guesses .turn:nth-child(1) { grid-area: 1 / 1 / 2 / 3; }
+.shot.decode.parallel .body.guesses .turn:nth-child(2) { grid-area: 1 / 3 / 2 / 5; }
+.shot.decode.parallel .body.guesses .turn:nth-child(3) { grid-area: 1 / 5 / 2 / 7; }
+.shot.decode.parallel .body.guesses .turn:nth-child(4) { grid-area: 2 / 2 / 3 / 4; }
+.shot.decode.parallel .body.guesses .turn:nth-child(5) { grid-area: 2 / 4 / 3 / 6; }
+.shot.decode.parallel .body.guesses .turn:nth-child(6) { grid-area: 2 / 6 / 3 / 8; }
+.shot.decode.parallel .turn { grid-template-columns: var(--speaker-w, 132px) auto; column-gap: calc(20px * var(--c)); min-height: 0; }
+.shot.decode.parallel .body.guesses .speaker ust-avatar { --av-unit: 11px; }
+.shot.decode.parallel .turn .box { max-width: calc(250px * var(--c)); min-height: 0; }
+.shot.decode.parallel .turn .speaker .mail.kept, .shot.decode.parallel .turn .speaker .mail.got { left: -56px; }      /* clear of the widest character, whose arms fill its column */
+.shot.decode.parallel.flow-rtl .turn .speaker .mail.kept, .shot.decode.parallel.flow-rtl .turn .speaker .mail.got { left: auto; right: -56px; }
+/* two readers (the launch video's quizzes): side by side in one row, larger, each guess wide enough to stay short */
+.shot.decode.parallel.n2 .body { --chat: 1.35; }
+.shot.decode.parallel.n2 .body.guesses { grid-template-columns: repeat(2, 1fr); justify-items: center; gap: 0 40px; }
+.shot.decode.parallel.n2 .body.guesses .turn:nth-child(n) { grid-area: auto; }
+.shot.decode.parallel.n2 .turn { grid-template-columns: var(--speaker-w, 210px) auto; }
+.shot.decode.parallel.n2 .body.guesses .speaker ust-avatar { --av-unit: 17px; }
+.shot.decode.parallel.n2 .turn .box { max-width: calc(330px * var(--c)); }
+.shot.decode.parallel .judge-seat .secret-tag { max-width: 300px; }      /* a long secret stays over the judge, clear of message.txt across the top */
+.shot.decode .turn .box.with-mail { align-items: flex-start; min-height: 0; }      /* its words at the top, beside the envelope */
+.shot.decode .turn .box.with-mail > .mail.sticker { position: relative; order: -1; flex: none; font-size: calc(22px * var(--c, 1)); width: 1.36em; height: 0.96em;
+  margin: 0.2em 0.45em 0 0; filter: none; }      /* guess.txt inside the bubble, at the scale of the words, level with the first line (as the secret's envelope in its frame) */   /* guess.txt, green, on the guess's top left corner */
+.shot.decode.parallel .turn .box .verdict > span { transform: rotate(2deg) scale(0.78); transform-origin: 0 0; }
+.shot.decode.parallel .turn .box .verdict .match { display: none; }      /* the score alone: the row has no room for the words */
+.shot.decode .judge-seat .mail.landing { position: absolute; z-index: 3; width: 40px; height: 28px; }   /* where each guess.txt lands: on the judge's table, under its gavel (placed by scenes.js) */
+.shot.decode .judge-seat .mail.landing .mail-svg { transform-origin: 50% 100%; }
+
+/* message.txt, open for the whole of step 3 at the far side: over the explanations, or alone where there are none */
+.open-msg { flex: none; position: relative; z-index: 2; background: var(--paper); border: 3px solid var(--ink); box-shadow: 8px 8px 0 var(--line); }
+.open-msg > header { display: flex; align-items: center; gap: 12px; padding: 9px 18px 10px; border-bottom: 2px solid var(--ink); background: var(--tint); }
+.open-msg > header .mail { width: 34px; height: 24px; filter: none; }
+/* --pz: how much larger the words in the panels at the right are set: in step 3 a seventh larger to begin with (the owner: "increase
+   the size of the fonts on the right"), and larger still where the guesses leave them room (assets/js/scenes.js) */
+.shot.decode:not(.parallel):not(.flow-rtl) { --pz: 1.15; }
+.open-msg .name { font: 600 21px/1.2 var(--mono); white-space: nowrap; }
+.open-msg .len { margin-left: auto; font: 500 16px/1.2 var(--mono); color: var(--muted); white-space: nowrap; }      /* on the right of its header */
+.open-msg .text { padding: 12px 18px 14px; font: 400 calc(20px * var(--pz, 1))/1.5 var(--mono); max-width: none; }
+/* "[566 more words of caveman talk]" keeps the orange it has everywhere (chat.css) */
+.shot.flow-rtl .pages { right: 430px; width: 560px; }
+.page { position: absolute; inset: 0; display: flex; flex-direction: column; background: var(--paper); border: 3px solid var(--ink); box-shadow: 8px 8px 0 var(--line); }
+/* explanation.txt looks like message.txt (the owner: "make sure that the font in the "explanation" box is the same as in
+   the message box. same for the "grok 4.7 + #of words", mimic message.txt here"): one header line, the name on the left and
+   whose it is and how much is read on the right, in the same sizes; the text in the message's own type */
+.page > header { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 9px 18px 10px; border-bottom: 2px solid var(--ink); background: var(--tint); --c: 1.7; }
+.page > header .name { display: flex; align-items: center; gap: 12px; font: 600 21px/1.2 var(--mono); white-space: nowrap; }      /* the header as it was: one line, whatever --pz does to the words under it */
+.page .len { margin-left: auto; font: 500 16px/1.2 var(--mono); color: var(--muted); white-space: nowrap; }
+.page .len .edit-mark { font-style: normal; }      /* "abridged" or "edited": the words on this page are not the record's word for word (assets/js/scenes.js) */
+.page .scroll { flex: 1; min-height: 0; overflow: hidden; position: relative; }
+.page .scroll::before, .page .scroll::after { content: ""; position: absolute; left: 0; right: 0; z-index: 1; }   /* the text fades at both edges */
+.page .scroll::before { top: 0; height: 16px; background: linear-gradient(to top, transparent, var(--paper)); }
+.page .scroll::after { bottom: 0; height: 64px; background: linear-gradient(to bottom, transparent, var(--paper)); }
+.page .text { position: relative; padding: 24px 18px 280px; font: 400 calc(20px * var(--pz, 1))/1.5 var(--mono); white-space: pre-wrap; overflow-wrap: break-word; color: var(--unsaid); }
+.page > footer { flex: none; display: flex; align-items: center; justify-content: center; gap: 16px; padding: 12px 26px 14px; border-top: 2px solid var(--line); font: 500 19px/1.2 var(--sans); color: var(--muted); white-space: nowrap; }
+.page .meter { position: relative; flex: 1; height: 12px; background: var(--tint); outline: 1.5px solid var(--line); }
+.page .meter .part { position: absolute; top: 0; bottom: 0; min-width: 8px; background: var(--line); }
+.page .meter .done { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: var(--ink); }
+
+/* ---- step 0, how the game works: who gives what to whom. Four people in a row, an arrow between each two; the
+        figures and arrows share one row, what each one does stands under it. ---- */
+.shot.setup { padding-bottom: 140px; }        /* the subtitles stand low now: the picture may reach further down, and keeps clear of the line under the header */
+.shot.setup > header { min-height: 100px; }
+.shot.setup > header .caption { font-size: 52px; }
+.flowmap { position: relative; flex: 1; min-height: 0; width: 1560px; margin: 0 auto; display: grid; grid-template-columns: 250px 1fr 250px 1.25fr 260px;   /* the model that writes, an arrow, the readers, an arrow, the judge; the arrow to the judge gets more room, the readers' files reach into it. The person stands outside the grid, in the writer's place, until it goes */ grid-template-rows: auto auto; align-content: center; column-gap: 14px; row-gap: 0; align-items: center; padding: 0 4px 118px; }   /* the descriptions hang below: room for them under the picture */
+.shot.setup.unjudged .flowmap { width: 1180px; grid-template-columns: 340px 1fr 340px; }   /* no judge: the model that writes, an arrow, the readers, not spread over the whole width */
+.flowmap .node { display: contents; }
+/* The players stand on one line, so their names are on one line too, and the words under them start on one line
+   below that. Sizes and the gap: the settings' `labels` (--name-size, --role-size, --role-gap). */
+.flowmap .fig { position: relative; display: flex; flex-direction: column; align-items: center; justify-self: center; align-self: center; grid-row: 2; }
+/* each description hangs directly under its own player (the owner: "write it under the players specifically"); it is
+   placed out of the flow, so the players stay centred on the axis whatever its length */
+.flowmap .role { position: absolute; z-index: 2; top: 100%; left: 50%; width: 360px; margin: var(--role-gap, 14px) 0 0 -180px; text-align: center; text-wrap: balance; font: 400 var(--role-size, 25px)/1.3 var(--sans); color: var(--muted); }
+.flowmap .stack > .role { width: 360px; margin-left: -180px; }
+.flowmap .writer .role { width: 450px; margin-left: -225px; }      /* the longest: two lines, not three */   /* the readers' line is longer: two lines, not three */
+.flowmap .node { position: relative; }
+.flowmap .writer > * { grid-column: 1; } .flowmap .group > * { grid-column: 3; } .flowmap .ruler > * { grid-column: 5; }
+.flowmap .way { grid-row: 2; align-self: center; position: relative; display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 0 6px; }   /* the scene moves it (top) to the middle of the players it joins */
+.flowmap .way.w2 { grid-column: 2; } .flowmap .way.w3 { grid-column: 4; }
+/* the person and the first arrow stand outside the grid (assets/js/scenes.js places them): the person where the model
+   that writes will stand once the person has gone, the arrow between them */
+.flowmap .giver .fig, .flowmap .way.w1 { position: absolute; left: 0; top: 0; }
+.flowmap .way.w1 { width: 0; height: 0; padding: 0; }
+/* what the secret and the vocabulary are, beside the person at the start: each a mail, its name, what it is, and examples */
+.flowmap .intro { position: absolute; z-index: 3; left: 0; top: 0; display: flex; flex-direction: column; gap: 36px; width: max-content; max-width: 1180px; }
+.flowmap .intro .item { display: grid; grid-template-columns: auto 1fr; column-gap: 20px; align-items: start; }
+.flowmap .intro .mail { width: 51px; height: 36px; filter: none; margin-top: 1px; }
+.flowmap .intro .txt { display: flex; flex-direction: column; gap: 7px; }
+.flowmap .intro b { font: 600 24px/1.25 var(--mono); color: var(--ink); }
+.flowmap .intro .what { font: 400 31px/1.25 var(--sans); color: var(--ink); }
+.flowmap .intro .eg { font: 400 25px/1.3 var(--sans); color: var(--muted); }
+.flowmap .intro .eg .words { font: 500 24px/1.3 var(--mono); color: var(--ink); }
+.flowmap .way .lab, .flowmap .over .lab { display: flex; align-items: center; gap: 9px; font: 600 19px/1 var(--mono); color: var(--ink); white-space: nowrap; }
+.flowmap .lab .mail { width: 34px; height: 24px; filter: none; }
+/* an arrow's label spans its shaft only: it stretches to the arrow's length, keeps the head's 34 px free on the right,
+   and is centred over what is left; and since a label cannot shrink below its words, the arrow is never shorter
+   than its label and the label never reaches over the point (the owner, 25 November 2026) */
+.flowmap .way .lab { align-self: stretch; justify-content: center; padding-right: 34px; }
+.flowmap .lab .file-icon { --c: 1.4; }
+/* what each reader hands back: its guess and its explanation, each a mail with its name beside it, out of any box and
+   as large as the mails on the arrows (the owner: "can you get these mails out of the box? they look kinda bad. small
+   and compact for no reason") */
+.flowmap .reader .files { position: absolute; z-index: 3; left: calc(100% + 8px); top: 2%; display: flex; flex-direction: column; align-items: flex-start; gap: 9px; }
+.flowmap .reader .files .fchip { position: static; gap: 9px; padding: 0; border: 0; background: none; box-shadow: none; font: 600 17px/1 var(--mono); }
+.flowmap .reader .files .fchip .mail { width: 34px; height: 24px; }
+/* an arrow in cells: a shaft 8 px thick and a head of five steps */
+.flowmap .way .arrow { position: relative; display: block; width: 100%; height: 30px; }
+/* once the scene has measured the players, label and arrow are placed exactly (assets/js/scenes.js, the setup picture) */
+.flowmap .way.placed .lab, .flowmap .way.placed .arrow { position: absolute; }
+.flowmap .way.placed .lab { box-sizing: border-box; justify-content: center; overflow: hidden; }
+.flowmap .way .arrow .shaft { position: absolute; left: 0; right: 24px; top: 11px; height: 8px; background: var(--ink); }
+.flowmap .way .arrow .head, .flowmap .over .head { position: absolute; width: 30px; height: 30px; background: var(--ink);
+  clip-path: polygon(0 0, 20% 0, 20% 10%, 40% 10%, 40% 20%, 60% 20%, 60% 30%, 80% 30%, 80% 40%, 100% 40%, 100% 60%, 80% 60%, 80% 70%, 60% 70%, 60% 80%, 40% 80%, 40% 90%, 20% 90%, 20% 100%, 0 100%); }
+.flowmap .way .arrow .head { right: 0; top: 0; }
+/* the second envelope's way: from above the person, over the top, down to the judge (the node columns are 300 px wide) */
+/* the bar runs from above the person (the middle of the first column, 250 px wide) to above the judge's envelope, which
+   sits over the left of the judge's head (60 px left of the middle of the last column); the scene measures the legs */
+.flowmap .over { grid-row: 1; grid-column: 1 / -1; position: relative; height: 60px; margin: 0 0 44px; }   /* well above the top reader (the owner: "make the loop go above astra a bit more") */   /* --x1 and --x2, measured by the scene: the middle of the person and of the judge's envelope */
+.flowmap.r1 .over { margin-bottom: 84px; }   /* one reader: the row is no taller than the judge, whose envelope and points stand over its head; room for the way down to the envelope */
+.flowmap .over .bar { position: absolute; left: calc(var(--x1, 125px) - 4px); width: calc(var(--x2, 1500px) - var(--x1, 125px) + 8px); top: 26px; height: 8px; background: var(--ink); }
+.flowmap .over .leg { position: absolute; top: 26px; width: 8px; background: var(--ink); }
+.flowmap .over .leg.l { left: calc(var(--x1, 125px) - 4px); height: var(--leg-l, 40px); }
+.flowmap .over .leg.r { left: calc(var(--x2, 1500px) - 4px); height: var(--leg-r, 40px); }
+.flowmap .over .leg.r .head { left: -11px; bottom: -26px; transform: rotate(90deg); }
+.flowmap .over .lab { position: absolute; left: calc((var(--x1, 125px) + var(--x2, 1500px)) / 2); top: 30px; transform: translate(-50%, -50%); padding: 4px 16px; background: #fff; }
+/* the secret: a red envelope, drawn like the white mails */
+.mail.secret { --paper: #7a41a6; --ink: #2d1442; }      /* purple, the theme's colour (the owner: "use purple instead of red"), then "a bit darker", twice */
+/* Every file is a mail, and its colour says which (the owner, on the review doc: "make the guess.txt folders be
+   represented by a green mail. the others (message and explanation) are white mails. represent the vocab as "brown
+   mail""): the restricted vocabulary brown, a guess green; message.txt and explanation.txt stay white */
+.mail.vocab { --paper: #b5824a; --ink: #5b3a17; }
+.mail.message, .mail.explanation { --paper: #efe1c3; --ink: #3a2f20; }       /* beige (the owner: "for messages, use a baige envelope, not a pure white one", then "explanation.txt should also be beige") */
+.mail.guess { --paper: #368540; --ink: #123618; }       /* green, "a bit darker", twice (the owner, 25 November 2026) */
+.fchip .mail { width: calc(17px * var(--c)); height: calc(12px * var(--c)); filter: none; }
+.page > header .mail, .chips-label .mail { width: 34px; height: 24px; filter: none; }
+.chips-label { display: flex; align-items: center; gap: 12px; }
+/* the person holds the vocabulary under the secret for the model that writes, so it shows once that secret has gone;
+   the model that writes holds it under its secret; each reader holds it under the message; the judge holds a guess
+   beside the secret over its head */
+.flowmap .writer .mail.vocab { position: absolute; top: 50px; z-index: 4; }
+.flowmap .reader .mail.kept { position: absolute; right: calc(100% + 4px); top: calc(24% + 42px); }
+.flowmap .reader .mail.got, .flowmap .reader .mail.kept { width: 34px; height: 24px; }   /* two or more readers are drawn smaller, and so are their mails */
+.flowmap:not(.r1) .reader .mail.kept { top: calc(24% + 30px); }
+.flowmap .ruler .mail.guess[data-got] { position: absolute; left: calc(50% - 53px); top: -50px; z-index: 4; }   /* under the secret at its left (scenes.js places both): what the judge has, one over the other */
+/* an arrow that carries two files has a row for each, their mails one under the other */
+.flowmap .way .lab.rows { display: grid; justify-content: center; justify-items: start; row-gap: 10px; }
+.flowmap .lab .row { display: flex; align-items: center; gap: 9px; }
+.flowmap .giver .hand { position: absolute; left: 70%; top: 88px; width: 60px; height: 44px; z-index: 4; }   /* in its right hand (the hand is at 75 to 88% across, 72 to 83% down the figure) */
+.flowmap .giver .hand .mail { position: absolute; left: 0; top: 0; }
+.flowmap .giver .hand .mail[data-for="judge"] { left: 0; top: 0; }      /* it comes into the hand alone, once the other two have gone */
+.flowmap .giver .hand .mail.vocab { left: 5px; top: 15px; }        /* under the secret for the model that writes: the two go to it together */
+.flowmap .writer .outbox .mail.vocab { top: calc(var(--k, 0) * 8px + 44px); }   /* each guesser's vocabulary under its message: both go at once */
+.flowmap .writer .mail.secret { position: absolute; left: -60px; top: 6px; z-index: 4; }       /* held up at the end of its left arm, beside it (the scene measures `left`; the owner: "in hand, give it higher, up", then "ideally, the mail is not overlapping with claude") */
+.flowmap .ruler .mail.secret { position: absolute; left: calc(50% - 110px); top: -50px; z-index: 4; }   /* at its left, level with its head, where the bar comes down (scenes.js places it) */
+.flowmap ust-avatar { --av-unit: 16px; }
+.flowmap .ruler ust-avatar { --av-unit: 14px; }
+.flowmap .av-name { font: 600 var(--name-size, 25px)/1.2 var(--sans); margin-top: 8px; }
+.flowmap .stack { grid-row: 2; justify-self: center; align-self: center; position: relative; display: flex; flex-direction: column; align-items: center; gap: 40px; }
+.flowmap.r1 .stack ust-avatar { --av-unit: 16px; } .flowmap.r2 .stack ust-avatar { --av-unit: 13px; }
+.flowmap.r3 .stack ust-avatar { --av-unit: 11px; } .flowmap.r4 .stack ust-avatar { --av-unit: 9px; }
+.flowmap.r3 .stack, .flowmap.r4 .stack { gap: 30px; }   /* "a bit more spacing for each" */
+/* three readers: names as large as everyone's, so the middle reader's stands on their line; four: smaller, to fit */
+.flowmap.r4 .stack .av-name { font-size: calc(var(--name-size, 25px) * 0.8); line-height: 1.2; margin-top: 4px; }
+.secret-chip { position: absolute; z-index: 4; padding: 6px 11px 7px; border: 2.5px dashed var(--ink); background: var(--paper); font: 600 19px/1 var(--mono); white-space: nowrap; }
+.flowmap .giver .secret-chip { left: 64%; top: -26px; }
+.flowmap .writer .secret-chip { right: 66%; top: -26px; }
+.flowmap .ruler .secret-chip { right: 62%; top: -30px; }
+.flowmap .writer .outbox { left: calc(100% - 14px); top: 24%; }
+.flowmap .reader .mail.got { position: absolute; right: calc(100% + 4px); top: 24%; }
+.guess-chip { position: absolute; left: calc(100% + 10px); top: 14%; padding: 6px 12px 8px; border: 2px solid var(--ink); background: var(--tint); font: italic 400 21px/1 var(--serif); white-space: nowrap; }
+/* the points stand above the judge's gavel, beside the secret it holds: clear of the words under it, however many readers there are */
+.flowmap .points { position: absolute; left: calc(50% + 11px); top: -66px; transform: rotate(3deg); padding: 8px 13px 9px; background: var(--paper); border: 3px solid var(--ink); box-shadow: 5px 5px 0 var(--line); font: 600 26px/1 var(--sans); white-space: nowrap; }
+.flowmap .ruler .av-name { margin-bottom: 0; }
+/* the judge's scale over its head, in place of "0 to 3": a score and its words a line (scenes.js centres it on the head) */
+.flowmap .points.rubric { left: 0; top: 0; transform: none; display: grid; grid-template-columns: auto auto; align-items: center; gap: 9px 14px; padding: 13px 18px 14px; font: 600 21px/1 var(--sans); }
+.flowmap .rubric .lvl { display: contents; }      /* the scores in one column, their words in the next, each column aligned */
+.flowmap .rubric .score { margin: 0; gap: 6px; font: 600 21px/1 var(--sans); color: var(--ink); }
+.flowmap .rubric .score i { width: 16px; height: 16px; border-width: 2px; }
+.flowmap .rubric em { font: italic 500 21px/1 var(--sans); color: var(--ink); }
+.setup-foot { flex: none; margin: 0; text-align: center; font: 500 36px/1.2 var(--sans); color: var(--accent); }
+
+/* ---- a video that hides the secret: the covered secret in the request, and the question after the message ---- */
+.say .sealed { display: flex; align-items: flex-start; gap: 0.4em; margin-top: 4px; font-weight: 600; }      /* the purple mail, then the bars, every line starting after it (as in the secret's frame) */
+.say .sealed > .mail.secret { flex: none; width: 1.32em; height: 0.93em; margin-top: 0.2em; filter: none; }
+/* what a player holds, over its head: secret.txt and vocab.txt side by side (scenes.js centres them on the head) */
+.held-pair { position: absolute; z-index: 4; display: flex; flex-direction: column; gap: 8px; }
+.held-pair .mail { width: 51px; height: 36px; }      /* as large as every mail a player holds in the video (the owner: "maintain a consistent scale throughout the full videos") */
+.shot .speaker, .shot.decode .side .sender { position: relative; }      /* the secret kept from the viewer: a black box where it would stand (the owner: "this should be a black box, not a "underline" of sorts") */
+.quiz-ask { position: relative; flex: none; align-self: center; display: flex; align-items: center; gap: 22px; padding: 14px 24px 14px 32px; background: var(--accent); color: #fff; box-shadow: 7px 7px 0 var(--line); }
+.quiz-ask b { font: 600 48px/1.1 var(--serif); white-space: nowrap; }
+.quiz-ask span { font: 400 31px/1.2 var(--sans); white-space: nowrap; }
+.quiz-ask .clock { position: relative; flex: none; align-self: center; width: 62px; height: 62px; display: grid; place-items: center; }      /* the seconds left, in a ring that empties (scenes.js) */
+.quiz-ask .clock svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }      /* it starts at the top and runs clockwise */
+.quiz-ask .clock circle { fill: none; stroke-width: 4; }
+.quiz-ask .clock .track { stroke: rgba(255, 255, 255, 0.25); }
+.quiz-ask .clock .arc { stroke: #fff; stroke-dasharray: 106.81; stroke-dashoffset: 0; }
+.quiz-ask .secs { position: relative; color: #fff; font: 600 30px/1 var(--mono); font-style: normal; text-align: center; }
+/* the words and the ring in the middle of the banner, no more green under them than over (the owner: "there's too much green space, this should center the text well") */
+/* the question is the narrator's line (quiz.ask), which the editor's settings may give other words: longer ones take a second line */
+.quiz-ask { max-width: 100%; }
+.quiz-ask b, .quiz-ask span { white-space: normal; }
+
+/* ---- the video of the rules (assets/js/rules.js) ---- */
+.shot > header .tag { margin-left: auto; padding: 9px 16px 10px; border: 2.5px solid var(--orange); color: var(--orange); font: 600 23px/1 var(--sans); white-space: nowrap; }
+.shot.rulebook > header, .shot.people > header, .shot.models > header, .shot.oneshot > header { min-height: 100px; }
+.shot.rulebook .caption, .shot.people .caption, .shot.models > header .caption, .shot.oneshot .caption { font-size: 52px; }
+/* the six rules on the left, the picture of the rule that is being said on the right */
+.rulebook .cols { flex: 1; min-height: 0; display: grid; grid-template-columns: 800px 1fr; column-gap: 70px; align-items: center; }
+.rulebook .rules { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 42px; align-self: start; }      /* well apart, and up under the header (the owner: "more space between paragraphs here, and the top one should be closer to the header") */
+.rulebook .rule { display: grid; grid-template-columns: 50px 1fr; align-items: baseline; font: 400 31px/1.3 var(--sans); }
+.rulebook .rule .n { font: 600 34px/1.3 var(--sans); color: var(--line); }      /* in the words' own letters, on the line of their first line (the owner: "the numbers and the writing do not align well") */
+.rulebook .rule[done] .n { color: var(--ink); }      /* solid once its rule has been read */
+.rulebook .rule[now] .n { color: var(--accent); }
+.rulebook .rule .words { text-wrap: balance; }
+.rulebook .demos { position: relative; align-self: stretch; }
+.rulebook .demo { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; }
+.rulebook .demo .from { margin: 6px 0 0; font: 400 22px/1.3 var(--sans); color: var(--muted); text-align: center; text-wrap: balance; max-width: 760px; }
+.rulebook .demo .secret-card { width: auto; min-width: 330px; max-width: 700px; padding: 12px 26px 15px; }
+.rulebook .demo .secret-card b { font-size: 34px; }
+.rulebook .d-list .chips { align-self: center; max-width: 860px; }      /* in the middle of its panel (the table's own rule sets it to the left) */
+.rulebook .d-list .chips.vertical { align-self: stretch; max-width: none; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(var(--rows, 11), auto); grid-auto-flow: column; }
+.rulebook .d-list .chips.vertical .chip { font-size: 28px; padding: 9px 8px 10px; }
+.rulebook .d-list .chip { color: var(--accent); border-color: var(--accent); }
+.rulebook .d-struck .box { --c: 1.55; max-width: 840px; }      /* rule 2: one message.txt, whose struck words turn into blanks in place */
+.rulebook .d-struck .caveman { max-width: none; }
+.rulebook .d-struck .swap .blank { display: none; color: var(--ink); }
+.rulebook .d-struck[open] .swap s { display: none; }
+.rulebook .d-struck[open] .swap .blank { display: inline; }
+.rulebook .d-struck .len.got { display: none; }      /* the file's note: who wrote it, then, once the blanks are in, as the guesser gets it */
+.rulebook .d-struck[open] .len.by { display: none; }
+.rulebook .d-struck[open] .len.got { display: inline; }
+.rulebook .rule .mail.inline { width: 1.32em; height: 0.93em; vertical-align: -0.13em; margin-right: 0.28em; filter: none; }      /* secret.txt's purple mail in a rule's words */
+.rulebook .rule .fname { font: 500 0.86em/1 var(--mono); letter-spacing: 0; }
+.rulebook .rule .fw { white-space: nowrap; }      /* secret.txt and vocab.txt in the files' letters */
+.rulebook .d-list .chips-label { align-self: flex-start; margin: 0 0 -10px; }      /* rule 2: vocab.txt and its length over the list, as in the games */
+.rulebook .d-tricks { flex-direction: row; flex-wrap: wrap; align-content: center; gap: 22px 26px; }
+.rulebook .d-tricks .trick { padding: 14px 22px 16px; border: 2.5px solid var(--ink); background: var(--tint); font: 500 34px/1 var(--mono); }
+.rulebook .d-tricks .trick s { text-decoration-color: var(--struck); text-decoration-thickness: 4px; }
+.rulebook .d-tricks .from { flex-basis: 100%; }
+.rulebook .given { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 22px; }
+.rulebook .given .item, .rulebook .then .item, .rulebook .hidden-secret .item { display: inline-flex; align-items: center; gap: 14px; padding: 14px 20px 15px; border: 2.5px solid var(--ink); background: var(--paper); box-shadow: 5px 5px 0 var(--line); font: 600 26px/1.2 var(--mono); }
+.rulebook .given .item.hint { font: 400 30px/1.25 var(--serif); white-space: nowrap; }
+.rulebook .given .mail, .rulebook .then .mail, .rulebook .hidden-secret .mail { filter: none; }
+.rulebook .d-scale .given { flex-basis: 100%; }          /* rule 6: what the judge has, over it: the secret and the guess */
+.rulebook .demo .from.with-mail { display: flex; align-items: center; justify-content: center; gap: 12px; max-width: none; white-space: nowrap; }
+.rulebook .demo .from .mail { flex: none; width: 34px; height: 24px; filter: none; }
+/* a guess handed back as a file: a green guess.txt, a mail with its name beside it, out of any box (the owner: "can
+   you get these mails out of the box?") */
+.guess-chip.file { display: inline-flex; align-items: center; gap: 9px; padding: 0; border: 0; background: none; font: 600 19px/1 var(--mono); }
+.guess-chip.file .mail { flex: none; width: 34px; height: 24px; filter: none; }
+.mini-chips { display: grid; grid-template-columns: repeat(3, 18px); gap: 4px; }
+.mini-chips i { display: block; height: 10px; border: 2px solid var(--accent); }
+.rulebook .then .guess-chip, .guess-chip.still { position: static; font-size: 30px; padding: 10px 20px 12px; }
+.rulebook .d-scale { flex-direction: row; flex-wrap: wrap; align-content: center; gap: 34px 60px; }
+.rulebook .d-scale .bench ust-avatar { --av-unit: 15px; }
+.rulebook .d-scale .bench .av-name { font: 600 24px/28px var(--sans); margin-top: 6px; }
+.rulebook .scale { display: flex; flex-direction: column; gap: 18px; }
+.rulebook .grade { display: flex; align-items: center; gap: 22px; font: 400 30px/1.2 var(--serif); }
+.rulebook .grade .score { margin: 0; font-size: 30px; gap: 9px; color: var(--ink); }
+.rulebook .grade .score i { width: 22px; height: 22px; border-width: 2.5px; }
+.rulebook .d-scale .from { flex-basis: 100%; }
+/* two people: each stands at its side, and what it says appears beside it */
+.people .duo { flex: 1; min-height: 0; display: grid; grid-template-columns: 1.25fr 1fr; column-gap: 40px; align-items: center; --chat: 1.75; width: 1300px; max-width: 100%; margin: 0 auto; }      /* the three closer together, in the middle (the owner: "get those people closer together, in the center"); the explainer's side wider, for its longer words */
+.people .side-a, .people .side-b { display: flex; align-items: center; gap: 44px; }
+.people .side-b { justify-content: flex-end; }
+.people .fig { position: relative; display: flex; flex-direction: column; align-items: center; flex: none; }
+.people .fig ust-avatar { --av-unit: 21px; }
+.people .fig .av-name { font: 600 26px/30px var(--sans); margin-top: 8px; }
+.people .fig .secret-card { position: absolute; left: 50%; bottom: calc(100% + 16px); width: 210px; margin-left: -105px; }
+.people .said { position: relative; flex: 1; min-height: 300px; }
+.people .bubble { position: absolute; top: 50%; left: 0; transform-origin: 0 50%; margin-top: -70px; max-width: 520px; }
+.people .side-b .bubble { left: auto; right: 0; }
+.people .side-b .bubble::before { left: auto; right: calc(-6.75px * var(--c)); border-left: 0; border-bottom: 0; border-top: calc(1.5px * var(--c)) solid var(--ink); border-right: calc(1.5px * var(--c)) solid var(--ink); }
+.people .bubble .caveman { max-width: 24ch; }
+/* three people: the explainer on the left, the two guessers one over the other on the right, each with its bubble */
+.people.three .fig ust-avatar { --av-unit: 16px; }
+.people .side-b.two { flex-direction: column; align-items: stretch; gap: 26px; }
+.people .side-b.two .guesser { display: flex; align-items: center; justify-content: flex-end; gap: 44px; }
+.people .side-b.two .said { min-height: 190px; }
+.people .foot { flex: none; margin: 0; text-align: center; font: 400 30px/1.3 var(--sans); color: var(--muted); }
+/* the same game between models: the launch picture of a recorded game (figures/game_explainer.html), drawn as on the
+   launch page (assets/css/figure.css), not in the stage's sizes, then scaled to fit the shot (assets/js/rules.js
+   measures --fig-scale); nothing is said over it, so it may reach down where the subtitles stand */
+.shot.models { padding-bottom: 30px; }
+.shot.models .figure-frame { flex: 1; min-height: 0; display: flex; justify-content: center; align-items: flex-start; }
+.shot.models .figure { --chat: 1; flex: none; transform-origin: 50% 0; transform: scale(var(--fig-scale, 1)); }
+.shot.models .figure .num { font: 400 52px/48px var(--serif); margin: 6.2px 0 0; }
+.shot.models .figure .caption { font: 400 32px/48px var(--sans); white-space: nowrap; }
+.shot.models .figure .turn { grid-template-columns: calc(96px * var(--c)) auto; column-gap: calc(22px * var(--c)); }
+.shot.models .figure .turn.right { grid-template-columns: auto calc(96px * var(--c)); }
+.shot.models .figure .speaker ust-avatar { --av-unit: calc(8px * var(--c, 1)); }
+.shot.models .figure .turn .box { max-width: calc(700px * var(--c)); }
+.shot.models .figure .caveman { max-width: 56ch; }
+/* people talk back and forth; models get one message and one guess */
+.oneshot .lanes { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 44px; }
+.oneshot .lane { display: grid; grid-template-columns: 190px 240px 1fr 340px; align-items: center; column-gap: 26px; padding: 22px 30px; border: 2.5px solid var(--line); background: var(--tint); }
+.oneshot .lane .who { font: 600 34px/1 var(--sans); color: var(--accent); }
+.oneshot .lane .fig { position: relative; display: flex; flex-direction: column; align-items: center; justify-self: center; }
+.oneshot .lane .fig.pair { flex-direction: row; align-items: flex-end; gap: 14px; }      /* the two guessers side by side */
+.oneshot .lane ust-avatar { --av-unit: 13px; }
+.oneshot .lane .stack { display: flex; flex-direction: column; align-items: center; gap: 12px; justify-self: center; }
+.oneshot .lane .stack ust-avatar { --av-unit: 8px; }
+.oneshot .lane .reader .mail.got { position: absolute; right: calc(100% + 4px); top: 16%; width: 42px; height: 30px; }
+.oneshot .lane .reader .guess-chip { top: 4%; font-size: 19px; padding: 5px 10px 6px; }
+.oneshot .lane .reader .guess-chip.file { top: 12%; font-size: 19px; padding: 0; }   /* guess.txt is longer than "one guess": the readers' column is wider, so it stays in its lane */
+.oneshot .lane .sender .outbox { left: calc(100% - 12px); top: 20%; }
+/* what each reader hands back: guess.txt over explanation.txt, beside it (the owner: "add message.txt and explanation.txt") */
+.oneshot .lane.models .stack { position: relative; left: -90px; }      /* the readers a little to the left, so that explanation.txt beside them stays inside the lane */
+.oneshot .lane .reader .outs { position: absolute; left: calc(100% + 10px); top: 2%; display: flex; flex-direction: column; gap: 7px; }
+.oneshot .lane .reader .outs .guess-chip.file { position: static; font-size: 19px; }
+.oneshot .loop .lab .mail { width: 34px; height: 24px; filter: none; vertical-align: -5px; margin: 0 8px 0 4px; }      /* one message.txt, the beige mail before its name */
+.rulebook .then { display: flex; justify-content: center; gap: 22px; }
+.rulebook .hidden-secret { display: flex; justify-content: center; }      /* rule 5: secret.txt over what the guesser gets, its words blacked out */
+      /* rule 5: guess.txt and explanation.txt side by side */
+.oneshot .loop { display: flex; flex-direction: column; gap: 14px; align-items: center; }
+.oneshot .loop .lab { font: 500 24px/1 var(--mono); white-space: nowrap; }
+.oneshot .loop .line { position: relative; display: block; width: 100%; height: 3px; background: var(--ink); }
+.oneshot .loop .line.there::after { content: ""; position: absolute; right: -2px; top: -8px; border-left: 16px solid var(--ink); border-top: 9.5px solid transparent; border-bottom: 9.5px solid transparent; }
+.oneshot .loop .line.back::after { content: ""; position: absolute; left: -2px; top: -8px; border-right: 16px solid var(--ink); border-top: 9.5px solid transparent; border-bottom: 9.5px solid transparent; }
+.oneshot .points { flex: none; list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; gap: 26px; }
+.oneshot .points li { padding: 14px 22px 16px; background: var(--accent); color: #fff; font: 500 29px/1.1 var(--sans); white-space: nowrap; }
+
+/* the title card */
+.shot.title { align-items: center; justify-content: center; text-align: center; gap: 22px; padding-bottom: 190px; }
+.shot.title h1 { font: 500 104px/1.05 var(--serif); letter-spacing: -0.01em; margin: 0; color: var(--ink); }
+.shot.title p { font: 400 44px/1.25 var(--sans); color: var(--accent); margin: 0; max-width: 1500px; }
+.shot.title .cast { display: flex; align-items: flex-end; gap: 70px; margin-top: 46px; --av-unit: 20px; }
+.shot.title .cast ust-avatar { --av-unit: 20px; }
+
+/* the word list, as chips: the word being said lights up */
+/* one continuous wall: the words side by side with shared edges and no gaps, each row filled out to the full width,
+   in full ink (the owner: "not as bubbly low-opacity boxes. maybe have them in a table or a continous brick-wall, not
+   this sort of squares with many spaces in between that put pressure on the eye") */
+.chips { display: grid; grid-template-columns: repeat(var(--cols, 10), var(--cell, 140px)); gap: 0; max-width: 1740px; flex: none; align-self: flex-start; padding: 0 0 2px 2px; }
+/* each cell draws its own lines and lays them over its neighbours' (so the table has no frame before its words come) */
+.chip { text-align: center; white-space: nowrap; font: 500 26px/1 var(--mono); padding: 11px 8px 12px; margin: 0 0 -2px -2px; border: 2px solid var(--accent); background: var(--paper); color: var(--ink); }
+.chip.used { background: var(--tint); color: var(--accent); }
+.chip.now { background: var(--accent); color: #fff; }
+.chips-label { font: 600 22px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-bottom: -16px; }
+/* the restricted vocabulary of a game: its label above a table across the whole width, larger (a short list keeps
+   cells of at most 300 px, in the middle) */
+.shot .vocab-block { flex: none; align-self: center; width: min(100%, calc(var(--cols, 10) * 300px)); display: flex; flex-direction: column; gap: 14px; }
+.shot .vocab-block .chips { align-self: stretch; max-width: none; grid-template-columns: repeat(var(--cols, 10), 1fr); }
+.shot .vocab-block .chip { font-size: 30px; padding: 12px 8px 13px; }
+.shot .vocab-block .chips-label { margin: 0; }
+.chips-label .file { font: 600 24px/1 var(--mono); letter-spacing: 0; text-transform: none; color: var(--ink); }      /* vocabulary.txt, written as the file is everywhere */
+.chips-label .count { font: 600 22px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-left: 6px; }      /* (the class is not "vocab": the brown mail is .mail.vocab) */
+/* a quiz: the question halfway between the message and the vocabulary (the owner: "make sure you center this better") */
+.shot.write.quiz > .body { flex: none; margin: auto 0; }
+.shot.write.quiz > .vocab-block { margin-top: auto; }
+
+/* a text typed letter by letter as it is said (assets/js/timeline.js): each letter fades in, and a caret runs ahead
+   of them and blinks when nothing is typed */
+.typed { position: relative; }
+.typed .w, .karaoke.typed .w, .karaoke.typed .w.now { color: var(--ink); background: none; -webkit-text-fill-color: currentColor; }
+.typed .ch { opacity: 0; }
+.typed .caret { position: absolute; left: 0; top: 0; width: max(3px, 0.085em); background: var(--ink); opacity: 0; pointer-events: none; }
+
+/* the narrator's line, under the picture */
+.ust-sub { position: absolute; left: 90px; right: 90px; bottom: 22px; height: 100px;   /* low, well apart from the picture (the owner: "push the subtitles a bit lower down, they are hard to identify now"; then "lift this just a tiny tiny bit") */ display: block; text-align: center; text-wrap: balance;
+  font: 500 38px/50px var(--sans); color: var(--ink); opacity: 0; }
+.ust-sub[on] { opacity: 1; }
+.ust-sub .w { opacity: 0.32; }
+.ust-sub .w.now { opacity: calc(0.32 + 0.68 * var(--p, 0)); }
+.ust-sub .w.said { opacity: 1; }
+.ust-stage .score { font-size: 24px; gap: 8px; margin-left: 26px; }
+.ust-stage .score i { width: 20px; height: 20px; border-width: 2px; }
+
+/* ---- the controls under the stage ---- */
+.ust-controls { display: flex; align-items: center; gap: 14px; width: min(100vw, 1100px); padding: 12px 18px; color: #d9d9d4; font: 500 13px/1 var(--sans); }
+.ust-controls button { width: 36px; height: 32px; border: 1px solid #44474d; background: #1b1d21; color: #f3f1ea; font: 14px/1 var(--sans); cursor: pointer; }
+.ust-controls button:hover { background: #26292e; }
+.ust-controls .tl-speed { max-width:100%; height:32px; padding:0 5px; color:inherit; background:#1b1d21; border:1px solid #44474d; font:500 13px/1 var(--sans); }
+.ust-controls .tl-seek { flex: 1; accent-color: #7fd6c9; }
+.ust-controls .tl-time { font-family: var(--mono); min-width: 92px; text-align: center; }
+.ust-controls .tl-voice { color: #8f9299; white-space: nowrap; }
+html.ust-bare .ust-controls { display: none; }
+
+/* vocabulary.txt in a request, written with its brown mail in front of it, in the line of text (assets/js/chat.js) */
+.say .mail.inline { width: 1.32em; height: 0.93em; vertical-align: -0.13em; margin-right: 0.28em; filter: none; }
+.say .w.file, .say .file { font-family: var(--mono); font-size: 0.84em; font-weight: 500; }
+.say .w.file .mail.inline { margin-right: 0.16em; }
+.say .gap { word-spacing: 0.32em; }      /* a wider space on each side of vocabulary.txt, gone where a line breaks (chat.js) */      /* the file's name in the face of every file's name (message.txt, guess.txt): the owner, "render it in the proper font" */
+.say .w.file .mail.inline { font-size: 1.19em; }      /* the mail at the scale of the words around it, not of the smaller name */
+
+/* SITE COPY (site/tools/copy_kit.mjs): the player on a narrow screen or in a narrow frame. Without this the bar
+   (button, slider, clock, speed menu, mute, a status sentence that never wraps) is wider than a phone, and a phone
+   then lays the whole page out wider than itself, so the stage is drawn for that width and cut off. */
+.ust-controls { box-sizing: border-box; max-width: 100vw; }
+.ust-controls .tl-seek { min-width: 0; }
+/* the frame holds a 1920-wide stage that the timeline scales down; until it does, the frame was 1920 wide and a phone
+   zoomed the whole page out to fit it (the stage then measured itself against that wider window) */
+html.ust-page:not(.ust-bare) .ust-frame { max-width: 100vw; }
+@media (max-width: 900px) { .ust-controls .tl-voice { display: none; } }
+@media (max-width: 640px) { .ust-controls { width: 100vw; gap: 8px; padding: 8px 10px; } .ust-controls .tl-speed { display: none; } .ust-controls .tl-time { min-width: 0; font-size: 12px; } .ust-controls button { width: 32px; height: 30px; } }

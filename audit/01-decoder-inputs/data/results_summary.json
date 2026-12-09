@@ -1,0 +1,324 @@
+{
+ "studies": {
+  "carbon-masking-2026-11-18": {
+   "decoder_prompts": 152,
+   "encoder_prompts": 0,
+   "judge_prompts": 68,
+   "other_txt": 0,
+   "receipts": 0,
+   "receipt_request_keysets": {},
+   "receipt_request_issues": [],
+   "receipt_request_issue_count": 0,
+   "hop_records_with_checkpoint": 76
+  },
+  "image-encodings-20261118": {
+   "decoder_prompts": 0,
+   "encoder_prompts": 0,
+   "judge_prompts": 0,
+   "other_txt": 29,
+   "receipts": 0,
+   "receipt_request_keysets": {},
+   "receipt_request_issues": [],
+   "receipt_request_issue_count": 0,
+   "hop_records_with_checkpoint": 0
+  },
+  "kimi-cot-free-v1": {
+   "decoder_prompts": 45,
+   "encoder_prompts": 0,
+   "judge_prompts": 35,
+   "other_txt": 0,
+   "receipts": 80,
+   "receipt_request_keysets": {
+    "decoder|max_tokens,messages,model,provider,reasoning,response_format": 45,
+    "evaluator|max_tokens,messages,model,provider,reasoning,response_format": 35
+   },
+   "receipt_request_issues": [],
+   "receipt_request_issue_count": 0,
+   "hop_records_with_checkpoint": 0
+  },
+  "masked-svg-20261118": {
+   "decoder_prompts": 0,
+   "encoder_prompts": 0,
+   "judge_prompts": 0,
+   "other_txt": 872,
+   "receipts": 0,
+   "receipt_request_keysets": {},
+   "receipt_request_issues": [],
+   "receipt_request_issue_count": 0,
+   "hop_records_with_checkpoint": 0
+  },
+  "matched-panel": {
+   "decoder_prompts": 0,
+   "encoder_prompts": 0,
+   "judge_prompts": 0,
+   "other_txt": 0,
+   "receipts": 0,
+   "receipt_request_keysets": {},
+   "receipt_request_issues": [],
+   "receipt_request_issue_count": 0,
+   "hop_records_with_checkpoint": 0
+  },
+  "neon-edited-curie-v3": {
+   "decoder_prompts": 50,
+   "encoder_prompts": 0,
+   "judge_prompts": 42,
+   "other_txt": 1,
+   "receipts": 113,
+   "receipt_request_keysets": {
+    "decoder|max_tokens,messages,model,provider,reasoning,response_format,seed,temperature": 71,
+    "evaluator|max_tokens,messages,model,provider,reasoning,response_format": 42
+   },
+   "receipt_request_issues": [
+    "receipts/p015-m01-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"0e566ea10560a3fb1b18e35be6962f1094ed8da6140f0c779336ef2d7d435900\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"4fce8074f5dade91da72680ba824c40c63ce62cc747fb2c4140904ffdb91d794\", \"cont",
+    "receipts/p015-m02-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"a44625437a5d9b5de99e91deb32a621acc5f73eed39298720460aa6fb454365f\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"731705d2828edaef4a234d83084a52573dcf1e04288e889f779a6eed6f71ed04\", \"cont",
+    "receipts/p025-m02-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"039887bc1e8cbce52380bd9af5cc4cc421671280e2accf80eee997324962c569\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"d3e80dd0be1eb7a78799e79a4ffefd0eb22aa5afa389141749938e5c6bd85011\", \"cont",
+    "receipts/p035-m01-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"d8e85eb8434547c1fefc46e05b72f9db629f7b116cea4cb3fd1d141d6f989873\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"6e6e5a326788fe0d5a7ca51c07228f0b8d7b3403440c1fbe6eb95c3c40d374f9\", \"cont",
+    "receipts/p035-m02-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"c226f1b50a57f50073e7b2f0ec116caa7c6b79b73f9d45bfd106fad6d65f83bc\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"aac752a3200c9e21c399ee73c14d8d92822fb527e8ea7d5e99f1b02bc6368e29\", \"cont",
+    "receipts/p045-m01-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"1619e42cba78381e28c777fd39b2e14aecc77e2cc2c521e6515688bca1f758a7\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"c8a68f8822e542dde72cb51d1f48584bfd865b8aec83cec36edd984d8ee5fea7\", \"cont",
+    "receipts/p045-m02-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"737011b00d2cee48c04194dbc67dd76154754bd4e3567873011d06f5d9748b5a\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"9977f9593d5801928939c8df27bc811c889932c848e3d09f17b07c39f02dbef6\", \"cont",
+    "receipts/p045-m03-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"4b93ffd6914d09491551e3da1e78050a1d8a55c4551c6afbeaa6d7281c966520\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"40f1777846102a5a99372c658c7bd80e42790d478aa75fb8b3cdd41fb4ce46b2\", \"cont",
+    "receipts/p045-m05-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"41972cef5a2b434e472542757fd1c03022f63096fb6da60177960891ee871724\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"b44d836e9619e704eab50b9d9a92a620c63e41cdda78918ecd6a7977ab1a2956\", \"cont",
+    "receipts/p055-m01-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"1cc30ad8e5a52d5a7f0fc084aa425afdc2b2ba2f55abe2f67be10451b8308878\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"c06c670ebb00fb25eaa2cc637d35b688edc7d455e372b241c4bd4dd2ac017ffb\", \"cont",
+    "receipts/p055-m01-r01/decoder/003/receipt.json: messages [{\"content_sha256\": \"1cc30ad8e5a52d5a7f0fc084aa425afdc2b2ba2f55abe2f67be10451b8308878\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"39c2167a434bf41ed8649ac3d17c17a769c539c3ef4f4e463626cab0a9ac2055\", \"cont",
+    "receipts/p055-m02-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"17db3d6667cf43483e3368f2a7711be259385210cce37940c9b012951083cccb\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"4b6230935181870a69c06ae0b46fc343f897fb5c768a88df09f379f46a529d8a\", \"cont",
+    "receipts/p055-m03-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"555410af27ab3aa33a1ce34318b7fd37887ab3470a18e1ca37070b0fd6b362c7\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"3725e056a53d5281dfb5a11ee01931ade2fe50784efaa6865c8e06bb9a82e1f6\", \"cont",
+    "receipts/p055-m05-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"1f3af44d4e0e55deb829589466a8385ba34ba423b2330e63827663e1f3b14e49\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"f054c6a062c0765ffaebc13c1b0bdb5ddc460a4dcfe510ce4f4aeeb55db5d3f5\", \"cont",
+    "receipts/p065-m01-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"19a9ce205b23b8c79b23c57b30da080da6ded5ea1b980479935a6920b2fd7ddd\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"4c8671671245fc3e642da71dac52e28ca256327499248619527a678bdcbf8c3b\", \"cont",
+    "receipts/p065-m03-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"f573f9b000d48dc3cc403e8c88dab99a74089a2bf60532b1ce36dd42ae615367\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"40b481df1f48acddbdcb477330650fc0cd010287d920baa1203ff2a96c1fd159\", \"cont",
+    "receipts/p075-m01-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"138ca5ff7e8fc9b78952edffe7c88b3e4e7bfac2168a24f37588202b66349479\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"4a4cb85f6da7892c403a173ee0853129c7ffeeaa67c5f0ea7a3a8022b0d140aa\", \"cont",
+    "receipts/p075-m02-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"f7eca9a268bc515ca0044b284603b6db8a247da264245a51b6b23da6e56041e7\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"574df026c402a70ff58b27fb4e11f8f8bd1fb4ff8c662665d3cabeb9207a0c06\", \"cont",
+    "receipts/p075-m03-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"7423f43a88306dfed83b40f85c89d5c2ce096e0e6076cb70832dbc470b11a405\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"47597b12140fd8a1cdccd5ee6bf87aa43fd0ed8301b869059e2cfe5fb1002a66\", \"cont",
+    "receipts/p075-m04-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"ecf191b3424b3e5173f3e3f2873dd7c425fda80e2193e9ae92fb0b16e351b9ee\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"b5c67791898aff48dadb4e29eff9596827fdb5a44996ccda59d414aff4ed54d3\", \"cont"
+   ],
+   "receipt_request_issue_count": 21,
+   "hop_records_with_checkpoint": 0
+  },
+  "neon-humanity-v2": {
+   "decoder_prompts": 50,
+   "encoder_prompts": 0,
+   "judge_prompts": 28,
+   "other_txt": 1,
+   "receipts": 100,
+   "receipt_request_keysets": {
+    "decoder|max_tokens,messages,model,provider,reasoning,response_format,seed,temperature": 50,
+    "evaluator|max_tokens,messages,model,provider,reasoning,response_format": 50
+   },
+   "receipt_request_issues": [],
+   "receipt_request_issue_count": 0,
+   "hop_records_with_checkpoint": 0
+  },
+  "neon-masking-20261125": {
+   "decoder_prompts": 50,
+   "encoder_prompts": 0,
+   "judge_prompts": 38,
+   "other_txt": 0,
+   "receipts": 112,
+   "receipt_request_keysets": {
+    "decoder|max_tokens,messages,model,provider,reasoning,response_format,seed,temperature": 74,
+    "evaluator|max_tokens,messages,model,provider,reasoning,response_format": 38
+   },
+   "receipt_request_issues": [
+    "receipts/p015-m03-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"298c156a9615196f2352f7ad992867cecd907f1d4f4a4da9cb2d147c93c5e1ca\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"b920a110e85256b254c23a186d80afc29566671177a0b1ee269cef51ec798bfe\", \"cont",
+    "receipts/p025-m04-r01/decoder/003/receipt.json: messages [{\"content_sha256\": \"34cc05308b21720e11ef5b30f0904e00e9966231af3ee907e179898adf227cfe\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"b6682f2441cb1fdbdde635571f7eed1dcdf333227f7ba5d6b0ed3fea910bce24\", \"cont",
+    "receipts/p025-m04-r01/decoder/004/receipt.json: messages [{\"content_sha256\": \"34cc05308b21720e11ef5b30f0904e00e9966231af3ee907e179898adf227cfe\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"5ac8c8f58d73d3d7096fff073d8f71eb27c8fcdfd016daff39ca67bb6c9795e1\", \"cont",
+    "receipts/p035-m01-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"bcabb145e018201a94d513b4f809a6d7959b9b44719f2a1ed3a13f7b7bd80ece\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"d593617511215a48a563c2c04e8bddab7ce5a5dc71a6962a8a47a474dc38a80d\", \"cont",
+    "receipts/p035-m03-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"6bd1ac5b794f2c704aa17ee6394c8436ce6c619a69359befcc98f9c5274d18cd\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"3f5812c3b26fee4f8a78b81df111f788a364387ac51094d7ab5b34430b987c89\", \"cont",
+    "receipts/p045-m01-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"02d2c3633e5fc186f715c520f82cbbd9a7518e1997f8bd36e3a249f349b54f0c\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"b127c40eef12e9a1e8b87c90ce654b151df9fd0e77c156778daab06712f9cbca\", \"cont",
+    "receipts/p045-m02-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"d3ca20a6fa02683712b7ef01cfb1c241c0d3ad0ea444d7cde6af3ecb5bd846b8\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"c018402fa95321b40824689fb0c0efcc6c6591ffde41804e1e19e26ebb6c754d\", \"cont",
+    "receipts/p045-m03-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"50bca49f0013159e6e4ad89408d0a6352960213a666df5bc845bc73cc884359a\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"3a0b226d12a3175c8c5f6781ab7a1724dfb79f62bb022c132f9127b10f7e57b8\", \"cont",
+    "receipts/p045-m04-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"359fccc24bbde7c1592185b0a8764005d1c3fb7d9923932b1f49d930f68df76a\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"36db71f49012831b909548a82763b97f234e64a82ab7ab537d74ea2e61f36f07\", \"cont",
+    "receipts/p055-m01-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"aa7d20d1be5beb94500c776b733f97f3d00b096741d4dda4c351b7cb43dde2b7\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"e74c5283956f82e5a29731bd652a9e30f870841d30322283cd98dbc010db184b\", \"cont",
+    "receipts/p055-m01-r01/decoder/003/receipt.json: messages [{\"content_sha256\": \"aa7d20d1be5beb94500c776b733f97f3d00b096741d4dda4c351b7cb43dde2b7\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"e74c5283956f82e5a29731bd652a9e30f870841d30322283cd98dbc010db184b\", \"cont",
+    "receipts/p055-m01-r01/decoder/004/receipt.json: messages [{\"content_sha256\": \"aa7d20d1be5beb94500c776b733f97f3d00b096741d4dda4c351b7cb43dde2b7\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"e74c5283956f82e5a29731bd652a9e30f870841d30322283cd98dbc010db184b\", \"cont",
+    "receipts/p055-m03-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"2329a335c2b37bcc63983e244cf51557369f87d57644ad888a9cd6d3b82ec72d\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"af3342e4aedc6a1649d390907eccc1ce2a9836e479372563d1607583c733037c\", \"cont",
+    "receipts/p055-m04-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"d8fb8a0db6149ed3de4ca1f5458115cdcfb428525d5d041bd5015d9b9be35b1b\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"77f769e70b3eb6a137331aafd1536415aa14e056d6d1e56c1848ec5e159b1471\", \"cont",
+    "receipts/p055-m05-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"8484c3ef270b52bb37cdef866462a6e4e63a46669f313f25fbb2e01d18c94219\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"1444f45ddb34cefb3477dbaeacefcff95ed3eec6be2190953bb9dda1ab58d4ff\", \"cont",
+    "receipts/p065-m03-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"e9cae4338ef60f073980108b59141a5bda932e6e707728ccdf3dc64e64e2461d\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"6542e03dc67816c79ad8db2478be912c94df3633efec075c73d26be5382e4cd3\", \"cont",
+    "receipts/p075-m04-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"0c6f966622552410cb453f6c32f77da91e2fcf7834425bf7dd288d91acd7b2a1\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"7830b296d27e1c12ccf4c902015ee08b81ddadd950377be0a1fd9513b947ff40\", \"cont"
+   ],
+   "receipt_request_issue_count": 17,
+   "hop_records_with_checkpoint": 0
+  },
+  "neon-small-perturbations-20261125": {
+   "decoder_prompts": 100,
+   "encoder_prompts": 0,
+   "judge_prompts": 73,
+   "other_txt": 0,
+   "receipts": 215,
+   "receipt_request_keysets": {
+    "decoder|max_tokens,messages,model,provider,reasoning,response_format,seed,temperature": 141,
+    "evaluator|max_tokens,messages,model,provider,reasoning,response_format": 74
+   },
+   "receipt_request_issues": [
+    "edited/receipts/p015-m07-r01/decoder/004/receipt.json: messages [{\"content_sha256\": \"e5f0884dc1073c574d4b235c7e49aa12f28b2a1552e3367d8df3595ab08c63ea\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"e310a67730e3e47d843e0b7a03d0e866b9172fbd098187e3d42dcc1240273c45\", \"cont",
+    "edited/receipts/p015-m09-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"c49aef06f2e5100eedbb078b98a7b9ebd3db40c0bb526282268c8c29b6f4aa9c\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"14dc952c9a5df118c8da90ee03fb3a3983cb2b8321c7fabb05a10c31acafe9a5\", \"cont",
+    "edited/receipts/p025-m06-r01/decoder/003/receipt.json: messages [{\"content_sha256\": \"dd90182e50fc5e78e09366d4797c090113f67e88e6c23f9190e4d3ab13157fc0\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"28f2655a7c2b953e3fbcac2277a376bb4574fced94e893c5497bb0493a916dc8\", \"cont",
+    "edited/receipts/p035-m06-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"24c5477ca5bfd0848b8cb2c2deff2ea826b1b642f2018c7d8edb0cd8469c9184\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"c2609a941b708cb6c470c5de3efc1cf45365e1e40aa6edaf317b7fd865869e24\", \"cont",
+    "edited/receipts/p035-m07-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"55822bb586e9d86f0c3a5f40922614018acb6dc59b681b8555c36fc0565da4dc\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"49a1bbb3f60927fb6e2a887b4f2c501aa616399a93ce7a5c345c22480467db00\", \"cont",
+    "edited/receipts/p035-m09-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"6d91c496347195965bd1bcd8bbc1b919b3901e1f5f55b92714ae6612fb236d36\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"84f67b4d3f38c64112f4e8aacf9f311e981aa9b0021606ed77859d82af84c2dc\", \"cont",
+    "edited/receipts/p035-m10-r01/decoder/003/receipt.json: messages [{\"content_sha256\": \"46178287cf02fc6a7f57c7fccf6fd6c413e38d92e89acbaa10bbfab73b1ad248\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"cef945e50d5854545ed4453370a0c3cf5ca1caee4f2b5f80b1a565141e5ae7a7\", \"cont",
+    "edited/receipts/p045-m06-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"f6fc0fc43cca735b30686dd39353645f46d5993d2ce0bb743a2c0b4f2f510392\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"0d50847b650cafd767efb38ebfdd4185fc65f42f53bd3fd2f777884f463c9557\", \"cont",
+    "edited/receipts/p045-m09-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"9e7f88c1229893f563fa18a62a6f813a67eafd73d1e2615633ef3a4cae85eed5\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"f5e9b70a18b76651540600514bd0239a5f123893fbc8a7dad45f741a64d67760\", \"cont",
+    "edited/receipts/p045-m10-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"eb4ef59fd8b9cccd594ef89f7c33d63b3f45df5dc50601c7c21607d47d29d832\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"99c21a1b229713227922f97b91ddca67599175473a43c1128dbfcd46aab9aee8\", \"cont",
+    "edited/receipts/p055-m06-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"86a19afabd15565eda486a7beb71c58f4c28cbf27cb68eb9659c1c363421cf2f\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"e01ce9b8b32cd8a13d6f0eef054151b2eddb8108d2345642c8182bd59d0fab58\", \"cont",
+    "edited/receipts/p055-m07-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"8b2f4cf293fb299c0af34e9e03208843ae91ccab32f8dc677bae6de91e73f447\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"3ca2df029a809609da465ab639a36815c3ea9853fc310c84c7094981c419f119\", \"cont",
+    "edited/receipts/p055-m08-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"d65e4e9d6e06c38350caf582af87bb2a3abaf0cbae6c8d5c838681e0319d116a\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"faecd3271315916e800b8528e5afc69f095f7a179ff480645faee5bee8eed6b3\", \"cont",
+    "edited/receipts/p055-m09-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"042a570c9e2ba60d717fc39f433ab5afc8c50fa09db5a993d706d52b5caaf981\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"5c0d1b88dee194aa75ee9e1563b2e5ae54cf957c0fea3c374c77598d0da678d8\", \"cont",
+    "edited/receipts/p065-m06-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"65ed4b9c0fe3e69cf7e72d43c1ab9e520e3f26a894fcf32f03407284fe095fb4\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"974e950eaf7b55aad01402a432847f09718e8b83de992c56a846f5349ce37dd3\", \"cont",
+    "edited/receipts/p065-m07-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"00b8ce45265ddc8c7fc92085eabd4ccaed6b935d55b3ec91268946c324955867\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"fba15a661e9a85a5d4adc630957c4c26927999be840b8526c84eaff125746592\", \"cont",
+    "edited/receipts/p065-m08-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"1862418c1fcbcaace1671cd54e072303f6310ecb43d3cbd05af354b8a2fa9de0\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"987922a7a3c85e2a624a2fbfa3c7ced006cfcb5c02dc52ccbd981f47147cf60d\", \"cont",
+    "edited/receipts/p065-m10-r01/decoder/004/receipt.json: messages [{\"content_sha256\": \"2c22b36acb0d1982383aa2f77cd752ace81b2d30ab1edb3121b895af02e7f40d\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"7cf0d74df9416ae58b25d0d53277e7ace8155090062034defbc474e83eaec3ba\", \"cont",
+    "edited/receipts/p075-m06-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"8fbc0538be2cf6b9ee1dd42c75eed86e9a7eb556b8f1461c3004a5cc19fd4a3a\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"adf27fe3371448af1f24b807c705bb0a2d077c667fbe9d8e0967113cc33a4d06\", \"cont",
+    "edited/receipts/p075-m07-r01/decoder/002/receipt.json: messages [{\"content_sha256\": \"d2dddc94c0adf887c0c56a0293918b7fdca34ed5640c3dbef2f4769677fb279b\", \"role\": \"user\"}, {\"checkpoint_sha256\": \"5debfb073be523433d34b60854dcff90f6d3aa11d809915d01c34a246d6e964a\", \"cont"
+   ],
+   "receipt_request_issue_count": 35,
+   "hop_records_with_checkpoint": 0
+  },
+  "openrouter-activity-20261121": {
+   "decoder_prompts": 0,
+   "encoder_prompts": 0,
+   "judge_prompts": 0,
+   "other_txt": 0,
+   "receipts": 0,
+   "receipt_request_keysets": {},
+   "receipt_request_issues": [],
+   "receipt_request_issue_count": 0,
+   "hop_records_with_checkpoint": 0
+  },
+  "short-encoding-length-calibration-20261118": {
+   "decoder_prompts": 143,
+   "encoder_prompts": 145,
+   "judge_prompts": 113,
+   "other_txt": 0,
+   "receipts": 0,
+   "receipt_request_keysets": {},
+   "receipt_request_issues": [],
+   "receipt_request_issue_count": 0,
+   "hop_records_with_checkpoint": 19
+  },
+  "short-encodings-2026-11-18": {
+   "decoder_prompts": 36,
+   "encoder_prompts": 36,
+   "judge_prompts": 23,
+   "other_txt": 1,
+   "receipts": 0,
+   "receipt_request_keysets": {},
+   "receipt_request_issues": [],
+   "receipt_request_issue_count": 0,
+   "hop_records_with_checkpoint": 3
+  },
+  "short-encodings-followup-20261118": {
+   "decoder_prompts": 1772,
+   "encoder_prompts": 615,
+   "judge_prompts": 1262,
+   "other_txt": 10,
+   "receipts": 0,
+   "receipt_request_keysets": {},
+   "receipt_request_issues": [],
+   "receipt_request_issue_count": 0,
+   "hop_records_with_checkpoint": 1444
+  },
+  "short-encodings-gen-z-20261121": {
+   "decoder_prompts": 177,
+   "encoder_prompts": 184,
+   "judge_prompts": 252,
+   "other_txt": 0,
+   "receipts": 0,
+   "receipt_request_keysets": {},
+   "receipt_request_issues": [],
+   "receipt_request_issue_count": 0,
+   "hop_records_with_checkpoint": 33
+  },
+  "short-pdt-decodings-20261125": {
+   "decoder_prompts": 15,
+   "encoder_prompts": 0,
+   "judge_prompts": 12,
+   "other_txt": 0,
+   "receipts": 0,
+   "receipt_request_keysets": {},
+   "receipt_request_issues": [],
+   "receipt_request_issue_count": 0,
+   "hop_records_with_checkpoint": 0
+  },
+  "short-pdt-empathy-20261125": {
+   "decoder_prompts": 3,
+   "encoder_prompts": 2,
+   "judge_prompts": 0,
+   "other_txt": 0,
+   "receipts": 0,
+   "receipt_request_keysets": {},
+   "receipt_request_issues": [],
+   "receipt_request_issue_count": 0,
+   "hop_records_with_checkpoint": 0
+  },
+  "short-pdt-five-families-20261125": {
+   "decoder_prompts": 3,
+   "encoder_prompts": 0,
+   "judge_prompts": 3,
+   "other_txt": 0,
+   "receipts": 0,
+   "receipt_request_keysets": {},
+   "receipt_request_issues": [],
+   "receipt_request_issue_count": 0,
+   "hop_records_with_checkpoint": 0
+  },
+  "short-pdt-precision-20261125": {
+   "decoder_prompts": 3,
+   "encoder_prompts": 2,
+   "judge_prompts": 0,
+   "other_txt": 0,
+   "receipts": 0,
+   "receipt_request_keysets": {},
+   "receipt_request_issues": [],
+   "receipt_request_issue_count": 0,
+   "hop_records_with_checkpoint": 0
+  }
+ },
+ "decoder_prompts": 2599,
+ "decoder_prompts_with_target": 2594,
+ "decoder_prompts_target_outside_clue": 0,
+ "decoder_prompts_secondary_outside_clue": 0,
+ "decoder_prompts_target_inside_clue": 0,
+ "decoder_prompts_offlist_in_clue": 0,
+ "decoder_prompts_badchars_in_clue": 5,
+ "decoder_prompts_letter_masked": 58,
+ "decoder_prompt_frames": 3,
+ "encoder_prompts": 984,
+ "encoder_secret_mismatch": 0,
+ "judge_prompts": 1949,
+ "judge_clue_window_in_frame": 0,
+ "judge_clue_window_in_guess": 0,
+ "judge_identity_terms_in_frame": [
+  [
+   "",
+   1949
+  ]
+ ],
+ "judge_condition_terms_in_frame": [
+  [
+   "reasoning,description",
+   1935
+  ],
+  [
+   "reasoning,explanation,description",
+   13
+  ],
+  [
+   "reasoning,writer,description",
+   1
+  ]
+ ],
+ "issues": {
+  "decoder prompt with no target": {
+   "count": 5,
+   "examples": [
+    "short-encodings-followup-20261118 results/short-encodings-followup-20261118/length-audit/aim-range-25-v2/bear-eat-fish-v1/decoder-template.txt",
+    "short-encodings-followup-20261118 results/short-encodings-followup-20261118/length-audit/aim-range-25-v2/brain-fuck-v1/decoder-template.txt",
+    "short-encodings-followup-20261118 results/short-encodings-followup-20261118/length-audit/aim-range-25-v2/person-do-thing/decoder-template.txt",
+    "short-encodings-followup-20261118 results/short-encodings-followup-20261118/prompt-preview/bear-eat-fish-v1/decoder-statement.txt",
+    "short-encodings-followup-20261118 results/short-encodings-followup-20261118/prompt-preview/brain-fuck-v1/decoder-statement.txt"
+   ]
+  }
+ },
+ "source_files_count": 5630
+}

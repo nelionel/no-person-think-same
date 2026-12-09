@@ -1,0 +1,34 @@
+{
+ "seed": 20261117,
+ "versions": [
+  "person-do-thing",
+  "thing-do-thing",
+  "bear-eat-fish"
+ ],
+ "questions": [
+  "E3",
+  "B2",
+  "E1",
+  "B1",
+  "A3",
+  "A1",
+  "C5",
+  "B6",
+  "D5",
+  "D3",
+  "G2",
+  "F2"
+ ],
+ "players": {
+  "efforts": [
+   "low"
+  ]
+ },
+ "n_encodings": "all",
+ "games_from": {
+  "path": "configs/calibration_v0_games.json",
+  "sha256": "ccabfbcaaecb5103bcbf765d41794db67df80e02c3c26ffd23bc89c8d415a8ba"
+ },
+ "max_tokens": 8000,
+ "evaluator_max_tokens": 6000
+}

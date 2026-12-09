@@ -1,0 +1,309 @@
+[
+ {
+  "id": "A12-F01",
+  "severity": "major",
+  "title": "Separate per-grid ratings replaced by one global scale; low-effort ratings and ranks shift",
+  "what": "One fractional-logit many-facet model over all 24,249 graded readings of the 44 final-prompt runs places 127 writer-players and 127 reader-players (model@effort) on one connected scale. At low effort the combined ratings differ from the first draft's low-grid fit by up to 5.2 points (Claude Fable 5.2 122.1 to 127.3; Gemini 4 Hydrogen +4.5; Claude Opus 4.6 +4.5; GPT-6 Astra -2.3; Claude Haiku 5.5 -4.2); GPT-6 Astra falls from 3rd to 5th and GPT-6.1 Sol rises from 6th to 4th. A model's low rating now also uses its other levels through e_i (a low/low-only refit moves low ratings by up to 6.4, median 1.4).",
+  "evidence": [
+   {
+    "path": "data/analysis/global/models.csv",
+    "detail": "combined_low, combined_low_sqrt_ED"
+   },
+   {
+    "path": "evals/same-developer/expected.json",
+    "detail": "first-draft low-grid combined ratings"
+   },
+   {
+    "path": "data/analysis/global/sensitivity.json",
+    "detail": "variants.low_low_readings_only"
+   }
+  ],
+  "affects": [
+   "C7"
+  ],
+  "label": "Verified",
+  "recommended_action": "Replace the per-grid tables by the global fit (appendix_ratings_new.tex); compare models only at a common requested effort."
+ },
+ {
+  "id": "A12-F02",
+  "severity": "major",
+  "title": "Model-based effort effects: writer +11.5, reader +8.8 at high; intervals hold models and runs fixed",
+  "what": "Common effects over low (rating points; 95% messages within target): writer +4.9/+11.5 (9.9-13.0)/+13.7/+19.1, reader +5.3/+8.8 (7.5-10.1)/+10.4/+16.9 at medium/high/xhigh/max. Leave-one-model-out jackknife SEs are two to three times the bootstrap SDs (writer high 2.3, reader high 1.6; max 3.3); leaving out the frontier runs moves alpha_xhigh by -2.7 and beta_high by -1.8, leaving out the matched panels moves beta_max by +4.0, both beyond their intervals.",
+  "evidence": [
+   {
+    "path": "data/analysis/global/effort_effects.json",
+    "detail": "model_based.a_graded_only, model_based.jackknife"
+   },
+   {
+    "path": "data/analysis/global/sensitivity.json",
+    "detail": "variants.ii_without_frontier, iii_without_matched_panels"
+   }
+  ],
+  "affects": [
+   "C7"
+  ],
+  "label": "Verified",
+  "recommended_action": "Report model-based effects as conditional on the additive model and the run mix, with the jackknife SE and the design-based estimate beside them."
+ },
+ {
+  "id": "A12-F03",
+  "severity": "major",
+  "title": "Reader effort gain: the cleanest paired design gives about half the model's figure; not resolved",
+  "what": "Same reader model, same frozen message (matched-read; 28 models, 376 pairs, 16 targets): high minus low +0.080 grade points (95% problems 0.02-0.14; models 0.03-0.13; crossed -0.01 to 0.18), about +4 rating points; the global model implies +0.183 on exactly those pairs in sample and +0.205 out of sample. For writers the designs agree (+0.182 observed vs +0.231 implied). The effort round (other targets, 32,000-token ceiling, low readings from an earlier run) gives about three times the matched gains for both roles (readers +0.268, writers +0.556). Explanations checked: not the ceiling, not simple routing, partly target heterogeneity, the skill x skill misfit and the frontier runs; the rest is unattributed.",
+  "evidence": [
+   {
+    "path": "data/analysis/global/effort_effects.json",
+    "detail": "headline, design_based.contrasts, design_vs_model"
+   },
+   {
+    "path": "data/analysis/global/matched_pairs.csv",
+    "detail": "panels read, write, effort_read, effort_write"
+   }
+  ],
+  "affects": [
+   "C7"
+  ],
+  "label": "Verified",
+  "recommended_action": "State the reader effect at high as between about 4 and 9 rating points, primary estimate from the matched panel; do not print the model-based reader effect alone."
+ },
+ {
+  "id": "A12-F04",
+  "severity": "major",
+  "title": "Most of the apparent gain at max is the token ceiling",
+  "what": "At max 9.7% of reader and 3.9% of writer assignments hit the ceiling (under 1.5% below max). Counting a cut as 0 for the player whose reply was cut lowers the max effects from +19.1 to +13.1 (writing) and +16.9 to +11.0 (reading). In the matched panels, max-low falls from +0.146 to +0.051 (readers) and +0.362 to +0.215 (writers) with failures as 0, and max is no better than high (-0.009 and -0.019).",
+  "evidence": [
+   {
+    "path": "data/analysis/global/effort_effects.json",
+    "detail": "model_based.b_cuts_as_zero; design_based.cut_shares_final_runs; design_based.contrasts (max-low, max-high)"
+   }
+  ],
+  "affects": [
+   "C7"
+  ],
+  "label": "Verified",
+  "recommended_action": "Never print a graded-only max effect without the cuts-as-zero figure beside it."
+ },
+ {
+  "id": "A12-F05",
+  "severity": "major",
+  "title": "The same-developer term is about +1 point in the global model, not +3, and is confined to low-effort play and Anthropic pairs",
+  "what": "In the global model b = +0.96 (95% messages within target -0.19 to 2.18; permutation over developer labels p = 0.30). The first draft's +3.02/+3.11 is reproduced on each grid alone. Split terms: both players at low +3.3 (permutation p about 0.01), otherwise -0.2; Anthropic pairs +4.2, OpenAI pairs -1.7. Anthropic readers refuse their own developer's messages more often (26.7% vs 21.6%); with reader failures scored 0 the term is -1.1.",
+  "evidence": [
+   {
+    "path": "data/analysis/global/same_developer.json",
+    "detail": "estimate, permutation, decomposition, reader_refusal_rate_by_developer_and_pairing, with_reader_failures_scored_0_joint_fit"
+   },
+   {
+    "path": "data/analysis/same_developer.json",
+    "detail": "first-draft grid values"
+   }
+  ],
+  "affects": [
+   "paper section 'same developer'"
+  ],
+  "label": "Verified",
+  "recommended_action": "Rewrite the same-developer paragraph: the general term is small and not distinguishable from zero; the low-effort, Anthropic-specific advantage and the refusal asymmetry are the findings."
+ },
+ {
+  "id": "A12-F06",
+  "severity": "major",
+  "title": "The additive model misfits: like-skilled pairs do better and mismatched pairs worse than predicted",
+  "what": "Held-out residuals: slope on the product of standardised writer and reader ratings +0.032 (SE 0.0024); tercile cells low/low +0.050, high/high +0.039, mismatched -0.045 and -0.044. A bilinear term gamma(E-100)(D-100)/40 gives gamma = 0.69 and lowers held-out log loss by 0.0053 (SE 0.0007), more than all the effort departures (0.0023). Calibration of held-out predictions is S-shaped (+0.040 in the lowest decile, -0.040 in the third). Ratings are therefore averages over the partners each player met; designs that pair similar players (frontier, cheap-model grids) can inflate both.",
+  "evidence": [
+   {
+    "path": "data/analysis/global/cv.json",
+    "detail": "residual_checks.writer_by_reader_skill, skill_by_skill_bilinear"
+   },
+   {
+    "path": "data/analysis/global/calibration.csv",
+    "detail": "deciles"
+   },
+   {
+    "path": "data/analysis/global/sensitivity.json",
+    "detail": "variants.viii_skill_by_skill_bilinear"
+   }
+  ],
+  "affects": [
+   "C7"
+  ],
+  "label": "Verified",
+  "recommended_action": "Print the misfit; treat individual ratings as partner-pool averages; consider the bilinear model in a revision."
+ },
+ {
+  "id": "A12-F07",
+  "severity": "major",
+  "title": "Frontier runs re-read messages selected on their earlier scores",
+  "what": "The frontier runs re-read coverage messages that had scored 0.42 (r1), 0.54 (r2), 0.81 (r3low) and 0.70 (r4-readers) grade points above their item's mean in coverage; the matched-read messages were not selected (-0.01). With no message term, that quality is credited to the high/xhigh/max readers. Without the frontier runs beta_high falls by 1.8 and alpha_xhigh by 2.7; without only their re-reads beta_max falls by 1.1.",
+  "evidence": [
+   {
+    "path": "data/analysis/global/sensitivity.json",
+    "detail": "variants.ii_without_frontier, ii_b_without_frontier_rereads, ix_message_effects_*"
+   }
+  ],
+  "affects": [
+   "C7"
+  ],
+  "label": "Verified",
+  "recommended_action": "Say how frontier messages were chosen; prefer ratings without the frontier re-reads for xhigh and max."
+ },
+ {
+  "id": "A12-F08",
+  "severity": "note",
+  "title": "The Horvitz-Thompson weights of the matched panels were constant within model; weighting changed nothing",
+  "what": "Replaying the checkout's sampling design (16,384 draws): within-model weight CV 1.5% (read arm) and 8% (write arm). HT minus unweighted: at most 0.014 grade points per model in the read arm, median 0.010 in the write arm, at most 0.01 for cross-model means. The checkout's own HT outputs are not preserved.",
+  "evidence": [
+   {
+    "path": "data/analysis/global/effort_effects.json",
+    "detail": "design_based.ht_comparison"
+   },
+   {
+    "path": "data/analysis/global/README.md",
+    "detail": "section 4, how the replay was run"
+   }
+  ],
+  "affects": [
+   "owner's concern about importance sampling"
+  ],
+  "label": "Verified",
+  "recommended_action": "Drop the weights; report unweighted per-model means."
+ },
+ {
+  "id": "A12-F09",
+  "severity": "note",
+  "title": "A requested effort is not a measured amount of reasoning",
+  "what": "At requested low, nine of the 29 models report zero reasoning tokens on more than half of their completed writing calls (Claude Fable 5.2, Opus 4.7, Opus 5, Opus 5.5, Sonnet 5.5, Gemini 4 Argon and Carbon, GPT-6.2 Astra 97%, GPT-6.2 Sol 97%). On OpenAI routes reported tokens come in steps of 518. Within pair, one e-fold more reasoning tokens goes with +0.027 grade points for readers and +0.053 for writers (+0.017 and +0.033 with cut replies scored 0).",
+  "evidence": [
+   {
+    "path": "data/analysis/global/players.csv",
+    "detail": "share_zero_reasoning, median_reasoning_tokens"
+   },
+   {
+    "path": "data/analysis/global/effort_effects.json",
+    "detail": "design_based.dose_response"
+   }
+  ],
+  "affects": [
+   "C7",
+   "C9",
+   "C10"
+  ],
+  "label": "Verified",
+  "recommended_action": "Report requested effort with reported reasoning tokens; avoid 'more reasoning' language for effort contrasts."
+ },
+ {
+  "id": "A12-F10",
+  "severity": "minor",
+  "title": "The checkout's 'joint fit by level' shrank thin players toward 100 and fits worse",
+  "what": "Fully free model@level players (scale 30, best of 15/20/30/45) lose to the structured model in grouped cross-validation by 0.0008 (SE 0.0002) held-out log loss; the structured model shrinks a thin player toward its own model's low rating plus the common effect instead of toward the average model.",
+  "evidence": [
+   {
+    "path": "data/analysis/global/cv.json",
+    "detail": "ladder"
+   }
+  ],
+  "affects": [
+   "C7"
+  ],
+  "label": "Verified",
+  "recommended_action": "Retire the levels report; use the global model."
+ },
+ {
+  "id": "A12-F11",
+  "severity": "note",
+  "title": "The writer/reader split of effort effects is identified only by crossed readings",
+  "what": "On the two fixed grids alone (players at equal efforts) only alpha+beta is identified (17.7 at high); the split rests on 2,081 readings with a high writer and a non-high reader and 2,502 the other way, and changes with which crossed design is included (grids + matched 11.1/6.2; + effort round 11.2/7.8; + frontier 11.5/8.7).",
+  "evidence": [
+   {
+    "path": "data/analysis/global/connectivity.json",
+    "detail": "readings_with_players_at_different_efforts"
+   },
+   {
+    "path": "data/analysis/global/sensitivity.json",
+    "detail": "variants.i_fixed_grids_only.alpha_plus_beta"
+   }
+  ],
+  "affects": [
+   "C7"
+  ],
+  "label": "Verified",
+  "recommended_action": "Say so wherever writer and reader effort effects are reported separately."
+ },
+ {
+  "id": "A12-F12",
+  "severity": "minor",
+  "title": "Combined rating sqrt(E*D) depends on the arbitrary centre",
+  "what": "Replaced by (E+D)/2; the largest difference over all model@effort is 2.3 points (Claude Haiku 5.5 at medium), 1.3 at low.",
+  "evidence": [
+   {
+    "path": "data/analysis/global/effort_effects.json",
+    "detail": "model_based.combined_rating_arithmetic_vs_geometric"
+   }
+  ],
+  "affects": [
+   "C7",
+   "C8"
+  ],
+  "label": "Verified",
+  "recommended_action": "Use the arithmetic mean."
+ },
+ {
+  "id": "A12-F13",
+  "severity": "note",
+  "title": "Crossed writer x reader effort interaction not resolved",
+  "what": "matched-factorial: 175 quartets with all four graded (213 assigned), 28 writer models, 8 targets: interaction -0.07 (95% -0.29 to 0.12).",
+  "evidence": [
+   {
+    "path": "data/analysis/global/effort_effects.json",
+    "detail": "design_based.factorial"
+   }
+  ],
+  "affects": [
+   "C7"
+  ],
+  "label": "Verified",
+  "recommended_action": "Report as not resolved."
+ },
+ {
+  "id": "A12-C01",
+  "severity": "clean",
+  "title": "Independent implementations agree with the published fit and contrasts",
+  "what": "The orchestrator's separate implementation (L-BFGS, index arrays) and the referee's both agree with players.csv to 0.005 rating points on all 254 players; the referee reproduced every design-based contrast of the read and write panels exactly; restricted to the low grid with no effort terms the code reproduces tools/ratings.py on all 28 models and both roles within 0.005; the two-stage estimator reproduces fit (a) to 3e-14.",
+  "evidence": [
+   {
+    "path": "audit/12-global-ratings/data/independent_fit.json",
+    "detail": "largest_difference_from_players_csv 0.0049"
+   },
+   {
+    "path": "evals/ratings/check.py",
+    "detail": "independent L-BFGS fit"
+   },
+   {
+    "path": "evals/effort/check.py",
+    "detail": "independent pair construction"
+   }
+  ],
+  "affects": [
+   "C7"
+  ],
+  "label": "Verified",
+  "recommended_action": "None."
+ },
+ {
+  "id": "A12-C02",
+  "severity": "clean",
+  "title": "Inclusion rule, connectivity and duplicates",
+  "what": "bear-eat-fish appears only in the calibration run and is excluded; 44 final-prompt runs; the comparison graph is one component; no unit of a matched panel has two readings at one level; copied messages keep one encoding_id across runs, so the message bootstrap clusters them together.",
+  "evidence": [
+   {
+    "path": "data/analysis/global/connectivity.json",
+    "detail": "components 1"
+   }
+  ],
+  "affects": [
+   "C1",
+   "C7"
+  ],
+  "label": "Verified",
+  "recommended_action": "None."
+ }
+]

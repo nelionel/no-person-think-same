@@ -1,0 +1,1 @@
+4. Use as many words as possible without exceeding {max_words} words. Aim to fill the word budget with details that help the other player recover the secret.

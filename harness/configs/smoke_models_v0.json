@@ -1,0 +1,107 @@
+{
+ "seed": 20261117,
+ "versions": [
+  "person-do-thing",
+  "thing-do-thing",
+  "bear-eat-fish"
+ ],
+ "questions": "all",
+ "players": [
+  {
+   "model": "anthropic/claude-fable-5.2",
+   "effort": "low"
+  },
+  {
+   "model": "anthropic/claude-fable-5.1",
+   "effort": "low"
+  },
+  {
+   "model": "anthropic/claude-fable-5",
+   "effort": "low"
+  },
+  {
+   "model": "anthropic/claude-opus-5.5",
+   "effort": "low"
+  },
+  {
+   "model": "anthropic/claude-opus-5",
+   "effort": "low"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "effort": "low"
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "effort": "low"
+  },
+  {
+   "model": "anthropic/claude-haiku-4.5",
+   "effort": "low"
+  },
+  {
+   "model": "anthropic/claude-opus-4.8",
+   "effort": "low"
+  },
+  {
+   "model": "anthropic/claude-opus-4.7",
+   "effort": "low"
+  },
+  {
+   "model": "anthropic/claude-opus-4.6",
+   "effort": "low"
+  },
+  {
+   "model": "openai/gpt-6.1-sol",
+   "effort": "low"
+  },
+  {
+   "model": "openai/gpt-6.1-terra",
+   "effort": "low"
+  },
+  {
+   "model": "openai/gpt-6-astra",
+   "effort": "low"
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "effort": "low"
+  },
+  {
+   "model": "openai/gpt-5.6-sol",
+   "effort": "low"
+  },
+  {
+   "model": "openai/gpt-5.6-terra",
+   "effort": "low"
+  },
+  {
+   "model": "openai/gpt-5.6-luna",
+   "effort": "low"
+  },
+  {
+   "model": "openai/gpt-5.5",
+   "effort": "low"
+  },
+  {
+   "model": "x-ai/grok-4.7",
+   "effort": "low"
+  },
+  {
+   "model": "moonshotai/kimi-k3.1-pro",
+   "effort": "low"
+  },
+  {
+   "model": "google/gemini-4-carbon",
+   "effort": "low"
+  },
+  {
+   "model": "google/gemini-4-argon",
+   "effort": "low"
+  }
+ ],
+ "n_encodings": 23,
+ "decoders_per_encoding": 1,
+ "max_tokens": 8000,
+ "evaluator_max_tokens": 6000
+}

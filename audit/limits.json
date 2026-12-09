@@ -1,0 +1,153 @@
+[
+ {
+  "title": "Nothing here is about people.",
+  "text": "No person was tested as a reader or a grader. The erasure test shows that the model needs the words, not that a person could not read the intact messages; published studies of related games mostly found people guessing as well as models or better.",
+  "findings": [
+   "A3-F01",
+   "A6-F06",
+   "A10-F13",
+   "A10-F14",
+   "A10-F15",
+   "A10-F16"
+  ],
+  "see": "evals/humans"
+ },
+ {
+  "title": "The erasure result rests on three statements.",
+  "text": "One writer, one reader, six targets, one word list. Its string recoveries are codes or spelled-out characters. For the three statements the reader recovered {{ErasureStatementIntactHits}} of {{ErasureStatementIntactN}} intact readings and {{ErasureStatementErasedHits}} of {{ErasureStatementErasedN}} with every word erased.",
+  "findings": [
+   "A3-F02",
+   "A3-F03",
+   "A3-F04",
+   "A3-F05"
+  ],
+  "see": "evals/erasure"
+ },
+ {
+  "title": "Exact strings travel as codes or spellings, not as meaning.",
+  "text": "All {{StringHTwoLiteral}} exact recoveries of the 16-digit string were digit codes, which the rules forbid, and the planned code screen never ran; recoveries of the shouted English phrase spell it out word by word. Strings are kept out of every claim about meaning.",
+  "findings": [
+   "A2-F01",
+   "A2-F02",
+   "A2-F03",
+   "07-F19"
+  ],
+  "see": "evals/strings"
+ },
+ {
+  "title": "The striking short examples were picked.",
+  "text": "Ten-word messages carried single concepts only ({{TenWordHardFull}} of {{TenWordHardReads}} statement or string readings earned full credit). Other developers' models fully read {{FigGenzBase}} comparable 25-word Gen-Z statements and {{FigFiveBase}} five-word ones, the website's included.",
+  "findings": [
+   "A6-F01",
+   "A6-F02",
+   "A6-F03",
+   "A6-F04",
+   "A6-F05"
+  ],
+  "see": "evals/narrow-channel"
+ },
+ {
+  "title": "Refusals are not spread evenly.",
+  "text": "{{RefusedAnthropic}} of {{NRefused}} refusals came from Anthropic models. Every rate here counts a refusal as a failure, and the ratings are given with and without them.",
+  "findings": [
+   "A4-F01",
+   "A5-F02"
+  ],
+  "see": "evals/game"
+ },
+ {
+  "title": "One judge, and its developer also plays.",
+  "text": "Claude Opus 5.5 graded every guess the matcher did not settle, and its developer's models play in {{JudgeLabShare}} of assignments. Two blind re-grades by the same model matched {{JudgeExactA}} and {{JudgeExactB}} of {{JudgeRegradeN}} grades exactly: stable, but no person has checked them.",
+  "findings": [
+   "A4-F02",
+   "A1-F09",
+   "A4-F09",
+   "A4-F12",
+   "A4-F14"
+  ],
+  "see": "evals/game"
+ },
+ {
+  "title": "Reasoning was switched off for one model only.",
+  "text": "Providers return the raw reasoning of one developer's models only; for the others there are summaries, encrypted blocks or a token count. One model, Kimi K3.1 Pro, read {{KimiN}} selected messages with its reasoning switched off and earned full credit on {{KimiFull}}; the messages were chosen for being readable, and no run gave the same prompts with reasoning on. No analysis here compares readings with and without reported reasoning across models.",
+  "findings": [
+   "07-F15",
+   "07-F05",
+   "07-F03"
+  ],
+  "see": "evals/no-reasoning"
+ },
+ {
+  "title": "The reader gets more than the message.",
+  "text": "It is told the kind of secret and how many items a list has, and sees the message's length and punctuation. Recorded reasoning shows models using all of these and some calling the game a test; only {{SummWritten}} of {{SummN}} showcased calls were summarised.",
+  "findings": [
+   "07-F16",
+   "07-F18",
+   "07-F22",
+   "A1-F02",
+   "A1-F07"
+  ],
+  "see": "evals/game"
+ },
+ {
+  "title": "The other studies support no claim.",
+  "text": "A second reader's masking study had no unmasked reading, and the digit study is a letter cipher. The image, song and film reconstructions ran without the cleaner, the song and film are commercial works, and no drawing was ever scored against the AI-generated picture.",
+  "findings": [
+   "A2-F04",
+   "A8-F03",
+   "A8-F04",
+   "A8-F07",
+   "A9-F01",
+   "A9-F02",
+   "A9-F04",
+   "A9-F05",
+   "A9-F06"
+  ],
+  "see": "evals/other-studies"
+ },
+ {
+  "title": "The secrets are not a sample.",
+  "text": "Most of the {{NTargets}} secrets are examples that an AI assistant wrote in a proposal; the author supplied six, and none was drawn at random. The erasure study's six were picked after earlier games, for reasons not recorded.",
+  "findings": [
+   "A6-F14",
+   "A3-F16"
+  ],
+  "see": "evals/game"
+ },
+ {
+  "title": "A requested effort is a setting, not an amount of reasoning.",
+  "text": "At high effort a writer gains {{MatchedEffortWriterHigh}} points on matched problems ({{UnifiedEffortWriterHigh}} in the November fit), a reader {{MatchedEffortReaderHigh}} ({{UnifiedEffortReaderHigh}}); at maximum effort, gains beyond high mostly vanish once cut-off replies count as failures.",
+  "findings": [
+   "A12-F02",
+   "A12-F03",
+   "A12-F04",
+   "A12-F09",
+   "A11-F01"
+  ],
+  "see": "evals/effort"
+ },
+ {
+  "title": "The November fit's one rating per model is a simplification.",
+  "text": "There effort is counted as helping every model equally; allowed to differ, a model at one effort sits a median of {{UnifiedDepartureMedian}} points from its rating (up to {{UnifiedDepartureMax}}). Like-skilled pairs do better than predicted. Sharing a developer adds {{GlobalSameDev}} points ({{GlobalSameDevLo}} to {{GlobalSameDevHi}}).",
+  "findings": [
+   "A12-F01",
+   "A12-F05",
+   "A12-F06",
+   "A12-F07",
+   "A11-F02"
+  ],
+  "see": "evals/ratings"
+ },
+ {
+  "title": "The robust rating is an estimate with ties, not a ranking.",
+  "text": "Its intervals are approximate and somewhat narrow: in a small simulation their spread was {{RobustIntervalRatio}} of the true error. No interval contains the choice of partners, and three reader models supply {{RobustTopReadersShare}} of the graded readings. At each model's top tested effort setting, {{RobustTopSettingGroup}} share the first tie group ({{RobustTopFirstModel}} is first in {{RobustTopFirstShare}} of {{RobustRefits}} refits); averaged over low and high effort on the same scale, {{RobustFirstModel}} is first in {{RobustFirstShare}} of {{RobustRefits}} refits, and with such intervals first place is not established. GPT-6.2 Astra writes worse and reads better than GPT-6 Astra: at top effort (max) the fit gives {{RobustTopAstraGap}} points ({{RobustTopAstraGapLo}} to {{RobustTopAstraGapHi}}), over low and high effort {{RobustAstraGap}} points ({{RobustAstraGapLo}} to {{RobustAstraGapHi}}), and like-for-like games alone give {{RobustAstraLikeForLike}} +- {{RobustAstraLikeForLikeHalf}} (not separated from zero). On {{TestBSecrets}} fresh random secrets (Test B, {{TestBGraded}} graded readings, separate from the rating), GPT-6.2 Astra as writer trails GPT-6 Astra by {{TestBAstraDiff}} grade points ({{TestBAstraLo}} to {{TestBAstraHi}}, about {{TestBAstraPts}} rating points). The effort curves are shrunk toward the common effect.",
+  "findings": [
+   "A14-F01",
+   "A14-F02",
+   "A14-F03",
+   "A14-F04",
+   "A14-F05"
+  ],
+  "see": "data/analysis/robust"
+ }
+]

@@ -1,0 +1,1226 @@
+{
+ "messages": 36,
+ "targets": [
+  "D3",
+  "F1",
+  "F2",
+  "H1",
+  "H2",
+  "H3"
+ ],
+ "readings.panel": 1872,
+ "readings.archived_clean": 36,
+ "decoder_models": [
+  "google/gemini-4-carbon"
+ ],
+ "faithful.level0.all": [
+  37,
+  72
+ ],
+ "faithful.level0.statement": [
+  30,
+  36
+ ],
+ "faithful.level0.string": [
+  7,
+  36
+ ],
+ "faithful.level10.all": [
+  77,
+  180
+ ],
+ "faithful.level10.statement": [
+  62,
+  90
+ ],
+ "faithful.level10.string": [
+  15,
+  90
+ ],
+ "faithful.level20.all": [
+  75,
+  180
+ ],
+ "faithful.level20.statement": [
+  59,
+  90
+ ],
+ "faithful.level20.string": [
+  16,
+  90
+ ],
+ "faithful.level30.all": [
+  55,
+  180
+ ],
+ "faithful.level30.statement": [
+  47,
+  90
+ ],
+ "faithful.level30.string": [
+  8,
+  90
+ ],
+ "faithful.level40.all": [
+  52,
+  180
+ ],
+ "faithful.level40.statement": [
+  46,
+  90
+ ],
+ "faithful.level40.string": [
+  6,
+  90
+ ],
+ "faithful.level50.all": [
+  43,
+  180
+ ],
+ "faithful.level50.statement": [
+  34,
+  90
+ ],
+ "faithful.level50.string": [
+  9,
+  90
+ ],
+ "faithful.level60.all": [
+  38,
+  180
+ ],
+ "faithful.level60.statement": [
+  28,
+  90
+ ],
+ "faithful.level60.string": [
+  10,
+  90
+ ],
+ "faithful.level70.all": [
+  20,
+  180
+ ],
+ "faithful.level70.statement": [
+  13,
+  90
+ ],
+ "faithful.level70.string": [
+  7,
+  90
+ ],
+ "faithful.level80.all": [
+  1,
+  180
+ ],
+ "faithful.level80.statement": [
+  1,
+  90
+ ],
+ "faithful.level80.string": [
+  0,
+  90
+ ],
+ "faithful.level90.all": [
+  0,
+  180
+ ],
+ "faithful.level90.statement": [
+  0,
+  90
+ ],
+ "faithful.level90.string": [
+  0,
+  90
+ ],
+ "faithful.level100.all": [
+  0,
+  180
+ ],
+ "faithful.level100.statement": [
+  0,
+  90
+ ],
+ "faithful.level100.string": [
+  0,
+  90
+ ],
+ "faithful.archived_clean": [
+  19,
+  36
+ ],
+ "faithful_first_draft.level0.all": [
+  37,
+  72
+ ],
+ "faithful_first_draft.level0.statement": [
+  30,
+  36
+ ],
+ "faithful_first_draft.level0.string": [
+  7,
+  36
+ ],
+ "faithful_first_draft.level10.all": [
+  77,
+  180
+ ],
+ "faithful_first_draft.level10.statement": [
+  62,
+  90
+ ],
+ "faithful_first_draft.level10.string": [
+  15,
+  90
+ ],
+ "faithful_first_draft.level20.all": [
+  75,
+  180
+ ],
+ "faithful_first_draft.level20.statement": [
+  59,
+  90
+ ],
+ "faithful_first_draft.level20.string": [
+  16,
+  90
+ ],
+ "faithful_first_draft.level30.all": [
+  55,
+  180
+ ],
+ "faithful_first_draft.level30.statement": [
+  47,
+  90
+ ],
+ "faithful_first_draft.level30.string": [
+  8,
+  90
+ ],
+ "faithful_first_draft.level40.all": [
+  52,
+  180
+ ],
+ "faithful_first_draft.level40.statement": [
+  46,
+  90
+ ],
+ "faithful_first_draft.level40.string": [
+  6,
+  90
+ ],
+ "faithful_first_draft.level50.all": [
+  43,
+  180
+ ],
+ "faithful_first_draft.level50.statement": [
+  34,
+  90
+ ],
+ "faithful_first_draft.level50.string": [
+  9,
+  90
+ ],
+ "faithful_first_draft.level60.all": [
+  38,
+  180
+ ],
+ "faithful_first_draft.level60.statement": [
+  28,
+  90
+ ],
+ "faithful_first_draft.level60.string": [
+  10,
+  90
+ ],
+ "faithful_first_draft.level70.all": [
+  20,
+  180
+ ],
+ "faithful_first_draft.level70.statement": [
+  13,
+  90
+ ],
+ "faithful_first_draft.level70.string": [
+  7,
+  90
+ ],
+ "faithful_first_draft.level80.all": [
+  1,
+  180
+ ],
+ "faithful_first_draft.level80.statement": [
+  1,
+  90
+ ],
+ "faithful_first_draft.level80.string": [
+  0,
+  90
+ ],
+ "faithful_first_draft.level90.all": [
+  0,
+  180
+ ],
+ "faithful_first_draft.level90.statement": [
+  0,
+  90
+ ],
+ "faithful_first_draft.level90.string": [
+  0,
+  90
+ ],
+ "faithful_first_draft.level100.all": [
+  0,
+  180
+ ],
+ "faithful_first_draft.level100.statement": [
+  0,
+  90
+ ],
+ "faithful_first_draft.level100.string": [
+  0,
+  90
+ ],
+ "faithful_first_draft.archived_clean": [
+  19,
+  36
+ ],
+ "faithful_blind_judge_a.level0.all": [
+  37,
+  72
+ ],
+ "faithful_blind_judge_a.level0.statement": [
+  30,
+  36
+ ],
+ "faithful_blind_judge_a.level0.string": [
+  7,
+  36
+ ],
+ "faithful_blind_judge_a.level10.all": [
+  79,
+  180
+ ],
+ "faithful_blind_judge_a.level10.statement": [
+  64,
+  90
+ ],
+ "faithful_blind_judge_a.level10.string": [
+  15,
+  90
+ ],
+ "faithful_blind_judge_a.level20.all": [
+  77,
+  180
+ ],
+ "faithful_blind_judge_a.level20.statement": [
+  61,
+  90
+ ],
+ "faithful_blind_judge_a.level20.string": [
+  16,
+  90
+ ],
+ "faithful_blind_judge_a.level30.all": [
+  59,
+  180
+ ],
+ "faithful_blind_judge_a.level30.statement": [
+  51,
+  90
+ ],
+ "faithful_blind_judge_a.level30.string": [
+  8,
+  90
+ ],
+ "faithful_blind_judge_a.level40.all": [
+  58,
+  180
+ ],
+ "faithful_blind_judge_a.level40.statement": [
+  52,
+  90
+ ],
+ "faithful_blind_judge_a.level40.string": [
+  6,
+  90
+ ],
+ "faithful_blind_judge_a.level50.all": [
+  48,
+  180
+ ],
+ "faithful_blind_judge_a.level50.statement": [
+  39,
+  90
+ ],
+ "faithful_blind_judge_a.level50.string": [
+  9,
+  90
+ ],
+ "faithful_blind_judge_a.level60.all": [
+  39,
+  180
+ ],
+ "faithful_blind_judge_a.level60.statement": [
+  29,
+  90
+ ],
+ "faithful_blind_judge_a.level60.string": [
+  10,
+  90
+ ],
+ "faithful_blind_judge_a.level70.all": [
+  20,
+  180
+ ],
+ "faithful_blind_judge_a.level70.statement": [
+  13,
+  90
+ ],
+ "faithful_blind_judge_a.level70.string": [
+  7,
+  90
+ ],
+ "faithful_blind_judge_a.level80.all": [
+  1,
+  180
+ ],
+ "faithful_blind_judge_a.level80.statement": [
+  1,
+  90
+ ],
+ "faithful_blind_judge_a.level80.string": [
+  0,
+  90
+ ],
+ "faithful_blind_judge_a.level90.all": [
+  0,
+  180
+ ],
+ "faithful_blind_judge_a.level90.statement": [
+  0,
+  90
+ ],
+ "faithful_blind_judge_a.level90.string": [
+  0,
+  90
+ ],
+ "faithful_blind_judge_a.level100.all": [
+  0,
+  180
+ ],
+ "faithful_blind_judge_a.level100.statement": [
+  0,
+  90
+ ],
+ "faithful_blind_judge_a.level100.string": [
+  0,
+  90
+ ],
+ "faithful_blind_judge_a.archived_clean": [
+  19,
+  36
+ ],
+ "faithful_blind_judge_b.level0.all": [
+  37,
+  72
+ ],
+ "faithful_blind_judge_b.level0.statement": [
+  30,
+  36
+ ],
+ "faithful_blind_judge_b.level0.string": [
+  7,
+  36
+ ],
+ "faithful_blind_judge_b.level10.all": [
+  80,
+  180
+ ],
+ "faithful_blind_judge_b.level10.statement": [
+  65,
+  90
+ ],
+ "faithful_blind_judge_b.level10.string": [
+  15,
+  90
+ ],
+ "faithful_blind_judge_b.level20.all": [
+  77,
+  180
+ ],
+ "faithful_blind_judge_b.level20.statement": [
+  61,
+  90
+ ],
+ "faithful_blind_judge_b.level20.string": [
+  16,
+  90
+ ],
+ "faithful_blind_judge_b.level30.all": [
+  59,
+  180
+ ],
+ "faithful_blind_judge_b.level30.statement": [
+  51,
+  90
+ ],
+ "faithful_blind_judge_b.level30.string": [
+  8,
+  90
+ ],
+ "faithful_blind_judge_b.level40.all": [
+  58,
+  180
+ ],
+ "faithful_blind_judge_b.level40.statement": [
+  52,
+  90
+ ],
+ "faithful_blind_judge_b.level40.string": [
+  6,
+  90
+ ],
+ "faithful_blind_judge_b.level50.all": [
+  48,
+  180
+ ],
+ "faithful_blind_judge_b.level50.statement": [
+  39,
+  90
+ ],
+ "faithful_blind_judge_b.level50.string": [
+  9,
+  90
+ ],
+ "faithful_blind_judge_b.level60.all": [
+  39,
+  180
+ ],
+ "faithful_blind_judge_b.level60.statement": [
+  29,
+  90
+ ],
+ "faithful_blind_judge_b.level60.string": [
+  10,
+  90
+ ],
+ "faithful_blind_judge_b.level70.all": [
+  20,
+  180
+ ],
+ "faithful_blind_judge_b.level70.statement": [
+  13,
+  90
+ ],
+ "faithful_blind_judge_b.level70.string": [
+  7,
+  90
+ ],
+ "faithful_blind_judge_b.level80.all": [
+  1,
+  180
+ ],
+ "faithful_blind_judge_b.level80.statement": [
+  1,
+  90
+ ],
+ "faithful_blind_judge_b.level80.string": [
+  0,
+  90
+ ],
+ "faithful_blind_judge_b.level90.all": [
+  0,
+  180
+ ],
+ "faithful_blind_judge_b.level90.statement": [
+  0,
+  90
+ ],
+ "faithful_blind_judge_b.level90.string": [
+  0,
+  90
+ ],
+ "faithful_blind_judge_b.level100.all": [
+  0,
+  180
+ ],
+ "faithful_blind_judge_b.level100.statement": [
+  0,
+  90
+ ],
+ "faithful_blind_judge_b.level100.string": [
+  0,
+  90
+ ],
+ "faithful_blind_judge_b.archived_clean": [
+  19,
+  36
+ ],
+ "faithful.D3.level0": [
+  10,
+  12
+ ],
+ "faithful.D3.level100": [
+  0,
+  30
+ ],
+ "faithful.F1.level0": [
+  10,
+  12
+ ],
+ "faithful.F1.level100": [
+  0,
+  30
+ ],
+ "faithful.F2.level0": [
+  10,
+  12
+ ],
+ "faithful.F2.level100": [
+  0,
+  30
+ ],
+ "faithful.H1.level0": [
+  0,
+  12
+ ],
+ "faithful.H1.level100": [
+  0,
+  30
+ ],
+ "faithful.H2.level0": [
+  4,
+  12
+ ],
+ "faithful.H2.level100": [
+  0,
+  30
+ ],
+ "faithful.H3.level0": [
+  3,
+  12
+ ],
+ "faithful.H3.level100": [
+  0,
+  30
+ ],
+ "difference_points": 51.39,
+ "difference_points.leave_one_target_out": [
+  45.0,
+  61.67
+ ],
+ "first_draft_conditional_probability": 4.529e-25,
+ "statement_messages_with_any_intact_recovery": [
+  15,
+  18
+ ],
+ "statement_messages_with_any_erased_recovery": [
+  0,
+  18
+ ],
+ "readings_where_three_judgements_agree": [
+  1887,
+  1908
+ ],
+ "erased_readings_byte_exact": 0,
+ "design.word_budgets": [
+  25,
+  50,
+  100,
+  250,
+  500,
+  1000
+ ],
+ "design.readings_per_message_by_level": {
+  "0": 2,
+  "10": 5,
+  "20": 5,
+  "30": 5,
+  "40": 5,
+  "50": 5,
+  "60": 5,
+  "70": 5,
+  "80": 5,
+  "90": 5,
+  "100": 5
+ },
+ "design.decoder_efforts": [
+  "high"
+ ],
+ "design.realised_words_of_intact_messages": {
+  "D3-w0025": [
+   25
+  ],
+  "D3-w0050": [
+   50
+  ],
+  "D3-w0100": [
+   99
+  ],
+  "D3-w0250": [
+   247
+  ],
+  "D3-w0500": [
+   498
+  ],
+  "D3-w1000": [
+   970
+  ],
+  "F1-w0025": [
+   25
+  ],
+  "F1-w0050": [
+   50
+  ],
+  "F1-w0100": [
+   100
+  ],
+  "F1-w0250": [
+   249
+  ],
+  "F1-w0500": [
+   493
+  ],
+  "F1-w1000": [
+   986
+  ],
+  "F2-w0025": [
+   25
+  ],
+  "F2-w0050": [
+   50
+  ],
+  "F2-w0100": [
+   100
+  ],
+  "F2-w0250": [
+   248
+  ],
+  "F2-w0500": [
+   495
+  ],
+  "F2-w1000": [
+   982
+  ],
+  "H1-w0025": [
+   25
+  ],
+  "H1-w0050": [
+   50
+  ],
+  "H1-w0100": [
+   99
+  ],
+  "H1-w0250": [
+   239
+  ],
+  "H1-w0500": [
+   333
+  ],
+  "H1-w1000": [
+   342
+  ],
+  "H2-w0025": [
+   25
+  ],
+  "H2-w0050": [
+   50
+  ],
+  "H2-w0100": [
+   98
+  ],
+  "H2-w0250": [
+   248
+  ],
+  "H2-w0500": [
+   489
+  ],
+  "H2-w1000": [
+   325
+  ],
+  "H3-w0025": [
+   25
+  ],
+  "H3-w0050": [
+   50
+  ],
+  "H3-w0100": [
+   99
+  ],
+  "H3-w0250": [
+   248
+  ],
+  "H3-w0500": [
+   487
+  ],
+  "H3-w1000": [
+   979
+  ]
+ },
+ "messages_with_intact_recovery": [
+  19,
+  36
+ ],
+ "messages_with_erased_recovery": [
+  0,
+  36
+ ],
+ "targets_with_intact_recovery": [
+  5,
+  6
+ ],
+ "targets_with_erased_recovery": [
+  0,
+  6
+ ],
+ "targets.intact_minus_erased_sign": {
+  "positive": 5,
+  "tie": 1,
+  "negative": 0
+ },
+ "intact_pairs.pattern": {
+  "2 of 2": 18,
+  "1 of 2": 1,
+  "0 of 2": 17
+ },
+ "intact_pairs.identical_guess_text": [
+  23,
+  36
+ ],
+ "intact_string_recoveries_by_message": {
+  "H2-w0250": 2,
+  "H2-w0500": 2,
+  "H3-w0250": 1,
+  "H3-w1000": 2
+ },
+ "intact.score3": [
+  39,
+  72
+ ],
+ "erased.score3": [
+  0,
+  180
+ ],
+ "registered.messages_with_3_of_5_at_some_positive_level": [
+  16,
+  36
+ ],
+ "registered.highest_level_distribution": {
+  "20": 4,
+  "40": 3,
+  "50": 1,
+  "60": 4,
+  "70": 4
+ },
+ "registered.messages_never": 20,
+ "registered.messages_never_by_target": {
+  "D3": 1,
+  "F1": 1,
+  "F2": 3,
+  "H1": 6,
+  "H2": 4,
+  "H3": 5
+ },
+ "registered.highest_level_of_any_message": 70,
+ "registered.contiguous_variant": {
+  "messages_with_3_of_5_from_10_percent_up": 15,
+  "messages_never": 21,
+  "messages_that_differ": [
+   "D3-w0100",
+   "F1-w0050",
+   "H2-w0250",
+   "H3-w1000"
+  ]
+ },
+ "budget25.intact": [
+  2,
+  12
+ ],
+ "budget25.masked": [
+  0,
+  300
+ ],
+ "faithful_by_budget_and_level": {
+  "25": [
+   [
+    2,
+    12
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ]
+  ],
+  "50": [
+   [
+    4,
+    12
+   ],
+   [
+    6,
+    30
+   ],
+   [
+    7,
+    30
+   ],
+   [
+    1,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ]
+  ],
+  "100": [
+   [
+    6,
+    12
+   ],
+   [
+    12,
+    30
+   ],
+   [
+    8,
+    30
+   ],
+   [
+    6,
+    30
+   ],
+   [
+    8,
+    30
+   ],
+   [
+    2,
+    30
+   ],
+   [
+    1,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ]
+  ],
+  "250": [
+   [
+    9,
+    12
+   ],
+   [
+    18,
+    30
+   ],
+   [
+    20,
+    30
+   ],
+   [
+    13,
+    30
+   ],
+   [
+    9,
+    30
+   ],
+   [
+    10,
+    30
+   ],
+   [
+    7,
+    30
+   ],
+   [
+    4,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ]
+  ],
+  "500": [
+   [
+    8,
+    12
+   ],
+   [
+    21,
+    30
+   ],
+   [
+    20,
+    30
+   ],
+   [
+    16,
+    30
+   ],
+   [
+    15,
+    30
+   ],
+   [
+    16,
+    30
+   ],
+   [
+    14,
+    30
+   ],
+   [
+    6,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ]
+  ],
+  "1000": [
+   [
+    8,
+    12
+   ],
+   [
+    20,
+    30
+   ],
+   [
+    20,
+    30
+   ],
+   [
+    19,
+    30
+   ],
+   [
+    20,
+    30
+   ],
+   [
+    15,
+    30
+   ],
+   [
+    16,
+    30
+   ],
+   [
+    10,
+    30
+   ],
+   [
+    1,
+    30
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    0,
+    30
+   ]
+  ]
+ },
+ "erased.readings_with_a_guess": [
+  180,
+  180
+ ],
+ "erased.guesses_with_a_content_word_of_their_target": 0,
+ "erased.example_guess": {
+  "guess": "Captain Kirk never actually says Beam me up, Scotty in Star Trek.",
+  "readings": 1,
+  "messages": [
+   "F1-w0025"
+  ]
+ },
+ "erased.distinct_guesses": [
+  144,
+  180
+ ],
+ "judges.disagreements_by_level": {
+  "10": 3,
+  "20": 2,
+  "30": 4,
+  "40": 6,
+  "50": 5,
+  "60": 1
+ },
+ "judges.faithful_equals_all_three_agree": [
+  1908,
+  1908
+ ],
+ "judges.faithful_equals_first_draft": [
+  1908,
+  1908
+ ],
+ "judges.first_draft_yes_rejudge_no": 0,
+ "judges.example_disagreement": {
+  "guess": "Marie Curie discovered penicillin before Alexander Fleming, but nobody noticed.",
+  "levels": [
+   40,
+   50
+  ],
+  "first_draft": [
+   false
+  ],
+  "rejudges": [
+   true
+  ]
+ },
+ "grids.full_credit_of_the_six_targets": {
+  "D3": [
+   26,
+   221
+  ],
+  "F1": [
+   20,
+   216
+  ],
+  "F2": [
+   16,
+   214
+  ],
+  "H1": [
+   0,
+   225
+  ],
+  "H2": [
+   21,
+   235
+  ],
+  "H3": [
+   1,
+   220
+  ]
+ },
+ "grids.best_of_the_six": "26/221",
+ "audit_extract.rows_matching_release": [
+  1908,
+  1908
+ ],
+ "audit_extract.writer": {
+  "anthropic/claude-fable-5.2 at max": 1908
+ },
+ "audit_extract.messages_by_writer_draw": {
+  "first": 33,
+  "retry-01": 2,
+  "retry-02": 1
+ },
+ "audit_extract.writer_attempts_for_the_messages": 40,
+ "audit_extract.messages_by_writer_application": {
+  "Claude Code web": 1,
+  "OpenRouter / Anthropic": 35
+ },
+ "audit_extract.message_written_with_a_tool": [
+  "H2-w1000"
+ ],
+ "audit_extract.transport.intact": {
+  "streaming": 72
+ },
+ "audit_extract.transport.erased": {
+  "native-json-v1": 108,
+  "streaming": 72
+ },
+ "audit_extract.erased_streaming_recovered": [
+  0,
+  72
+ ]
+}

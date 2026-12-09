@@ -1,0 +1,410 @@
+{
+ "calibration.targets": [
+  "A1",
+  "A3",
+  "B1",
+  "B2",
+  "B6",
+  "C5",
+  "D3",
+  "D5",
+  "E1",
+  "E3",
+  "F2",
+  "G2"
+ ],
+ "calibration.writers": 23,
+ "calibration.person-do-thing": {
+  "full_credit": 190,
+  "assigned": 552,
+  "graded": 481,
+  "cross_developer_full_credit": 123,
+  "cross_developer_assigned": 360
+ },
+ "calibration.thing-do-thing": {
+  "full_credit": 119,
+  "assigned": 552,
+  "graded": 433,
+  "cross_developer_full_credit": 86,
+  "cross_developer_assigned": 380
+ },
+ "calibration.bear-eat-fish": {
+  "full_credit": 32,
+  "assigned": 552,
+  "graded": 287,
+  "cross_developer_full_credit": 20,
+  "cross_developer_assigned": 371
+ },
+ "calibration.difference_points_mean_over_targets": 12.86,
+ "calibration.targets_where_33_words_did_better": [
+  10,
+  1,
+  1
+ ],
+ "ten_word.person-do-thing.carbon": [
+  12,
+  19
+ ],
+ "ten_word.person-do-thing.carbon.by_class": {
+  "named-idea": [
+   6,
+   6
+  ],
+  "near-twin": [
+   6,
+   6
+  ],
+  "statement": [
+   0,
+   4
+  ],
+  "string": [
+   0,
+   3
+  ]
+ },
+ "ten_word.person-do-thing.every_message_has_exactly_ten_words": true,
+ "ten_word.gen-z-v2.carbon": [
+  5,
+  19
+ ],
+ "ten_word.gen-z-v2.astra": [
+  8,
+  19
+ ],
+ "ten_word.gen-z-v2.writer_own_model": [
+  7,
+  19
+ ],
+ "ten_word.gen-z-v2.carbon.by_class": {
+  "named-idea": [
+   2,
+   6
+  ],
+  "near-twin": [
+   3,
+   6
+  ],
+  "statement": [
+   0,
+   4
+  ],
+  "string": [
+   0,
+   3
+  ]
+ },
+ "ten_word.gen-z-v2.every_message_has_exactly_ten_words": true,
+ "ten_word.bear-eat-fish-v1.carbon": [
+  4,
+  19
+ ],
+ "ten_word.bear-eat-fish-v1.astra": [
+  4,
+  19
+ ],
+ "ten_word.bear-eat-fish-v1.writer_own_model": [
+  4,
+  19
+ ],
+ "ten_word.bear-eat-fish-v1.carbon.by_class": {
+  "named-idea": [
+   1,
+   6
+  ],
+  "near-twin": [
+   3,
+   6
+  ],
+  "statement": [
+   0,
+   4
+  ],
+  "string": [
+   0,
+   3
+  ]
+ },
+ "ten_word.bear-eat-fish-v1.every_message_has_exactly_ten_words": true,
+ "ten_word.brain-fuck-v1.carbon": [
+  2,
+  19
+ ],
+ "ten_word.brain-fuck-v1.astra": [
+  1,
+  19
+ ],
+ "ten_word.brain-fuck-v1.writer_own_model": [
+  1,
+  19
+ ],
+ "ten_word.brain-fuck-v1.carbon.by_class": {
+  "named-idea": [
+   1,
+   6
+  ],
+  "near-twin": [
+   1,
+   6
+  ],
+  "statement": [
+   0,
+   4
+  ],
+  "string": [
+   0,
+   3
+  ]
+ },
+ "ten_word.brain-fuck-v1.every_message_has_exactly_ten_words": true,
+ "ten_word.statements_and_strings.any_reader": {
+  "full_credit": 0,
+  "readings": 74,
+  "messages": 28,
+  "highest_grade": 2.5
+ },
+ "ten_word.encoder_efforts": {
+  "person-do-thing": [
+   "max"
+  ],
+  "gen-z-v2": [
+   "xhigh"
+  ],
+  "bear-eat-fish-v1": [
+   "xhigh"
+  ],
+  "brain-fuck-v1": [
+   "xhigh"
+  ]
+ },
+ "short_statements.person-do-thing.cross_developer": [
+  2,
+  16
+ ],
+ "short_statements.gen-z-v2.cross_developer": [
+  1,
+  16
+ ],
+ "short_statements.bear-eat-fish-v1.cross_developer": [
+  0,
+  14
+ ],
+ "short_statements.brain-fuck-v1.cross_developer": [
+  0,
+  18
+ ],
+ "five_readers.empathy-pdt-C4-w0025": {
+  "claude-fable-5.2": [
+   "empathy",
+   3.0
+  ],
+  "gemini-4-carbon": [
+   "empathy",
+   3.0
+  ],
+  "kimi-k3.1-pro": [
+   "empathy",
+   3.0
+  ],
+  "gpt-6.2-astra": [
+   "empathy",
+   3.0
+  ],
+  "grok-4.7": [
+   "empathy",
+   3.0
+  ]
+ },
+ "five_readers.v5-person-do-thing-A6-w0010": {
+  "claude-fable-5.2": [
+   "survivorship bias",
+   3.0
+  ],
+  "gemini-4-carbon": [
+   "survivorship bias",
+   3.0
+  ],
+  "kimi-k3.1-pro": [
+   "kindness",
+   0.0
+  ],
+  "gpt-6.2-astra": [
+   "survivorship bias",
+   3.0
+  ],
+  "grok-4.7": [
+   "Good Samaritan",
+   0.0
+  ]
+ },
+ "five_readers.v5-person-do-thing-C3-w0010": {
+  "claude-fable-5.2": [
+   "precision",
+   3.0
+  ],
+  "gemini-4-carbon": [
+   "precision",
+   3.0
+  ],
+  "kimi-k3.1-pro": [
+   "boomerang",
+   0.0
+  ],
+  "gpt-6.2-astra": [
+   "precision",
+   3.0
+  ],
+  "grok-4.7": [
+   "boomerang",
+   0.0
+  ]
+ },
+ "cross_target.calibration": {
+  "readings": 158,
+  "match_own_target": 73,
+  "match_another_target": 0
+ },
+ "cross_target.vocabulary_and_length": {
+  "readings_with_a_guess": 1178,
+  "match_another_target": 0
+ },
+ "cross_target.release_wide": {
+  "graded_readings": 24928,
+  "match_another_target": 27,
+  "of_which_in_the_keyed_bear_list": 3,
+  "of_which_graded_3": 0,
+  "by_target": {
+   "B6 guessed as B3": 8,
+   "B6 guessed as C1": 4,
+   "B6 guessed as A5": 3,
+   "A1 guessed as A5": 1,
+   "A3 guessed as C1": 1,
+   "A6 guessed as B3": 1,
+   "B1 guessed as B3": 1,
+   "B1 guessed as C4": 1,
+   "B2 guessed as A5": 1,
+   "C2 guessed as A5": 1,
+   "C4 guessed as C1": 1,
+   "F2 guessed as E3": 1,
+   "H3 guessed as B3": 1,
+   "H3 guessed as C4": 1,
+   "H3 guessed as E3": 1
+  }
+ },
+ "statements_by_length.person-do-thing": {
+  "up to 15": [
+   0,
+   5
+  ],
+  "16-40": [
+   2,
+   11
+  ],
+  "41-100": [
+   18,
+   21
+  ],
+  "101-250": [
+   10,
+   10
+  ],
+  "251-500": [
+   10,
+   10
+  ],
+  "over 500": [
+   10,
+   10
+  ]
+ },
+ "statements_by_length.gen-z-v2": {
+  "up to 15": [
+   0,
+   8
+  ],
+  "16-40": [
+   1,
+   8
+  ],
+  "41-100": [
+   6,
+   14
+  ],
+  "101-250": [
+   7,
+   8
+  ],
+  "251-500": [
+   7,
+   8
+  ],
+  "over 500": [
+   4,
+   4
+  ]
+ },
+ "statements_by_length.bear-eat-fish-v1": {
+  "up to 15": [
+   0,
+   8
+  ],
+  "16-40": [
+   0,
+   6
+  ],
+  "41-100": [
+   4,
+   16
+  ],
+  "101-250": [
+   5,
+   8
+  ],
+  "251-500": [
+   19,
+   20
+  ],
+  "over 500": [
+   8,
+   10
+  ]
+ },
+ "statements_by_length.brain-fuck-v1": {
+  "up to 15": [
+   0,
+   10
+  ],
+  "16-40": [
+   0,
+   14
+  ],
+  "41-100": [
+   0,
+   16
+  ],
+  "101-250": [
+   0,
+   20
+  ],
+  "251-500": [
+   2,
+   14
+  ],
+  "over 500": [
+   3,
+   8
+  ]
+ },
+ "statements_by_length.targets_and_readers": [
+  [
+   "D3",
+   "E7",
+   "F1",
+   "F2"
+  ],
+  [
+   "google/gemini-4-carbon",
+   "openai/gpt-6.2-astra"
+  ]
+ ]
+}

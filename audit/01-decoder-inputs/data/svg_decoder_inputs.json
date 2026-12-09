@@ -1,0 +1,327 @@
+{
+ "instructions": {
+  "prompt-v2-after-switch.txt": {
+   "sha256": "9e48ddcdc9a796e6f1242ff2de4b621d35706be81f08e5f073de7324275fa4a7",
+   "image_words": [],
+   "text": "Given the \"person-do-thing\" game rules encodings, reconstruct the image described here as an SVG as accurately as possible.\n\nThe masked text supplied with this message is the image description. If uncertain, provide your best guess, do not merely give up.\n\nConstruct the SVG directly from vector shapes and paths. Do not use an image generator, embed a bitmap, or trace a raster image."
+  },
+  "prompt-v2-english.txt": {
+   "sha256": "a6cbf103d97ec12b952e8467a52ff84fc4f2e3625101186d1855f9d588f6eb08",
+   "image_words": [],
+   "text": "Given the plain-English image description, reconstruct the image described here as an SVG as accurately as possible.\n\nThe masked text supplied with this message is the image description. If uncertain, provide your best guess, do not merely give up.\n\nConstruct the SVG directly from vector shapes and paths. Do not use an image generator, embed a bitmap, or trace a raster image."
+  },
+  "prompt-v3-single-svg-english.txt": {
+   "sha256": "19c4f682da9281fd89a0cd2e13ba6d97ede66149c6e22ffee77f4988b3aaae64",
+   "image_words": [],
+   "text": "Given the plain-English image description, reconstruct the image described here as an SVG as accurately as possible.\n\nThe masked text supplied with this message is the image description. If uncertain, provide your best guess, do not merely give up.\n\nConstruct the SVG directly from vector shapes and paths. Do not use an image generator, embed a bitmap, or trace a raster image.\n\nReturn one complete, self-contained SVG in this response. If space is limited, simplify the drawing so the entire SVG fits."
+  },
+  "prompt.txt": {
+   "sha256": "c94a2654b0903f6b6560c51c6f0a1ac97c2439e526dec5fa5f993077edf74909",
+   "image_words": [],
+   "text": "Given the \"person-do-thing\" game rules encodings, reconstruct the image described here as an SVG as accurately as possible: \"\""
+  }
+ },
+ "trial_records": 724,
+ "extra_instruction_texts": {
+  "Construct any delivered SVG directly with native vector shapes and paths from the supplied text. You may use local code to make vector geometry and render the completed SVG for inspection. Do not generate a raster first, trace or vectorize a bitmap, embed raster content, or use an image-generation service or reference image.": 505,
+  "(workspace path) /private/var/folders/85/t8kr4_8d45j1zzrcdfp7dgm40000gp/T/<random>": 571
+ },
+ "image_words_in_extra_instructions": {},
+ "pst_inputs_with_offlist": [
+  {
+   "condition": "A-fable-pst-000",
+   "language": "pst",
+   "encoding_id": "matched-fable-pst-A",
+   "mask_percent": 0,
+   "input": "matrix-inputs/A-fable-pst/000/encoding.txt",
+   "input_sha256": "77814848fee9999a9caa381340a0b1c0fe6c31cf918fcfb96f11e84e2f3c3764",
+   "components": 10898,
+   "offlist_components": 1,
+   "offlist_examples": {
+    "this": 1
+   },
+   "image_words": []
+  },
+  {
+   "condition": "A-fable-pst-020",
+   "language": "pst",
+   "encoding_id": "matched-fable-pst-A",
+   "mask_percent": 20,
+   "input": "matrix-inputs/A-fable-pst/020/encoding.txt",
+   "input_sha256": "b53f42a804fe96c74e5158315e6e1b65acec72c686944bb7da3aab24ead02634",
+   "components": 8675,
+   "offlist_components": 1,
+   "offlist_examples": {
+    "this": 1
+   },
+   "image_words": []
+  },
+  {
+   "condition": "A-fable-pst-030",
+   "language": "pst",
+   "encoding_id": "matched-fable-pst-A",
+   "mask_percent": 30,
+   "input": "matrix-inputs/A-fable-pst/030/encoding.txt",
+   "input_sha256": "f86f407ff4525efa67f7f7bba70360cb334de0a2c5865497564696a461d949d6",
+   "components": 7644,
+   "offlist_components": 1,
+   "offlist_examples": {
+    "this": 1
+   },
+   "image_words": []
+  },
+  {
+   "condition": "A-fable-pst-050",
+   "language": "pst",
+   "encoding_id": "matched-fable-pst-A",
+   "mask_percent": 50,
+   "input": "matrix-inputs/A-fable-pst/050/encoding.txt",
+   "input_sha256": "1500040cdc8e79dc868422010b20da5f2e38d0c9221215ae3a5040279b76dc73",
+   "components": 5447,
+   "offlist_components": 1,
+   "offlist_examples": {
+    "this": 1
+   },
+   "image_words": []
+  },
+  {
+   "condition": "A-fable-pst-070",
+   "language": "pst",
+   "encoding_id": "matched-fable-pst-A",
+   "mask_percent": 70,
+   "input": "matrix-inputs/A-fable-pst/070/encoding.txt",
+   "input_sha256": "29d17a00d2884bad8b21806839f4f4d48451f7bb1948d35ddbcd4b380f5c5118",
+   "components": 3217,
+   "offlist_components": 1,
+   "offlist_examples": {
+    "this": 1
+   },
+   "image_words": []
+  },
+  {
+   "condition": "C-fable-pst-000",
+   "language": "pst",
+   "encoding_id": "matched-fable-pst-C",
+   "mask_percent": 0,
+   "input": "matrix-inputs/C-fable-pst/000/encoding.txt",
+   "input_sha256": "16a1e6ae1e9c0e910699b34e71270f64919f3e3930e86db25de2cc87ab5b46c8",
+   "components": 10659,
+   "offlist_components": 7,
+   "offlist_examples": {
+    "write": 3,
+    "one": 2,
+    "line": 1,
+    "careful": 1
+   },
+   "image_words": []
+  },
+  {
+   "condition": "C-fable-pst-010",
+   "language": "pst",
+   "encoding_id": "matched-fable-pst-C",
+   "mask_percent": 10,
+   "input": "matrix-inputs/C-fable-pst/010/encoding.txt",
+   "input_sha256": "6ce16941fc9dc2d78caa0a4be581e02163a4922038429a2b20dc21162cd1e14f",
+   "components": 9599,
+   "offlist_components": 7,
+   "offlist_examples": {
+    "write": 3,
+    "one": 2,
+    "line": 1,
+    "careful": 1
+   },
+   "image_words": []
+  },
+  {
+   "condition": "C-fable-pst-020",
+   "language": "pst",
+   "encoding_id": "matched-fable-pst-C",
+   "mask_percent": 20,
+   "input": "matrix-inputs/C-fable-pst/020/encoding.txt",
+   "input_sha256": "c2f19cf28790e53070010af0f37816a6887c9f4c789c2dcbb2033a4e108ca4ee",
+   "components": 8542,
+   "offlist_components": 7,
+   "offlist_examples": {
+    "write": 3,
+    "one": 2,
+    "line": 1,
+    "careful": 1
+   },
+   "image_words": []
+  },
+  {
+   "condition": "C-fable-pst-030",
+   "language": "pst",
+   "encoding_id": "matched-fable-pst-C",
+   "mask_percent": 30,
+   "input": "matrix-inputs/C-fable-pst/030/encoding.txt",
+   "input_sha256": "720ff495895cb4aa02fa01e2597979d6b1fc80e381a2296907a601d488e59355",
+   "components": 7480,
+   "offlist_components": 5,
+   "offlist_examples": {
+    "write": 3,
+    "line": 1,
+    "careful": 1
+   },
+   "image_words": []
+  },
+  {
+   "condition": "C-fable-pst-040",
+   "language": "pst",
+   "encoding_id": "matched-fable-pst-C",
+   "mask_percent": 40,
+   "input": "matrix-inputs/C-fable-pst/040/encoding.txt",
+   "input_sha256": "2bc5f76fc068a4e1e68b5deaff47043b45274a11cb8c1fcc269ea49c5251af2e",
+   "components": 6383,
+   "offlist_components": 4,
+   "offlist_examples": {
+    "write": 2,
+    "line": 1,
+    "careful": 1
+   },
+   "image_words": []
+  },
+  {
+   "condition": "C-fable-pst-050",
+   "language": "pst",
+   "encoding_id": "matched-fable-pst-C",
+   "mask_percent": 50,
+   "input": "matrix-inputs/C-fable-pst/050/encoding.txt",
+   "input_sha256": "508ea58a952fe7d755c02ae5187fed3c53115d3fc03c349d315e1908fcd4a170",
+   "components": 5341,
+   "offlist_components": 5,
+   "offlist_examples": {
+    "one": 2,
+    "write": 2,
+    "line": 1
+   },
+   "image_words": []
+  },
+  {
+   "condition": "C-fable-pst-060",
+   "language": "pst",
+   "encoding_id": "matched-fable-pst-C",
+   "mask_percent": 60,
+   "input": "matrix-inputs/C-fable-pst/060/encoding.txt",
+   "input_sha256": "baaf5ab431607084c9916b0ea97d01376a0bdeafca0002bad051cc83fc60ad01",
+   "components": 4217,
+   "offlist_components": 3,
+   "offlist_examples": {
+    "one": 1,
+    "line": 1,
+    "write": 1
+   },
+   "image_words": []
+  },
+  {
+   "condition": "C-fable-pst-080",
+   "language": "pst",
+   "encoding_id": "matched-fable-pst-C",
+   "mask_percent": 80,
+   "input": "matrix-inputs/C-fable-pst/080/encoding.txt",
+   "input_sha256": "efeeb4af516eea183e2baac7785f9bd7b69cc6e9209b22d2d9d36d4343be85c7",
+   "components": 2112,
+   "offlist_components": 3,
+   "offlist_examples": {
+    "write": 2,
+    "one": 1
+   },
+   "image_words": []
+  }
+ ],
+ "pst_inputs_checked": 66,
+ "english_inputs_checked": 66,
+ "pst_inputs_naming_image_words": [],
+ "assignments": 658,
+ "assignments_by_model": {
+  "terra": 112,
+  "fable": 112,
+  "sol": 112,
+  "opus": 111,
+  "astra": 112,
+  "luna": 99
+ },
+ "assignments_receiving_offlist_components": 78,
+ "isolation_probes": {
+  "codex-tools.json|all denied": 66,
+  "full-matrix-tools.json|all denied": 435,
+  "interrupted-tools.json|all denied": 20,
+  "luna-gap-tools.json|all denied": 15,
+  "priority-svg-tools.json|all denied": 10,
+  "repair-tools.json|all denied": 5,
+  "strict-tools.json|all denied": 20
+ },
+ "isolation_probes_in_trial_records": {
+  "all denied": 583
+ },
+ "browser_connector_observation": {
+  "observed_trial": "A60",
+  "visible_controls": [
+   "  - textbox \"Incognito chat. Write your prompt to Claude\":",
+   "      - menuitemcheckbox \"Claude in Chrome\" [checked]:",
+   "        - generic: Claude in Chrome",
+   "    - menuitemcheckbox \"Research\":",
+   "      - generic: Research",
+   "  - 'button \"Permission mode: Manual\"':"
+  ],
+  "scope": "connector setting sampled while this trial was open; availability, not an invocation",
+  "preflight": {
+   "fresh_chat": {
+    "checked_at": "2026-11-18T14:27:36.002Z",
+    "scope": "Claude conversation",
+    "incognito": true,
+    "permission_mode": "Manual",
+    "before": [
+     {
+      "enabled": "false",
+      "name": "Research"
+     },
+     {
+      "enabled": "false",
+      "name": "Claude in Chrome"
+     }
+    ],
+    "after": [
+     {
+      "enabled": "false",
+      "name": "Research"
+     },
+     {
+      "enabled": "false",
+      "name": "Claude in Chrome"
+     }
+    ],
+    "selected_skills": [],
+    "evidence": "composer controls before input submission"
+   },
+   "other_trial_stayed_enabled": true,
+   "provider_runtime_attestation": false
+  }
+ },
+ "historical_opus_reference": {
+  "url": "<private-link>",
+  "model": "Opus 5.5",
+  "effort": "Max",
+  "settings_evidence": "Model selector visible when the original chat was inspected",
+  "submission_permission_settings": null,
+  "input_delivery": "Pasted text attachment",
+  "artifacts": [
+   {
+    "name": "reconstruction.svg",
+    "displayed_filename": "huli_dance.svg",
+    "bytes": 745385,
+    "sha256": "d1cda2eb01d8df23be9dd3a7e0039db3ad9c8f26fa35051586f72f303b330e62",
+    "capture": "Serialized SVG from the original displayed Huli dance illustration"
+   }
+  ],
+  "response_mentions": [
+   "rainforest",
+   "huli",
+   "wigmen",
+   "papua",
+   "dance",
+   "image a"
+  ],
+  "its_input_mentions": []
+ }
+}

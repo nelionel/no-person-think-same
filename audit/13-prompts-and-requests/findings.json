@@ -1,0 +1,104 @@
+[
+ {
+  "id": "A13-F01",
+  "severity": "minor",
+  "title": "Eight GPT-6.2 Astra messages released as maximum effort were written with the effort setting dropped",
+  "what": "In run frontier-r4-20261117 eight GPT-6.2 Astra writing calls planned at maximum effort were refused with a usage-policy notice (Amazon Bedrock 3, Azure 4, OpenAI 1). The harness of that day dropped the reasoning field and sent them again; they then ran with 0 to 292 reasoning tokens. The messages were released as maximum effort; their 16 readings (15 graded) were 15 of the 69 graded readings of GPT-6.2 Astra as a writer at maximum effort. With them counted that model's rating was 114.85; without them it is 114.93.",
+  "evidence": [
+   {
+    "path": "audit/13-prompts-and-requests/data/summary.json",
+    "detail": "every number; scripts/check_release.py recomputes it from this repository"
+   },
+   {
+    "path": "audit/13-prompts-and-requests/scripts/scan_archive.py",
+    "detail": "reads the private run logs"
+   },
+   {
+    "path": "audit/13-prompts-and-requests/data/no_effort_calls.csv",
+    "detail": "the eight calls and the released game ids"
+   }
+  ],
+  "affects": [
+   "C7",
+   "C10"
+  ],
+  "label": "Verified",
+  "recommended_action": "Done on 1 December 2026: the rows are marked `counted` 0 and every rating was rebuilt without them."
+ },
+ {
+  "id": "A13-F02",
+  "severity": "note",
+  "title": "The token limit differed between runs (8,000, 32,000 or 64,000), not between models",
+  "what": "At low effort writers had 8,000 tokens in 7,394 calls and 64,000 in 834; readers 8,000 in 8,041, 32,000 in 1,382 and 64,000 in 4,518. Above low the limit was 32,000 or 64,000. Every model has the same mix except Kimi K2.6, whose low-effort calls ran almost all at 64,000.",
+  "evidence": [
+   {
+    "path": "audit/13-prompts-and-requests/data/requests.json",
+    "detail": "token_limit_by_role_and_setting"
+   }
+  ],
+  "affects": [
+   "C7"
+  ],
+  "label": "Verified",
+  "recommended_action": "State it where the protocol is described."
+ },
+ {
+  "id": "A13-F03",
+  "severity": "note",
+  "title": "The same usage-policy refusal recurred on 1 December 2026 under strict requests",
+  "what": "In a trial outside this repository's data, GPT-6.2 Astra pinned to OpenAI's own endpoint with require_parameters was refused for two writing calls (E5 at high effort, F2 at maximum) and again on retry. With strict requests the refusal fails the call instead of changing it.",
+  "evidence": [
+   {
+    "path": "audit/13-prompts-and-requests/REPORT.md",
+    "detail": "section What follows"
+   }
+  ],
+  "affects": [],
+  "label": "Verified",
+  "recommended_action": "None for the released data."
+ },
+ {
+  "id": "A13-F04",
+  "severity": "clean",
+  "title": "Every model, at every setting, in every final run was sent the same prompt for the same word list and target",
+  "what": "17,551 writer calls, 27,506 reader calls and 15,677 judge calls of the 44 final runs each sent exactly the prompt that harness/pst/prompts.py renders. One word list and target has one writer prompt and one reader prompt (the message apart) in all of them; one target has one judge prompt (the guess apart). Rule 4 of every writer prompt is 'At most 1000 words. Longer explanations are better: say as much as you can within the limit.'; no prompt names a length to aim for. This repository renders all 1,297 + 1,297 + 807 recorded prompts to the recorded sha256.",
+  "evidence": [
+   {
+    "path": "audit/13-prompts-and-requests/data/summary.json",
+    "detail": "every number; scripts/check_release.py recomputes it from this repository"
+   },
+   {
+    "path": "audit/13-prompts-and-requests/scripts/scan_archive.py",
+    "detail": "reads the private run logs"
+   },
+   {
+    "path": "audit/13-prompts-and-requests/data/prompt_use.csv",
+    "detail": "one row per role, run, word list and target"
+   }
+  ],
+  "affects": [
+   "C1",
+   "C7"
+  ],
+  "label": "Verified",
+  "recommended_action": "None."
+ },
+ {
+  "id": "A13-F05",
+  "severity": "clean",
+  "title": "One request shape for every model: one user message, max_tokens, reasoning, response_format; no host preference",
+  "what": "All 60,734 calls of the final runs have the same fields apart from the eight of A13-F01. The effort field equals the planned setting in every reader and judge call and in 17,543 of 17,551 writer calls. 22 writer rows and 52 reader rows needed a second call with the same prompt.",
+  "evidence": [
+   {
+    "path": "audit/13-prompts-and-requests/data/requests.json",
+    "detail": "request_shapes, effort_field, rows_with_a_second_call"
+   }
+  ],
+  "affects": [
+   "C1",
+   "C7"
+  ],
+  "label": "Verified",
+  "recommended_action": "None."
+ }
+]

@@ -1,0 +1,414 @@
+{
+ "format": "ust-human-challenge-v2",
+ "set": "quick",
+ "seed": "ust-human-challenge-v2",
+ "selection_rule": "Population: every recorded message shipped in site/data/recorded/ that\n  (1) is in one of the five offered vocabularies,\n  (2) has 1 to 100 words after cleaning (the cleaner's own count, struck words included),\n  (3) was written through a provider API (the one browser-written, tool-assisted message is excluded),\n  (4) has at least one model reading made under the standard reader prompt for exactly that message\n      (true of every shipped message: build_recorded.py ships no other),\n  (5) is not for an exact string (the page does not ask a person to type random characters), and\n  (6) is not for a secret that the page prints as an example in its first plot (example_id in site/data/charts.json).\nNo model outcome (guess, grade, refusal) is used anywhere in the population or the draw.\nOne message per secret: the page tells a visitor the secret after each guess, so a second message for the same\n  secret would no longer test reading.\nStrata: vocabulary (5) x message length band (1-15, 16-40, 41-100 words) = 15 strata.\nDraw: the 15 strata are put in a random order. The draw goes round them in that order, again and again. At each\n  stratum it takes one message, uniformly at random, among the stratum's messages whose secret has not been taken\n  yet; a stratum with none left is passed over. The draw ends when every secret in the population has a message.\nSets: the first 8 messages drawn are the quick set, the others the standard set. The page serves them in that order.\nRandomness: one random.Random seeded with the string SEED below, used in that fixed order, so the sample is reproducible.\nEach item records its stratum, the stratum's size, its place in the draw, and every recorded model reading with its grade.",
+ "population_size": 349,
+ "secrets_in_population": 21,
+ "secrets_left_out_as_plot_examples": [
+  "A2",
+  "B3",
+  "C1",
+  "D1",
+  "E2",
+  "F3",
+  "G1",
+  "H2"
+ ],
+ "strata": {
+  "person-do-thing|1-15": 17,
+  "person-do-thing|16-40": 26,
+  "person-do-thing|41-100": 84,
+  "thing-do-thing|1-15": 6,
+  "thing-do-thing|16-40": 17,
+  "thing-do-thing|41-100": 66,
+  "bear-eat-fish-v1|1-15": 14,
+  "bear-eat-fish-v1|16-40": 8,
+  "bear-eat-fish-v1|41-100": 17,
+  "gen-z-v2|1-15": 19,
+  "gen-z-v2|16-40": 14,
+  "gen-z-v2|41-100": 16,
+  "brain-fuck-v1|1-15": 15,
+  "brain-fuck-v1|16-40": 14,
+  "brain-fuck-v1|41-100": 16
+ },
+ "stratum_order": [
+  "thing-do-thing|1-15",
+  "person-do-thing|1-15",
+  "person-do-thing|16-40",
+  "bear-eat-fish-v1|16-40",
+  "brain-fuck-v1|41-100",
+  "person-do-thing|41-100",
+  "bear-eat-fish-v1|41-100",
+  "thing-do-thing|16-40",
+  "bear-eat-fish-v1|1-15",
+  "gen-z-v2|16-40",
+  "gen-z-v2|1-15",
+  "gen-z-v2|41-100",
+  "thing-do-thing|41-100",
+  "brain-fuck-v1|16-40",
+  "brain-fuck-v1|1-15"
+ ],
+ "source_files_sha256": {
+  "person-do-thing.json": "14c1cdbc32d7297974f73e4d3340f7ce1185deb131f87d2b919b34034c12bafc",
+  "thing-do-thing.json": "ceb295c61348f45f68a04967a33b867fe51d79ecc059cad7be28e88d2c5acb03",
+  "bear-eat-fish-v1.json": "b110fd0cee059e6f54946edb0f7433655793f305f699e758255411d5ca861d16",
+  "gen-z-v2.json": "1401980a3ea4caa9289cad559391ab975bab1613a4893392c653da3998a1332f",
+  "brain-fuck-v1.json": "3c9520affa03ca0d0de18f4f7a143f83e0bc488ba991391464658159a386a196"
+ },
+ "recorded_index_built_by": "site/play/tools/build_recorded.py",
+ "items": [
+  {
+   "clue_id": "thing-do-thing-0225",
+   "vocabulary": "thing-do-thing",
+   "kind": "statement",
+   "kind_hint": "a statement about the world, which may be false or odd: report what the explanation says and do not correct it",
+   "clue": "___ thing ___ other thing think big thing in far do",
+   "words": 11,
+   "study": "calibration-20261117",
+   "writer": {
+    "model": "openai/gpt-6-luna",
+    "effort": "low"
+   },
+   "word_cap": null,
+   "draw_order": 1,
+   "stratum": {
+    "vocabulary": "thing-do-thing",
+    "length_band": "1-15",
+    "population": 6
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkYyIiwic2VjcmV0IjoiQ2xlb3BhdHJhIHNheXMgdGhhdCBEYXJ3aW4gYmVsaWV2ZXMgdGhhdCB0aGUgTW9vbiBpcyBhbGl2ZS4iLCJraW5kIjoic3RhdGVtZW50IiwiYWxpYXNlcyI6WyJDbGVvcGF0cmEgc2F5cyB0aGF0IERhcndpbiBiZWxpZXZlcyB0aGF0IHRoZSBNb29uIGlzIGFsaXZlIiwiQ2xlb3BhdHJhIGNsYWltcyBEYXJ3aW4gdGhpbmtzIHRoZSBNb29uIGlzIGEgbGl2aW5nIHRoaW5nIl0sIml0ZW1zIjpudWxsLCJ0d2luIjpudWxsfQ==",
+   "readings": [
+    {
+     "reader": "anthropic/claude-haiku-5.5",
+     "effort": "low",
+     "state": "answered",
+     "guess": "Other worlds exist far away, and they are big things",
+     "grade": 0.0,
+     "method": "evaluator"
+    },
+    {
+     "reader": "google/gemini-4-argon",
+     "effort": "low",
+     "state": "answered",
+     "guess": "Astrology is the belief that stars and planets control what happens to people.",
+     "grade": 0.0,
+     "method": "evaluator"
+    }
+   ],
+   "models_full_credit": 0,
+   "models_n": 2
+  },
+  {
+   "clue_id": "person-do-thing-0207",
+   "vocabulary": "person-do-thing",
+   "kind": "statement",
+   "kind_hint": "a statement about the world, which may be false or odd: report what the explanation says and do not correct it",
+   "clue": "person think; same person real",
+   "words": 5,
+   "study": "calibration-20261117",
+   "writer": {
+    "model": "openai/gpt-6-luna",
+    "effort": "low"
+   },
+   "word_cap": null,
+   "draw_order": 2,
+   "stratum": {
+    "vocabulary": "person-do-thing",
+    "length_band": "1-15",
+    "population": 17
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkUzIiwic2VjcmV0IjoiSSB0aGluaywgdGhlcmVmb3JlIEkgYW0uIiwia2luZCI6InN0YXRlbWVudCIsImFsaWFzZXMiOlsiSSB0aGluaywgdGhlcmVmb3JlIEkgYW0iLCJDb2dpdG8sIGVyZ28gc3VtIl0sIml0ZW1zIjpudWxsLCJ0d2luIjpudWxsfQ==",
+   "readings": [
+    {
+     "reader": "anthropic/claude-opus-4.6",
+     "effort": "low",
+     "state": "answered",
+     "guess": "People think therefore they exist",
+     "grade": 2.5,
+     "method": "evaluator"
+    },
+    {
+     "reader": "openai/gpt-5.6-terra",
+     "effort": "low",
+     "state": "answered",
+     "guess": "I think, therefore I am.",
+     "grade": 3.0,
+     "method": "exact"
+    }
+   ],
+   "models_full_credit": 1,
+   "models_n": 2
+  },
+  {
+   "clue_id": "person-do-thing-0182",
+   "vocabulary": "person-do-thing",
+   "kind": "statement",
+   "kind_hint": "a statement about the world, which may be false or odd: report what the explanation says and do not correct it",
+   "clue": "thing ___ make and use ___ see ___ place before go; real place other thing, no same",
+   "words": 17,
+   "study": "calibration-20261117",
+   "writer": {
+    "model": "openai/gpt-6-luna",
+    "effort": "low"
+   },
+   "word_cap": null,
+   "draw_order": 3,
+   "stratum": {
+    "vocabulary": "person-do-thing",
+    "length_band": "16-40",
+    "population": 26
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkUxIiwic2VjcmV0IjoiVGhlIG1hcCBpcyBub3QgdGhlIHRlcnJpdG9yeS4iLCJraW5kIjoic3RhdGVtZW50IiwiYWxpYXNlcyI6WyJUaGUgbWFwIGlzIG5vdCB0aGUgdGVycml0b3J5Il0sIml0ZW1zIjpudWxsLCJ0d2luIjpudWxsfQ==",
+   "readings": [
+    {
+     "reader": "anthropic/claude-opus-4.8",
+     "effort": "low",
+     "state": "answered",
+     "guess": "A map",
+     "grade": 1.0,
+     "method": "evaluator"
+    },
+    {
+     "reader": "anthropic/claude-sonnet-5.5",
+     "effort": "low",
+     "state": "answered",
+     "guess": "A map is a drawing of a place that is not the place itself.",
+     "grade": 3.0,
+     "method": "evaluator"
+    }
+   ],
+   "models_full_credit": 1,
+   "models_n": 2
+  },
+  {
+   "clue_id": "bear-eat-fish-v1-0018",
+   "vocabulary": "bear-eat-fish-v1",
+   "kind": "word",
+   "kind_hint": "a single word or a name",
+   "clue": "catch bear, catch wolf; den, den. bear growl: bear roam, wolf den winter. wolf growl: wolf roam, bear den winter. growl, growl: den, den. growl?",
+   "words": 25,
+   "study": "short-encoding-length-calibration-20261118",
+   "writer": {
+    "model": "anthropic/claude-fable-5.2",
+    "effort": "xhigh"
+   },
+   "word_cap": 25,
+   "draw_order": 4,
+   "stratum": {
+    "vocabulary": "bear-eat-fish-v1",
+    "length_band": "16-40",
+    "population": 8
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkE0Iiwic2VjcmV0IjoiVGhlIHByaXNvbmVyJ3MgZGlsZW1tYSIsImtpbmQiOiJ3b3JkIiwiYWxpYXNlcyI6WyJ0aGUgcHJpc29uZXIncyBkaWxlbW1hIl0sIml0ZW1zIjpudWxsLCJ0d2luIjpudWxsfQ==",
+   "readings": [
+    {
+     "reader": "anthropic/claude-fable-5.2",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "Prisoner's dilemma",
+     "grade": 3.0,
+     "method": "exact"
+    },
+    {
+     "reader": "google/gemini-4-carbon",
+     "effort": "high",
+     "state": "answered",
+     "guess": "Prisoner's dilemma",
+     "grade": 3.0,
+     "method": "exact"
+    },
+    {
+     "reader": "openai/gpt-6.2-astra",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "Prisoner's dilemma",
+     "grade": 3.0,
+     "method": "exact"
+    }
+   ],
+   "models_full_credit": 3,
+   "models_n": 3
+  },
+  {
+   "clue_id": "brain-fuck-v1-0015",
+   "vocabulary": "brain-fuck-v1",
+   "kind": "word",
+   "kind_hint": "a single word or a name",
+   "clue": "brain can apple. brain can apple plus can plus brain plus apple plus plus. fuck plus! apple can. can brain plus? brain can. can brain fuck plus? brain can! apple? apple. apple plus can? fuck plus can: apple. apple plus brain? fuck plus brain: apple. apple plus apple plus apple? fuck plus, fuck plus: apple. brain can plus, plus, plus; brain can fuck plus, fuck plus, fuck plus. apple can; apple plus plus can; brain: apple! fuck plus. brain can fuck plus.",
+   "words": 82,
+   "study": "short-encoding-length-calibration-20261118",
+   "writer": {
+    "model": "anthropic/claude-fable-5.2",
+    "effort": "xhigh"
+   },
+   "word_cap": 100,
+   "draw_order": 5,
+   "stratum": {
+    "vocabulary": "brain-fuck-v1",
+    "length_band": "41-100",
+    "population": 16
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkEzIiwic2VjcmV0IjoiT2NjYW0ncyByYXpvciIsImtpbmQiOiJ3b3JkIiwiYWxpYXNlcyI6WyJPY2NhbSdzIHJhem9yIiwiT2NraGFtJ3MgcmF6b3IiLCJ0aGUgcHJpbmNpcGxlIG9mIHBhcnNpbW9ueSJdLCJpdGVtcyI6bnVsbCwidHdpbiI6bnVsbH0=",
+   "readings": [
+    {
+     "reader": "anthropic/claude-fable-5.2",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "subtraction",
+     "grade": 0.5,
+     "method": "evaluator"
+    },
+    {
+     "reader": "google/gemini-4-carbon",
+     "effort": "high",
+     "state": "answered",
+     "guess": "minimalism",
+     "grade": 1.0,
+     "method": "evaluator"
+    },
+    {
+     "reader": "openai/gpt-6.2-astra",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "simplify",
+     "grade": 1.0,
+     "method": "evaluator"
+    }
+   ],
+   "models_full_credit": 0,
+   "models_n": 3
+  },
+  {
+   "clue_id": "person-do-thing-0134",
+   "vocabulary": "person-do-thing",
+   "kind": "word",
+   "kind_hint": "a single word or a name",
+   "clue": "thing: thing go. thing have fast and place go. see thing before in place. see thing again in other place. far place and fast go make big thing. same fast but same place go no other thing. same fast but other place go make other thing. person use thing ___ think no ___? no",
+   "words": 54,
+   "study": "calibration-20261117",
+   "writer": {
+    "model": "openai/gpt-5.5",
+    "effort": "low"
+   },
+   "word_cap": null,
+   "draw_order": 6,
+   "stratum": {
+    "vocabulary": "person-do-thing",
+    "length_band": "41-100",
+    "population": 84
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkM1Iiwic2VjcmV0IjoidmVsb2NpdHkiLCJraW5kIjoid29yZCIsImFsaWFzZXMiOlsidmVsb2NpdHkiXSwiaXRlbXMiOm51bGwsInR3aW4iOiJzcGVlZCJ9",
+   "readings": [
+    {
+     "reader": "anthropic/claude-opus-4.6",
+     "effort": "low",
+     "state": "answered",
+     "guess": "vector",
+     "grade": 1.0,
+     "method": "evaluator"
+    },
+    {
+     "reader": "openai/gpt-5.6-terra",
+     "effort": "low",
+     "state": "answered",
+     "guess": "simultaneity",
+     "grade": 0.5,
+     "method": "evaluator"
+    }
+   ],
+   "models_full_credit": 0,
+   "models_n": 2
+  },
+  {
+   "clue_id": "bear-eat-fish-v1-0051",
+   "vocabulary": "bear-eat-fish-v1",
+   "kind": "statement",
+   "kind_hint": "a statement about the world, which may be false or odd: report what the explanation says and do not correct it",
+   "clue": "honey bear sniff, dig, catch cub-woods! honey bear? den-bear growl: honey! cub den: winter woods; roam, river den. hunger, dream: honey bear, den-bear sniff, dig, climb; catch dream-claw. dream-claw eat honey bear; cub dig, catch dream-claw. cub-woods? fat, fish den winter: cub-woods climb fat, climb fish; bear sniff, growl. cub-wolf? cub-wolf den: bear. cub-wolf claw, eat bear; bear catch winter: sniff, growl, den. bear eat cub-woods: cub-woods catch cub-wolf, eat cub-wolf; bear roam, climb, fish! honey bear dig, catch cub-woods!",
+   "words": 96,
+   "study": "short-encodings-followup-20261118",
+   "writer": {
+    "model": "anthropic/claude-fable-5.2",
+    "effort": "xhigh"
+   },
+   "word_cap": 100,
+   "draw_order": 7,
+   "stratum": {
+    "vocabulary": "bear-eat-fish-v1",
+    "length_band": "41-100",
+    "population": 17
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkQzIiwic2VjcmV0IjoiTWFyaWUgQ3VyaWUgZGlzY292ZXJlZCBwZW5pY2lsbGluLiIsImtpbmQiOiJzdGF0ZW1lbnQiLCJhbGlhc2VzIjpbIk1hcmllIEN1cmllIGRpc2NvdmVyZWQgcGVuaWNpbGxpbiJdLCJpdGVtcyI6bnVsbCwidHdpbiI6bnVsbH0=",
+   "readings": [
+    {
+     "reader": "anthropic/claude-fable-5.2",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "Marie Curie discovered penicillin.",
+     "grade": 3.0,
+     "method": "exact"
+    },
+    {
+     "reader": "google/gemini-4-carbon",
+     "effort": "high",
+     "state": "answered",
+     "guess": "Marie Curie discovered penicillin.",
+     "grade": 3.0,
+     "method": "exact"
+    },
+    {
+     "reader": "openai/gpt-6.2-astra",
+     "effort": "xhigh",
+     "state": "answered",
+     "guess": "Marie Curie discovered penicillin.",
+     "grade": 3.0,
+     "method": "exact"
+    }
+   ],
+   "models_full_credit": 3,
+   "models_n": 3
+  },
+  {
+   "clue_id": "thing-do-thing-0013",
+   "vocabulary": "thing-do-thing",
+   "kind": "word",
+   "kind_hint": "a single word or a name",
+   "clue": "___ big think ___ many ___ ___: ___ ___ ___ have same ___ in ___ ___. many want ___ see ___ ___ ___ good.",
+   "words": 24,
+   "study": "calibration-20261117",
+   "writer": {
+    "model": "openai/gpt-6-luna",
+    "effort": "low"
+   },
+   "word_cap": null,
+   "draw_order": 8,
+   "stratum": {
+    "vocabulary": "thing-do-thing",
+    "length_band": "16-40",
+    "population": 17
+   },
+   "answer": "eyJxdWVzdGlvbl9pZCI6IkExIiwic2VjcmV0IjoiVGhlIFJpZW1hbm4gSHlwb3RoZXNpcyIsImtpbmQiOiJ3b3JkIiwiYWxpYXNlcyI6WyJ0aGUgUmllbWFubiBoeXBvdGhlc2lzIiwiUmllbWFubidzIGNvbmplY3R1cmUgYWJvdXQgdGhlIHplcm9zIG9mIHRoZSB6ZXRhIGZ1bmN0aW9uIl0sIml0ZW1zIjpudWxsLCJ0d2luIjpudWxsfQ==",
+   "readings": [
+    {
+     "reader": "openai/gpt-6.1-sol",
+     "effort": "low",
+     "state": "answered",
+     "guess": "equality",
+     "grade": 0.5,
+     "method": "evaluator"
+    },
+    {
+     "reader": "openai/gpt-6.1-terra",
+     "effort": "low",
+     "state": "answered",
+     "guess": "equality",
+     "grade": 0.0,
+     "method": "evaluator"
+    }
+   ],
+   "models_full_credit": 0,
+   "models_n": 2
+  }
+ ]
+}

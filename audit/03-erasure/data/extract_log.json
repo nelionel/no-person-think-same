@@ -1,0 +1,270 @@
+{
+ "checks": {
+  "question_present": {
+   "pass": 6,
+   "fail": 0
+  },
+  "plan_size_1872": {
+   "pass": 1,
+   "fail": 0
+  },
+  "original_frozen_sha": {
+   "pass": 1,
+   "fail": 0
+  },
+  "original_36": {
+   "pass": 1,
+   "fail": 0
+  },
+  "lexical_control_plan_sha": {
+   "pass": 1,
+   "fail": 0
+  },
+  "exactly_one_live_record": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "record_matches_plan_question": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "record_matches_plan_word_cap": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "record_matches_plan_clue_id": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "record_matches_plan_percent": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "record_matches_plan_draw": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "record_matches_plan_withheld_words": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "record_matches_plan_decoder_input_sha256": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "record_matches_plan_model": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "record_matches_plan_effort": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "record_matches_plan_decoding_seed": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "record_matches_plan_prompt_sha256": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "record_matches_plan_crossed": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "record_matches_plan_word_count": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "state_answered": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "model_returned_carbon": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "effort_high": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "endpoint_flex": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "finish_stop": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "guess_is_nonempty_string": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "explanation_nonempty": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "prompt_sha_matches_file": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "prompt_has_explanation_suffix": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "input_sha_matches_plan": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "hop_file_present": {
+   "pass": 3589,
+   "fail": 0
+  },
+  "hop_response_id_matches": {
+   "pass": 3589,
+   "fail": 0
+  },
+  "hop_endpoint_flex": {
+   "pass": 3589,
+   "fail": 0
+  },
+  "failed_hop_has_no_visible_content": {
+   "pass": 3589,
+   "fail": 0
+  },
+  "hop_provider_google_ai_studio": {
+   "pass": 3037,
+   "fail": 0
+  },
+  "hop_model_returned_carbon": {
+   "pass": 3037,
+   "fail": 0
+  },
+  "last_hop_is_stop": {
+   "pass": 3589,
+   "fail": 0
+  },
+  "hop_effort_high": {
+   "pass": 3589,
+   "fail": 0
+  },
+  "hop_seed_matches": {
+   "pass": 3589,
+   "fail": 0
+  },
+  "hop_prompt_matches": {
+   "pass": 3589,
+   "fail": 0
+  },
+  "final_hop_content_parses_to_recorded_guess": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "exactly_one_evaluation": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "evaluation_same_lane": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "evaluation_scored": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "fidelity_decided": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "site_draw_present": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "site_faithful_matches_replication": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "site_guess_matches_record": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "site_response_id_matches": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "site_input_matches_prompt": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "site_rating_matches_eval": {
+   "pass": 1872,
+   "fail": 0
+  },
+  "lexical_control_row_present": {
+   "pass": 252,
+   "fail": 0
+  },
+  "lexical_control_faithful_matches": {
+   "pass": 252,
+   "fail": 0
+  },
+  "lexical_control_score_matches": {
+   "pass": 252,
+   "fail": 0
+  },
+  "lexical_control_response_hash_matches": {
+   "pass": 252,
+   "fail": 0
+  },
+  "lexical_control_prompt_matches": {
+   "pass": 252,
+   "fail": 0
+  },
+  "held_record_never_sent_no_hops": {
+   "pass": 1436,
+   "fail": 0
+  },
+  "archived_site_faithful_matches": {
+   "pass": 36,
+   "fail": 0
+  },
+  "archived_prompt_suffix_is_clean_clue": {
+   "pass": 36,
+   "fail": 0
+  },
+  "response_ids_distinct_all_rows": {
+   "pass": 1,
+   "fail": 0
+  },
+  "seeds_distinct_planned_rows": {
+   "pass": 1,
+   "fail": 0
+  }
+ },
+ "failures": [],
+ "plan_sha256": "ad3b7de4d3b6c4c52a1eb644a95a58065773bc8158e2bb661596185168e4a731",
+ "original_sha256": "2d82491fdcdfa91328a6871d60d100761eabd1507685b703453d0ae470aaaf7d",
+ "fidelity_sources": {
+  "crossing_blind": 42,
+  "extension_blind": 29,
+  "manual_fidelity": 705,
+  "conflicting_ids": {}
+ },
+ "first_decoder_hop_start_utc": [
+  "2026-11-18T14:12:16.004052+00:00",
+  "pdt-H2-w0025-p050-r1",
+  1
+ ],
+ "last_decoder_hop_start_utc": [
+  "2026-11-18T18:10:14.337355+00:00",
+  "pdt-H2-w0100-p080-r4",
+  6
+ ],
+ "rows_written": 1908,
+ "arms": {
+  "partial": 1620,
+  "erased": 180,
+  "intact": 72,
+  "archived_clean": 36
+ }
+}

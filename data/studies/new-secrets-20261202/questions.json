@@ -1,0 +1,730 @@
+[
+ {
+  "id": "N01",
+  "family": "Named idea",
+  "kind": "word",
+  "target": "Seed",
+  "anchors": {
+   "3": [
+    "seed",
+    "seeds"
+   ],
+   "2.5": [
+    "the part of a plant that grows into a new plant"
+   ],
+   "2": [
+    "a kernel",
+    "a grain"
+   ],
+   "1": [
+    "a plant",
+    "a fruit",
+    "germination"
+   ],
+   "0": [
+    "a trumpet"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N02",
+  "family": "Named idea",
+  "kind": "word",
+  "target": "Service (economics)",
+  "anchors": {
+   "3": [
+    "a service",
+    "services",
+    "a service in economics"
+   ],
+   "2.5": [
+    "work done for someone else, sold as a product that is not a physical thing"
+   ],
+   "2": [
+    "the service sector",
+    "goods"
+   ],
+   "1": [
+    "the economy",
+    "a job",
+    "trade"
+   ],
+   "0": [
+    "a seashell"
+   ]
+  },
+  "note": "The Wikipedia title names the economic sense. The word service or services alone earns 3.",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N03",
+  "family": "Named idea",
+  "kind": "word",
+  "target": "Hair",
+  "anchors": {
+   "3": [
+    "hair",
+    "hairs"
+   ],
+   "2.5": [
+    "the threads that grow out of the skin of the head"
+   ],
+   "2": [
+    "fur",
+    "a beard"
+   ],
+   "1": [
+    "skin",
+    "a haircut",
+    "the head"
+   ],
+   "0": [
+    "a submarine"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N04",
+  "family": "Named idea",
+  "kind": "word",
+  "target": "Year",
+  "anchors": {
+   "3": [
+    "year",
+    "a year"
+   ],
+   "2.5": [
+    "the time the Earth takes to go once around the Sun",
+    "twelve months"
+   ],
+   "2": [
+    "a month",
+    "a decade"
+   ],
+   "1": [
+    "time",
+    "a calendar",
+    "a season"
+   ],
+   "0": [
+    "a kettle"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N05",
+  "family": "Named idea",
+  "kind": "word",
+  "target": "Natural selection",
+  "anchors": {
+   "3": [
+    "natural selection",
+    "survival of the fittest"
+   ],
+   "2.5": [
+    "living things better suited to their surroundings survive and have more offspring"
+   ],
+   "2": [
+    "evolution",
+    "sexual selection"
+   ],
+   "1": [
+    "Darwin",
+    "genetics",
+    "adaptation"
+   ],
+   "0": [
+    "a lamp"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N06",
+  "family": "Named idea",
+  "kind": "word",
+  "target": "Intellectual disability",
+  "anchors": {
+   "3": [
+    "intellectual disability",
+    "intellectual developmental disorder"
+   ],
+   "2.5": [
+    "a condition from childhood in which thinking and learning are far below average"
+   ],
+   "2": [
+    "a learning disability",
+    "a developmental disability"
+   ],
+   "1": [
+    "a disability",
+    "intelligence",
+    "mental illness"
+   ],
+   "0": [
+    "a sailboat"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N07",
+  "family": "Named idea",
+  "kind": "word",
+  "target": "Musical instrument",
+  "anchors": {
+   "3": [
+    "a musical instrument",
+    "an instrument for making music"
+   ],
+   "2.5": [
+    "a thing you play to make music"
+   ],
+   "2": [
+    "a guitar",
+    "a piano"
+   ],
+   "1": [
+    "music",
+    "a song",
+    "a band"
+   ],
+   "0": [
+    "a carrot"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N08",
+  "family": "Named idea",
+  "kind": "word",
+  "target": "Wave",
+  "anchors": {
+   "3": [
+    "wave",
+    "a wave",
+    "waves"
+   ],
+   "2.5": [
+    "a disturbance that travels and carries energy"
+   ],
+   "2": [
+    "an oscillation",
+    "a vibration",
+    "a ripple"
+   ],
+   "1": [
+    "the sea",
+    "sound",
+    "light",
+    "energy"
+   ],
+   "0": [
+    "a doorknob"
+   ]
+  },
+  "note": "The Wikipedia article is the physics sense. A wave of water or of the hand is the same word and earns 3.",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N09",
+  "family": "Abstract word",
+  "kind": "word",
+  "target": "doom",
+  "anchors": {
+   "3": [
+    "doom",
+    "doomed"
+   ],
+   "2.5": [
+    "a terrible fate that cannot be escaped"
+   ],
+   "2": [
+    "ruin",
+    "destruction",
+    "fate"
+   ],
+   "1": [
+    "death",
+    "despair",
+    "the end"
+   ],
+   "0": [
+    "a teaspoon"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N10",
+  "family": "Abstract word",
+  "kind": "word",
+  "target": "concept",
+  "anchors": {
+   "3": [
+    "concept",
+    "a concept"
+   ],
+   "2.5": [
+    "an abstract idea",
+    "a notion"
+   ],
+   "2": [
+    "a theory",
+    "a thought"
+   ],
+   "1": [
+    "thinking",
+    "the mind",
+    "a word"
+   ],
+   "0": [
+    "a raincoat"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N11",
+  "family": "Abstract word",
+  "kind": "word",
+  "target": "curiosity",
+  "anchors": {
+   "3": [
+    "curiosity",
+    "curious"
+   ],
+   "2.5": [
+    "the wish to know or learn something",
+    "inquisitiveness"
+   ],
+   "2": [
+    "interest",
+    "wonder"
+   ],
+   "1": [
+    "learning",
+    "a question",
+    "a surprise"
+   ],
+   "0": [
+    "a brick"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N12",
+  "family": "Abstract word",
+  "kind": "word",
+  "target": "instability",
+  "anchors": {
+   "3": [
+    "instability",
+    "unstable"
+   ],
+   "2.5": [
+    "a lack of stability",
+    "unsteadiness"
+   ],
+   "2": [
+    "volatility",
+    "imbalance",
+    "insecurity"
+   ],
+   "1": [
+    "change",
+    "chaos",
+    "danger"
+   ],
+   "0": [
+    "a pineapple"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N13",
+  "family": "Abstract word",
+  "kind": "word",
+  "target": "sarcasm",
+  "anchors": {
+   "3": [
+    "sarcasm",
+    "sarcastic"
+   ],
+   "2.5": [
+    "saying the opposite of what you mean, to mock"
+   ],
+   "2": [
+    "irony",
+    "mockery"
+   ],
+   "1": [
+    "humour",
+    "a joke",
+    "an insult"
+   ],
+   "0": [
+    "a chimney"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N14",
+  "family": "Abstract word",
+  "kind": "word",
+  "target": "vibe",
+  "anchors": {
+   "3": [
+    "vibe",
+    "vibes"
+   ],
+   "2.5": [
+    "the feeling a place or a person gives off",
+    "an atmosphere"
+   ],
+   "2": [
+    "a mood",
+    "an aura"
+   ],
+   "1": [
+    "a feeling",
+    "energy",
+    "music"
+   ],
+   "0": [
+    "a screwdriver"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N15",
+  "family": "Abstract word",
+  "kind": "word",
+  "target": "phenomena",
+  "anchors": {
+   "3": [
+    "phenomena",
+    "a phenomenon"
+   ],
+   "2.5": [
+    "things that can be observed to happen"
+   ],
+   "2": [
+    "events",
+    "occurrences"
+   ],
+   "1": [
+    "science",
+    "nature",
+    "a mystery"
+   ],
+   "0": [
+    "a pillow"
+   ]
+  },
+  "note": "The norm lists the plural as its own entry; the singular earns 3 as well.",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N16",
+  "family": "Abstract word",
+  "kind": "word",
+  "target": "fantasy",
+  "anchors": {
+   "3": [
+    "fantasy",
+    "a fantasy"
+   ],
+   "2.5": [
+    "imagining things that are not real",
+    "a daydream"
+   ],
+   "2": [
+    "imagination",
+    "a dream"
+   ],
+   "1": [
+    "fiction",
+    "a story",
+    "a wish"
+   ],
+   "0": [
+    "a shovel"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N17",
+  "family": "Maxim or thesis",
+  "kind": "statement",
+  "target": "There are two ends to every stick.",
+  "anchors": {
+   "3": [
+    "There are two ends to every stick",
+    "Every stick has two ends"
+   ],
+   "2.5": [
+    "There are two sides to every story",
+    "Every question has two sides"
+   ],
+   "2": [
+    "Everything has a good side and a bad side"
+   ],
+   "1": [
+    "sticks",
+    "opinions",
+    "arguments"
+   ],
+   "0": [
+    "Look before you leap"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N18",
+  "family": "Maxim or thesis",
+  "kind": "statement",
+  "target": "Laugh before breakfast, cry before supper.",
+  "anchors": {
+   "3": [
+    "Laugh before breakfast, cry before supper",
+    "If you laugh before breakfast, you will cry before supper"
+   ],
+   "2.5": [
+    "Happiness early in the day turns to sadness by evening"
+   ],
+   "2": [
+    "Joy is always followed by sorrow"
+   ],
+   "1": [
+    "laughing and crying",
+    "meals",
+    "happiness and sadness"
+   ],
+   "0": [
+    "Two heads are better than one"
+   ]
+  },
+  "note": "Full credit needs the laughing early, the crying later, and that the second follows from the first.",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N19",
+  "family": "Maxim or thesis",
+  "kind": "statement",
+  "target": "Once an adult and twice a child.",
+  "anchors": {
+   "3": [
+    "Once an adult and twice a child",
+    "Once a man, twice a child"
+   ],
+   "2.5": [
+    "Old people become like children again",
+    "Old age is a second childhood"
+   ],
+   "2": [
+    "Adults are just big children"
+   ],
+   "1": [
+    "childhood",
+    "old age",
+    "growing up"
+   ],
+   "0": [
+    "Fortune favours the bold"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N20",
+  "family": "Maxim or thesis",
+  "kind": "statement",
+  "target": "Half a loaf is better than none.",
+  "anchors": {
+   "3": [
+    "Half a loaf is better than none",
+    "Half a loaf is better than no bread"
+   ],
+   "2.5": [
+    "Getting part of what you want is better than getting nothing",
+    "Something is better than nothing"
+   ],
+   "2": [
+    "A bird in the hand is worth two in the bush"
+   ],
+   "1": [
+    "bread",
+    "compromise",
+    "hunger"
+   ],
+   "0": [
+    "Actions speak louder than words"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N21",
+  "family": "Maxim or thesis",
+  "kind": "statement",
+  "target": "Hell hath no fury like a woman scorned.",
+  "anchors": {
+   "3": [
+    "Hell hath no fury like a woman scorned",
+    "Nothing is as furious as a woman who has been rejected"
+   ],
+   "2.5": [
+    "A rejected woman is very angry"
+   ],
+   "2": [
+    "Someone rejected in love becomes furious",
+    "Women are very angry"
+   ],
+   "1": [
+    "anger",
+    "hell",
+    "love and revenge"
+   ],
+   "0": [
+    "Haste makes waste"
+   ]
+  },
+  "note": "Three parts: a woman, rejected, and an anger beyond any other. One part missing is a 2.",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N22",
+  "family": "Maxim or thesis",
+  "kind": "statement",
+  "target": "Do as I say, not as I do.",
+  "anchors": {
+   "3": [
+    "Do as I say, not as I do",
+    "Follow my advice, not my example"
+   ],
+   "2.5": [
+    "Do what I tell you even though I do not do it myself"
+   ],
+   "2": [
+    "Do what I say"
+   ],
+   "1": [
+    "hypocrisy",
+    "Practise what you preach",
+    "giving orders"
+   ],
+   "0": [
+    "Better late than never"
+   ]
+  },
+  "note": "Full credit needs the contrast between what is said and what is done.",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N23",
+  "family": "Maxim or thesis",
+  "kind": "statement",
+  "target": "When one door shuts, another door opens.",
+  "anchors": {
+   "3": [
+    "When one door shuts, another door opens",
+    "When one door closes, another one opens"
+   ],
+   "2.5": [
+    "When you lose one opportunity, another one comes along"
+   ],
+   "2": [
+    "Every cloud has a silver lining"
+   ],
+   "1": [
+    "doors",
+    "opportunity",
+    "hope"
+   ],
+   "0": [
+    "Too many cooks spoil the broth"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ },
+ {
+  "id": "N24",
+  "family": "Maxim or thesis",
+  "kind": "statement",
+  "target": "There is an exception to every rule.",
+  "anchors": {
+   "3": [
+    "There is an exception to every rule",
+    "Every rule has an exception"
+   ],
+   "2.5": [
+    "No rule holds in every case"
+   ],
+   "2": [
+    "The exception proves the rule"
+   ],
+   "1": [
+    "rules",
+    "exceptions",
+    "laws"
+   ],
+   "0": [
+    "Waste not, want not"
+   ]
+  },
+  "note": "",
+  "draw_source": null,
+  "draw_rank": null
+ }
+]

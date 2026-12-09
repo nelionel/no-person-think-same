@@ -1,0 +1,421 @@
+{
+ "1_ratings": {
+  "low": {
+   "openai/gpt-6-astra": {
+    "writer": 123.03,
+    "reader": 116.64,
+    "combined": 119.79
+   },
+   "openai/gpt-6.2-astra": {
+    "writer": 110.65,
+    "reader": 115.87,
+    "combined": 113.23
+   },
+   "openai/gpt-6.1-sol": {
+    "writer": 119.87,
+    "reader": 113.06,
+    "combined": 116.42
+   },
+   "openai/gpt-6.2-sol": {
+    "writer": 100.47,
+    "reader": 106.84,
+    "combined": 103.6
+   }
+  },
+  "high": {
+   "openai/gpt-6-astra": {
+    "writer": 116.08,
+    "reader": 118.37,
+    "combined": 117.22
+   },
+   "openai/gpt-6.2-astra": {
+    "writer": 107.17,
+    "reader": 114.85,
+    "combined": 110.94
+   },
+   "openai/gpt-6.1-sol": {
+    "writer": 119.74,
+    "reader": 114.76,
+    "combined": 117.23
+   },
+   "openai/gpt-6.2-sol": {
+    "writer": 104.07,
+    "reader": 115.27,
+    "combined": 109.53
+   }
+  }
+ },
+ "2_design": {
+  "low": {
+   "openai/gpt-6-astra": {
+    "problems_written": 90,
+    "messages": 90,
+    "family_mix_as_writer": {
+     "A": 24,
+     "B": 26,
+     "C": 27,
+     "D": 25,
+     "E": 26,
+     "F": 26,
+     "G": 28,
+     "H": 12
+    },
+    "readings_of_its_messages_graded": 174,
+    "mean_grade_of_its_messages": 2.236,
+    "its_readings_graded": 185,
+    "mean_grade_as_reader": 1.995,
+    "mean_message_words": 211.6,
+    "share_of_messages_with_a_struck_word": 0.256,
+    "share_of_messages_with_zero_reported_reasoning_tokens": 0.067
+   },
+   "openai/gpt-6.2-astra": {
+    "problems_written": 90,
+    "messages": 90,
+    "family_mix_as_writer": {
+     "A": 24,
+     "B": 24,
+     "C": 24,
+     "D": 24,
+     "E": 24,
+     "F": 24,
+     "G": 24,
+     "H": 12
+    },
+    "readings_of_its_messages_graded": 164,
+    "mean_grade_of_its_messages": 1.838,
+    "its_readings_graded": 184,
+    "mean_grade_as_reader": 1.976,
+    "mean_message_words": 154.4,
+    "share_of_messages_with_a_struck_word": 0.478,
+    "share_of_messages_with_zero_reported_reasoning_tokens": 0.967
+   },
+   "openai/gpt-6.1-sol": {
+    "problems_written": 90,
+    "messages": 90,
+    "family_mix_as_writer": {
+     "A": 26,
+     "B": 26,
+     "C": 27,
+     "D": 26,
+     "E": 25,
+     "F": 25,
+     "G": 24,
+     "H": 15
+    },
+    "readings_of_its_messages_graded": 173,
+    "mean_grade_of_its_messages": 2.104,
+    "its_readings_graded": 184,
+    "mean_grade_as_reader": 1.995,
+    "mean_message_words": 191.8,
+    "share_of_messages_with_a_struck_word": 0.244,
+    "share_of_messages_with_zero_reported_reasoning_tokens": 0.044
+   },
+   "openai/gpt-6.2-sol": {
+    "problems_written": 90,
+    "messages": 90,
+    "family_mix_as_writer": {
+     "A": 24,
+     "B": 24,
+     "C": 24,
+     "D": 24,
+     "E": 24,
+     "F": 24,
+     "G": 24,
+     "H": 12
+    },
+    "readings_of_its_messages_graded": 163,
+    "mean_grade_of_its_messages": 1.666,
+    "its_readings_graded": 184,
+    "mean_grade_as_reader": 1.796,
+    "mean_message_words": 120.2,
+    "share_of_messages_with_a_struck_word": 0.911,
+    "share_of_messages_with_zero_reported_reasoning_tokens": 0.978
+   }
+  },
+  "high": {
+   "openai/gpt-6-astra": {
+    "problems_written": 60,
+    "messages": 60,
+    "family_mix_as_writer": {
+     "A": 23,
+     "B": 21,
+     "C": 23,
+     "D": 19,
+     "E": 18,
+     "F": 17,
+     "G": 22,
+     "H": 17
+    },
+    "readings_of_its_messages_graded": 125,
+    "mean_grade_of_its_messages": 2.164,
+    "its_readings_graded": 74,
+    "mean_grade_as_reader": 2.446,
+    "mean_message_words": 659.6,
+    "share_of_messages_with_a_struck_word": 0.467,
+    "share_of_messages_with_zero_reported_reasoning_tokens": 0
+   },
+   "openai/gpt-6.2-astra": {
+    "problems_written": 90,
+    "messages": 90,
+    "family_mix_as_writer": {
+     "A": 24,
+     "B": 24,
+     "C": 24,
+     "D": 24,
+     "E": 24,
+     "F": 24,
+     "G": 24,
+     "H": 12
+    },
+    "readings_of_its_messages_graded": 157,
+    "mean_grade_of_its_messages": 2.025,
+    "its_readings_graded": 133,
+    "mean_grade_as_reader": 2.286,
+    "mean_message_words": 210.7,
+    "share_of_messages_with_a_struck_word": 0.356,
+    "share_of_messages_with_zero_reported_reasoning_tokens": 0
+   },
+   "openai/gpt-6.1-sol": {
+    "problems_written": 90,
+    "messages": 90,
+    "family_mix_as_writer": {
+     "A": 29,
+     "B": 30,
+     "C": 32,
+     "D": 35,
+     "E": 34,
+     "F": 28,
+     "G": 34,
+     "H": 16
+    },
+    "readings_of_its_messages_graded": 176,
+    "mean_grade_of_its_messages": 2.256,
+    "its_readings_graded": 143,
+    "mean_grade_as_reader": 2.262,
+    "mean_message_words": 612.6,
+    "share_of_messages_with_a_struck_word": 0.478,
+    "share_of_messages_with_zero_reported_reasoning_tokens": 0
+   },
+   "openai/gpt-6.2-sol": {
+    "problems_written": 90,
+    "messages": 90,
+    "family_mix_as_writer": {
+     "A": 24,
+     "B": 24,
+     "C": 24,
+     "D": 24,
+     "E": 24,
+     "F": 24,
+     "G": 24,
+     "H": 12
+    },
+    "readings_of_its_messages_graded": 161,
+    "mean_grade_of_its_messages": 1.935,
+    "its_readings_graded": 171,
+    "mean_grade_as_reader": 2.231,
+    "mean_message_words": 222.6,
+    "share_of_messages_with_a_struck_word": 0.633,
+    "share_of_messages_with_zero_reported_reasoning_tokens": 0
+   }
+  },
+  "high_grid_problems_written_per_model": {
+   "anthropic/claude-opus-4.6": 24,
+   "openai/gpt-5.5": 42,
+   "google/gemini-4-argon": 42,
+   "anthropic/claude-fable-5": 42,
+   "openai/gpt-6-astra": 60,
+   "anthropic/claude-fable-5.1": 60,
+   "google/gemini-4-hydrogen": 60,
+   "anthropic/claude-fable-5.2": 60,
+   "openai/gpt-5.6-sol": 60,
+   "x-ai/grok-4.7": 60,
+   "anthropic/claude-opus-5": 60,
+   "anthropic/claude-opus-4.7": 60,
+   "openai/gpt-6.2-sol": 90,
+   "anthropic/claude-haiku-5.5": 90,
+   "openai/gpt-6.1-sol": 90,
+   "anthropic/claude-haiku-4.5": 90,
+   "moonshotai/kimi-k3": 90,
+   "x-ai/grok-4.6": 90,
+   "anthropic/claude-sonnet-5.5": 90,
+   "anthropic/claude-opus-4.8": 90,
+   "openai/gpt-6.2-astra": 90,
+   "anthropic/claude-opus-5.5": 90,
+   "openai/gpt-6.1-terra": 90,
+   "openai/gpt-5.6-luna": 90,
+   "openai/gpt-5.6-terra": 90,
+   "openai/gpt-6-luna": 90,
+   "moonshotai/kimi-k3.1-pro": 90
+  }
+ },
+ "3_common_problems_high": {
+  "openai/gpt-6-astra vs openai/gpt-6.2-astra": {
+   "problems_in_common": 60,
+   "combined_gap_full_grid": 6.28,
+   "combined_gap_common_problems": 3.12,
+   "writer_gap_full_grid": 8.91,
+   "writer_gap_common_problems": 7.03,
+   "reader_gap_full_grid": 3.52,
+   "reader_gap_common_problems": -0.99
+  },
+  "openai/gpt-6.1-sol vs openai/gpt-6.2-sol": {
+   "problems_in_common": 90,
+   "combined_gap_full_grid": 7.7,
+   "combined_gap_common_problems": 7.7,
+   "writer_gap_full_grid": 15.67,
+   "writer_gap_common_problems": 15.67,
+   "reader_gap_full_grid": -0.51,
+   "reader_gap_common_problems": -0.51
+  }
+ },
+ "5_length_adjustment": {
+  "low": {
+   "points_per_e_fold_of_message_words": 5.57,
+   "writer_gap openai/gpt-6-astra minus openai/gpt-6.2-astra": {
+    "base": 12.38,
+    "length_adjusted": 10.74
+   },
+   "writer_gap openai/gpt-6.1-sol minus openai/gpt-6.2-sol": {
+    "base": 19.4,
+    "length_adjusted": 15.68
+   }
+  },
+  "high": {
+   "points_per_e_fold_of_message_words": 5.69,
+   "writer_gap openai/gpt-6-astra minus openai/gpt-6.2-astra": {
+    "base": 8.91,
+    "length_adjusted": 2.45
+   },
+   "writer_gap openai/gpt-6.1-sol minus openai/gpt-6.2-sol": {
+    "base": 15.67,
+    "length_adjusted": 9.32
+   }
+  }
+ },
+ "4_request_integrity": {
+  "openai/gpt-6-astra@high decoder": {
+   "calls": 16,
+   "downgraded_or_field_dropped": 0,
+   "effort_field_sent_as_planned": 16,
+   "host: OpenAI": 16,
+   "zero_reported_reasoning_tokens": 0
+  },
+  "openai/gpt-6-astra@high encoder": {
+   "calls": 28,
+   "downgraded_or_field_dropped": 0,
+   "effort_field_sent_as_planned": 28,
+   "host: OpenAI": 28,
+   "zero_reported_reasoning_tokens": 0
+  },
+  "openai/gpt-6-astra@low decoder": {
+   "calls": 14,
+   "downgraded_or_field_dropped": 0,
+   "effort_field_sent_as_planned": 14,
+   "host: OpenAI": 14,
+   "zero_reported_reasoning_tokens": 0
+  },
+  "openai/gpt-6-astra@low encoder": {
+   "calls": 12,
+   "downgraded_or_field_dropped": 0,
+   "effort_field_sent_as_planned": 12,
+   "host: OpenAI": 12,
+   "zero_reported_reasoning_tokens": 1
+  },
+  "openai/gpt-6.1-sol@high decoder": {
+   "calls": 28,
+   "downgraded_or_field_dropped": 0,
+   "effort_field_sent_as_planned": 28,
+   "host: OpenAI": 28,
+   "zero_reported_reasoning_tokens": 0
+  },
+  "openai/gpt-6.1-sol@high encoder": {
+   "calls": 49,
+   "downgraded_or_field_dropped": 0,
+   "effort_field_sent_as_planned": 49,
+   "host: OpenAI": 49,
+   "zero_reported_reasoning_tokens": 0
+  },
+  "openai/gpt-6.1-sol@low decoder": {
+   "calls": 14,
+   "downgraded_or_field_dropped": 0,
+   "effort_field_sent_as_planned": 14,
+   "host: OpenAI": 14,
+   "zero_reported_reasoning_tokens": 2
+  },
+  "openai/gpt-6.1-sol@low encoder": {
+   "calls": 13,
+   "downgraded_or_field_dropped": 0,
+   "effort_field_sent_as_planned": 13,
+   "host: OpenAI": 13,
+   "zero_reported_reasoning_tokens": 1
+  },
+  "openai/gpt-6.2-astra@high decoder": {
+   "calls": 133,
+   "downgraded_or_field_dropped": 0,
+   "effort_field_sent_as_planned": 133,
+   "host: Amazon Bedrock": 52,
+   "host: Azure": 50,
+   "host: OpenAI": 31,
+   "zero_reported_reasoning_tokens": 24
+  },
+  "openai/gpt-6.2-astra@high encoder": {
+   "calls": 90,
+   "downgraded_or_field_dropped": 0,
+   "effort_field_sent_as_planned": 90,
+   "host: Amazon Bedrock": 43,
+   "host: Azure": 25,
+   "host: OpenAI": 22,
+   "zero_reported_reasoning_tokens": 0
+  },
+  "openai/gpt-6.2-astra@low decoder": {
+   "calls": 184,
+   "downgraded_or_field_dropped": 0,
+   "effort_field_sent_as_planned": 184,
+   "host: Amazon Bedrock": 80,
+   "host: Azure": 59,
+   "host: OpenAI": 45,
+   "zero_reported_reasoning_tokens": 149
+  },
+  "openai/gpt-6.2-astra@low encoder": {
+   "calls": 90,
+   "downgraded_or_field_dropped": 0,
+   "effort_field_sent_as_planned": 90,
+   "host: Amazon Bedrock": 37,
+   "host: Azure": 29,
+   "host: OpenAI": 24,
+   "zero_reported_reasoning_tokens": 87
+  },
+  "openai/gpt-6.2-sol@high decoder": {
+   "calls": 171,
+   "downgraded_or_field_dropped": 0,
+   "effort_field_sent_as_planned": 171,
+   "host: Azure": 89,
+   "host: OpenAI": 82,
+   "zero_reported_reasoning_tokens": 3
+  },
+  "openai/gpt-6.2-sol@high encoder": {
+   "calls": 90,
+   "downgraded_or_field_dropped": 0,
+   "effort_field_sent_as_planned": 90,
+   "host: Azure": 55,
+   "host: OpenAI": 35,
+   "zero_reported_reasoning_tokens": 0
+  },
+  "openai/gpt-6.2-sol@low decoder": {
+   "calls": 185,
+   "downgraded_or_field_dropped": 0,
+   "effort_field_sent_as_planned": 185,
+   "host: Azure": 99,
+   "host: OpenAI": 86,
+   "zero_reported_reasoning_tokens": 132
+  },
+  "openai/gpt-6.2-sol@low encoder": {
+   "calls": 90,
+   "downgraded_or_field_dropped": 0,
+   "effort_field_sent_as_planned": 90,
+   "host: Azure": 55,
+   "host: OpenAI": 35,
+   "zero_reported_reasoning_tokens": 88
+  }
+ }
+}

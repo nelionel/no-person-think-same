@@ -1,0 +1,22 @@
+# secrets never belong here
+.env
+.env.*
+!.env.example
+
+# python / node
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+
+# macOS
+.DS_Store
+
+# announcement drafts kept on the author's machine only
+_drafts/
+
+# agent scratch space, local screenshots, and local site build shards
+_work/
+**/_work/
+_site_build/
+site/_screens/

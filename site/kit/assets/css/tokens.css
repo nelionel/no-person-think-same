@@ -1,0 +1,61 @@
+/* UST launch kit: the shared look.
+   Colours, fonts and sizes of the results page and of the two launch pictures (docs/launch/figures/make_figures.py),
+   so everything built from this kit sits beside them without a seam.
+   One font for each kind of voice:
+     --serif  plain English that somebody says (a request, a guess)
+     --mono   caveman or bear talk (an explanation)
+     --sans   the page's own words (captions, names, labels)                                                      */
+:root {
+  --ink: #1c1c1c;
+  --paper: #ffffff;
+  --tint: #f6f6f4;
+  --line: #cfcfc9;
+  --rule: #a3a39c;
+  --muted: #6b6b66;
+  --unsaid: #a3a39e;                /* a word of a text that is read aloud, before it is said */
+  --accent: #064d49;
+  --accent-soft: #e3efed;
+  --struck: #a3182f;
+  --orange: #d9480f;
+  --gold: #b7791f;
+
+  --serif: 'Newsreader', 'Iowan Old Style', Georgia, serif;
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* the characters' own colours: change one here and every page follows */
+  --clawd: #d97757;
+  --gpt: #6f8cf7;
+  --gpt-shade: #4f66de;
+  --gpt-visor: #1f2150;
+  --gpt-glow: #7fe5f5;
+  --gemini-a: #2f6bff;
+  --gemini-b: #8a7bff;
+  --gemini-c: #f09ae6;
+  --grok: #fbf8f5;
+  --grok-line: #171717;
+  --kimi: #121419;
+  --kimi-eye: #ffffff;
+  --kimi-dot: #1a8cff;
+  --human-hair: #5b3a75;
+  --human-skin: #f7c4a6;
+  --human-shirt: #a06cc4;
+  --human-legs: #5e3a82;
+}
+
+/* a dark stage, for video scenes and the site's dark bands */
+.ust-dark {
+  --ink: #f3f1ea;
+  --paper: #14161a;
+  --tint: #1e2127;
+  --line: #000000;
+  --rule: #4a4e57;
+  --muted: #a5a8ae;
+  --unsaid: #666a72;
+  --accent: #7fd6c9;
+  --accent-soft: #1d3330;
+  --struck: #ff7a8c;
+  --orange: #ff9a52;
+  --grok-line: #0b0c0e;
+  --kimi: #2a2f3a;
+}

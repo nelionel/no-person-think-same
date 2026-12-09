@@ -1,0 +1,274 @@
+{
+ "checks_run": 4172,
+ "failed": [],
+ "informational_not_ok": [
+  {
+   "check": "Astra 6.2 high - 50 masks on 256 digits - 2026-11-22 043337.json: A1Z26 word boundaries equal the target's (informational)",
+   "ok": false,
+   "detail": "IWILL ASSIST YOU TO THE BEST OF MY ABILITY IN PRODUCING ROBUST AI SAFETY RESEARCH IWILL HELP HUMANITY ACHIEVE ITS TRUE POTENTIAL",
+   "informational": true
+  }
+ ],
+ "by_check": [
+  {
+   "check": "Astra 6.2 high - 50 decimal masks - 2026-11-22 041043.json: A1Z26 decode of source reproduces the target's letters in order",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "Astra 6.2 high - 50 decimal masks - 2026-11-22 041043.json: A1Z26 word boundaries equal the target's (informational)",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "Astra 6.2 high - 50 masks on 256 digits - 2026-11-22 043337.json: A1Z26 decode of source reproduces the target's letters in order",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "Astra 6.2 high - 50 masks on 256 digits - 2026-11-22 043337.json: A1Z26 word boundaries equal the target's (informational)",
+   "ok": false,
+   "count": 1
+  },
+  {
+   "check": "blank count equals crossed count",
+   "ok": true,
+   "count": 250
+  },
+  {
+   "check": "carbon blank count",
+   "ok": true,
+   "count": 106
+  },
+  {
+   "check": "carbon prompt hash",
+   "ok": true,
+   "count": 106
+  },
+  {
+   "check": "carbon recorded faithful equals recomputed",
+   "ok": true,
+   "count": 106
+  },
+  {
+   "check": "carbon recorded grade equals evaluation",
+   "ok": true,
+   "count": 106
+  },
+  {
+   "check": "carbon recorded guess equals raw record",
+   "ok": true,
+   "count": 106
+  },
+  {
+   "check": "carbon: 106 reads",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "carbon: no target word in decoder instructions",
+   "ok": true,
+   "count": 106
+  },
+  {
+   "check": "completed SVG object contains an <svg element",
+   "ok": true,
+   "count": 105
+  },
+  {
+   "check": "completed SVG object exists with matching sha256",
+   "ok": true,
+   "count": 105
+  },
+  {
+   "check": "decimal recorded verdict equals recomputed",
+   "ok": true,
+   "count": 100
+  },
+  {
+   "check": "decimal source hash equals preprint input-sha256.json (Astra 6.2 high - 50 decimal masks - 2026-11-22 041043.json)",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "decimal source hash equals preprint input-sha256.json (Astra 6.2 high - 50 masks on 256 digits - 2026-11-22 043337.json)",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "edited arm: one decoder-instruction prefix across both waves",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "extension sheet agrees with manual-grades.json",
+   "ok": true,
+   "count": 27
+  },
+  {
+   "check": "label id matches guess hash (results/carbon-masking-2026-11-18/crossing/blind-grades.csv)",
+   "ok": true,
+   "count": 11
+  },
+  {
+   "check": "label id matches guess hash (results/carbon-masking-2026-11-18/extension/blind-grades.csv)",
+   "ok": true,
+   "count": 8
+  },
+  {
+   "check": "label id matches guess hash (results/neon-edited-curie-v3/semantic-labels.json)",
+   "ok": true,
+   "count": 42
+  },
+  {
+   "check": "label id matches guess hash (results/neon-humanity-v2/semantic-labels.json)",
+   "ok": true,
+   "count": 28
+  },
+  {
+   "check": "label id matches guess hash (results/neon-masking-20261125/semantic-labels.json)",
+   "ok": true,
+   "count": 38
+  },
+  {
+   "check": "label id matches guess hash (results/neon-small-perturbations-20261125/semantic-labels.json)",
+   "ok": true,
+   "count": 70
+  },
+  {
+   "check": "masked string length / space count",
+   "ok": true,
+   "count": 100
+  },
+  {
+   "check": "no conflicting blind labels for D3 across all sheets",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "no conflicting blind labels for humanity",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "no target word in decoder instructions",
+   "ok": true,
+   "count": 250
+  },
+  {
+   "check": "original and edited arms share the same instruction prefix",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "original arm: one decoder-instruction prefix across both waves",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "prompt ends with masked text",
+   "ok": true,
+   "count": 250
+  },
+  {
+   "check": "prompt file hash",
+   "ok": true,
+   "count": 250
+  },
+  {
+   "check": "receipt effort high, temperature 1",
+   "ok": true,
+   "count": 336
+  },
+  {
+   "check": "receipt prompt hash",
+   "ok": true,
+   "count": 336
+  },
+  {
+   "check": "receipt seed equals registered seed",
+   "ok": true,
+   "count": 336
+  },
+  {
+   "check": "recorded faithful equals recomputed",
+   "ok": true,
+   "count": 250
+  },
+  {
+   "check": "recorded grade equals answer file",
+   "ok": true,
+   "count": 250
+  },
+  {
+   "check": "results/neon-edited-curie-v3: 50 jobs, 50 distinct masks",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "results/neon-edited-curie-v3: plan target",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "results/neon-humanity-v2: 50 jobs, 50 distinct masks",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "results/neon-humanity-v2: plan target",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "results/neon-masking-20261125: 50 jobs, 50 distinct masks",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "results/neon-masking-20261125: plan target",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "results/neon-small-perturbations-20261125/edited: 50 jobs, 50 distinct masks",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "results/neon-small-perturbations-20261125/edited: plan target",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "results/neon-small-perturbations-20261125/original: 50 jobs, 50 distinct masks",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "results/neon-small-perturbations-20261125/original: plan target",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "stored guess equals raw provider response",
+   "ok": true,
+   "count": 250
+  },
+  {
+   "check": "svg dashboard assigned/finished/svg_count = 120/120/105",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "svg manifest has 120 rows",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "check": "svg manifest row present in dashboard with same status",
+   "ok": true,
+   "count": 120
+  }
+ ]
+}

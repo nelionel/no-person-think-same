@@ -1,0 +1,837 @@
+[
+ {
+  "run": "pilot-20261116",
+  "started": "2026-11-16T23:55:22Z",
+  "commit": "a9c8ed1",
+  "dropped": "H",
+  "dropped_questions": [
+   "A1",
+   "A3",
+   "B1",
+   "B2",
+   "B6",
+   "C5",
+   "D3",
+   "D5",
+   "E1",
+   "E3",
+   "F2",
+   "G2"
+  ],
+  "label": "Pilot run",
+  "calibration": false,
+  "games": 383,
+  "explanations": 690,
+  "final": false,
+  "levels": [
+   "low"
+  ],
+  "caps": [
+   8000
+  ]
+ },
+ {
+  "run": "strings-nocount-20261117",
+  "started": "2026-11-17T01:38:23Z",
+  "commit": "963bf22",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "Strings re-run",
+  "calibration": false,
+  "games": 69,
+  "explanations": 69,
+  "final": false,
+  "levels": [
+   "low"
+  ],
+  "caps": [
+   8000
+  ]
+ },
+ {
+  "run": "calibration-20261117",
+  "started": "2026-11-17T01:58:12Z",
+  "commit": "409a7ec",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "Calibration run",
+  "calibration": true,
+  "games": 1656,
+  "explanations": 828,
+  "final": true,
+  "levels": [
+   "low"
+  ],
+  "caps": [
+   8000
+  ]
+ },
+ {
+  "run": "effort-probe-20261117",
+  "started": "2026-11-17T08:17:50Z",
+  "commit": "32905a1",
+  "label": "Reasoning-effort round, first calls",
+  "calibration": false,
+  "games": 180,
+  "explanations": 45,
+  "final": true,
+  "levels": [
+   "low",
+   "medium",
+   "high",
+   "xhigh"
+  ],
+  "caps": [
+   32000
+  ]
+ },
+ {
+  "run": "effort-20261117",
+  "started": "2026-11-17T08:35:30Z",
+  "commit": "29b9875",
+  "label": "Reasoning-effort round, main part",
+  "calibration": false,
+  "games": 3098,
+  "explanations": 572,
+  "final": true,
+  "levels": [
+   "low",
+   "medium",
+   "high",
+   "xhigh"
+  ],
+  "caps": [
+   32000
+  ]
+ },
+ {
+  "run": "effort-topup-a-20261117",
+  "started": "2026-11-17T09:06:08Z",
+  "commit": "236267b",
+  "label": "Reasoning-effort round, top-up part a",
+  "calibration": false,
+  "games": 46,
+  "explanations": 13,
+  "final": true,
+  "levels": [
+   "medium",
+   "high"
+  ],
+  "caps": [
+   32000
+  ]
+ },
+ {
+  "run": "effort-topup-b-20261117",
+  "started": "2026-11-17T09:24:26Z",
+  "commit": "b631647",
+  "label": "Reasoning-effort round, top-up part b",
+  "calibration": false,
+  "games": 728,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "low"
+  ],
+  "caps": [
+   8000
+  ]
+ },
+ {
+  "run": "frontier-probe-20261117",
+  "started": "2026-11-17T10:27:41Z",
+  "commit": "db16bb1",
+  "label": "Frontier probe",
+  "calibration": false,
+  "games": 88,
+  "explanations": 45,
+  "final": true,
+  "levels": [
+   "low",
+   "high",
+   "xhigh",
+   "max"
+  ],
+  "caps": [
+   8000,
+   64000
+  ]
+ },
+ {
+  "run": "coverage-20261117",
+  "started": "2026-11-17T10:29:24Z",
+  "commit": "edf349b",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "Coverage grid",
+  "calibration": false,
+  "games": 2340,
+  "explanations": 2340,
+  "final": true,
+  "levels": [
+   "low"
+  ],
+  "caps": [
+   8000
+  ]
+ },
+ {
+  "run": "frontier-r1-20261117",
+  "started": "2026-11-17T10:50:53Z",
+  "commit": "3ff921b",
+  "label": "Frontier round 1",
+  "calibration": false,
+  "games": 861,
+  "explanations": 236,
+  "final": true,
+  "levels": [
+   "low",
+   "high",
+   "xhigh",
+   "max"
+  ],
+  "caps": [
+   8000,
+   64000
+  ]
+ },
+ {
+  "run": "frontier-r2-20261117",
+  "started": "2026-11-17T11:41:10Z",
+  "commit": "2938bf7",
+  "label": "Frontier round 2",
+  "calibration": false,
+  "games": 408,
+  "explanations": 75,
+  "final": true,
+  "levels": [
+   "high",
+   "xhigh",
+   "max"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "frontier-r3-20261117",
+  "started": "2026-11-17T12:15:21Z",
+  "commit": "0237f4c",
+  "label": "Frontier round 3",
+  "calibration": false,
+  "games": 192,
+  "explanations": 96,
+  "final": true,
+  "levels": [
+   "high",
+   "xhigh",
+   "max"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "frontier-r3low-20261117",
+  "started": "2026-11-17T12:29:01Z",
+  "commit": "75d1b45",
+  "label": "Frontier round 3, low reference",
+  "calibration": false,
+  "games": 116,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "high",
+   "max"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "coverage-read2-20261117",
+  "started": "2026-11-17T12:58:10Z",
+  "commit": "8386ab5",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "Coverage grid, second reader",
+  "calibration": false,
+  "games": 2259,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "low"
+  ],
+  "caps": [
+   8000
+  ]
+ },
+ {
+  "run": "high-grid-p3-20261117",
+  "started": "2026-11-17T13:06:56Z",
+  "commit": "b5a0e65",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "High-reasoning grid, part 3 of 3",
+  "calibration": false,
+  "games": 600,
+  "explanations": 600,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "high-grid-p1-20261117",
+  "started": "2026-11-17T13:06:57Z",
+  "commit": "b5a0e65",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "High-reasoning grid, part 1 of 3",
+  "calibration": false,
+  "games": 600,
+  "explanations": 600,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "high-grid-p2-20261117",
+  "started": "2026-11-17T13:06:57Z",
+  "commit": "b5a0e65",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "High-reasoning grid, part 2 of 3",
+  "calibration": false,
+  "games": 600,
+  "explanations": 600,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "high-grid-p2-read2-20261117",
+  "started": "2026-11-17T13:36:00Z",
+  "commit": "19c94e4",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "High-reasoning grid, part 2, second reader",
+  "calibration": false,
+  "games": 675,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "max-grid-20261117",
+  "started": "2026-11-17T13:36:09Z",
+  "commit": "19c94e4",
+  "label": "Max grid (cheap models)",
+  "calibration": false,
+  "games": 540,
+  "explanations": 540,
+  "final": true,
+  "levels": [
+   "xhigh",
+   "max"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "high-grid-p1-read2-20261117",
+  "started": "2026-11-17T13:47:28Z",
+  "commit": "4224206",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "High-reasoning grid, part 1, second reader",
+  "calibration": false,
+  "games": 687,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "high-grid-p3-read2-20261117",
+  "started": "2026-11-17T14:11:47Z",
+  "commit": "4900129",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "High-reasoning grid, part 3, second reader",
+  "calibration": false,
+  "games": 407,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "max-grid-read2-20261117",
+  "started": "2026-11-17T15:21:51Z",
+  "commit": "14ef53e",
+  "label": "Max grid, second reader",
+  "calibration": false,
+  "games": 82,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "xhigh",
+   "max"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "low-joiners-20261117",
+  "started": "2026-11-17T19:58:25Z",
+  "commit": "2430b98",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "New models in the low grid",
+  "calibration": false,
+  "games": 720,
+  "explanations": 180,
+  "final": true,
+  "levels": [
+   "low"
+  ],
+  "caps": [
+   8000
+  ]
+ },
+ {
+  "run": "high-joiners-p1-20261117",
+  "started": "2026-11-17T19:59:42Z",
+  "commit": "3474d14",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "New models in the high grid, part 1",
+  "calibration": false,
+  "games": 225,
+  "explanations": 60,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "high-joiners-p2-20261117",
+  "started": "2026-11-17T19:59:45Z",
+  "commit": "3474d14",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "New models in the high grid, part 2",
+  "calibration": false,
+  "games": 235,
+  "explanations": 60,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "high-joiners-p3-20261117",
+  "started": "2026-11-17T19:59:48Z",
+  "commit": "3474d14",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "New models in the high grid, part 3",
+  "calibration": false,
+  "games": 443,
+  "explanations": 60,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "high-joiners-read-p1-20261117",
+  "started": "2026-11-17T20:00:29Z",
+  "commit": "3474d14",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "New models read the high grid, part 1",
+  "calibration": false,
+  "games": 60,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "high-joiners-read-p2-20261117",
+  "started": "2026-11-17T20:00:32Z",
+  "commit": "3474d14",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "New models read the high grid, part 2",
+  "calibration": false,
+  "games": 60,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "high-joiners-read-p3-20261117",
+  "started": "2026-11-17T20:00:35Z",
+  "commit": "3474d14",
+  "dropped": "",
+  "dropped_questions": [],
+  "label": "New models read the high grid, part 3",
+  "calibration": false,
+  "games": 60,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "xhigh-grid-20261117",
+  "started": "2026-11-17T20:03:04Z",
+  "commit": "3474d14",
+  "label": "Xhigh grid (cheap models)",
+  "calibration": false,
+  "games": 720,
+  "explanations": 360,
+  "final": true,
+  "levels": [
+   "xhigh"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "max-joiners-20261117",
+  "started": "2026-11-17T20:03:07Z",
+  "commit": "3474d14",
+  "label": "Max grid joined and read twice",
+  "calibration": false,
+  "games": 706,
+  "explanations": 60,
+  "final": true,
+  "levels": [
+   "xhigh",
+   "max"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "frontier-r4-readers-20261117",
+  "started": "2026-11-17T20:04:27Z",
+  "commit": "3474d14",
+  "label": "Frontier round 4, new readers",
+  "calibration": false,
+  "games": 348,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "high",
+   "xhigh",
+   "max"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "frontier-r4-20261117",
+  "started": "2026-11-17T20:32:38Z",
+  "commit": "d7c3b0d",
+  "label": "Frontier round 4, new writers",
+  "calibration": false,
+  "games": 261,
+  "explanations": 52,
+  "final": true,
+  "levels": [
+   "high",
+   "xhigh",
+   "max"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "frontier-r4-b-20261117",
+  "started": "2026-11-17T20:32:46Z",
+  "commit": "d7c3b0d",
+  "label": "Frontier round 4, new writers, part 2",
+  "calibration": false,
+  "games": 43,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "low-medium-joiners-20261117",
+  "started": "2026-11-18T00:38:15Z",
+  "commit": "8bd48b9",
+  "label": "New models at medium in the low grid",
+  "calibration": false,
+  "games": 720,
+  "explanations": 180,
+  "final": true,
+  "levels": [
+   "low",
+   "medium"
+  ],
+  "caps": [
+   8000,
+   64000
+  ]
+ },
+ {
+  "run": "matched-read-20261117",
+  "started": "2026-11-18T00:56:34Z",
+  "commit": "8bd48b9",
+  "label": "Matched reader panel",
+  "calibration": false,
+  "games": 2000,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "low",
+   "medium",
+   "high",
+   "xhigh",
+   "max"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "matched-write-20261117",
+  "started": "2026-11-18T00:56:34Z",
+  "commit": "8bd48b9",
+  "label": "Matched writer panel",
+  "calibration": false,
+  "games": 2600,
+  "explanations": 1592,
+  "final": true,
+  "levels": [
+   "low",
+   "medium",
+   "high",
+   "xhigh",
+   "max"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "matched-grok-g1-20261117",
+  "started": "2026-11-18T01:02:08Z",
+  "commit": "8bd48b9",
+  "label": "Grok writer crossover, part 1",
+  "calibration": false,
+  "games": 77,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "matched-grok-g2-20261117",
+  "started": "2026-11-18T01:02:09Z",
+  "commit": "8bd48b9",
+  "label": "Grok writer crossover, part 2",
+  "calibration": false,
+  "games": 3,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "matched-ladder-20261117",
+  "started": "2026-11-18T01:16:06Z",
+  "commit": "b56e249",
+  "label": "Common-clue replication",
+  "calibration": false,
+  "games": 448,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "low",
+   "high",
+   "xhigh",
+   "max"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "matched-repeat-a-20261117",
+  "started": "2026-11-18T01:46:52Z",
+  "commit": "b56e249",
+  "label": "Independent writer repeat, part 1",
+  "calibration": false,
+  "games": 616,
+  "explanations": 308,
+  "final": true,
+  "levels": [
+   "low",
+   "medium",
+   "high",
+   "xhigh",
+   "max"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "matched-repeat-b-20261117",
+  "started": "2026-11-18T02:27:13Z",
+  "commit": "d7aef55",
+  "label": "Independent writer repeat, part 2",
+  "calibration": false,
+  "games": 616,
+  "explanations": 308,
+  "final": true,
+  "levels": [
+   "low",
+   "medium",
+   "high",
+   "xhigh",
+   "max"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "matched-factorial-a-20261117",
+  "started": "2026-11-18T02:43:57Z",
+  "commit": "d7aef55",
+  "label": "Crossed writer and reader efforts, part 1",
+  "calibration": false,
+  "games": 218,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "matched-factorial-b-20261117",
+  "started": "2026-11-18T02:52:21Z",
+  "commit": "d7aef55",
+  "label": "Crossed writer and reader efforts, part 2",
+  "calibration": false,
+  "games": 219,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "matched-reread-a-20261117",
+  "started": "2026-11-18T03:22:06Z",
+  "commit": "d7aef55",
+  "label": "Independent reader repeat, part 1",
+  "calibration": false,
+  "games": 228,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "low",
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ },
+ {
+  "run": "matched-reread-b-20261117",
+  "started": "2026-11-18T03:37:30Z",
+  "commit": "d7aef55",
+  "label": "Independent reader repeat, part 2",
+  "calibration": false,
+  "games": 228,
+  "explanations": 0,
+  "final": true,
+  "levels": [
+   "low",
+   "high"
+  ],
+  "caps": [
+   64000
+  ]
+ }
+]

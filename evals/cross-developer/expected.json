@@ -1,0 +1,507 @@
+{
+ "low.assigned": 5319,
+ "low.graded": 4685,
+ "low.cross_developer.assigned": 3872,
+ "low.person-do-thing.A": [
+  172,
+  269,
+  246
+ ],
+ "low.person-do-thing.B": [
+  152,
+  257,
+  240
+ ],
+ "low.person-do-thing.C": [
+  160,
+  252,
+  234
+ ],
+ "low.person-do-thing.D": [
+  44,
+  260,
+  236
+ ],
+ "low.person-do-thing.E": [
+  168,
+  251,
+  227
+ ],
+ "low.person-do-thing.F": [
+  36,
+  255,
+  238
+ ],
+ "low.person-do-thing.G": [
+  25,
+  252,
+  230
+ ],
+ "low.person-do-thing.H": [
+  2,
+  133,
+  119
+ ],
+ "low.person-do-thing.ALL": [
+  759,
+  1929,
+  1770
+ ],
+ "low.thing-do-thing.A": [
+  120,
+  254,
+  219
+ ],
+ "low.thing-do-thing.B": [
+  112,
+  254,
+  228
+ ],
+ "low.thing-do-thing.C": [
+  123,
+  260,
+  233
+ ],
+ "low.thing-do-thing.D": [
+  16,
+  256,
+  218
+ ],
+ "low.thing-do-thing.E": [
+  128,
+  266,
+  225
+ ],
+ "low.thing-do-thing.F": [
+  25,
+  259,
+  229
+ ],
+ "low.thing-do-thing.G": [
+  15,
+  266,
+  233
+ ],
+ "low.thing-do-thing.H": [
+  4,
+  128,
+  114
+ ],
+ "low.thing-do-thing.ALL": [
+  543,
+  1943,
+  1699
+ ],
+ "low.coverage": {
+  "models": 28,
+  "writers": 28,
+  "readers": 28,
+  "models_that_wrote_nothing": [],
+  "models_that_read_nothing": [],
+  "problems": 90,
+  "writers_by_problems_written_for": {
+   "90": 28
+  }
+ },
+ "low.cross_developer.writers_with_every_problem": {
+  "writers": 28,
+  "person-do-thing": [
+   759,
+   1929
+  ],
+  "thing-do-thing": [
+   543,
+   1943
+  ],
+  "all": [
+   1302,
+   3872
+  ]
+ },
+ "low.by_developer_pair": {
+  "anthropic -> anthropic": [
+   194,
+   747,
+   228
+  ],
+  "anthropic -> google": [
+   106,
+   244,
+   6
+  ],
+  "anthropic -> moonshotai": [
+   50,
+   172,
+   6
+  ],
+  "anthropic -> openai": [
+   282,
+   760,
+   26
+  ],
+  "anthropic -> x-ai": [
+   38,
+   153,
+   3
+  ],
+  "google -> anthropic": [
+   68,
+   218,
+   68
+  ],
+  "google -> google": [
+   31,
+   44,
+   0
+  ],
+  "google -> moonshotai": [
+   16,
+   34,
+   0
+  ],
+  "google -> openai": [
+   108,
+   223,
+   0
+  ],
+  "google -> x-ai": [
+   20,
+   39,
+   0
+  ],
+  "moonshotai -> anthropic": [
+   30,
+   162,
+   47
+  ],
+  "moonshotai -> google": [
+   14,
+   37,
+   0
+  ],
+  "moonshotai -> moonshotai": [
+   4,
+   15,
+   0
+  ],
+  "moonshotai -> openai": [
+   51,
+   146,
+   0
+  ],
+  "moonshotai -> x-ai": [
+   7,
+   28,
+   0
+  ],
+  "openai -> anthropic": [
+   221,
+   796,
+   134
+  ],
+  "openai -> google": [
+   116,
+   209,
+   0
+  ],
+  "openai -> moonshotai": [
+   39,
+   132,
+   0
+  ],
+  "openai -> openai": [
+   258,
+   627,
+   0
+  ],
+  "openai -> x-ai": [
+   52,
+   147,
+   0
+  ],
+  "x-ai -> anthropic": [
+   18,
+   173,
+   74
+  ],
+  "x-ai -> google": [
+   16,
+   40,
+   0
+  ],
+  "x-ai -> moonshotai": [
+   9,
+   26,
+   0
+  ],
+  "x-ai -> openai": [
+   41,
+   133,
+   0
+  ],
+  "x-ai -> x-ai": [
+   4,
+   14,
+   0
+  ]
+ },
+ "low.refusals": {
+  "assignments": 592,
+  "refused_by_an_anthropic_model": 592
+ },
+ "high.assigned": 4652,
+ "high.graded": 3962,
+ "high.cross_developer.assigned": 3173,
+ "high.person-do-thing.A": [
+  143,
+  237,
+  207
+ ],
+ "high.person-do-thing.B": [
+  87,
+  163,
+  146
+ ],
+ "high.person-do-thing.C": [
+  147,
+  210,
+  197
+ ],
+ "high.person-do-thing.D": [
+  69,
+  225,
+  190
+ ],
+ "high.person-do-thing.E": [
+  114,
+  161,
+  154
+ ],
+ "high.person-do-thing.F": [
+  48,
+  213,
+  194
+ ],
+ "high.person-do-thing.G": [
+  46,
+  219,
+  187
+ ],
+ "high.person-do-thing.H": [
+  4,
+  96,
+  83
+ ],
+ "high.person-do-thing.ALL": [
+  658,
+  1524,
+  1358
+ ],
+ "high.thing-do-thing.A": [
+  104,
+  202,
+  171
+ ],
+ "high.thing-do-thing.B": [
+  105,
+  234,
+  198
+ ],
+ "high.thing-do-thing.C": [
+  90,
+  195,
+  169
+ ],
+ "high.thing-do-thing.D": [
+  35,
+  222,
+  174
+ ],
+ "high.thing-do-thing.E": [
+  124,
+  261,
+  203
+ ],
+ "high.thing-do-thing.F": [
+  21,
+  188,
+  159
+ ],
+ "high.thing-do-thing.G": [
+  29,
+  210,
+  169
+ ],
+ "high.thing-do-thing.H": [
+  4,
+  137,
+  103
+ ],
+ "high.thing-do-thing.ALL": [
+  512,
+  1649,
+  1346
+ ],
+ "high.coverage": {
+  "models": 28,
+  "writers": 27,
+  "readers": 28,
+  "models_that_wrote_nothing": [
+   "google/gemini-4-carbon"
+  ],
+  "models_that_read_nothing": [],
+  "problems": 90,
+  "writers_by_problems_written_for": {
+   "24": 1,
+   "42": 3,
+   "60": 8,
+   "90": 15
+  }
+ },
+ "high.cross_developer.writers_with_every_problem": {
+  "writers": 15,
+  "person-do-thing": [
+   380,
+   1024
+  ],
+  "thing-do-thing": [
+   291,
+   1104
+  ],
+  "all": [
+   671,
+   2128
+  ]
+ },
+ "high.by_developer_pair": {
+  "anthropic -> anthropic": [
+   217,
+   854,
+   214
+  ],
+  "anthropic -> google": [
+   54,
+   93,
+   1
+  ],
+  "anthropic -> moonshotai": [
+   25,
+   60,
+   1
+  ],
+  "anthropic -> openai": [
+   292,
+   674,
+   14
+  ],
+  "anthropic -> x-ai": [
+   28,
+   73,
+   2
+  ],
+  "google -> anthropic": [
+   48,
+   129,
+   40
+  ],
+  "google -> google": [
+   8,
+   10,
+   0
+  ],
+  "google -> moonshotai": [
+   11,
+   13,
+   0
+  ],
+  "google -> openai": [
+   65,
+   94,
+   0
+  ],
+  "google -> x-ai": [
+   9,
+   13,
+   0
+  ],
+  "moonshotai -> anthropic": [
+   33,
+   214,
+   67
+  ],
+  "moonshotai -> google": [
+   9,
+   16,
+   0
+  ],
+  "moonshotai -> moonshotai": [
+   5,
+   9,
+   0
+  ],
+  "moonshotai -> openai": [
+   78,
+   171,
+   0
+  ],
+  "moonshotai -> x-ai": [
+   8,
+   23,
+   0
+  ],
+  "openai -> anthropic": [
+   262,
+   939,
+   231
+  ],
+  "openai -> google": [
+   67,
+   96,
+   0
+  ],
+  "openai -> moonshotai": [
+   46,
+   85,
+   0
+  ],
+  "openai -> openai": [
+   325,
+   599,
+   0
+  ],
+  "openai -> x-ai": [
+   42,
+   86,
+   0
+  ],
+  "x-ai -> anthropic": [
+   31,
+   215,
+   98
+  ],
+  "x-ai -> google": [
+   12,
+   21,
+   0
+  ],
+  "x-ai -> moonshotai": [
+   7,
+   22,
+   0
+  ],
+  "x-ai -> openai": [
+   43,
+   136,
+   0
+  ],
+  "x-ai -> x-ai": [
+   4,
+   7,
+   0
+  ]
+ },
+ "high.refusals": {
+  "assignments": 668,
+  "refused_by_an_anthropic_model": 668
+ }
+}

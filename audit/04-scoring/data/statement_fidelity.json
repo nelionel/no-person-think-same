@@ -1,0 +1,78 @@
+{
+ "statement_grade3_games": 3901,
+ "by_method": {
+  "evaluator": 1750,
+  "exact": 2151
+ },
+ "exact_flagged_by_screen": 0,
+ "judged_flagged_by_screen_games": 16,
+ "judged_flagged_distinct_guesses": 15,
+ "flag_reasons": {
+  "no telephone": 1,
+  "no wheel": 1,
+  "no 'telephone before wheel' order": 1,
+  "no map": 1,
+  "no 'never died/still alive'": 5,
+  "weakened quantifier": 1,
+  "no 'says' layer": 1,
+  "no Sahara": 1,
+  "no infinitude": 1,
+  "no universal": 2,
+  "metaphorical survival (legacy/lives on through)": 1,
+  "reversed": 1,
+  "no 'believes' layer": 1
+ },
+ "hand_labels_games": {
+  "no": 1,
+  "yes": 12,
+  "borderline": 3
+ },
+ "hand_labels_by_target": {
+  "F5": {
+   "no": 1
+  },
+  "E1": {
+   "yes": 1
+  },
+  "D1": {
+   "yes": 3,
+   "borderline": 3
+  },
+  "F4": {
+   "yes": 3
+  },
+  "F2": {
+   "yes": 2
+  },
+  "D6": {
+   "yes": 1
+  },
+  "E6": {
+   "yes": 1
+  },
+  "E4": {
+   "yes": 1
+  }
+ },
+ "flagged_distinct_without_label": 0,
+ "judged3_by_target": {
+  "E4": 77,
+  "D4": 168,
+  "F6": 82,
+  "E5": 60,
+  "F1": 162,
+  "E6": 97,
+  "F5": 12,
+  "D2": 10,
+  "D6": 157,
+  "D1": 104,
+  "E1": 80,
+  "F2": 263,
+  "D5": 220,
+  "D3": 112,
+  "E3": 55,
+  "E2": 44,
+  "F4": 28,
+  "F3": 19
+ }
+}

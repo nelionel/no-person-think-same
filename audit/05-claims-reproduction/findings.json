@@ -1,0 +1,135 @@
+[
+  {"id": "A5-F01", "severity": "major", "title": "Label-reassignment baseline (15.2%) is a label-retention artifact, not a measured common-answer rate",
+   "what": "None of the 130 eligible cross-developer guesses is accepted by the frozen matcher for any of the other five word targets. The reassignment expectation therefore reduces to the sum, over the 58 correct guesses, of the chance that a guess keeps its own label in its stratum (mean 0.34; mean stratum size 4.6). The 'expected 15.2%' equals 44.6% x 0.34 and the 29.4-point 'excess' equals 44.6% x 0.66; both are fixed by observed accuracy and stratum sizes (reader-only strata give 13.6%). The numbers reproduce exactly, but the abstract presents 15.2% as what 'stratified label reassignment' would produce, which readers will take as a chance baseline. The informative statement is simpler: no returned guess fits any other target.",
+   "evidence": [{"path": "runs/calibration-20261117/games.csv", "detail": "158 scored cross-developer PDT word reads -> 130 in 28 strata (>=2 labels), 20 readers; observed 58; expected 19.735; guesses accepted for a different target: 0"},
+                {"path": "data/recount_calibration.json", "detail": "C3.guesses_accepted_for_a_different_target = 0; permutation p < 5e-5 (max simulated 35 of 20,000)"},
+                {"path": "data/stats_checks.json", "detail": "C3.implied_mean_label_retention_among_matches = 0.340"}],
+   "affects": ["C3"], "label": "Verified",
+   "recommended_action": "Report that 0/130 guesses match any other target; describe 15.2% as the within-stratum label-retention probability of correct guesses, or drop it from the abstract."},
+
+  {"id": "A5-F02", "severity": "major", "title": "Named low-grid ranking (Fable 5.2 and Carbon on top) depends on dropping each model's own failures",
+   "what": "The rating model uses scored games only. In the low grid Fable 5.2 refused 34 of its 160 writer assignments and Carbon hit the token limit on 23 of 171 writes and 17 of 194 reads; GPT-6 Astra, GPT-6.2 Astra and Gemini 4 Argon have no own failures. Counting every non-scored assignment as 0, GPT-6 Astra leads (121.8) and Fable 5.2 (115.1) and Carbon (111.8) fall to 5th and 7th. The archive's own 'own failures as 0' columns give Fable writer 103.2 (vs 122.0), Carbon writer 106.2 (vs 120.6) and reader 115.1 (vs 121.9). The manuscript states the model is 'among scored games' but does not say that the two top-rated models are the two with the most own failures.",
+   "evidence": [{"path": "runs/lowgrid-20261117/games.csv", "detail": "per-model non-played outcomes (Fable writer: 34 encoder_refused; Carbon writer: 23 encoder_out_of_tokens; Carbon reader: 17 decoder_out_of_tokens)"},
+                {"path": "runs/lowgrid-20261117/ratings.csv", "detail": "encoder/decoder_rating_own_failures_as_0 columns"},
+                {"path": "data/refit_ratings.json", "detail": "low.refusals_as_zero.pst_rank (all non-played outcomes scored 0)"}],
+   "affects": ["C7"], "label": "Verified",
+   "recommended_action": "Print each model's own refusal/token-limit counts next to its rating, and either add the failures-as-zero ranking or qualify 'largest combined point estimates' as conditional on completed games."},
+
+  {"id": "A5-F03", "severity": "minor", "title": "Abstract counts reads as 'messages' in the erasure result (72 and 180 are reads of 36 distinct messages each)",
+   "what": "'37 of 72 intact messages and 0 of 180 fully erased messages' (abstract, line 30; again line 74). There are 36 distinct intact clues, each read twice, and 36 distinct fully erased inputs, each read five times. Line 76 likewise says '77/180 targets' for 180 reads.",
+   "evidence": [{"path": "results/short-encodings-followup-20261118/noise-jobs.json", "detail": "72 jobs at 0%, 180 at 100%; 36/36 erased cells have one distinct decoder input"}],
+   "affects": ["C2"], "label": "Verified", "recommended_action": "Write 'reads' (37/72 reads of 36 intact clues; 0/180 reads of 36 fully erased inputs; 77/180 reads)."},
+
+  {"id": "A5-F04", "severity": "note", "title": "The 4.53e-25 conditional probability uses repeated reads within clue as units",
+   "what": "The arithmetic is correct and matches its description (sharp null, exchangeable reads within clue). At coarser units the evidence is far weaker: 19 of 36 clues had any intact success (17 had 0/2), one-sided sign test p = 2^-19 = 1.9e-6; at the target level 5 of 6 targets favour intact and 1 ties (H1), p = 1/32 = .031. The research plan itself warns against leading with the model-based p-value, and the manuscript keeps it in the appendix.",
+   "evidence": [{"path": "data/recount_erasure.json", "detail": "conditional_probability = 4.5288e-25"}, {"path": "data/stats_checks.json", "detail": "C2.clue_level, C2.target_level"}],
+   "affects": ["C2"], "label": "Verified", "recommended_action": "If a p-value is printed, add the clue- and target-level tests next to it."},
+
+  {"id": "A5-F05", "severity": "note", "title": "20 of the 37 intact erasure successes, and 154 of 200 Neon labels, rest on recorded Codex fidelity judgments",
+   "what": "Faithful recovery for statements is an exact match or a recorded blinded judgment. At 0% erasure, 10 statement reads are exact matches and 26 depend on recorded judgments (20 judged faithful); across all 1,872 panel reads, 822 labels are recorded judgments. In the Neon Curie study 150 + 4 of 200 full-recovery labels are blinded reviews. Out of scope to re-judge here (briefs 03/04); the dependency should be printed.",
+   "evidence": [{"path": "data/recount_erasure.json", "detail": "checks.faithful_basis_endpoints: 0:exact_matcher 10, 0:recorded_judgment 26, 0:byte_exact 36"}, {"path": "data/secondary_checks.json", "detail": "neon.full_method"}],
+   "affects": ["C2", "C14"], "label": "Verified", "recommended_action": "State how many endpoint successes depend on model judgments."},
+
+  {"id": "A5-F06", "severity": "minor", "title": "Calibration interval resamples targets only; also resampling the 23 crossed writers widens 6.0-20.3 to 3.3-23.4",
+   "what": "The printed 12.9-point difference and its 95% interval 6.0-20.3 reproduce exactly (seed 20261125, 20,000 target resamples). Writers are crossed with targets and vocabularies but are not resampled; a two-way (target x writer) bootstrap gives 3.3-23.4, a writer-only bootstrap 7.4-18.5.",
+   "evidence": [{"path": "data/recount_calibration.json", "detail": "C4.boot95_seed20261125 = [5.98, 20.29]"}, {"path": "data/stats_checks.json", "detail": "C4.target_and_writer_95 = [0.0326, 0.2337]"}],
+   "affects": ["C4"], "label": "Verified", "recommended_action": "Report the two-way interval or say the interval conditions on the 23 writers."},
+
+  {"id": "A5-F07", "severity": "minor", "title": "Three printed values reproduce only from inputs rounded to 0.1",
+   "what": "-19.7 (GPT-6 Astra sequential residual; unrounded joint ratings give -19.77, prints -19.8), the xhigh leave-one-out range '-9.3 to -4.0' (unrounded -9.37 to -4.04), and rho = -.598 (Kimi grade vs low-grid question Elo; unrounded -.597). The shipped scripts round ratings or difficulties to 0.1 before the regression or rank correlation.",
+   "evidence": [{"path": "docs/preprint/anc/release_checks.py", "detail": "supported() rounds to 0.1 before fitting"}, {"path": "data/stats_checks.json", "detail": "C9.sequential, C9.matched_roster.by_effort.xhigh.loo_range, C11.rho_unrounded"}],
+   "affects": ["C9", "C11"], "label": "Verified", "recommended_action": "Compute from unrounded estimates, or print fewer decimals."},
+
+  {"id": "A5-F08", "severity": "note", "title": "Bootstrap endpoints printed to Monte Carlo precision",
+   "what": "Fable-Carbon 90% interval -4.11 to +6.11 reproduces exactly with the shipped seed; an independent resampler of the same design (1,000 draws, seed 1) gives -4.52 to +5.88. The effort-ladder interval -0.116 to 0.054 (4,000 draws on only 8 target blocks) becomes -0.121 to 0.058 with 20,000 independent draws, and its generating script is not in anc/.",
+   "evidence": [{"path": "data/refit_ratings.json", "detail": "low.bootstrap.diff_90"}, {"path": "data/secondary_checks.json", "detail": "ladder.target_block_90_seed11_20000"}],
+   "affects": ["C7"], "label": "Verified", "recommended_action": "Round bootstrap endpoints to one decimal (ratings) or two (ladder); note the 8-block limitation."},
+
+  {"id": "A5-F09", "severity": "note", "title": "The 20.6-point Astra overestimate is one retrospective extrapolation",
+   "what": "Reproduced: slope 0.577, predicted 126.0, observed 105.4 (y recomputed from the raw joint ledger). NCRI 171 lies beyond the 68.33-159.04 training range; the 95% prediction interval at x=171 is 110.3-141.7, so the observation is about 2.7 prediction SEs low (t=-2.74, p=.013, df 19) for a single test whose cutoff and contrast were chosen after the data. The abstract does not say the prediction is an extrapolation.",
+   "evidence": [{"path": "data/stats_checks.json", "detail": "C9.mine.later.openai/gpt-6.2-astra"}],
+   "affects": ["C9", "C10"], "label": "Verified", "recommended_action": "Add 'extrapolated beyond the earlier NCRI range' to the abstract sentence and print the prediction interval."},
+
+  {"id": "A5-F10", "severity": "minor", "title": "ECI leave-developer-out range uses a different roster from the 23-model comparison it accompanies",
+   "what": "'.713-.847 for ECI' is computed on the 26 ECI-matched models; on the 23-model ECI/NCRI overlap used in the same paragraph it is .669-.880. NCRI's range (.880-.956) is the same either way.",
+   "evidence": [{"path": "docs/preprint/anc/indices.py", "detail": "leave_developer_out_low uses all rows with low and the key"}, {"path": "data/stats_checks.json", "detail": "C8.leave_developer_out_range"}],
+   "affects": ["C8"], "label": "Verified", "recommended_action": "State the roster (n=26) or report the 23-model range."},
+
+  {"id": "A5-F11", "severity": "note", "title": "External-index correlations: wide intervals, dependent observations, unverified inputs",
+   "what": "All correlations reproduce from external-indices.json, but the inputs (ECI, NCRI, horizons, release dates) were read by the original drafter and not re-verified offline. 95% Fisher intervals: NCRI r=.902 [.78, .96]; ECI r=.741 [.47, .88]; partial .765 [.51, .90]; horizon r=.779 (n=10) [.29, .95]. Williams' t for NCRI vs ECI is 2.69 (p=.014) only if the 23 models are independent; 18 of the 23 come from two developers (9 Anthropic, 9 OpenAI).",
+   "evidence": [{"path": "data/stats_checks.json", "detail": "C8.fisher95, C8.williams_ncri_vs_eci, C8.developers_in_23"}],
+   "affects": ["C8"], "label": "Verified", "recommended_action": "Print intervals; treat 'NCRI correlates more strongly than ECI' as suggestive."},
+
+  {"id": "A5-F12", "severity": "note", "title": "Kimi clues are best-of-many selections; Neon p=.017 pools the hypothesis-generating draws",
+   "what": "Kimi: 44 of 45 targets had at least one clue with a perfect peer mean (2 to 221 such clues per target) and the selection took one of them, so 14/45 is a best-case figure (the manuscript says the design favours decoded clues). Neon: the first five draws per cell motivated the comparison (-8 points, p=.32) and the confirmatory five give -14 points, p=.040, 95% MOVER interval -26.9 to +1.0 (includes 0). The printed p=.017 pools both halves; the grade-3 outcome gives p=.053.",
+   "evidence": [{"path": "data/recount_kimi.json", "detail": "selection_rederived.perfect_clues_per_target"}, {"path": "data/stats_checks.json", "detail": "C14.initial_hypothesis_generating, C14.additional_confirmatory"}],
+   "affects": ["C11", "C14"], "label": "Verified", "recommended_action": "Report the confirmatory-half test alongside the pooled one."},
+
+  {"id": "A5-F13", "severity": "minor", "title": "Ten-word comparison arms differ in writer effort and in clue source",
+   "what": "Ordinary arm: 19 'ten-word-sweep' clues written at max effort. Gen-Z arm: 13 'ten-word-sweep' plus 6 'near-twins' clues at xhigh. Bear and five-word arms: xhigh. The effort difference is disclosed; the mixed clue source in the Gen-Z arm is not.",
+   "evidence": [{"path": "site/review/short-followup/explorer-gen-z-v2.json", "detail": "6 of 19 rows come from near-twins"}, {"path": "data/secondary_checks.json", "detail": "C5.sweeps.*.sources/efforts"}],
+   "affects": ["C5"], "label": "Verified", "recommended_action": "Disclose the Gen-Z clue sources; treat the ordinary-vs-others contrast as confounded with effort."},
+
+  {"id": "A5-F14", "severity": "minor", "title": "Archive-total qualifiers: 307 writer draws never read; 372 'refusals' are writer-side",
+   "what": "Of the 10,569 writer draws, 307 (all pilot encodings) were never read by any archived game. Of the 3,070 refusals, 372 are writer refusals (assignments that never reached a reader). Similarly, 150 of the 469 token-limit outcomes are writer-side.",
+   "evidence": [{"path": "data/recount_archive.json", "detail": "writer_draws_never_read = 307 (pilot-20261116); outcomes"}],
+   "affects": ["C1"], "label": "Verified", "recommended_action": "Split refusals and token-limit outcomes by role; say 10,262 draws were read."},
+
+  {"id": "A5-F15", "severity": "minor", "title": "Carbon was never assigned as a high-grid writer",
+   "what": "'Carbon had 50 scored high-effort reads and no scored writes': Carbon has 0 writer assignments in highgrid-20261117, not merely 0 scored ones.",
+   "evidence": [{"path": "runs/highgrid-20261117/games.csv", "detail": "encoder_model == google/gemini-4-carbon: 0 rows; decoder scored: 50"}],
+   "affects": ["C7"], "label": "Verified", "recommended_action": "Write 'was not assigned as a writer'."},
+
+  {"id": "A5-F16", "severity": "minor", "title": "Source-film duration differs between manuscript and supplement",
+   "what": "Manuscript: 427.708 s. anc/evidence.json media.movies.speaking-in-tongues: 427.758 s. Both are right for different things: 427.708 s is the source mp4's video track (10,265 frames at 24 fps), 427.758 s its container and audio track.",
+   "evidence": [{"path": "~/Documents/ChatGPT/Sound&Video/Person Say Thing/media/speaking-in-tongues.mp4", "detail": "mdhd video 427.7083 s; audio 427.7580 s; mvhd 427.758 s"}],
+   "affects": ["C15"], "label": "Verified", "recommended_action": "Say 'video track' or align the supplement value."},
+
+  {"id": "A5-F17", "severity": "note", "title": "Some printed media facts are metadata statements, not measurements",
+   "what": "'E minor and 144 BPM', '84-bar' and 'F minor and 150 BPM' are stated in scores/Sound cue sheet.md and score-data.js; they were not derived from the audio or score here. Word counts (13,110; 72,615; 88,660), distinct words (32; 33; 33) and durations (131.89 s; 160.00 s; 133.80 s stems) were recomputed from the media files.",
+   "evidence": [{"path": "~/Documents/ChatGPT/Sound&Video/Person Say Thing/scores/Sound cue sheet.md", "detail": "contains 'E minor at 144 BPM', '84-bar', '150 BPM'"}],
+   "affects": ["C15"], "label": "Verified", "recommended_action": "Attribute these to the renderer's own report."},
+
+  {"id": "A5-F18", "severity": "note", "title": "Several printed numbers have no generating script in anc/",
+   "what": "These are present in anc only as stored values copied from dashboard or audit files: the judge-consistency counts (1,212/94), string outcomes (H1-H3), effort-ladder means and interval, the 27-model effort gains, media word counts and timings, and the S6 '48 clue words' (visible only in the PNG). The section count of the second film implementation (17) and the S6 writer effort ('medium') appear in no anc file. All were recomputed here from raw files.",
+   "evidence": [{"path": "docs/preprint/anc/extract.py", "detail": "copies audit['grading'], effort.json and media values"}, {"path": "data/claims.csv", "detail": "rows backed by data/secondary_checks.json inline_checks (Plato grades, S6 rows and excerpt, render plan, ladder caps, WAV duration)"}],
+   "affects": ["C13", "C15"], "label": "Verified", "recommended_action": "Ship small scripts for these counts or cite the raw files."},
+
+  {"id": "A5-F19", "severity": "note", "title": "Figure text hard-codes numbers",
+   "what": "anc/figures.py writes literal strings '37 / 72', '0 / 180', '6,996 words', '1 / 3 · both attributions lost' and 'The older models' NCRI range ends at 159.04. GPT-6.2 Astra scored 171.' instead of computing them. All match the data today but would not update if the data changed.",
+   "evidence": [{"path": "docs/preprint/anc/figures.py", "detail": "lines 216, 218, 330, 343, 488"}],
+   "affects": ["C2", "C9", "C11", "C12"], "label": "Verified", "recommended_action": "Compute figure labels from the evidence files."},
+
+  {"id": "A5-F20", "severity": "note", "title": "S6 Plato trial comes from runs outside the 46-run archive and had nine reads",
+   "what": "The 614-word medium-effort Fable 5.2 trial is in plato-points-20261117 and plato-grok-20261117, neither among the 46 source runs. Each of the three readers read it at low, medium and high effort (9 reads; grades identical across efforts: Astra 3, Argon 3, Grok 2).",
+   "evidence": [{"path": "runs/plato-points-20261117/games.csv; runs/plato-grok-20261117/games.csv", "detail": "explanation_words == 614: 9 rows"}],
+   "affects": ["C15"], "label": "Verified", "recommended_action": "Say 'three readers (three efforts each)'."},
+
+  {"id": "A5-C01", "severity": "clean", "title": "Shipped anc pipeline reproduces itself",
+   "what": "All ten README scripts run cleanly (exit 0) on copies: lexical_control, target_alignment, ratings (output JSON-identical to the shipped rating-sensitivity.json), reader_case, release_checks, indices, astra_requests, kimi_depth, check_results, figures (all 13 PDFs and the PNG byte-identical to docs/preprint/figures). Ten deliberately broken inputs were all detected.",
+   "evidence": [{"path": "data/negative_controls.json", "detail": "10/10 detected"}], "affects": ["C1", "C2", "C3", "C4", "C7", "C8", "C9", "C10", "C11"], "label": "Verified", "recommended_action": "None."},
+
+  {"id": "A5-C02", "severity": "clean", "title": "Archive totals (C1) and grading counts (C13) recount exactly from the 46 run folders",
+   "what": "From each source run's own games.csv (pilot filtered by the combined-all manifest): 28,469 assignments; 24,928 graded; 3,070 refusals; 469 token-limit; 2 unreadable; 10,569 writer draws; 29 models; 45 targets; 8,989 automatic and 15,939 judged; 1,212 repeated judge-prompt groups, 94 disagreeing, max spread 0.5; H1 1/530 (617), H2 156/557, H3 55/990 with 23 byte-exact. No duplicate decoder response IDs. A filter bug in a first version (28,508) served as the broken-input control.",
+   "evidence": [{"path": "data/recount_archive.json", "detail": "all fields"}], "affects": ["C1", "C13"], "label": "Verified", "recommended_action": "None."},
+
+  {"id": "A5-C03", "severity": "clean", "title": "Erasure panel (C2) recounts exactly from the raw receipts",
+   "what": "252 endpoint requests: all answered, Carbon/high/google-ai-studio flex, finish=stop, 252 unique response IDs and seeds, prompt hashes agree, 36/36 erased cells with one input. 37/72 intact, 0/180 erased, 51.4 points, leave-one-target-out 45.0-61.7, 4.53e-25; 77/180, 43/180 and 1/180 at 10/50/80%; per target 10/12 x3, 0/12, 4/12, 3/12. 1,872 of 1,872 reads agree with the dashboard shards (a flipped judgment makes one disagree).",
+   "evidence": [{"path": "data/recount_erasure.json", "detail": "checks"}], "affects": ["C2"], "label": "Verified", "recommended_action": "None."},
+
+  {"id": "A5-C04", "severity": "clean", "title": "Calibration (C4), label reassignment (C3) and Cleopatra item recount exactly",
+   "what": "23 low-effort writers x 12 targets x 3 vocabularies, 828 clues x 2 reads; 190/552, 119/552, 32/552; 481/433/287 scored; cross-developer 123/360 and 86/380; 12.86 points, 95% 5.98-20.29; C3 numbers as printed; independent matcher agrees with the recorded method on all 158 rows; Cleopatra 4/38 (46), 519 words, 93 struck.",
+   "evidence": [{"path": "data/recount_calibration.json", "detail": "all"}], "affects": ["C3", "C4"], "label": "Verified", "recommended_action": "None."},
+
+  {"id": "A5-C05", "severity": "clean", "title": "Independent re-implementation of the rating model reproduces every printed rating",
+   "what": "Newton-Raphson on the stated penalized fractional-logistic model, fitted to the raw grid games.csv files: max |diff| vs the archived ratings.csv 0.052 (low) and 0.047 (high), against 2.43 with a wrong penalty scale. Reproduces 122.1, 121.3, 0.83, 119.8, 113.2, 123.0/110.6, 116.6/115.9, 117.2/110.9, 99.9/102.8; Kimi refit 4,271/4,685 with 26 matched clues; joint fit 105.4, 116.0, 118.6 -> 124.7 (24 verified, 15 reclassified readings) and effort gains 11.1/8.7 across 27 models.",
+   "evidence": [{"path": "data/refit_ratings.json", "detail": "all"}], "affects": ["C7", "C9", "C10", "C11"], "label": "Verified", "recommended_action": "None."},
+
+  {"id": "A5-C06", "severity": "clean", "title": "Kimi study (C11) recounts exactly from raw receipts; selection re-derived",
+   "what": "45/45 receipts: effort none, cap 8192, Alibaba only, no fallbacks, zero reasoning tokens in usage and raw, no reasoning text, guess first. Grades 14/23/8, mean 1.578; peer means 44 x 3.0 and 1 x 2.5; selection rule re-implemented from the frozen build picks the same clue for 45/45 targets (reversing the tie-break changes 17). Four historical identical-prompt reads found by scanning every run's decodings (C2 Modal/8000, E5 PrimaLabs/8000, D1 and H2 InferenceNet/64000). r=-.634, high rho=-.570, within-family r=-.678, refit r=-.639 and rho=-.600.",
+   "evidence": [{"path": "data/recount_kimi.json", "detail": "all"}], "affects": ["C11"], "label": "Verified", "recommended_action": "None."},
+
+  {"id": "A5-C07", "severity": "clean", "title": "Secondary studies recount (C5, C6, C10, C12, C14, C15, appendix)",
+   "what": "Ten-word sweeps 12/5/4/2 of 19; five-family 5/5, 3/5, 3/5 with the stated wrong answers and efforts; Astra audit 1,584 calls (also 1,584 unique Astra IDs in the raw ledger), 87/90, 149/184, 6/90, 21/208, 24/24, 39/45, 8 lost effort fields, 13 clues 1.77 vs 1.58; Storm 6,996/10,659/7; Neon 29/100 vs 18/100, -11 [-20.2, -0.7], p=.0169 (independent MOVER and exact test); Carbon 827- and 370-word series; humanity 0/50, 0.71; decimal 1/50 and 0/50 from the external study folder; media word counts and durations from the media folder; ladder means 1.42/1.61/1.57, 20/112, 5 refused, +0.075, -0.040.",
+   "evidence": [{"path": "data/secondary_checks.json", "detail": "all"}], "affects": ["C5", "C6", "C10", "C12", "C14", "C15"], "label": "Verified", "recommended_action": "None."}
+]

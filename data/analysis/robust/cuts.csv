@@ -1,0 +1,263 @@
+model,role,effort,calls,cut,share_cut,refused,unreadable,graded_readings,ceilings_in_force,selected,calls_later,cut_later,graded_readings_later,share_cut_later,thin
+anthropic/claude-fable-5,reader,low,555,0,0.0,246,0,309,8000: 0 of 302 cut; 32000: 0 of 10 cut; 64000: 0 of 149 cut; 128000: 0 of 94 cut,0,94,0,54,0.0,0
+anthropic/claude-fable-5,reader,medium,74,0,0.0,18,0,56,32000: 0 of 66 cut; 64000: 0 of 8 cut,0,0,0,0,,0
+anthropic/claude-fable-5,reader,high,275,0,0.0,127,0,148,32000: 0 of 54 cut; 64000: 0 of 121 cut; 128000: 0 of 100 cut,0,100,0,51,0.0,0
+anthropic/claude-fable-5,reader,xhigh,28,0,0.0,13,0,15,64000: 0 of 8 cut; 128000: 0 of 20 cut,0,20,0,11,0.0,1
+anthropic/claude-fable-5,reader,max,28,0,0.0,11,0,17,64000: 0 of 8 cut; 128000: 0 of 20 cut,0,20,0,12,0.0,1
+anthropic/claude-fable-5,writer,low,215,0,0.0,10,0,1091,8000: 0 of 114 cut; 64000: 0 of 16 cut; 128000: 0 of 85 cut,0,85,0,769,0.0,0
+anthropic/claude-fable-5,writer,medium,18,0,0.0,3,0,88,32000: 0 of 10 cut; 64000: 0 of 8 cut,0,0,0,45,,0
+anthropic/claude-fable-5,writer,high,156,0,0.0,5,0,774,32000: 0 of 9 cut; 64000: 0 of 63 cut; 128000: 0 of 84 cut,0,84,0,606,0.0,0
+anthropic/claude-fable-5,writer,xhigh,18,0,0.0,1,0,79,64000: 0 of 8 cut; 128000: 0 of 10 cut,0,10,0,67,0.0,0
+anthropic/claude-fable-5,writer,max,18,0,0.0,1,0,78,64000: 0 of 8 cut; 128000: 0 of 10 cut,0,10,0,66,0.0,0
+anthropic/claude-fable-5.1,reader,low,527,0,0.0,218,0,309,8000: 0 of 311 cut; 32000: 0 of 10 cut; 64000: 0 of 106 cut; 128000: 0 of 100 cut,0,100,0,50,0.0,0
+anthropic/claude-fable-5.1,reader,medium,80,0,0.0,26,0,54,32000: 0 of 64 cut; 64000: 0 of 16 cut,0,0,0,0,,0
+anthropic/claude-fable-5.1,reader,high,335,0,0.0,154,0,181,32000: 0 of 58 cut; 64000: 0 of 177 cut; 128000: 0 of 100 cut,0,100,0,53,0.0,0
+anthropic/claude-fable-5.1,reader,xhigh,56,0,0.0,24,0,32,64000: 0 of 16 cut; 128000: 0 of 40 cut,0,40,0,22,0.0,0
+anthropic/claude-fable-5.1,reader,max,56,1,0.0179,22,0,33,64000: 0 of 16 cut; 128000: 1 of 40 cut,0,40,1,24,0.025,0
+anthropic/claude-fable-5.1,writer,low,214,0,0.0,2,0,1109,8000: 0 of 114 cut; 64000: 0 of 16 cut; 128000: 0 of 84 cut,0,84,0,666,0.0,0
+anthropic/claude-fable-5.1,writer,medium,20,0,0.0,0,0,109,32000: 0 of 12 cut; 64000: 0 of 8 cut,0,0,0,62,,0
+anthropic/claude-fable-5.1,writer,high,179,0,0.0,6,0,931,32000: 0 of 10 cut; 64000: 0 of 85 cut; 128000: 0 of 84 cut,0,84,0,725,0.0,0
+anthropic/claude-fable-5.1,writer,xhigh,24,0,0.0,1,0,116,64000: 0 of 8 cut; 128000: 0 of 16 cut,0,16,0,105,0.0,0
+anthropic/claude-fable-5.1,writer,max,24,0,0.0,0,0,118,64000: 0 of 8 cut; 128000: 0 of 16 cut,0,16,0,105,0.0,0
+anthropic/claude-fable-5.2,reader,low,671,0,0.0,8,0,663,8000: 0 of 289 cut; 32000: 0 of 104 cut; 64000: 0 of 183 cut; 128000: 0 of 95 cut,0,95,0,94,0.0,0
+anthropic/claude-fable-5.2,reader,medium,43,0,0.0,0,0,43,32000: 0 of 35 cut; 64000: 0 of 8 cut,0,0,0,0,,0
+anthropic/claude-fable-5.2,reader,high,557,0,0.0,12,0,545,32000: 0 of 28 cut; 64000: 0 of 434 cut; 128000: 0 of 95 cut,0,95,0,95,0.0,0
+anthropic/claude-fable-5.2,reader,xhigh,90,0,0.0,6,0,84,64000: 0 of 50 cut; 128000: 0 of 40 cut,0,40,0,40,0.0,0
+anthropic/claude-fable-5.2,reader,max,83,3,0.0361,6,0,74,64000: 3 of 43 cut; 128000: 0 of 40 cut,0,40,0,40,0.0,0
+anthropic/claude-fable-5.2,writer,low,216,0,0.0,63,0,872,8000: 0 of 114 cut; 64000: 0 of 16 cut; 128000: 0 of 86 cut,0,86,0,575,0.0,0
+anthropic/claude-fable-5.2,writer,medium,24,0,0.0,6,0,130,32000: 0 of 16 cut; 64000: 0 of 8 cut,0,0,0,53,,0
+anthropic/claude-fable-5.2,writer,high,209,0,0.0,34,0,937,32000: 0 of 13 cut; 64000: 0 of 112 cut; 128000: 0 of 84 cut,0,84,0,613,0.0,0
+anthropic/claude-fable-5.2,writer,xhigh,43,1,0.0233,3,0,257,64000: 1 of 28 cut; 128000: 0 of 15 cut,0,15,0,138,0.0,0
+anthropic/claude-fable-5.2,writer,max,29,8,0.2759,0,0,85,64000: 8 of 9 cut; 128000: 0 of 20 cut,1,20,0,83,0.0,0
+anthropic/claude-haiku-4.5,reader,low,460,0,0.0,0,0,460,8000: 0 of 267 cut; 64000: 0 of 193 cut,0,22,0,22,0.0,0
+anthropic/claude-haiku-4.5,reader,medium,24,0,0.0,0,0,24,64000: 0 of 24 cut,0,0,0,0,,1
+anthropic/claude-haiku-4.5,reader,high,296,0,0.0,0,0,296,32000: 0 of 46 cut; 64000: 0 of 250 cut,0,16,0,16,0.0,0
+anthropic/claude-haiku-4.5,reader,xhigh,46,0,0.0,0,0,46,32000: 0 of 46 cut,0,0,0,0,,0
+anthropic/claude-haiku-4.5,writer,low,138,0,0.0,0,0,838,8000: 0 of 114 cut; 64000: 0 of 24 cut,0,0,0,441,,0
+anthropic/claude-haiku-4.5,writer,medium,16,0,0.0,0,0,75,64000: 0 of 16 cut,0,0,0,52,,0
+anthropic/claude-haiku-4.5,writer,high,128,1,0.0078,0,0,600,32000: 0 of 14 cut; 64000: 1 of 114 cut,0,0,0,336,,0
+anthropic/claude-haiku-4.5,writer,xhigh,14,0,0.0,0,0,83,32000: 0 of 14 cut,0,0,0,46,,0
+anthropic/claude-haiku-5.5,reader,low,714,0,0.0,64,0,650,8000: 0 of 308 cut; 32000: 0 of 120 cut; 64000: 0 of 199 cut; 128000: 0 of 87 cut,0,87,0,77,0.0,0
+anthropic/claude-haiku-5.5,reader,medium,32,0,0.0,3,0,29,64000: 0 of 32 cut,0,0,0,0,,1
+anthropic/claude-haiku-5.5,reader,high,835,0,0.0,96,0,739,32000: 0 of 49 cut; 64000: 0 of 695 cut; 128000: 0 of 91 cut,0,91,0,78,0.0,0
+anthropic/claude-haiku-5.5,reader,xhigh,265,3,0.0113,38,0,224,32000: 3 of 49 cut; 64000: 0 of 196 cut; 128000: 0 of 20 cut,0,20,0,19,0.0,0
+anthropic/claude-haiku-5.5,reader,max,173,83,0.4798,49,0,41,64000: 76 of 153 cut; 128000: 7 of 20 cut,1,20,7,9,0.35,0
+anthropic/claude-haiku-5.5,writer,low,146,0,0.0,0,0,797,8000: 0 of 114 cut; 64000: 0 of 32 cut,0,0,0,388,,0
+anthropic/claude-haiku-5.5,writer,medium,32,0,0.0,0,0,127,64000: 0 of 32 cut,0,0,0,83,,0
+anthropic/claude-haiku-5.5,writer,high,141,0,0.0,0,0,625,32000: 0 of 18 cut; 64000: 0 of 123 cut,0,0,0,346,,0
+anthropic/claude-haiku-5.5,writer,xhigh,111,0,0.0,2,0,459,32000: 0 of 18 cut; 64000: 0 of 93 cut,0,0,0,255,,0
+anthropic/claude-haiku-5.5,writer,max,99,32,0.3232,1,0,305,64000: 32 of 99 cut,1,0,0,186,,0
+anthropic/claude-opus-4.6,reader,low,565,0,0.0,192,0,373,8000: 0 of 273 cut; 32000: 0 of 10 cut; 64000: 0 of 190 cut; 128000: 0 of 92 cut,0,92,0,49,0.0,0
+anthropic/claude-opus-4.6,reader,medium,51,2,0.0392,8,0,41,32000: 2 of 43 cut; 64000: 0 of 8 cut,0,0,0,0,,0
+anthropic/claude-opus-4.6,reader,high,466,14,0.03,168,0,284,32000: 0 of 21 cut; 64000: 14 of 401 cut; 128000: 0 of 44 cut,0,44,0,21,0.0,0
+anthropic/claude-opus-4.6,reader,max,28,0,0.0,9,0,19,64000: 0 of 8 cut; 128000: 0 of 20 cut,0,20,0,15,0.0,1
+anthropic/claude-opus-4.6,writer,low,132,0,0.0,11,0,940,8000: 0 of 114 cut; 64000: 0 of 16 cut; 128000: 0 of 2 cut,0,2,0,479,0.0,0
+anthropic/claude-opus-4.6,writer,medium,19,0,0.0,0,0,108,32000: 0 of 11 cut; 64000: 0 of 8 cut,0,0,0,64,,0
+anthropic/claude-opus-4.6,writer,high,66,1,0.0152,2,0,320,32000: 1 of 9 cut; 64000: 0 of 41 cut; 128000: 0 of 16 cut,0,16,0,198,0.0,0
+anthropic/claude-opus-4.6,writer,max,8,1,0.125,0,0,39,64000: 1 of 8 cut,1,0,0,25,,0
+anthropic/claude-opus-4.7,reader,low,531,0,0.0,288,0,243,8000: 0 of 271 cut; 32000: 0 of 8 cut; 64000: 0 of 155 cut; 128000: 0 of 97 cut,0,97,0,36,0.0,0
+anthropic/claude-opus-4.7,reader,medium,90,0,0.0,54,0,36,32000: 0 of 66 cut; 64000: 0 of 24 cut,0,0,0,0,,0
+anthropic/claude-opus-4.7,reader,high,408,0,0.0,241,0,167,32000: 0 of 66 cut; 64000: 0 of 245 cut; 128000: 0 of 97 cut,0,97,0,36,0.0,0
+anthropic/claude-opus-4.7,reader,xhigh,44,0,0.0,20,0,24,64000: 0 of 24 cut; 128000: 0 of 20 cut,0,20,0,12,0.0,1
+anthropic/claude-opus-4.7,reader,max,44,0,0.0,21,0,23,64000: 0 of 24 cut; 128000: 0 of 20 cut,0,20,0,12,0.0,1
+anthropic/claude-opus-4.7,writer,low,130,0,0.0,0,0,904,8000: 0 of 114 cut; 64000: 0 of 16 cut,0,0,0,492,,0
+anthropic/claude-opus-4.7,writer,medium,24,0,0.0,2,0,122,32000: 0 of 16 cut; 64000: 0 of 8 cut,0,0,0,69,,0
+anthropic/claude-opus-4.7,writer,high,90,0,0.0,2,0,441,32000: 0 of 12 cut; 64000: 0 of 76 cut; 128000: 0 of 2 cut,0,2,0,256,0.0,0
+anthropic/claude-opus-4.7,writer,xhigh,8,0,0.0,0,0,40,64000: 0 of 8 cut,0,0,0,27,,0
+anthropic/claude-opus-4.7,writer,max,8,0,0.0,0,0,41,64000: 0 of 8 cut,0,0,0,27,,0
+anthropic/claude-opus-4.8,reader,low,497,0,0.0,362,0,135,8000: 0 of 264 cut; 32000: 0 of 4 cut; 64000: 0 of 184 cut; 128000: 0 of 45 cut,0,45,0,11,0.0,0
+anthropic/claude-opus-4.8,reader,medium,90,0,0.0,66,0,24,32000: 0 of 66 cut; 64000: 0 of 24 cut,0,0,0,0,,1
+anthropic/claude-opus-4.8,reader,high,399,0,0.0,313,0,86,32000: 0 of 66 cut; 64000: 0 of 287 cut; 128000: 0 of 46 cut,0,46,0,8,0.0,0
+anthropic/claude-opus-4.8,reader,xhigh,44,0,0.0,31,0,13,64000: 0 of 24 cut; 128000: 0 of 20 cut,0,20,0,5,0.0,1
+anthropic/claude-opus-4.8,reader,max,44,0,0.0,30,0,14,64000: 0 of 24 cut; 128000: 0 of 20 cut,0,20,0,6,0.0,1
+anthropic/claude-opus-4.8,writer,low,130,0,0.0,3,0,1006,8000: 0 of 114 cut; 64000: 0 of 16 cut,0,0,0,413,,0
+anthropic/claude-opus-4.8,writer,medium,24,0,0.0,0,0,136,32000: 0 of 16 cut; 64000: 0 of 8 cut,0,0,0,79,,0
+anthropic/claude-opus-4.8,writer,high,119,0,0.0,6,0,628,32000: 0 of 12 cut; 64000: 0 of 106 cut; 128000: 0 of 1 cut,0,1,0,387,0.0,0
+anthropic/claude-opus-4.8,writer,xhigh,8,0,0.0,1,0,36,64000: 0 of 8 cut,0,0,0,23,,0
+anthropic/claude-opus-4.8,writer,max,8,0,0.0,1,0,36,64000: 0 of 8 cut,0,0,0,23,,0
+anthropic/claude-opus-5,reader,low,543,0,0.0,113,0,430,8000: 0 of 278 cut; 32000: 0 of 10 cut; 64000: 0 of 163 cut; 128000: 0 of 92 cut,0,92,0,70,0.0,0
+anthropic/claude-opus-5,reader,medium,73,0,0.0,10,0,63,32000: 0 of 57 cut; 64000: 0 of 16 cut,0,0,0,0,,0
+anthropic/claude-opus-5,reader,high,294,0,0.0,69,0,225,32000: 0 of 51 cut; 64000: 0 of 144 cut; 128000: 0 of 99 cut,0,99,0,69,0.0,0
+anthropic/claude-opus-5,reader,xhigh,56,0,0.0,13,0,43,64000: 0 of 16 cut; 128000: 0 of 40 cut,0,40,0,32,0.0,0
+anthropic/claude-opus-5,reader,max,56,0,0.0,13,0,43,64000: 0 of 16 cut; 128000: 0 of 40 cut,0,40,0,32,0.0,0
+anthropic/claude-opus-5,writer,low,132,0,0.0,4,0,806,8000: 0 of 114 cut; 64000: 0 of 16 cut; 128000: 0 of 2 cut,0,2,0,448,0.0,0
+anthropic/claude-opus-5,writer,medium,24,0,0.0,0,0,139,32000: 0 of 16 cut; 64000: 0 of 8 cut,0,0,0,84,,0
+anthropic/claude-opus-5,writer,high,95,0,0.0,1,0,436,32000: 0 of 14 cut; 64000: 0 of 76 cut; 128000: 0 of 5 cut,0,5,0,251,0.0,0
+anthropic/claude-opus-5,writer,xhigh,14,0,0.0,0,0,79,64000: 0 of 8 cut; 128000: 0 of 6 cut,0,6,0,66,0.0,0
+anthropic/claude-opus-5,writer,max,14,0,0.0,0,0,79,64000: 0 of 8 cut; 128000: 0 of 6 cut,0,6,0,66,0.0,0
+anthropic/claude-opus-5.5,reader,low,656,0,0.0,0,0,656,8000: 0 of 305 cut; 32000: 0 of 136 cut; 64000: 0 of 122 cut; 128000: 0 of 93 cut,0,93,0,93,0.0,0
+anthropic/claude-opus-5.5,reader,medium,53,0,0.0,0,0,53,32000: 0 of 45 cut; 64000: 0 of 8 cut,0,0,0,0,,0
+anthropic/claude-opus-5.5,reader,high,345,0,0.0,2,0,343,32000: 0 of 42 cut; 64000: 0 of 201 cut; 128000: 0 of 102 cut,0,102,0,102,0.0,0
+anthropic/claude-opus-5.5,reader,xhigh,77,0,0.0,0,0,77,64000: 0 of 37 cut; 128000: 0 of 40 cut,0,40,0,40,0.0,0
+anthropic/claude-opus-5.5,reader,max,49,4,0.0816,0,0,45,64000: 2 of 9 cut; 128000: 2 of 40 cut,0,40,2,38,0.05,0
+anthropic/claude-opus-5.5,writer,low,130,0,0.0,0,0,848,8000: 0 of 114 cut; 64000: 0 of 16 cut,0,0,0,490,,0
+anthropic/claude-opus-5.5,writer,medium,24,0,0.0,0,0,138,32000: 0 of 16 cut; 64000: 0 of 8 cut,0,0,0,81,,0
+anthropic/claude-opus-5.5,writer,high,142,0,0.0,0,0,723,32000: 0 of 15 cut; 64000: 0 of 127 cut,0,0,0,406,,0
+anthropic/claude-opus-5.5,writer,xhigh,24,0,0.0,0,0,142,64000: 0 of 19 cut; 128000: 0 of 5 cut,0,5,0,96,0.0,0
+anthropic/claude-opus-5.5,writer,max,16,4,0.25,0,0,70,64000: 4 of 9 cut; 128000: 0 of 7 cut,1,7,0,60,0.0,0
+anthropic/claude-sonnet-5.5,reader,low,8521,0,0.0,0,0,8409,8000: 0 of 313 cut; 32000: 0 of 163 cut; 64000: 0 of 184 cut; 128000: 0 of 7861 cut,0,7861,0,7749,0.0,0
+anthropic/claude-sonnet-5.5,reader,medium,54,0,0.0,0,0,54,32000: 0 of 46 cut; 64000: 0 of 8 cut,0,0,0,0,,0
+anthropic/claude-sonnet-5.5,reader,high,737,0,0.0,0,0,737,32000: 0 of 46 cut; 64000: 0 of 260 cut; 128000: 0 of 431 cut,0,431,0,431,0.0,0
+anthropic/claude-sonnet-5.5,reader,xhigh,95,0,0.0,0,0,95,64000: 0 of 55 cut; 128000: 0 of 40 cut,0,40,0,40,0.0,0
+anthropic/claude-sonnet-5.5,reader,max,49,8,0.1633,3,0,38,64000: 2 of 9 cut; 128000: 6 of 40 cut,1,40,6,32,0.15,0
+anthropic/claude-sonnet-5.5,writer,low,130,0,0.0,0,0,955,8000: 0 of 114 cut; 64000: 0 of 16 cut,0,0,0,534,,0
+anthropic/claude-sonnet-5.5,writer,medium,26,0,0.0,0,0,149,32000: 0 of 18 cut; 64000: 0 of 8 cut,0,0,0,90,,0
+anthropic/claude-sonnet-5.5,writer,high,124,0,0.0,0,0,660,32000: 0 of 17 cut; 64000: 0 of 107 cut,0,0,0,398,,0
+anthropic/claude-sonnet-5.5,writer,xhigh,20,0,0.0,0,0,112,64000: 0 of 15 cut; 128000: 0 of 5 cut,0,5,0,83,0.0,0
+anthropic/claude-sonnet-5.5,writer,max,18,7,0.3889,0,0,53,64000: 6 of 9 cut; 128000: 1 of 9 cut,1,9,1,47,0.1111,0
+google/gemini-4-argon,reader,low,717,0,0.0,1,1,715,8000: 0 of 310 cut; 32000: 0 of 138 cut; 64000: 0 of 175 cut; 256000: 0 of 94 cut,0,94,0,93,0.0,0
+google/gemini-4-argon,reader,medium,62,0,0.0,0,0,62,32000: 0 of 46 cut; 64000: 0 of 16 cut,0,0,0,0,,0
+google/gemini-4-argon,reader,high,555,14,0.0252,0,0,541,32000: 9 of 27 cut; 64000: 5 of 436 cut; 256000: 0 of 92 cut,0,92,0,92,0.0,0
+google/gemini-4-argon,writer,low,222,0,0.0,0,0,1328,8000: 0 of 114 cut; 64000: 0 of 24 cut; 256000: 0 of 84 cut,0,84,0,830,0.0,0
+google/gemini-4-argon,writer,medium,33,0,0.0,0,0,177,32000: 0 of 17 cut; 64000: 0 of 16 cut,0,0,0,108,,0
+google/gemini-4-argon,writer,high,196,2,0.0102,0,0,962,32000: 2 of 10 cut; 64000: 0 of 102 cut; 256000: 0 of 84 cut,0,84,0,623,0.0,0
+google/gemini-4-carbon,reader,low,514,22,0.0428,0,0,492,8000: 20 of 269 cut; 64000: 2 of 146 cut; 256000: 0 of 99 cut,0,99,0,99,0.0,0
+google/gemini-4-carbon,reader,medium,32,7,0.2188,0,0,25,32000: 6 of 24 cut; 64000: 1 of 8 cut,1,0,0,0,,1
+google/gemini-4-carbon,reader,high,199,30,0.1508,0,0,169,32000: 10 of 17 cut; 64000: 12 of 107 cut; 256000: 8 of 75 cut,1,75,8,67,0.1067,0
+google/gemini-4-carbon,writer,low,215,25,0.1163,0,0,1197,8000: 25 of 114 cut; 64000: 0 of 16 cut; 256000: 0 of 85 cut,1,85,0,719,0.0,0
+google/gemini-4-carbon,writer,medium,18,0,0.0,0,0,118,32000: 0 of 10 cut; 64000: 0 of 8 cut,0,0,0,55,,0
+google/gemini-4-carbon,writer,high,83,22,0.2651,0,0,204,32000: 9 of 9 cut; 64000: 6 of 17 cut; 256000: 7 of 57 cut,1,57,7,177,0.1228,0
+google/gemini-4-hydrogen,reader,low,8333,0,0.0,0,0,8332,8000: 0 of 229 cut; 64000: 0 of 235 cut; 256000: 0 of 7869 cut,0,7869,0,7868,0.0,0
+google/gemini-4-hydrogen,reader,medium,8,0,0.0,0,0,8,64000: 0 of 8 cut,0,0,0,0,,1
+google/gemini-4-hydrogen,reader,high,518,9,0.0174,0,0,509,64000: 6 of 423 cut; 256000: 3 of 95 cut,0,95,3,92,0.0316,0
+google/gemini-4-hydrogen,reader,xhigh,134,29,0.2164,0,0,105,64000: 20 of 94 cut; 256000: 9 of 40 cut,1,40,9,31,0.225,0
+google/gemini-4-hydrogen,writer,low,191,0,0.0,0,0,1184,8000: 0 of 91 cut; 64000: 0 of 16 cut; 256000: 0 of 84 cut,0,84,0,858,0.0,0
+google/gemini-4-hydrogen,writer,medium,8,0,0.0,0,0,43,64000: 0 of 8 cut,0,0,0,28,,0
+google/gemini-4-hydrogen,writer,high,171,0,0.0,0,0,774,64000: 0 of 87 cut; 256000: 0 of 84 cut,0,84,0,583,0.0,0
+google/gemini-4-hydrogen,writer,xhigh,25,4,0.16,0,0,106,64000: 2 of 9 cut; 256000: 2 of 16 cut,1,16,2,96,0.125,0
+google/gemini-4-neon,reader,low,109,0,0.0,0,0,109,256000: 0 of 109 cut,0,109,0,109,0.0,0
+google/gemini-4-neon,reader,high,102,1,0.0098,0,0,101,256000: 1 of 102 cut,0,102,1,101,0.0098,0
+google/gemini-4-neon,reader,xhigh,40,10,0.25,0,0,30,256000: 10 of 40 cut,1,40,10,30,0.25,0
+google/gemini-4-neon,writer,low,99,0,0.0,0,0,350,256000: 0 of 99 cut,0,99,0,350,0.0,0
+google/gemini-4-neon,writer,high,100,0,0.0,0,0,348,256000: 0 of 100 cut,0,100,0,348,0.0,0
+google/gemini-4-neon,writer,xhigh,10,6,0.6,0,0,16,256000: 6 of 10 cut,1,10,6,16,0.6,1
+moonshotai/kimi-k2.6,reader,low,87,6,0.069,0,0,81,8000: 1 of 1 cut; 64000: 3 of 40 cut; 235929: 2 of 46 cut,0,46,2,44,0.0435,0
+moonshotai/kimi-k2.6,reader,high,46,0,0.0,0,0,46,235929: 0 of 46 cut,0,46,0,46,0.0,0
+moonshotai/kimi-k2.6,writer,low,71,2,0.0282,0,0,267,8000: 1 of 1 cut; 64000: 0 of 40 cut; 235929: 1 of 30 cut,0,30,1,222,0.0333,0
+moonshotai/kimi-k2.6,writer,high,30,1,0.0333,0,0,116,235929: 1 of 30 cut,0,30,1,116,0.0333,0
+moonshotai/kimi-k3,reader,low,455,1,0.0022,0,0,447,8000: 0 of 187 cut; 64000: 1 of 174 cut; 256000: 0 of 94 cut,0,94,0,87,0.0,0
+moonshotai/kimi-k3,reader,high,229,0,0.0,3,0,223,64000: 0 of 131 cut; 256000: 0 of 98 cut,0,98,0,92,0.0,0
+moonshotai/kimi-k3,reader,max,102,0,0.0,0,0,102,64000: 0 of 82 cut; 256000: 0 of 20 cut,0,20,0,20,0.0,0
+moonshotai/kimi-k3,writer,low,113,0,0.0,0,0,836,8000: 0 of 87 cut; 64000: 0 of 24 cut; 256000: 0 of 2 cut,0,2,0,547,0.0,0
+moonshotai/kimi-k3,writer,high,112,2,0.0179,0,0,603,64000: 2 of 112 cut,0,0,0,385,,0
+moonshotai/kimi-k3,writer,max,83,0,0.0,0,0,365,64000: 0 of 83 cut,0,0,0,218,,0
+moonshotai/kimi-k3.1-pro,reader,low,493,1,0.002,0,0,492,8000: 1 of 250 cut; 64000: 0 of 156 cut; 256000: 0 of 87 cut,0,87,0,87,0.0,0
+moonshotai/kimi-k3.1-pro,reader,high,314,1,0.0032,0,0,313,32000: 0 of 42 cut; 64000: 1 of 177 cut; 256000: 0 of 95 cut,0,95,0,95,0.0,0
+moonshotai/kimi-k3.1-pro,reader,max,139,0,0.0,0,1,138,64000: 0 of 119 cut; 256000: 0 of 20 cut,0,20,0,20,0.0,0
+moonshotai/kimi-k3.1-pro,writer,low,138,0,0.0,0,0,855,8000: 0 of 114 cut; 64000: 0 of 24 cut,0,0,0,446,,0
+moonshotai/kimi-k3.1-pro,writer,high,139,0,0.0,0,0,701,32000: 0 of 14 cut; 64000: 0 of 125 cut,0,0,0,422,,0
+moonshotai/kimi-k3.1-pro,writer,max,87,0,0.0,0,0,405,64000: 0 of 87 cut,0,0,0,234,,0
+openai/gpt-5.5,reader,low,649,0,0.0,0,0,649,8000: 0 of 270 cut; 32000: 0 of 87 cut; 64000: 0 of 199 cut; 128000: 0 of 93 cut,0,93,0,93,0.0,0
+openai/gpt-5.5,reader,medium,35,0,0.0,0,0,35,32000: 0 of 27 cut; 64000: 0 of 8 cut,0,0,0,0,,0
+openai/gpt-5.5,reader,high,151,0,0.0,0,0,151,32000: 0 of 23 cut; 64000: 0 of 86 cut; 128000: 0 of 42 cut,0,42,0,42,0.0,0
+openai/gpt-5.5,reader,xhigh,28,0,0.0,0,0,28,64000: 0 of 8 cut; 128000: 0 of 20 cut,0,20,0,20,0.0,1
+openai/gpt-5.5,writer,low,130,0,0.0,0,0,920,8000: 0 of 114 cut; 64000: 0 of 16 cut,0,0,0,422,,0
+openai/gpt-5.5,writer,medium,20,0,0.0,0,0,125,32000: 0 of 12 cut; 64000: 0 of 8 cut,0,0,0,60,,0
+openai/gpt-5.5,writer,high,80,0,0.0,0,0,414,32000: 0 of 9 cut; 64000: 0 of 65 cut; 128000: 0 of 6 cut,0,6,0,240,0.0,0
+openai/gpt-5.5,writer,xhigh,8,0,0.0,0,0,40,64000: 0 of 8 cut,0,0,0,27,,0
+openai/gpt-5.6-luna,reader,low,695,0,0.0,0,0,695,8000: 0 of 309 cut; 32000: 0 of 89 cut; 64000: 0 of 211 cut; 128000: 0 of 86 cut,0,86,0,86,0.0,0
+openai/gpt-5.6-luna,reader,medium,24,0,0.0,0,0,24,64000: 0 of 24 cut,0,0,0,0,,1
+openai/gpt-5.6-luna,reader,high,424,0,0.0,0,0,424,32000: 0 of 46 cut; 64000: 0 of 282 cut; 128000: 0 of 96 cut,0,96,0,96,0.0,0
+openai/gpt-5.6-luna,reader,xhigh,177,4,0.0226,0,0,173,32000: 3 of 41 cut; 64000: 1 of 116 cut; 128000: 0 of 20 cut,0,20,0,20,0.0,0
+openai/gpt-5.6-luna,reader,max,231,76,0.329,0,0,155,64000: 75 of 211 cut; 128000: 1 of 20 cut,1,20,1,19,0.05,0
+openai/gpt-5.6-luna,writer,low,146,0,0.0,0,0,1299,8000: 0 of 114 cut; 64000: 0 of 32 cut,0,0,0,522,,0
+openai/gpt-5.6-luna,writer,medium,24,0,0.0,0,0,111,64000: 0 of 24 cut,0,0,0,81,,0
+openai/gpt-5.6-luna,writer,high,141,0,0.0,0,0,624,32000: 0 of 18 cut; 64000: 0 of 123 cut,0,0,0,337,,0
+openai/gpt-5.6-luna,writer,xhigh,102,0,0.0,0,0,444,32000: 0 of 17 cut; 64000: 0 of 85 cut,0,0,0,254,,0
+openai/gpt-5.6-luna,writer,max,91,0,0.0,0,0,420,64000: 0 of 91 cut,0,0,0,246,,0
+openai/gpt-5.6-sol,reader,low,638,0,0.0,0,0,638,8000: 0 of 279 cut; 32000: 0 of 86 cut; 64000: 0 of 179 cut; 128000: 0 of 94 cut,0,94,0,94,0.0,0
+openai/gpt-5.6-sol,reader,medium,41,0,0.0,0,0,41,32000: 0 of 33 cut; 64000: 0 of 8 cut,0,0,0,0,,0
+openai/gpt-5.6-sol,reader,high,263,0,0.0,0,0,263,32000: 0 of 31 cut; 64000: 0 of 131 cut; 128000: 0 of 101 cut,0,101,0,101,0.0,0
+openai/gpt-5.6-sol,reader,xhigh,44,0,0.0,0,0,44,64000: 0 of 24 cut; 128000: 0 of 20 cut,0,20,0,20,0.0,0
+openai/gpt-5.6-sol,reader,max,28,0,0.0,0,0,28,64000: 0 of 8 cut; 128000: 0 of 20 cut,0,20,0,20,0.0,1
+openai/gpt-5.6-sol,writer,low,130,0,0.0,0,0,1124,8000: 0 of 114 cut; 64000: 0 of 16 cut,0,0,0,512,,0
+openai/gpt-5.6-sol,writer,medium,21,0,0.0,0,0,121,32000: 0 of 13 cut; 64000: 0 of 8 cut,0,0,0,72,,0
+openai/gpt-5.6-sol,writer,high,99,0,0.0,0,0,473,32000: 0 of 11 cut; 64000: 0 of 87 cut; 128000: 0 of 1 cut,0,1,0,259,0.0,0
+openai/gpt-5.6-sol,writer,xhigh,15,0,0.0,0,0,75,64000: 0 of 15 cut,0,0,0,44,,0
+openai/gpt-5.6-sol,writer,max,8,0,0.0,0,0,40,64000: 0 of 8 cut,0,0,0,26,,0
+openai/gpt-5.6-terra,reader,low,563,0,0.0,0,0,563,8000: 0 of 276 cut; 32000: 0 of 59 cut; 64000: 0 of 135 cut; 128000: 0 of 93 cut,0,93,0,93,0.0,0
+openai/gpt-5.6-terra,reader,medium,59,0,0.0,0,0,59,32000: 0 of 43 cut; 64000: 0 of 16 cut,0,0,0,0,,0
+openai/gpt-5.6-terra,reader,high,292,0,0.0,0,0,292,32000: 0 of 33 cut; 64000: 0 of 161 cut; 128000: 0 of 98 cut,0,98,0,98,0.0,0
+openai/gpt-5.6-terra,reader,xhigh,36,0,0.0,0,0,36,64000: 0 of 16 cut; 128000: 0 of 20 cut,0,20,0,20,0.0,0
+openai/gpt-5.6-terra,reader,max,36,4,0.1111,0,0,32,64000: 4 of 16 cut; 128000: 0 of 20 cut,1,20,0,20,0.0,0
+openai/gpt-5.6-terra,writer,low,138,0,0.0,0,0,940,8000: 0 of 114 cut; 64000: 0 of 24 cut,0,0,0,440,,0
+openai/gpt-5.6-terra,writer,medium,32,0,0.0,0,0,164,32000: 0 of 16 cut; 64000: 0 of 16 cut,0,0,0,104,,0
+openai/gpt-5.6-terra,writer,high,129,0,0.0,0,0,660,32000: 0 of 15 cut; 64000: 0 of 114 cut,0,0,0,390,,0
+openai/gpt-5.6-terra,writer,xhigh,16,0,0.0,0,0,76,64000: 0 of 16 cut,0,0,0,54,,0
+openai/gpt-5.6-terra,writer,max,16,0,0.0,0,0,75,64000: 0 of 16 cut,0,0,0,54,,0
+openai/gpt-6-astra,reader,low,609,0,0.0,0,0,609,8000: 0 of 276 cut; 32000: 0 of 67 cut; 64000: 0 of 170 cut; 128000: 0 of 96 cut,0,96,0,96,0.0,0
+openai/gpt-6-astra,reader,medium,34,0,0.0,0,0,34,32000: 0 of 26 cut; 64000: 0 of 8 cut,0,0,0,0,,0
+openai/gpt-6-astra,reader,high,314,0,0.0,0,0,314,32000: 0 of 23 cut; 64000: 0 of 196 cut; 128000: 0 of 95 cut,0,95,0,95,0.0,0
+openai/gpt-6-astra,reader,xhigh,67,0,0.0,0,0,67,64000: 0 of 27 cut; 128000: 0 of 40 cut,0,40,0,40,0.0,0
+openai/gpt-6-astra,reader,max,48,0,0.0,0,0,48,64000: 0 of 8 cut; 128000: 0 of 40 cut,0,40,0,40,0.0,0
+openai/gpt-6-astra,writer,low,214,0,0.0,0,0,1449,8000: 0 of 114 cut; 64000: 0 of 16 cut; 128000: 0 of 84 cut,0,84,0,721,0.0,0
+openai/gpt-6-astra,writer,medium,22,0,0.0,0,0,134,32000: 0 of 14 cut; 64000: 0 of 8 cut,0,0,0,64,,0
+openai/gpt-6-astra,writer,high,207,0,0.0,0,0,942,32000: 0 of 11 cut; 64000: 0 of 112 cut; 128000: 0 of 84 cut,0,84,0,647,0.0,0
+openai/gpt-6-astra,writer,xhigh,48,0,0.0,0,0,213,64000: 0 of 28 cut; 128000: 0 of 20 cut,0,20,0,152,0.0,0
+openai/gpt-6-astra,writer,max,28,0,0.0,0,0,116,64000: 0 of 8 cut; 128000: 0 of 20 cut,0,20,0,105,0.0,0
+openai/gpt-6-luna,reader,low,706,2,0.0028,0,0,704,8000: 0 of 319 cut; 32000: 1 of 94 cut; 64000: 1 of 207 cut; 128000: 0 of 86 cut,0,86,0,86,0.0,0
+openai/gpt-6-luna,reader,medium,32,0,0.0,0,0,32,64000: 0 of 32 cut,0,0,0,0,,0
+openai/gpt-6-luna,reader,high,647,0,0.0,0,0,647,32000: 0 of 46 cut; 64000: 0 of 512 cut; 128000: 0 of 89 cut,0,89,0,89,0.0,0
+openai/gpt-6-luna,reader,xhigh,281,0,0.0,0,0,281,32000: 0 of 46 cut; 64000: 0 of 215 cut; 128000: 0 of 20 cut,0,20,0,20,0.0,0
+openai/gpt-6-luna,reader,max,389,20,0.0514,0,0,369,64000: 20 of 369 cut; 128000: 0 of 20 cut,0,20,0,20,0.0,0
+openai/gpt-6-luna,writer,low,146,0,0.0,0,0,1011,8000: 0 of 114 cut; 64000: 0 of 32 cut,0,0,0,620,,0
+openai/gpt-6-luna,writer,medium,32,0,0.0,0,0,125,64000: 0 of 32 cut,0,0,0,79,,0
+openai/gpt-6-luna,writer,high,141,0,0.0,0,0,674,32000: 0 of 18 cut; 64000: 0 of 123 cut,0,0,0,389,,0
+openai/gpt-6-luna,writer,xhigh,111,0,0.0,0,0,466,32000: 0 of 18 cut; 64000: 0 of 93 cut,0,0,0,254,,0
+openai/gpt-6-luna,writer,max,99,0,0.0,0,0,436,64000: 0 of 99 cut,0,0,0,244,,0
+openai/gpt-6.1-sol,reader,low,616,0,0.0,0,0,616,8000: 0 of 292 cut; 32000: 0 of 73 cut; 64000: 0 of 162 cut; 128000: 0 of 89 cut,0,89,0,89,0.0,0
+openai/gpt-6.1-sol,reader,medium,65,0,0.0,0,0,65,32000: 0 of 41 cut; 64000: 0 of 24 cut,0,0,0,0,,0
+openai/gpt-6.1-sol,reader,high,386,0,0.0,0,0,386,32000: 0 of 37 cut; 64000: 0 of 258 cut; 128000: 0 of 91 cut,0,91,0,91,0.0,0
+openai/gpt-6.1-sol,reader,xhigh,160,0,0.0,0,0,160,64000: 0 of 120 cut; 128000: 0 of 40 cut,0,40,0,40,0.0,0
+openai/gpt-6.1-sol,reader,max,314,0,0.0,0,0,314,64000: 0 of 274 cut; 128000: 0 of 40 cut,0,40,0,40,0.0,0
+openai/gpt-6.1-sol,writer,low,223,0,0.0,0,0,1355,8000: 0 of 115 cut; 64000: 0 of 24 cut; 128000: 0 of 84 cut,0,84,0,878,0.0,0
+openai/gpt-6.1-sol,writer,medium,33,0,0.0,0,0,172,32000: 0 of 17 cut; 64000: 0 of 16 cut,0,0,0,104,,0
+openai/gpt-6.1-sol,writer,high,250,0,0.0,0,0,1039,32000: 0 of 15 cut; 64000: 0 of 151 cut; 128000: 0 of 84 cut,0,84,0,670,0.0,0
+openai/gpt-6.1-sol,writer,xhigh,132,0,0.0,0,0,561,64000: 0 of 112 cut; 128000: 0 of 20 cut,0,20,0,346,0.0,0
+openai/gpt-6.1-sol,writer,max,132,0,0.0,0,0,579,64000: 0 of 112 cut; 128000: 0 of 20 cut,0,20,0,348,0.0,0
+openai/gpt-6.1-terra,reader,low,8364,0,0.0,0,0,8363,8000: 0 of 351 cut; 32000: 0 of 113 cut; 64000: 0 of 153 cut; 128000: 0 of 7747 cut,0,7747,0,7746,0.0,0
+openai/gpt-6.1-terra,reader,medium,69,0,0.0,0,0,69,32000: 0 of 45 cut; 64000: 0 of 24 cut,0,0,0,0,,0
+openai/gpt-6.1-terra,reader,high,8184,0,0.0,0,0,8183,32000: 0 of 46 cut; 64000: 0 of 323 cut; 128000: 0 of 7815 cut,0,7815,0,7814,0.0,0
+openai/gpt-6.1-terra,reader,xhigh,173,0,0.0,0,0,173,64000: 0 of 133 cut; 128000: 0 of 40 cut,0,40,0,40,0.0,0
+openai/gpt-6.1-terra,reader,max,324,0,0.0,0,0,324,64000: 0 of 284 cut; 128000: 0 of 40 cut,0,40,0,40,0.0,0
+openai/gpt-6.1-terra,writer,low,138,0,0.0,0,0,1007,8000: 0 of 114 cut; 64000: 0 of 24 cut,0,0,0,598,,0
+openai/gpt-6.1-terra,writer,medium,42,0,0.0,0,0,197,32000: 0 of 18 cut; 64000: 0 of 24 cut,0,0,0,112,,0
+openai/gpt-6.1-terra,writer,high,152,0,0.0,0,0,669,32000: 0 of 17 cut; 64000: 0 of 135 cut,0,0,0,342,,0
+openai/gpt-6.1-terra,writer,xhigh,95,0,0.0,0,0,457,64000: 0 of 95 cut,0,0,0,278,,0
+openai/gpt-6.1-terra,writer,max,95,0,0.0,0,0,460,64000: 0 of 95 cut,0,0,0,277,,0
+openai/gpt-6.2-astra,reader,low,297,0,0.0,0,0,297,8000: 0 of 184 cut; 64000: 0 of 16 cut; 128000: 0 of 97 cut,0,97,0,97,0.0,0
+openai/gpt-6.2-astra,reader,medium,194,0,0.0,0,0,194,64000: 0 of 194 cut,0,0,0,0,,0
+openai/gpt-6.2-astra,reader,high,327,0,0.0,0,0,327,64000: 0 of 235 cut; 128000: 0 of 92 cut,0,92,0,92,0.0,0
+openai/gpt-6.2-astra,reader,xhigh,135,0,0.0,0,0,135,64000: 0 of 95 cut; 128000: 0 of 40 cut,0,40,0,40,0.0,0
+openai/gpt-6.2-astra,reader,max,48,0,0.0,0,0,48,64000: 0 of 8 cut; 128000: 0 of 40 cut,0,40,0,40,0.0,0
+openai/gpt-6.2-astra,writer,low,190,0,0.0,0,0,992,8000: 0 of 90 cut; 64000: 0 of 16 cut; 128000: 0 of 84 cut,0,84,0,750,0.0,0
+openai/gpt-6.2-astra,writer,medium,106,0,0.0,0,0,507,64000: 0 of 106 cut,0,0,0,312,,0
+openai/gpt-6.2-astra,writer,high,190,0,0.0,0,0,904,64000: 0 of 106 cut; 128000: 0 of 84 cut,0,84,0,669,0.0,0
+openai/gpt-6.2-astra,writer,xhigh,56,0,0.0,0,0,227,64000: 0 of 36 cut; 128000: 0 of 20 cut,0,20,0,155,0.0,0
+openai/gpt-6.2-astra,writer,max,48,0,0.0,7,0,157,64000: 0 of 28 cut; 128000: 0 of 20 cut,0,20,0,103,0.0,0
+openai/gpt-6.2-sol,reader,low,314,0,0.0,0,1,313,8000: 0 of 185 cut; 64000: 0 of 47 cut; 128000: 0 of 82 cut,0,82,0,82,0.0,0
+openai/gpt-6.2-sol,reader,medium,209,0,0.0,0,0,209,64000: 0 of 209 cut,0,0,0,0,,0
+openai/gpt-6.2-sol,reader,high,393,0,0.0,0,0,393,64000: 0 of 304 cut; 128000: 0 of 89 cut,0,89,0,89,0.0,0
+openai/gpt-6.2-sol,reader,xhigh,158,0,0.0,4,0,154,64000: 0 of 118 cut; 128000: 0 of 40 cut,0,40,0,40,0.0,0
+openai/gpt-6.2-sol,reader,max,241,0,0.0,5,0,236,64000: 0 of 201 cut; 128000: 0 of 40 cut,0,40,0,40,0.0,0
+openai/gpt-6.2-sol,writer,low,198,0,0.0,0,0,1013,8000: 0 of 90 cut; 64000: 0 of 24 cut; 128000: 0 of 84 cut,0,84,0,765,0.0,0
+openai/gpt-6.2-sol,writer,medium,114,0,0.0,0,0,516,64000: 0 of 114 cut,0,0,0,321,,0
+openai/gpt-6.2-sol,writer,high,198,0,0.0,0,0,912,64000: 0 of 114 cut; 128000: 0 of 84 cut,0,84,0,676,0.0,0
+openai/gpt-6.2-sol,writer,xhigh,110,0,0.0,0,0,508,64000: 0 of 90 cut; 128000: 0 of 20 cut,0,20,0,323,0.0,0
+openai/gpt-6.2-sol,writer,max,110,0,0.0,0,0,508,64000: 0 of 90 cut; 128000: 0 of 20 cut,0,20,0,325,0.0,0
+x-ai/grok-4.6,reader,low,1335,0,0.0,0,0,1335,8000: 0 of 203 cut; 64000: 0 of 143 cut; 256000: 0 of 989 cut,0,989,0,989,0.0,0
+x-ai/grok-4.6,reader,medium,16,0,0.0,0,0,16,64000: 0 of 16 cut,0,0,0,0,,1
+x-ai/grok-4.6,reader,high,266,0,0.0,0,0,266,64000: 0 of 171 cut; 256000: 0 of 95 cut,0,95,0,95,0.0,0
+x-ai/grok-4.6,reader,xhigh,225,0,0.0,0,0,225,64000: 0 of 205 cut; 256000: 0 of 20 cut,0,20,0,20,0.0,0
+x-ai/grok-4.6,writer,low,115,1,0.0087,0,0,755,8000: 1 of 91 cut; 64000: 0 of 24 cut,0,0,0,386,,0
+x-ai/grok-4.6,writer,medium,24,0,0.0,0,0,81,64000: 0 of 24 cut,0,0,0,52,,0
+x-ai/grok-4.6,writer,high,114,0,0.0,0,0,558,64000: 0 of 114 cut,0,0,0,340,,0
+x-ai/grok-4.6,writer,xhigh,84,0,0.0,0,0,377,64000: 0 of 84 cut,0,0,0,228,,0
+x-ai/grok-4.7,reader,low,487,1,0.0021,0,0,486,8000: 1 of 241 cut; 64000: 0 of 150 cut; 256000: 0 of 96 cut,0,96,0,96,0.0,0
+x-ai/grok-4.7,reader,medium,35,0,0.0,0,0,35,32000: 0 of 27 cut; 64000: 0 of 8 cut,0,0,0,0,,0
+x-ai/grok-4.7,reader,high,226,0,0.0,0,0,226,32000: 0 of 24 cut; 64000: 0 of 97 cut; 256000: 0 of 105 cut,0,105,0,105,0.0,0
+x-ai/grok-4.7,reader,xhigh,124,0,0.0,0,0,124,64000: 0 of 104 cut; 256000: 0 of 20 cut,0,20,0,20,0.0,0
+x-ai/grok-4.7,writer,low,138,0,0.0,0,0,706,8000: 0 of 114 cut; 64000: 0 of 24 cut,0,0,0,380,,0
+x-ai/grok-4.7,writer,medium,37,0,0.0,0,0,170,32000: 0 of 13 cut; 64000: 0 of 24 cut,0,0,0,96,,0
+x-ai/grok-4.7,writer,high,101,1,0.0099,0,0,674,32000: 0 of 12 cut; 64000: 1 of 84 cut; 256000: 0 of 5 cut,0,5,0,417,0.0,0
+x-ai/grok-4.7,writer,xhigh,84,0,0.0,0,0,416,64000: 0 of 84 cut,0,0,0,228,,0

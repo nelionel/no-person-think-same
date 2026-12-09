@@ -1,0 +1,196 @@
+{
+ "calls_after_dedupe": 55393,
+ "release": {
+  "calls_by_role": {
+   "encoder": 10569,
+   "decoder": 27947,
+   "evaluator": 15939
+  },
+  "judge_models": [
+   "anthropic/claude-opus-5.5@high"
+  ],
+  "judge_calls_by_status": {
+   "zero": 8164,
+   "positive": 7775
+  },
+  "judge_zero_reported_calls_with_private_text": 0,
+  "zero_reported_writer_reader_calls_with_private_text": 0,
+  "zero_reported_writer_reader_calls_below_1.5_chars_per_token": 0,
+  "hidden_token_check": [
+   {
+    "model": "anthropic/claude-fable-5",
+    "median_chars_per_token_zero": 3.223,
+    "p10_chars_per_token_zero": 3.145,
+    "median_chars_per_visible_token_positive": 3.048
+   },
+   {
+    "model": "anthropic/claude-fable-5.1",
+    "median_chars_per_token_zero": 3.057,
+    "p10_chars_per_token_zero": 2.754,
+    "median_chars_per_visible_token_positive": 3.039
+   },
+   {
+    "model": "anthropic/claude-fable-5.2",
+    "median_chars_per_token_zero": 3.006,
+    "p10_chars_per_token_zero": 2.719,
+    "median_chars_per_visible_token_positive": 3.001
+   },
+   {
+    "model": "anthropic/claude-haiku-4.5",
+    "median_chars_per_token_zero": null,
+    "p10_chars_per_token_zero": null,
+    "median_chars_per_visible_token_positive": 4.135
+   },
+   {
+    "model": "anthropic/claude-haiku-5.5",
+    "median_chars_per_token_zero": 3.17,
+    "p10_chars_per_token_zero": 3.023,
+    "median_chars_per_visible_token_positive": 3.036
+   },
+   {
+    "model": "anthropic/claude-opus-4.6",
+    "median_chars_per_token_zero": 3.992,
+    "p10_chars_per_token_zero": 3.629,
+    "median_chars_per_visible_token_positive": 3.965
+   },
+   {
+    "model": "anthropic/claude-opus-4.7",
+    "median_chars_per_token_zero": 3.024,
+    "p10_chars_per_token_zero": 2.682,
+    "median_chars_per_visible_token_positive": 2.983
+   },
+   {
+    "model": "anthropic/claude-opus-4.8",
+    "median_chars_per_token_zero": 3.095,
+    "p10_chars_per_token_zero": 2.859,
+    "median_chars_per_visible_token_positive": 3.241
+   },
+   {
+    "model": "anthropic/claude-opus-5",
+    "median_chars_per_token_zero": 3.038,
+    "p10_chars_per_token_zero": 2.742,
+    "median_chars_per_visible_token_positive": 2.994
+   },
+   {
+    "model": "anthropic/claude-opus-5.5",
+    "median_chars_per_token_zero": 2.654,
+    "p10_chars_per_token_zero": 2.426,
+    "median_chars_per_visible_token_positive": 2.726
+   },
+   {
+    "model": "anthropic/claude-sonnet-5.5",
+    "median_chars_per_token_zero": 3.144,
+    "p10_chars_per_token_zero": 2.86,
+    "median_chars_per_visible_token_positive": 3.114
+   },
+   {
+    "model": "google/gemini-4-argon",
+    "median_chars_per_token_zero": 4.289,
+    "p10_chars_per_token_zero": 3.668,
+    "median_chars_per_visible_token_positive": 4.442
+   },
+   {
+    "model": "google/gemini-4-carbon",
+    "median_chars_per_token_zero": 4.306,
+    "p10_chars_per_token_zero": 3.601,
+    "median_chars_per_visible_token_positive": 4.652
+   },
+   {
+    "model": "google/gemini-4-hydrogen",
+    "median_chars_per_token_zero": null,
+    "p10_chars_per_token_zero": null,
+    "median_chars_per_visible_token_positive": 4.449
+   },
+   {
+    "model": "moonshotai/kimi-k2.6",
+    "median_chars_per_token_zero": null,
+    "p10_chars_per_token_zero": null,
+    "median_chars_per_visible_token_positive": 4.444
+   },
+   {
+    "model": "moonshotai/kimi-k3",
+    "median_chars_per_token_zero": 4.537,
+    "p10_chars_per_token_zero": 4.141,
+    "median_chars_per_visible_token_positive": 4.35
+   },
+   {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "median_chars_per_token_zero": null,
+    "p10_chars_per_token_zero": null,
+    "median_chars_per_visible_token_positive": 4.626
+   },
+   {
+    "model": "openai/gpt-5.5",
+    "median_chars_per_token_zero": null,
+    "p10_chars_per_token_zero": null,
+    "median_chars_per_visible_token_positive": 4.309
+   },
+   {
+    "model": "openai/gpt-5.6-luna",
+    "median_chars_per_token_zero": null,
+    "p10_chars_per_token_zero": null,
+    "median_chars_per_visible_token_positive": 4.461
+   },
+   {
+    "model": "openai/gpt-5.6-sol",
+    "median_chars_per_token_zero": null,
+    "p10_chars_per_token_zero": null,
+    "median_chars_per_visible_token_positive": 4.513
+   },
+   {
+    "model": "openai/gpt-5.6-terra",
+    "median_chars_per_token_zero": null,
+    "p10_chars_per_token_zero": null,
+    "median_chars_per_visible_token_positive": 4.434
+   },
+   {
+    "model": "openai/gpt-6-astra",
+    "median_chars_per_token_zero": 4.857,
+    "p10_chars_per_token_zero": 4.327,
+    "median_chars_per_visible_token_positive": 4.61
+   },
+   {
+    "model": "openai/gpt-6-luna",
+    "median_chars_per_token_zero": null,
+    "p10_chars_per_token_zero": null,
+    "median_chars_per_visible_token_positive": 4.341
+   },
+   {
+    "model": "openai/gpt-6.1-sol",
+    "median_chars_per_token_zero": 4.884,
+    "p10_chars_per_token_zero": 4.348,
+    "median_chars_per_visible_token_positive": 4.621
+   },
+   {
+    "model": "openai/gpt-6.1-terra",
+    "median_chars_per_token_zero": 4.159,
+    "p10_chars_per_token_zero": 3.855,
+    "median_chars_per_visible_token_positive": 4.346
+   },
+   {
+    "model": "openai/gpt-6.2-astra",
+    "median_chars_per_token_zero": 4.327,
+    "p10_chars_per_token_zero": 3.839,
+    "median_chars_per_visible_token_positive": 4.145
+   },
+   {
+    "model": "openai/gpt-6.2-sol",
+    "median_chars_per_token_zero": 4.328,
+    "p10_chars_per_token_zero": 3.803,
+    "median_chars_per_visible_token_positive": 4.275
+   },
+   {
+    "model": "x-ai/grok-4.6",
+    "median_chars_per_token_zero": null,
+    "p10_chars_per_token_zero": null,
+    "median_chars_per_visible_token_positive": 4.5
+   },
+   {
+    "model": "x-ai/grok-4.7",
+    "median_chars_per_token_zero": 4.605,
+    "p10_chars_per_token_zero": 4.605,
+    "median_chars_per_visible_token_positive": 4.342
+   }
+  ]
+ }
+}

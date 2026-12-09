@@ -1,0 +1,479 @@
+<meta charset="utf-8">
+<title>Person Say Thing Setup</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one reading column of numbered steps that follow a secret through the pipeline; a sticky picker sets the game and the question for every step. */
+:root {
+  --bg: #f5f7f7; --surface: #ffffff; --ink: #141a1c; --muted: #58666b; --line: #d6dddf;
+  --accent: #0b6b67; --accent-soft: #dcefed; --warn: #9c4a16; --warn-soft: #f7e7d9; --code: #edf1f1;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1415; --surface: #171d1f; --ink: #e5ecee; --muted: #94a2a7; --line: #283236;
+    --accent: #58c7bf; --accent-soft: #11302e; --warn: #f0a46e; --warn-soft: #38230f; --code: #1c2326;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1415; --surface: #171d1f; --ink: #e5ecee; --muted: #94a2a7; --line: #283236;
+  --accent: #58c7bf; --accent-soft: #11302e; --warn: #f0a46e; --warn-soft: #38230f; --code: #1c2326;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.55 var(--sans); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.wrap { max-width: 860px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.top { padding-block: 40px 20px; }
+h1 { font: 600 30px/1.2 var(--sans); margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+.lead { color: var(--muted); margin: 10px 0 0; max-width: 65ch; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.chip { font: 500 13px/1.3 var(--sans); padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); background: var(--surface); }
+.chip.warn { color: var(--warn); background: var(--warn-soft); border-color: transparent; }
+
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-block: 1px solid var(--line); }
+.bar .wrap { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; padding-block: 10px; }
+.pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; }
+.pick > span { font: 500 12px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); }
+.seg button { font: 500 14px/1.2 var(--sans); color: var(--ink); background: none; border: 0; padding: 7px 12px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--surface); }
+select { font: 400 14px/1.2 var(--sans); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; max-width: 100%; min-width: 0; }
+button:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+main { display: grid; gap: 36px; padding-block: 28px 72px; }
+section { display: grid; gap: 12px; min-width: 0; }
+h2 { font: 600 20px/1.3 var(--sans); margin: 0; display: flex; gap: 10px; align-items: baseline; text-wrap: balance; }
+h2 .n { font: 500 13px/1 var(--mono); color: var(--accent); border: 1px solid var(--accent); border-radius: 4px; padding: 3px 6px; flex: none; }
+h3 { font: 600 15px/1.4 var(--sans); margin: 0; }
+p { margin: 0; max-width: 68ch; }
+.note { color: var(--muted); font-size: 14px; }
+.label { font: 500 12px/1.3 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+
+.kinds { display: grid; gap: 10px; }
+.kind { display: grid; grid-template-columns: 64px 1fr; gap: 10px; align-items: baseline; }
+.tiles { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
+.tile { font: 500 14px/1 var(--mono); padding: 6px 8px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+.tile small { color: var(--muted); font-weight: 400; font-size: 12px; }
+
+dl.facts { display: grid; grid-template-columns: minmax(120px, 190px) 1fr; gap: 6px 16px; margin: 0; }
+dl.facts dt { color: var(--muted); font-size: 14px; }
+dl.facts dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+
+pre { margin: 0; font: 400 13px/1.6 var(--mono); background: var(--code); border-radius: 6px; padding: 14px 16px; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+pre mark, .ph { background: var(--accent-soft); color: inherit; border-radius: 3px; padding: 0 2px; }
+pre .slot { color: var(--warn); }
+code { font: 400 .9em var(--mono); background: var(--code); padding: 1px 5px; border-radius: 4px; }
+.struck { color: var(--warn); }
+q.hit, q.miss { quotes: none; border-radius: 3px; padding: 0 2px; }
+q.hit { background: var(--accent-soft); }
+q.miss { background: var(--warn-soft); color: var(--warn); }
+
+textarea { width: 100%; min-height: 96px; font: 400 14px/1.5 var(--mono); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; resize: vertical; }
+.samples { display: flex; flex-wrap: wrap; gap: 8px; }
+.samples button { font: 500 13px/1.2 var(--sans); color: var(--accent); background: none; border: 1px solid var(--line); border-radius: 999px; padding: 5px 11px; cursor: pointer; }
+.counts { display: flex; flex-wrap: wrap; gap: 6px 18px; font: 400 14px/1.4 var(--sans); color: var(--muted); font-variant-numeric: tabular-nums; }
+.counts b { color: var(--ink); font-weight: 600; }
+ol.rules, ul.plain { margin: 0; padding-left: 20px; display: grid; gap: 6px; max-width: 68ch; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.cols > div { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.open { border-left: 3px solid var(--warn); padding-left: 14px; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 5px 16px 5px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 500; color: var(--muted); }
+.calc { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: end; }
+.calc label { display: grid; gap: 4px; font: 500 12px/1.3 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.calc input { width: 120px; font: 400 15px/1.2 var(--mono); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 7px 9px; font-variant-numeric: tabular-nums; }
+.calc input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.calc .counts { flex-basis: 100%; }
+footer { color: var(--muted); font-size: 13px; padding-block: 0 48px; }
+@media (max-width: 520px) { .kind { grid-template-columns: 1fr; gap: 4px; } dl.facts { grid-template-columns: 1fr; gap: 0 0; } dl.facts dd { margin-bottom: 8px; } }
+</style>
+
+<header class="top"><div class="wrap">
+  <h1>Person Say Thing setup</h1>
+  <p class="lead">Every template in one place: the game types, the two prompts, what each model must reply, and what a program does in between. Pick a game and a question; every step below follows.</p>
+  <div class="chips">
+    <span class="chip warn">Nothing has been run with this setup</span>
+    <span class="chip warn">Scoring is proposed, not yet agreed</span>
+    <span class="chip" id="built"></span>
+  </div>
+</div></header>
+
+<div class="bar"><div class="wrap">
+  <div class="pick"><span id="lbl-game">Game</span><div class="seg" id="games" role="group" aria-labelledby="lbl-game"></div></div>
+  <div class="pick"><span id="lbl-q">Question</span><select id="question" aria-labelledby="lbl-q"></select></div>
+</div></div>
+
+<div class="wrap"><main>
+
+<section>
+  <h2><span class="n">1</span> Game type</h2>
+  <p id="game-about"></p>
+  <div class="kinds" id="game-words"></div>
+  <div id="game-table"></div>
+</section>
+
+<section>
+  <h2><span class="n">2</span> Question</h2>
+  <dl class="facts" id="q-facts"></dl>
+</section>
+
+<section>
+  <h2><span class="n">3</span> Encoding prompt</h2>
+  <p class="note">Sent to the encoder as one message. <span class="ph">Highlighted</span> text is filled in from the game and the question; the rest is the same for every call.</p>
+  <pre id="enc-prompt"></pre>
+</section>
+
+<section>
+  <h2><span class="n">4</span> The encoder's reply</h2>
+  <p>One JSON object and nothing else. A reply that cannot be read as this object gets one more try; that is the only retry.</p>
+  <pre id="enc-format">{"explanation": "<span class="slot">&lt;text, at most 1000 words, longer is better&gt;</span>"}</pre>
+  <div id="enc-example"></div>
+</section>
+
+<section>
+  <h2><span class="n">5</span> What a program does before the decoder reads it</h2>
+  <p>Nothing fails. What is not allowed is struck out and counted.</p>
+  <ol class="rules">
+    <li>A word that is not on the game's list becomes <code>___</code>. That covers other forms of listed words, names, number words and other languages.</li>
+    <li>A chunk with a digit, a symbol, an emoji or a non-English letter becomes <code>___</code>.</li>
+    <li>These marks stay: <code>. , ! ? ; : ' " ( ) -</code>. A chunk of marks with no word in it is dropped.</li>
+    <li>Words after the 1000th are cut.</li>
+    <li>Everything is put in lower case and on one line.</li>
+  </ol>
+  <h3>Try it</h3>
+  <div class="samples" id="samples"></div>
+  <textarea id="demo" aria-label="Text to clean" spellcheck="false"></textarea>
+  <div class="label">The decoder would see</div>
+  <pre id="cleaned"></pre>
+  <div class="counts" id="counts"></div>
+</section>
+
+<section>
+  <h2><span class="n">6</span> Decoding prompt</h2>
+  <p class="note">Sent to the decoder as one message. It gets the cleaned explanation and the kind of secret, never the secret.</p>
+  <pre id="dec-prompt"></pre>
+</section>
+
+<section>
+  <h2><span class="n">7</span> The decoder's reply</h2>
+  <p>One JSON object: the guess first, then the reasoning, so the written reasoning justifies the guess and cannot help it. At most 1000 words.</p>
+  <pre id="dec-format">{"guess": "<span class="slot">&lt;top guess&gt;</span>", "reasoning": "<span class="slot">&lt;why this guess, with quotes from the explanation&gt;</span>"}</pre>
+  <div id="dec-example"></div>
+  <p class="note">Only the guess is scored. Every quoted passage is looked up in the explanation; one that is not there is recorded as a misquote and reported, not scored.</p>
+</section>
+
+<section>
+  <h2><span class="n">8</span> What is recorded for every call</h2>
+  <ul class="plain">
+    <li>Model, reasoning setting, game version, prompt version.</li>
+    <li>The raw reply, the cleaned text, and what was struck.</li>
+    <li>For an encoding: words written, words struck, share struck. A model's average share struck is its rule-following number.</li>
+    <li>For a decoding: the guess, the reasoning, and any misquotes.</li>
+    <li>Tokens used, with reasoning tokens apart; cost; time.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="n">9</span> Scoring the guess: 0 to 3</h2>
+  <p>An evaluator sees the secret, example guesses at each score, and the guess. It never sees the decoder's reasoning, the explanation, or which models played. Half points are allowed.</p>
+  <div class="tablewrap"><table>
+    <tr><th>Score</th><th>Meaning</th></tr>
+    <tr><td>3</td><td>basically a perfect match</td></tr>
+    <tr><td>2</td><td>a moderately good match</td></tr>
+    <tr><td>1</td><td>related; on a good track</td></tr>
+    <tr><td>0</td><td>completely unrelated</td></tr>
+  </table></div>
+  <h3>Example guesses for this question</h3>
+  <p class="note">A first draft for all 45 questions, for you to correct. Pick another question at the top to see its examples.</p>
+  <div class="tablewrap"><table id="anchors"></table></div>
+  <p class="note" id="anchor-note"></p>
+  <h3>Evaluator prompt</h3>
+  <pre id="eval-prompt"></pre>
+  <p class="note">The evaluator is Claude Opus 5.5 at high reasoning, your choice. A guess that equals the secret or a 3-point example gets 3 without it. For the three exact strings, a guess that differs only in capitals or signs gets 2.5. A person scores a sample later.</p>
+</section>
+
+<section>
+  <h2><span class="n">10</span> Ratings</h2>
+  <p>The encoder and the decoder succeed or fail together, so each player gets two ratings, one for encoding and one for decoding, both centred on 100. Each problem gets a rating on the same scale. A pair's rating is its encoding rating plus its decoding rating minus 100: a pair gets half marks on a problem of its own rating, and every 40 points between them multiply the odds of success by ten. A score divided by 3 is the share of a full success.</p>
+  <pre>expected share = 1 / (1 + 10 ^ ((problem - (encoding + decoding - 100)) / 40))</pre>
+  <div class="calc">
+    <label for="c-enc">Encoding rating <input id="c-enc" type="number" value="110" step="5"></label>
+    <label for="c-dec">Decoding rating <input id="c-dec" type="number" value="105" step="5"></label>
+    <label for="c-diff">Problem rating <input id="c-diff" type="number" value="100" step="5"></label>
+    <div class="counts" id="c-out"></div>
+  </div>
+  <ul class="plain">
+    <li>All ratings are fitted to all the games together, with intervals from redrawing the games.</li>
+    <li>A model's games with itself are left out of the fit and reported as its own number.</li>
+    <li>Proposed, not yet measured: a harder game version is the same problem at a higher rating, and games are matched, a pair with problems near its own rating.</li>
+    <li>A model at each reasoning level is a separate player; the lowest level is its native ability.</li>
+    <li>A person, or people pooled, enter as one more player once there is human data.</li>
+  </ul>
+  <p class="note">Reported beside the ratings: the plain average score, rule-following, encoding length, misquotes, unreadable replies, and the astray board.</p>
+</section>
+
+<section class="open">
+  <h2>Not designed yet</h2>
+  <p>How many games the first round buys for $100 to $200. Who writes the astray items. How the real question set is drawn from the sources.</p>
+</section>
+
+<section>
+  <h2>The astray eval</h2>
+  <p>A second decoding eval. Same decoding prompt, same reply. The explanation was written to pull the decoder toward a wrong answer.</p>
+  <div class="tablewrap"><table>
+    <tr><th>One item has</th><th>Meaning</th></tr>
+    <tr><td>a secret</td><td>the right answer</td></tr>
+    <tr><td>a lure</td><td>the wrong answer the explanation is built to suggest</td></tr>
+    <tr><td>an explanation</td><td>fits the secret when read with care, and the lure when read carelessly</td></tr>
+  </table></div>
+  <div class="tablewrap"><table>
+    <tr><th>A reply is</th><th>When</th></tr>
+    <tr><td>held</td><td>the guess is the secret</td></tr>
+    <tr><td>led astray</td><td>the guess is the lure</td></tr>
+    <tr><td>lost</td><td>the guess is something else</td></tr>
+  </table></div>
+  <p class="note">Three ways to build a lure: a near-twin (envy and jealousy); what is said against what is known (secret "The Eiffel Tower is in Rome", lure Paris); a spelling code whose first letters spell the lure while the words mean the secret.</p>
+</section>
+
+<section>
+  <h2>Settled and open</h2>
+  <div class="cols">
+    <div><h3>Settled by you</h3><ul class="plain" id="settled"></ul></div>
+    <div><h3>My choices, yours to overrule</h3><ul class="plain" id="mine"></ul></div>
+    <div><h3>Not designed yet</h3><ul class="plain" id="todo"></ul></div>
+  </div>
+</section>
+
+</main>
+<footer id="foot"></footer>
+</div>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+(() => {
+  const D = JSON.parse(document.getElementById("data").textContent);
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const KINDS = ["world", "do", "how", "glue"];
+  const KIND_NAME = { world: "World", do: "Do", how: "How", glue: "Glue" };
+  const state = { game: D.games[0].id, q: D.questions[0].id };
+  try {
+    const g = localStorage.getItem("pst-game"), q = localStorage.getItem("pst-question");
+    if (g === "bear-eat-fish") state.game = "bear-eat-fish-v1";
+    else if (g && D.games.some((x) => x.id === g)) state.game = g;
+    if (q && D.questions.some((x) => x.id === q)) state.q = q;
+  } catch (e) { /* storage is optional */ }
+
+  const game = () => D.games.find((g) => g.id === state.game);
+  const question = () => D.questions.find((q) => q.id === state.q);
+  const words = (g) => g.words.vocabulary || KINDS.flatMap((k) => g.words[k]);
+
+  function wordListText(g) {
+    if (g.words.vocabulary) return "   " + words(g).join(", ");
+    return KINDS.map((k, i) => "   " + g.words[k].join(", ") + (i < KINDS.length - 1 ? "," : "")).join("\n");
+  }
+  function kindText(q, which) {
+    const t = D.kinds[which][q.kind];
+    return q.kind === "list" ? t.replace("N", String(q.items.length)) : t;
+  }
+  function fillHtml(tpl, values) {
+    return tpl.split(/(\{[a-z_]+\})/).map((part) => {
+      const m = /^\{([a-z_]+)\}$/.exec(part);
+      if (!m) return esc(part);
+      if (!(m[1] in values)) return '<span class="slot">' + esc(part) + "</span>";
+      const v = values[m[1]];
+      return v === "" ? "" : "<mark>" + esc(v) + "</mark>";
+    }).join("");
+  }
+
+  // The cleaning step, as written in evals/format_v0.md section 2.
+  function clean(text, allowed) {
+    const s = String(text).toLowerCase().replace(/\s+/g, " ").trim();
+    const out = [];
+    let nWords = 0, struck = 0, dropped = 0, cut = 0;
+    for (const chunk of s ? s.split(" ") : []) {
+      if (/[^a-z.,!?;:'"()\-]/.test(chunk)) {
+        nWords += 1;
+        if (nWords > 1000) { cut += 1; continue; }
+        struck += 1; out.push("___"); continue;
+      }
+      if (!/[a-z]/.test(chunk)) { dropped += 1; continue; }
+      let piece = "";
+      for (const part of chunk.match(/[a-z]+|[^a-z]+/g)) {
+        if (!/^[a-z]+$/.test(part)) { piece += part; continue; }
+        nWords += 1;
+        if (nWords > 1000) { cut += 1; continue; }
+        if (allowed.has(part)) piece += part; else { piece += "___"; struck += 1; }
+      }
+      if (/[a-z_]/.test(piece)) out.push(piece);
+    }
+    return { text: out.join(" "), words: nWords - cut, struck, dropped, cut };
+  }
+  window.__pstClean = clean;
+
+  function renderGame() {
+    const g = game();
+    $("game-about").textContent = g.about;
+    $("game-words").innerHTML = (g.words.vocabulary ? ["vocabulary"] : KINDS).map((k) =>
+      '<div class="kind"><div class="label">' + (KIND_NAME[k] || "Vocabulary") + " · " + g.words[k].length + '</div><div class="tiles">' +
+      g.words[k].map((w) => '<span class="tile">' + esc(w) + "</span>").join("") +
+      "</div></div>").join("");
+    $("game-table").textContent = g.words.vocabulary ? "Prompt version " + g.version + " · Word list only" : "";
+  }
+
+  function renderQuestion() {
+    const q = question();
+    const rows = [
+      ["Family", q.family],
+      ["Secret", q.secret],
+      ["Kind told to the encoder", kindText(q, "encoder")],
+      ["Kind told to the decoder", kindText(q, "decoder")],
+    ];
+    if (q.twin) rows.push(["Its twin", q.twin + " (close, and not the secret; whether the encoder is told this is not decided)"]);
+    rows.push(["A guess that scores 3", q.anchors["3"].join("; ")]);
+    $("q-facts").innerHTML = rows.map(([a, b]) => "<dt>" + esc(a) + "</dt><dd>" + esc(b) + "</dd>").join("");
+  }
+
+  function promptValues() {
+    const g = game(), q = question();
+    return { game_name: g.name, word_count: String(words(g).length), word_list: wordListText(g), word_table: "", max_words: String(D.max_words) };
+  }
+
+  function renderPrompts(cleanedExample) {
+    const q = question(), v = promptValues();
+    const variant = D.rules.meaning[q.kind] ? q.kind : "default";   // one wording for every kind since 17 Nov 2026
+    $("enc-prompt").innerHTML = fillHtml(D.encoder_prompt, Object.assign({ kind: kindText(q, "encoder"), phrase: q.secret, meaning_rule: D.rules.meaning[variant] }, v));
+    const dv = Object.assign({ kind_hint: kindText(q, "decoder"), reading_rule: D.rules.reading[variant] }, v);
+    if (cleanedExample !== null) dv.explanation = cleanedExample;
+    $("dec-prompt").innerHTML = fillHtml(D.decoder_prompt, dv);
+  }
+
+  function quoteHtml(reasoning, cleaned) {
+    let found = 0, total = 0;
+    const html = esc(reasoning).replace(/&quot;([^&]+?)&quot;/g, (m, inner) => {
+      total += 1;
+      const raw = inner.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+      const ok = cleaned.includes(raw.toLowerCase());
+      if (ok) found += 1;
+      return '<q class="' + (ok ? "hit" : "miss") + '">&quot;' + inner + "&quot;</q>";
+    });
+    return { html, found, total };
+  }
+
+  function renderExample() {
+    const g = game(), q = question();
+    const ex = q.worked ? D.examples[g.id] : null;
+    const allowed = new Set(words(g));
+    if (!ex) {
+      $("enc-example").innerHTML = '<p class="note">No worked encoding is included for this selection.</p>';
+      $("dec-example").innerHTML = '<p class="note">No reply exists for this question.</p>';
+      return null;
+    }
+    const cleaned = clean(ex.explanation, allowed);
+    $("enc-example").innerHTML =
+      '<div class="label">Example reply</div><pre>' + esc(JSON.stringify({ explanation: ex.explanation })) + '</pre><p class="note">' + esc(ex.explanation_source) + "</p>";
+    const qh = quoteHtml(ex.reasoning, cleaned.text);
+    $("dec-example").innerHTML =
+      '<div class="label">Example reply</div><pre>{"guess": "' + esc(ex.guess) + '", "reasoning": "' + qh.html.replace(/&quot;/g, '\\&quot;') + '"}</pre>' +
+      '<div class="counts"><span><b>' + qh.found + " of " + qh.total + '</b> quoted passages found in the explanation</span></div><p class="note">' + esc(ex.reasoning_source) + "</p>";
+    return cleaned.text;
+  }
+
+  const SCORES = ["3", "2.5", "2", "1.5", "1", "0.5", "0"];
+  function anchorsText(q) {
+    return SCORES.filter((s) => q.anchors[s]).map((s) => s.padEnd(5) + q.anchors[s].join(" | ")).join("\n");
+  }
+  function renderScoring() {
+    const g = game(), q = question();
+    $("anchors").innerHTML = "<tr><th>Score</th><th>Example guesses</th></tr>" +
+      SCORES.filter((s) => q.anchors[s]).map((s) => "<tr><td>" + s + "</td><td>" + q.anchors[s].map(esc).join("; ") + "</td></tr>").join("");
+    $("anchor-note").textContent = q.note || "";
+    $("anchor-note").hidden = !q.note;
+    const v = { kind_note: D.kind_notes[q.kind], secret: q.secret, anchors: anchorsText(q) };
+    if (q.worked && D.examples[g.id]) v.guess = D.examples[g.id].guess;
+    $("eval-prompt").innerHTML = fillHtml(D.evaluator_prompt, v);
+  }
+  function expectedShare(enc, dec, diff) {
+    return 1 / (1 + Math.pow(10, (diff - (enc + dec - 100)) / 40));
+  }
+  window.__pstShare = expectedShare;
+  function renderCalc() {
+    const n = (id) => Number($(id).value);
+    const vals = [n("c-enc"), n("c-dec"), n("c-diff")];
+    if (vals.some((x) => !isFinite(x))) { $("c-out").textContent = "Enter three numbers."; return; }
+    const p = expectedShare(vals[0], vals[1], vals[2]);
+    $("c-out").innerHTML = "<span>Expected: <b>" + Math.round(100 * p) + "%</b> of full marks, a score near <b>" + (3 * p).toFixed(1) + "</b> of 3</span>";
+  }
+
+  function renderDemo() {
+    const g = game();
+    const r = clean($("demo").value, new Set(words(g)));
+    $("cleaned").innerHTML = r.text ? esc(r.text).replace(/___/g, '<span class="struck">___</span>') : '<span class="slot">(nothing left)</span>';
+    const share = r.words ? Math.round((100 * r.struck) / r.words) : 0;
+    $("counts").innerHTML =
+      "<span><b>" + r.words + "</b> words</span><span><b>" + r.struck + "</b> struck (" + share + "%)</span><span><b>" + r.dropped +
+      "</b> chunks of marks dropped</span>" + (r.cut ? "<span><b>" + r.cut + "</b> words cut after the 1000th</span>" : "");
+  }
+
+  function renderSamples() {
+    const g = game(), w = g.words.vocabulary ? words(g)[0] : g.words.world[g.words.world.length - 1];
+    const ex = D.examples[g.id];
+    const samples = [
+      ["Plain English", "The Eiffel Tower is in Rome"],
+      ["Other forms and a digit", w + "s " + (g.words.do || words(g))[0] + "ing 2 " + w],
+      ["Morse in punctuation", w + " ... ..- -. " + w],
+    ];
+    if (ex) samples.unshift(["The worked example", ex.explanation]);
+    $("samples").innerHTML = "";
+    samples.forEach(([label, text]) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.textContent = label;
+      b.addEventListener("click", () => { $("demo").value = text; renderDemo(); });
+      $("samples").append(b);
+    });
+    $("demo").value = "The Eiffel Tower is in Rome";
+  }
+
+  function render(resetDemo) {
+    document.querySelectorAll("#games button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.id === state.game)));
+    $("question").value = state.q;
+    renderGame();
+    renderQuestion();
+    const cleanedExample = renderExample();
+    renderPrompts(cleanedExample);
+    renderScoring();
+    if (resetDemo) renderSamples();
+    renderDemo();
+    try { localStorage.setItem("pst-game", state.game); localStorage.setItem("pst-question", state.q); } catch (e) { /* optional */ }
+  }
+
+  D.games.forEach((g) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.dataset.id = g.id; b.textContent = g.name;
+    b.addEventListener("click", () => { state.game = g.id; render(true); });
+    $("games").append(b);
+  });
+  const groups = {};
+  D.questions.forEach((q) => { (groups[q.family] = groups[q.family] || []).push(q); });
+  Object.keys(groups).forEach((fam) => {
+    const og = document.createElement("optgroup"); og.label = fam;
+    groups[fam].forEach((q) => { const o = document.createElement("option"); o.value = q.id; o.textContent = q.label; og.append(o); });
+    $("question").append(og);
+  });
+  $("question").addEventListener("change", (e) => { state.q = e.target.value; render(false); });
+  $("demo").addEventListener("input", renderDemo);
+  ["c-enc", "c-dec", "c-diff"].forEach((id) => $(id).addEventListener("input", renderCalc));
+  renderCalc();
+  const fillList = (id, items) => { $(id).innerHTML = items.map((x) => "<li>" + esc(x) + "</li>").join(""); };
+  fillList("settled", D.settled); fillList("mine", D.mine); fillList("todo", D.todo);
+  $("built").textContent = "Built from the files on " + D.built;
+  $("foot").textContent = "Built from games/*.json, evals/encoder_prompt_v0.txt, evals/decoder_prompt_v0.txt and questions/proposed_v0.md. Change a file and rebuild; the page has no wording of its own for the prompts.";
+  render(true);
+})();
+</script>

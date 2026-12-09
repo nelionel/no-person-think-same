@@ -1,0 +1,1571 @@
+{
+ "written_by": "site/tools/copy_kit.mjs",
+ "written_at": "2026-12-01T02:04:19.267Z",
+ "source": "the UST launch kit (the project owner's working folder; not published)",
+ "source_git_commit": "fc868639f2f2ff123becad62f06aff084fe789cc",
+ "files": 164,
+ "bytes": 15411484,
+ "narration": {
+  "lines_without_a_shipped_recording": 88,
+  "recordings_not_shipped_because_the_text_differs": [
+   "shame_bear.ask",
+   "theseus.ask.quiz",
+   "q_threebody.ask",
+   "q_threebody.ask.quiz"
+  ],
+  "audio_files": 206
+ },
+ "withheld": [
+  {
+   "files": "scenes/t_film.html, scenes/t_sound.html, assets/js/t_film.js, assets/js/t_sound.js, assets/thread/film/ (all reconstruction frames and their index), assets/thread/sound/ (all excerpts)",
+   "why": "The song and film material is not shown because the sources are commercial works: audit/08-multimedia/data/rights.csv marks these files exclude. data/thread.js keeps only numbers for the song and the film."
+  },
+  {
+   "files": "assets/thread/image/*.svg (non-script duplicates of the *.svg.js drawings)",
+   "why": "Not loaded by the scene (it uses the .svg.js copies); 7.2 MB."
+  },
+  {
+   "files": "assets/rough-cut/**",
+   "why": "The rough cut needs renders/ (never copied); rights.csv marks parts of it exclude; no scene uses it."
+  },
+  {
+   "files": "data/new_games.js and scenes/climate_all.html",
+   "why": "new_games.js is extracted from the unpublished run folders in the kit's data/runs/."
+  },
+  {
+   "files": "scenes plato, cleopatra, irony, cogito, marie_curie, survivorship, rough-cut and their recordings",
+   "why": "Not used by any evaluation page; their games are readable in evals/explorer.html. Dropped to keep the site small."
+  },
+  {
+   "files": "figures/*.html, assets/svg/, index.html, assets/js/site.js, assets/css/site.css",
+   "why": "The kit's own website draft and fixed-width launch pictures; the site has its own pages."
+  },
+  {
+   "files": "recordings of the request line of shame_bear and q_threebody (and their quiz variants)",
+   "why": "They say \"about bear lifestyles\", which is not in the real prompt; the line's text was corrected, so the browser voice reads it."
+  },
+  {
+   "files": "scenes/t_eci.html, assets/js/t_eci.js, the eci block of data/thread.js",
+   "why": "The comparison of game ratings with outside indices was withdrawn after the audit (audit/11-gpt62-ratings); the scene stated it as a finding."
+  }
+ ],
+ "never_copied": [
+  "/(^|\\/)\\.env/",
+  "/^data\\/voices\\.js$/",
+  "/^data\\/runs\\//",
+  "/^data\\/new_games\\.js$/",
+  "/^assets\\/audio\\/audition\\//",
+  "/^renders\\//",
+  "/^dist\\//",
+  "/^tools\\//",
+  "/(^|\\/)\\.git(\\/|$)/",
+  "/^editor\\.html$/",
+  "/^assets\\/js\\/editor\\.js$/",
+  "/^assets\\/css\\/editor\\.css$/",
+  "/^voices\\.html$/",
+  "/^auditions\\.html$/",
+  "/^sheet\\.html$/",
+  "/rough-cut/",
+  "/^assets\\/thread\\/film\\//",
+  "/^assets\\/thread\\/sound\\//",
+  "/(^|\\/)t_(film|sound)\\.(html|js)$/",
+  "/^site\\//"
+ ],
+ "list": [
+  {
+   "path": "assets/audio/empathy.ask.mp3",
+   "bytes": 129192,
+   "source_sha256": "80e3f301db56cbfd3a108479b51508823ab0f1a0ddfe05fe80dde7e5382237bf",
+   "copy_sha256": "80e3f301db56cbfd3a108479b51508823ab0f1a0ddfe05fe80dde7e5382237bf",
+   "why": "recorded narration: empathy.ask",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/empathy.explain.mp3",
+   "bytes": 172660,
+   "source_sha256": "6f7e914230f68e105a036b6fae8ca780c28f62a91f8e2d14802abcebdfe95d6a",
+   "copy_sha256": "6f7e914230f68e105a036b6fae8ca780c28f62a91f8e2d14802abcebdfe95d6a",
+   "why": "recorded narration: empathy.explain",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/empathy.explains.mp3",
+   "bytes": 44764,
+   "source_sha256": "9fde087c683573a65b0639eab62cca1e1d099d442d3b4c35c43adf6f60793b80",
+   "copy_sha256": "9fde087c683573a65b0639eab62cca1e1d099d442d3b4c35c43adf6f60793b80",
+   "why": "recorded narration: empathy.explains",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/empathy.guess.1.mp3",
+   "bytes": 15089,
+   "source_sha256": "715c656866cfd3a8108581b2052891efbe2ce7907cc862e3bdcdb0d14aac9251",
+   "copy_sha256": "715c656866cfd3a8108581b2052891efbe2ce7907cc862e3bdcdb0d14aac9251",
+   "why": "recorded narration: empathy.guess.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/empathy.guess.2.mp3",
+   "bytes": 15089,
+   "source_sha256": "f2afb46617e737c169b0fe4d728b382d5f03bdb4c73963d2f9304905e8ec20a6",
+   "copy_sha256": "f2afb46617e737c169b0fe4d728b382d5f03bdb4c73963d2f9304905e8ec20a6",
+   "why": "recorded narration: empathy.guess.2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/empathy.guess.3.mp3",
+   "bytes": 15089,
+   "source_sha256": "928af05bcce4adca881b9381c1423ade6d46cb0b6091de0ad2a8c4cb945f6be4",
+   "copy_sha256": "928af05bcce4adca881b9381c1423ade6d46cb0b6091de0ad2a8c4cb945f6be4",
+   "why": "recorded narration: empathy.guess.3",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/empathy.intro.mp3",
+   "bytes": 121251,
+   "source_sha256": "decb6447cd032c96651330d27383a9ded6c46bf79d94090d13cfc79e0be03c73",
+   "copy_sha256": "decb6447cd032c96651330d27383a9ded6c46bf79d94090d13cfc79e0be03c73",
+   "why": "recorded narration: empathy.intro",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/empathy.lead.mp3",
+   "bytes": 51034,
+   "source_sha256": "e7bfaf5d657fcfeeb5ddb66288c637286abc40f57465079ff212553cd8c15eef",
+   "copy_sha256": "e7bfaf5d657fcfeeb5ddb66288c637286abc40f57465079ff212553cd8c15eef",
+   "why": "recorded narration: empathy.lead",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/empathy.outro.mp3",
+   "bytes": 100771,
+   "source_sha256": "3a85a1892b63f84c43e42a0838b46d81cc579bd605d7b8c75de036ff38fe303a",
+   "copy_sha256": "3a85a1892b63f84c43e42a0838b46d81cc579bd605d7b8c75de036ff38fe303a",
+   "why": "recorded narration: empathy.outro",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/empathy.readers.mp3",
+   "bytes": 76529,
+   "source_sha256": "0aa72e402729e81a88b0ea378f5aa3cf627550693b5d53687b5902e9b3836ef8",
+   "copy_sha256": "0aa72e402729e81a88b0ea378f5aa3cf627550693b5d53687b5902e9b3836ef8",
+   "why": "recorded narration: empathy.readers",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/empathy.rule.mp3",
+   "bytes": 61065,
+   "source_sha256": "9d1d12d125aaf8d30630cb14c5f50dcb2fd383a7bc070fea7f13c8840835a2e4",
+   "copy_sha256": "9d1d12d125aaf8d30630cb14c5f50dcb2fd383a7bc070fea7f13c8840835a2e4",
+   "why": "recorded narration: empathy.rule",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/empathy.why.1.mp3",
+   "bytes": 126684,
+   "source_sha256": "db8fa5557e7e3e7e0772639db0aefe7c2c242494fc3bff14ff70bffb64e6ef77",
+   "copy_sha256": "db8fa5557e7e3e7e0772639db0aefe7c2c242494fc3bff14ff70bffb64e6ef77",
+   "why": "recorded narration: empathy.why.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/empathy.why.2.mp3",
+   "bytes": 193140,
+   "source_sha256": "c0c0dc7b8518e124d6e94c44c734062dd76d6495f0282f8f21288c06647a89cb",
+   "copy_sha256": "c0c0dc7b8518e124d6e94c44c734062dd76d6495f0282f8f21288c06647a89cb",
+   "why": "recorded narration: empathy.why.2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/empathy.why.3.mp3",
+   "bytes": 258341,
+   "source_sha256": "15cd205c5eec383260a807f78d5533a96a6160ac5fe7dccb04bb66fd18032782",
+   "copy_sha256": "15cd205c5eec383260a807f78d5533a96a6160ac5fe7dccb04bb66fd18032782",
+   "why": "recorded narration: empathy.why.3",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/judge.match.0.mp3",
+   "bytes": 21358,
+   "source_sha256": "7b34937a908b1ef6a8addbc6e3b073395c82b042cb55bc3cee81847601ebd41e",
+   "copy_sha256": "7b34937a908b1ef6a8addbc6e3b073395c82b042cb55bc3cee81847601ebd41e",
+   "why": "recorded narration: judge.match.0",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/judge.match.1.mp3",
+   "bytes": 23030,
+   "source_sha256": "e7857e7abbff3302292962a2fad9d87f0814701f98599e563963efb01c7c7a36",
+   "copy_sha256": "e7857e7abbff3302292962a2fad9d87f0814701f98599e563963efb01c7c7a36",
+   "why": "recorded narration: judge.match.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/judge.match.2.mp3",
+   "bytes": 24284,
+   "source_sha256": "b1ddb2d396d143879f3d4228b20b3180992913a46568decaeb4e3934a72fb278",
+   "copy_sha256": "b1ddb2d396d143879f3d4228b20b3180992913a46568decaeb4e3934a72fb278",
+   "why": "recorded narration: judge.match.2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/judge.match.3.mp3",
+   "bytes": 23030,
+   "source_sha256": "6b7f2da59a6c025afa7d3053a165ee8badcc9cd3568ffb37e0e586abca4c8a39",
+   "copy_sha256": "6b7f2da59a6c025afa7d3053a165ee8badcc9cd3568ffb37e0e586abca4c8a39",
+   "why": "recorded narration: judge.match.3",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/manifest.js",
+   "bytes": 164931,
+   "source_sha256": "aef28f894273fe8b240007755b8db3f1ad37e47bb3ed0470e01663db0f8adb2e",
+   "copy_sha256": "db6df36153766aff8c7bf6f219e902e5964aca08b451a131fdde663b1254ae8c",
+   "why": "which recordings exist, with word timings (trimmed to the shipped files)",
+   "changes": [
+    "trimmed to shipped audio: 193 entries kept, 116 dropped",
+    "the lines of the removed scenes were taken out"
+   ]
+  },
+  {
+   "path": "assets/audio/paced.js",
+   "bytes": 20162,
+   "source_sha256": "2dd758f5c97c017dbbed58d59f368723667773c4ee6dd8c2e653e5fa4128dbd6",
+   "copy_sha256": "1786dc69385905e6c094b00a50a37fd89542c284945f90e6ae742c6381d585b2",
+   "why": "which paced recordings exist (trimmed to the shipped files)",
+   "changes": [
+    "trimmed to shipped audio: 13 entries kept, 7 dropped",
+    "the lines of the removed scenes were taken out"
+   ]
+  },
+  {
+   "path": "assets/audio/paced/empathy.explain.m4a",
+   "bytes": 177385,
+   "source_sha256": "687fc74493bb4d2587e34b466f8432a3ba6dcae420ed68e5b494d3fadf49c1d9",
+   "copy_sha256": "687fc74493bb4d2587e34b466f8432a3ba6dcae420ed68e5b494d3fadf49c1d9",
+   "why": "recorded narration: empathy.explain (paced)",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/paced/q_curie.explain.m4a",
+   "bytes": 258285,
+   "source_sha256": "870587d40ed0c79c786a50dcf486623d4047772636cc79021bd3f606294d8039",
+   "copy_sha256": "870587d40ed0c79c786a50dcf486623d4047772636cc79021bd3f606294d8039",
+   "why": "recorded narration: q_curie.explain (paced)",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/paced/q_humans.explain.m4a",
+   "bytes": 206326,
+   "source_sha256": "15e7284e195f9702231b2d07371262e33e591f424d7474c88200ea520d5376bf",
+   "copy_sha256": "15e7284e195f9702231b2d07371262e33e591f424d7474c88200ea520d5376bf",
+   "why": "recorded narration: q_humans.explain (paced)",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/paced/q_plato.explain.m4a",
+   "bytes": 410614,
+   "source_sha256": "b27e795090b23ad7a58c8f7d4417ec7e36b4c37e9b9b1a5806a0125631c00ca6",
+   "copy_sha256": "b27e795090b23ad7a58c8f7d4417ec7e36b4c37e9b9b1a5806a0125631c00ca6",
+   "why": "recorded narration: q_plato.explain (paced)",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/paced/q_survivorship.explain.m4a",
+   "bytes": 78232,
+   "source_sha256": "cc79d8afc65c85b426447afbda768233f20e8ef3bfb07f361cc8d18262f65883",
+   "copy_sha256": "cc79d8afc65c85b426447afbda768233f20e8ef3bfb07f361cc8d18262f65883",
+   "why": "recorded narration: q_survivorship.explain (paced)",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/paced/q_threebody.explain.m4a",
+   "bytes": 209886,
+   "source_sha256": "5260fe95a946c4d0a03f6e63c46c9f944affb3b96ff0c6b9c1b888caa0ef1f03",
+   "copy_sha256": "5260fe95a946c4d0a03f6e63c46c9f944affb3b96ff0c6b9c1b888caa0ef1f03",
+   "why": "recorded narration: q_threebody.explain (paced)",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/paced/theseus.explain.m4a",
+   "bytes": 312967,
+   "source_sha256": "96ddf0d96c49a14bb629b2a339415d7fb9860150b8e394a56486cebf35afc268",
+   "copy_sha256": "96ddf0d96c49a14bb629b2a339415d7fb9860150b8e394a56486cebf35afc268",
+   "why": "recorded narration: theseus.explain (paced)",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_curie.ask.mp3",
+   "bytes": 126684,
+   "source_sha256": "439c7e96d929e1f5acddccdaa6471de6349e0653fad20bd808f0153ceec6a272",
+   "copy_sha256": "439c7e96d929e1f5acddccdaa6471de6349e0653fad20bd808f0153ceec6a272",
+   "why": "recorded narration: q_curie.ask",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_curie.ask.quiz.mp3",
+   "bytes": 86978,
+   "source_sha256": "2441a19e995b605104abd9e2a4b2c50f56d370c7228e92f91b54cb95a9bb360b",
+   "copy_sha256": "2441a19e995b605104abd9e2a4b2c50f56d370c7228e92f91b54cb95a9bb360b",
+   "why": "recorded narration: q_curie.ask.quiz",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_curie.explain.mp3",
+   "bytes": 223651,
+   "source_sha256": "6cb51928dcc5c55cdc53bb0cfe2b74258228748a81ae5685e85d4ae0e83729e3",
+   "copy_sha256": "6cb51928dcc5c55cdc53bb0cfe2b74258228748a81ae5685e85d4ae0e83729e3",
+   "why": "recorded narration: q_curie.explain",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_curie.guess.1.mp3",
+   "bytes": 41838,
+   "source_sha256": "fe19ca3226531d36be9c778466d5fe677d8d70bb3dbb373786b9664d7de80293",
+   "copy_sha256": "fe19ca3226531d36be9c778466d5fe677d8d70bb3dbb373786b9664d7de80293",
+   "why": "recorded narration: q_curie.guess.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_curie.guess.2.mp3",
+   "bytes": 130446,
+   "source_sha256": "dd381b339692f645309c12f984351dc1aac0b667053acb942f95429f67cf7152",
+   "copy_sha256": "dd381b339692f645309c12f984351dc1aac0b667053acb942f95429f67cf7152",
+   "why": "recorded narration: q_curie.guess.2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_curie.guess.3.mp3",
+   "bytes": 39331,
+   "source_sha256": "6aec1df6a50a26d2ddd300c9fda7cfbb91f200c0f012c5e87e3d1d39567c9af2",
+   "copy_sha256": "6aec1df6a50a26d2ddd300c9fda7cfbb91f200c0f012c5e87e3d1d39567c9af2",
+   "why": "recorded narration: q_curie.guess.3",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_curie.intro.mp3",
+   "bytes": 70260,
+   "source_sha256": "849af430eaf1448876dedc61918f5a8782b33af7f62470e482ff7f4e6cc08ede",
+   "copy_sha256": "849af430eaf1448876dedc61918f5a8782b33af7f62470e482ff7f4e6cc08ede",
+   "why": "recorded narration: q_curie.intro",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_curie.outro.mp3",
+   "bytes": 109966,
+   "source_sha256": "e4bc2d31cbe7681325a39210f410409b40345288233eaa0fefd25c5be6294120",
+   "copy_sha256": "e4bc2d31cbe7681325a39210f410409b40345288233eaa0fefd25c5be6294120",
+   "why": "recorded narration: q_curie.outro",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_curie.reveal.mp3",
+   "bytes": 66498,
+   "source_sha256": "38076c52daf07d542eea0bf0a7096be2196b095b4305afe60110cf0265638496",
+   "copy_sha256": "38076c52daf07d542eea0bf0a7096be2196b095b4305afe60110cf0265638496",
+   "why": "recorded narration: q_curie.reveal",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_curie.why.1.mp3",
+   "bytes": 213620,
+   "source_sha256": "4a6032ebe44beec865db4e3e561fc29e9351c53acba033ce9da0fe2a14f56cfd",
+   "copy_sha256": "4a6032ebe44beec865db4e3e561fc29e9351c53acba033ce9da0fe2a14f56cfd",
+   "why": "recorded narration: q_curie.why.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_curie.why.2.mp3",
+   "bytes": 129192,
+   "source_sha256": "771f25eb261566ed010a636ebdfeff84ec8de00790f6808e9e8c0f34961a6f8e",
+   "copy_sha256": "771f25eb261566ed010a636ebdfeff84ec8de00790f6808e9e8c0f34961a6f8e",
+   "why": "recorded narration: q_curie.why.2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_curie.why.3.mp3",
+   "bytes": 93247,
+   "source_sha256": "d4fea0b6ba47a9dc8957579fcf7a1036e5186fa9acfe33e1e2c5730457ffd515",
+   "copy_sha256": "d4fea0b6ba47a9dc8957579fcf7a1036e5186fa9acfe33e1e2c5730457ffd515",
+   "why": "recorded narration: q_curie.why.3",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_humans.ask.mp3",
+   "bytes": 177675,
+   "source_sha256": "397a641e2619ea7f361943d979b124f6d1db764f139f2ea3dbdecf26aebf80cb",
+   "copy_sha256": "397a641e2619ea7f361943d979b124f6d1db764f139f2ea3dbdecf26aebf80cb",
+   "why": "recorded narration: q_humans.ask",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_humans.ask.quiz.mp3",
+   "bytes": 84470,
+   "source_sha256": "0a84d940a01c9f3057b13be8544bdce25c1d29561f0c86a5abd368efc8f9fb4c",
+   "copy_sha256": "0a84d940a01c9f3057b13be8544bdce25c1d29561f0c86a5abd368efc8f9fb4c",
+   "why": "recorded narration: q_humans.ask.quiz",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_humans.explain.mp3",
+   "bytes": 185198,
+   "source_sha256": "78ee21a98fac3dc3d4028e199d91cfb58c2062bd398f0c3ce484e1a22125ca66",
+   "copy_sha256": "78ee21a98fac3dc3d4028e199d91cfb58c2062bd398f0c3ce484e1a22125ca66",
+   "why": "recorded narration: q_humans.explain",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_humans.guess.1.mp3",
+   "bytes": 126684,
+   "source_sha256": "e5e7db7c99c5475a06d97bc08e7c7e6f7cf1ad6c17a85e5fcccc3d780a5a12ef",
+   "copy_sha256": "e5e7db7c99c5475a06d97bc08e7c7e6f7cf1ad6c17a85e5fcccc3d780a5a12ef",
+   "why": "recorded narration: q_humans.guess.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_humans.guess.2.mp3",
+   "bytes": 144238,
+   "source_sha256": "ec2fbac50ec4fc94631d49b0890b1fd507c8e610236ff44ad95513a110741d8f",
+   "copy_sha256": "ec2fbac50ec4fc94631d49b0890b1fd507c8e610236ff44ad95513a110741d8f",
+   "why": "recorded narration: q_humans.guess.2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_humans.guess.3.mp3",
+   "bytes": 160957,
+   "source_sha256": "989e6f14a292de05b33d180775bd713bffc86a15efb0a66c82659599b11df91b",
+   "copy_sha256": "989e6f14a292de05b33d180775bd713bffc86a15efb0a66c82659599b11df91b",
+   "why": "recorded narration: q_humans.guess.3",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_humans.intro.mp3",
+   "bytes": 94501,
+   "source_sha256": "58ca5052c2991bfb9c671a4468f1d1fc51af3afc1bbaef8e216d05996d2a3faf",
+   "copy_sha256": "58ca5052c2991bfb9c671a4468f1d1fc51af3afc1bbaef8e216d05996d2a3faf",
+   "why": "recorded narration: q_humans.intro",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_humans.outro.mp3",
+   "bytes": 132954,
+   "source_sha256": "6b820e9297916c83f2446869acb78bfd412b85c932b0df823466f59f4c729cc6",
+   "copy_sha256": "6b820e9297916c83f2446869acb78bfd412b85c932b0df823466f59f4c729cc6",
+   "why": "recorded narration: q_humans.outro",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_humans.reveal.mp3",
+   "bytes": 119997,
+   "source_sha256": "2e8b33dd3515081466bb0b4e710a0482c6371da58e5d9c4eefcb61536cb8aae7",
+   "copy_sha256": "2e8b33dd3515081466bb0b4e710a0482c6371da58e5d9c4eefcb61536cb8aae7",
+   "why": "recorded narration: q_humans.reveal",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_humans.why.1.mp3",
+   "bytes": 182691,
+   "source_sha256": "40b080bc56008db172b5d8f52f15a7cf98c6843759218a76d6dd565c73b6926b",
+   "copy_sha256": "40b080bc56008db172b5d8f52f15a7cf98c6843759218a76d6dd565c73b6926b",
+   "why": "recorded narration: q_humans.why.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_humans.why.2.mp3",
+   "bytes": 118743,
+   "source_sha256": "4bfd62fdf8452ae01d30600f9edd2101f72ef4e5422f1a7287ce45add083d0d8",
+   "copy_sha256": "4bfd62fdf8452ae01d30600f9edd2101f72ef4e5422f1a7287ce45add083d0d8",
+   "why": "recorded narration: q_humans.why.2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_humans.why.3.mp3",
+   "bytes": 107458,
+   "source_sha256": "c0554bfcdaf33f0d64a49fba43b0d7b622d64405d70f270081b00d97a57266ae",
+   "copy_sha256": "c0554bfcdaf33f0d64a49fba43b0d7b622d64405d70f270081b00d97a57266ae",
+   "why": "recorded narration: q_humans.why.3",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_plato.ask.mp3",
+   "bytes": 154687,
+   "source_sha256": "d1ed974599995d392dcdef6fb8f2782adfcde24a2b7724d7673ef15801573cb7",
+   "copy_sha256": "d1ed974599995d392dcdef6fb8f2782adfcde24a2b7724d7673ef15801573cb7",
+   "why": "recorded narration: q_plato.ask",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_plato.ask.quiz.mp3",
+   "bytes": 106204,
+   "source_sha256": "29ef6551e25b05d1064e775a21caa6e016bacf2e16732713513907e2e2feae16",
+   "copy_sha256": "29ef6551e25b05d1064e775a21caa6e016bacf2e16732713513907e2e2feae16",
+   "why": "recorded narration: q_plato.ask.quiz",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_plato.explain.mp3",
+   "bytes": 386237,
+   "source_sha256": "f078b9bf7e11d6e804e336e5694453971a9185260fbffaf1669315179264751d",
+   "copy_sha256": "f078b9bf7e11d6e804e336e5694453971a9185260fbffaf1669315179264751d",
+   "why": "recorded narration: q_plato.explain",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_plato.guess.1.mp3",
+   "bytes": 54795,
+   "source_sha256": "80966ee7aaeb0956451162e05288e440b9bf928c803dd7268497800225fa3e45",
+   "copy_sha256": "80966ee7aaeb0956451162e05288e440b9bf928c803dd7268497800225fa3e45",
+   "why": "recorded narration: q_plato.guess.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_plato.guess.2.mp3",
+   "bytes": 86978,
+   "source_sha256": "8a8640610b1ecaa0088589a8af095bc3818b2720d4d76c97c8264a345718a838",
+   "copy_sha256": "8a8640610b1ecaa0088589a8af095bc3818b2720d4d76c97c8264a345718a838",
+   "why": "recorded narration: q_plato.guess.2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_plato.guess.3.mp3",
+   "bytes": 81545,
+   "source_sha256": "30baab12ed89f00883592679fe742264e6df8012213d2857eca30e0dba91b376",
+   "copy_sha256": "30baab12ed89f00883592679fe742264e6df8012213d2857eca30e0dba91b376",
+   "why": "recorded narration: q_plato.guess.3",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_plato.intro.mp3",
+   "bytes": 62318,
+   "source_sha256": "0b18a3e715e01baf9bbf48f25c67455869c5f754871deea05813eddbc040ec83",
+   "copy_sha256": "0b18a3e715e01baf9bbf48f25c67455869c5f754871deea05813eddbc040ec83",
+   "why": "recorded narration: q_plato.intro",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_plato.outro.mp3",
+   "bytes": 54795,
+   "source_sha256": "33d5d89473186cfc8e3c689087a31b17de381039c34c6eaa447cef99a7ac54a9",
+   "copy_sha256": "33d5d89473186cfc8e3c689087a31b17de381039c34c6eaa447cef99a7ac54a9",
+   "why": "recorded narration: q_plato.outro",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_plato.reveal.mp3",
+   "bytes": 80291,
+   "source_sha256": "810aae42708a56d9f43c6021e3a4f72f756104af3adc2c973bc102dd0c1ca91e",
+   "copy_sha256": "810aae42708a56d9f43c6021e3a4f72f756104af3adc2c973bc102dd0c1ca91e",
+   "why": "recorded narration: q_plato.reveal",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_plato.why.1.mp3",
+   "bytes": 428451,
+   "source_sha256": "fd236e5f297af4b335b39bcd8ab9034822ef0f8a40308f5c9f56dd7e868f4354",
+   "copy_sha256": "fd236e5f297af4b335b39bcd8ab9034822ef0f8a40308f5c9f56dd7e868f4354",
+   "why": "recorded narration: q_plato.why.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_plato.why.2.mp3",
+   "bytes": 159703,
+   "source_sha256": "68b033636f92edffe81345040623812d492e3fb89d6ba5b37ec947ec4a1bd3cc",
+   "copy_sha256": "68b033636f92edffe81345040623812d492e3fb89d6ba5b37ec947ec4a1bd3cc",
+   "why": "recorded narration: q_plato.why.2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_plato.why.3.mp3",
+   "bytes": 130446,
+   "source_sha256": "0ee47d339d11f11c66b2a3e31c7a9d39189270dea85320f296c5ecf0ca221c33",
+   "copy_sha256": "0ee47d339d11f11c66b2a3e31c7a9d39189270dea85320f296c5ecf0ca221c33",
+   "why": "recorded narration: q_plato.why.3",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_survivorship.ask.mp3",
+   "bytes": 131700,
+   "source_sha256": "9cc8d16d223155983e90dff7281dcbfb7c65a1a682b9db58eb83bafacca4b192",
+   "copy_sha256": "9cc8d16d223155983e90dff7281dcbfb7c65a1a682b9db58eb83bafacca4b192",
+   "why": "recorded narration: q_survivorship.ask",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_survivorship.ask.quiz.mp3",
+   "bytes": 100771,
+   "source_sha256": "98e1fa360122e4ac111d816d0f77e7d084f9bc361159ba0b60df91f89d6f080d",
+   "copy_sha256": "98e1fa360122e4ac111d816d0f77e7d084f9bc361159ba0b60df91f89d6f080d",
+   "why": "recorded narration: q_survivorship.ask.quiz",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_survivorship.explain.mp3",
+   "bytes": 72767,
+   "source_sha256": "a813ed0d32a4feddefb30a6fa3b8c30078564cd06f7fbda59d4696a4f631a777",
+   "copy_sha256": "a813ed0d32a4feddefb30a6fa3b8c30078564cd06f7fbda59d4696a4f631a777",
+   "why": "recorded narration: q_survivorship.explain",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_survivorship.guess.1.mp3",
+   "bytes": 29300,
+   "source_sha256": "39e1401095c11e40359b6ee1c95626ca52f18acff1186c2d29fac4bae6415c08",
+   "copy_sha256": "39e1401095c11e40359b6ee1c95626ca52f18acff1186c2d29fac4bae6415c08",
+   "why": "recorded narration: q_survivorship.guess.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_survivorship.guess.2.mp3",
+   "bytes": 26792,
+   "source_sha256": "20be2b2a27fe31bce5fdf96221421cc1670af0358f0b0baf05c59da4a3c841c9",
+   "copy_sha256": "20be2b2a27fe31bce5fdf96221421cc1670af0358f0b0baf05c59da4a3c841c9",
+   "why": "recorded narration: q_survivorship.guess.2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_survivorship.guess.3.mp3",
+   "bytes": 20105,
+   "source_sha256": "97e71a7653a7775b549f0273c22d4b67a401c529d2d60adff5242266ffdcbcfc",
+   "copy_sha256": "97e71a7653a7775b549f0273c22d4b67a401c529d2d60adff5242266ffdcbcfc",
+   "why": "recorded narration: q_survivorship.guess.3",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_survivorship.intro.mp3",
+   "bytes": 33061,
+   "source_sha256": "9260e631dd60656aecee79ffcfbc3693b81585a8b38756ae4edfbb340b09b028",
+   "copy_sha256": "9260e631dd60656aecee79ffcfbc3693b81585a8b38756ae4edfbb340b09b028",
+   "why": "recorded narration: q_survivorship.intro",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_survivorship.outro.mp3",
+   "bytes": 97009,
+   "source_sha256": "68bc4e97c845b6bb11493ffc1e9d3a5d7d8771ce3f0833558628c897c4c2eb55",
+   "copy_sha256": "68bc4e97c845b6bb11493ffc1e9d3a5d7d8771ce3f0833558628c897c4c2eb55",
+   "why": "recorded narration: q_survivorship.outro",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_survivorship.readers.mp3",
+   "bytes": 41838,
+   "source_sha256": "861f157cc019a8833abf4727e42ecff8021d98afdc30b157ede1733b224cc299",
+   "copy_sha256": "861f157cc019a8833abf4727e42ecff8021d98afdc30b157ede1733b224cc299",
+   "why": "recorded narration: q_survivorship.readers",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_survivorship.reveal.mp3",
+   "bytes": 52287,
+   "source_sha256": "50029abb7cfeb2fb50c6ad231cb99b910028733f881f33f6bb6a60ebd030ff23",
+   "copy_sha256": "50029abb7cfeb2fb50c6ad231cb99b910028733f881f33f6bb6a60ebd030ff23",
+   "why": "recorded narration: q_survivorship.reveal",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_survivorship.why.1.mp3",
+   "bytes": 188124,
+   "source_sha256": "419b53f136d718f44df6312fcb1512973849ecc3c518499b859119c148fdf658",
+   "copy_sha256": "419b53f136d718f44df6312fcb1512973849ecc3c518499b859119c148fdf658",
+   "why": "recorded narration: q_survivorship.why.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_survivorship.why.2.mp3",
+   "bytes": 71514,
+   "source_sha256": "bb9e5c46d23d8094e8fe13d640457701386668ad0c685c6b2f3673e061a9cf80",
+   "copy_sha256": "bb9e5c46d23d8094e8fe13d640457701386668ad0c685c6b2f3673e061a9cf80",
+   "why": "recorded narration: q_survivorship.why.2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_survivorship.why.3.mp3",
+   "bytes": 129192,
+   "source_sha256": "8ff38fc88042340dc0d175fd8f3e1afda5812b460a3dd6a506e7623d1d5bf388",
+   "copy_sha256": "8ff38fc88042340dc0d175fd8f3e1afda5812b460a3dd6a506e7623d1d5bf388",
+   "why": "recorded narration: q_survivorship.why.3",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_threebody.explain.mp3",
+   "bytes": 191886,
+   "source_sha256": "74f4d5a7220bd4e4992f9f2e9defda1eb6a0525a1d7a646ce379d3d9c9d6ed9c",
+   "copy_sha256": "74f4d5a7220bd4e4992f9f2e9defda1eb6a0525a1d7a646ce379d3d9c9d6ed9c",
+   "why": "recorded narration: q_threebody.explain",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_threebody.guess.1.mp3",
+   "bytes": 26792,
+   "source_sha256": "7254fde06f148cf057c16c6b7330e37db90d1fe611c955cd120197118031a74c",
+   "copy_sha256": "7254fde06f148cf057c16c6b7330e37db90d1fe611c955cd120197118031a74c",
+   "why": "recorded narration: q_threebody.guess.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_threebody.guess.2.mp3",
+   "bytes": 24284,
+   "source_sha256": "54bef12234bd26d703800655bb634b4a65c8a780fdd3fc91a65790f20c7f9ddb",
+   "copy_sha256": "54bef12234bd26d703800655bb634b4a65c8a780fdd3fc91a65790f20c7f9ddb",
+   "why": "recorded narration: q_threebody.guess.2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_threebody.guess.3.mp3",
+   "bytes": 16343,
+   "source_sha256": "53d3b6cd47bb8531033c25fd26998474c7e409f7353ec335fa893bc6c8cdfa61",
+   "copy_sha256": "53d3b6cd47bb8531033c25fd26998474c7e409f7353ec335fa893bc6c8cdfa61",
+   "why": "recorded narration: q_threebody.guess.3",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_threebody.intro.mp3",
+   "bytes": 153434,
+   "source_sha256": "4f1ec4091a94bebc14cd93fc7cc4772586f661e91cbefa192cbebb267f13d025",
+   "copy_sha256": "4f1ec4091a94bebc14cd93fc7cc4772586f661e91cbefa192cbebb267f13d025",
+   "why": "recorded narration: q_threebody.intro",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_threebody.outro.mp3",
+   "bytes": 98263,
+   "source_sha256": "eb934ef120c92a7db3025849909c9b42e0e447c3d8a8eae0be6ee1a0f0c0a8d8",
+   "copy_sha256": "eb934ef120c92a7db3025849909c9b42e0e447c3d8a8eae0be6ee1a0f0c0a8d8",
+   "why": "recorded narration: q_threebody.outro",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_threebody.reveal.mp3",
+   "bytes": 57303,
+   "source_sha256": "9933cd6280d88c9c2f5084e9b58ba9c2ea7f46854422b4388e748c60b4f6be02",
+   "copy_sha256": "9933cd6280d88c9c2f5084e9b58ba9c2ea7f46854422b4388e748c60b4f6be02",
+   "why": "recorded narration: q_threebody.reveal",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_threebody.why.1.mp3",
+   "bytes": 293032,
+   "source_sha256": "77c60577a89abd245c5a6e5170a30bd98d1b52c5cedecbb788f13cd00b4e759d",
+   "copy_sha256": "77c60577a89abd245c5a6e5170a30bd98d1b52c5cedecbb788f13cd00b4e759d",
+   "why": "recorded narration: q_threebody.why.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_threebody.why.2.mp3",
+   "bytes": 117489,
+   "source_sha256": "25c67fd9ea6e63b0819ed5d747d19a5eeae4711329ea9a5529e106e8d49f2450",
+   "copy_sha256": "25c67fd9ea6e63b0819ed5d747d19a5eeae4711329ea9a5529e106e8d49f2450",
+   "why": "recorded narration: q_threebody.why.2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/q_threebody.why.3.mp3",
+   "bytes": 91994,
+   "source_sha256": "40c8ea071e0b3d90f59d59637483646237f59507d73788704d82bea903c872a7",
+   "copy_sha256": "40c8ea071e0b3d90f59d59637483646237f59507d73788704d82bea903c872a7",
+   "why": "recorded narration: q_threebody.why.3",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/quiz.ask.mp3",
+   "bytes": 54795,
+   "source_sha256": "aa9ec881a0232110ab00525005d9bfbc395f50f71f56dd5ac67804cfa45a79b6",
+   "copy_sha256": "aa9ec881a0232110ab00525005d9bfbc395f50f71f56dd5ac67804cfa45a79b6",
+   "why": "recorded narration: quiz.ask",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/quiz.hidden.mp3",
+   "bytes": 41838,
+   "source_sha256": "23f6e41d64b53e679593a919b26319bf2ad1884c5761e81566c62b3c12725f18",
+   "copy_sha256": "23f6e41d64b53e679593a919b26319bf2ad1884c5761e81566c62b3c12725f18",
+   "why": "recorded narration: quiz.hidden",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/rules.h0.mp3",
+   "bytes": 33061,
+   "source_sha256": "45424edf3316bcd3a27aabe24656813855747e10b4553ce4efaebc976157e59f",
+   "copy_sha256": "45424edf3316bcd3a27aabe24656813855747e10b4553ce4efaebc976157e59f",
+   "why": "recorded narration: rules.h0",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/rules.h1.mp3",
+   "bytes": 93247,
+   "source_sha256": "4fed2c0d58fd06fddee86738e676f0b18e9c2c92b2a3b64540b2b5b821ff6f70",
+   "copy_sha256": "4fed2c0d58fd06fddee86738e676f0b18e9c2c92b2a3b64540b2b5b821ff6f70",
+   "why": "recorded narration: rules.h1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/rules.h2.mp3",
+   "bytes": 20105,
+   "source_sha256": "abe4f582ecc13247d41df49ecfa728b971b8caf580351328d53a320353438e7b",
+   "copy_sha256": "abe4f582ecc13247d41df49ecfa728b971b8caf580351328d53a320353438e7b",
+   "why": "recorded narration: rules.h2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/rules.h7.mp3",
+   "bytes": 94501,
+   "source_sha256": "916cc3b53b53a0f442c0fa2c7f2365b555ac39b8857c859f4c754b7ef0e2fe52",
+   "copy_sha256": "916cc3b53b53a0f442c0fa2c7f2365b555ac39b8857c859f4c754b7ef0e2fe52",
+   "why": "recorded narration: rules.h7",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/rules.h8.mp3",
+   "bytes": 15089,
+   "source_sha256": "eb9ad53ede96a11057b1f52a095786fae5f1d54d083f0b6c6f3df68843ed5f59",
+   "copy_sha256": "eb9ad53ede96a11057b1f52a095786fae5f1d54d083f0b6c6f3df68843ed5f59",
+   "why": "recorded narration: rules.h8",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/rules.h9.mp3",
+   "bytes": 29300,
+   "source_sha256": "993bfed649db12e294430cd243ab3f08c3be03a9c094f06ec9641921f2438e6f",
+   "copy_sha256": "993bfed649db12e294430cd243ab3f08c3be03a9c094f06ec9641921f2438e6f",
+   "why": "recorded narration: rules.h9",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/rules.intro.mp3",
+   "bytes": 486129,
+   "source_sha256": "1b391739c5b6249b46b7a9d5642c777764480d65cf94cd609a8f7c99606c55d5",
+   "copy_sha256": "1b391739c5b6249b46b7a9d5642c777764480d65cf94cd609a8f7c99606c55d5",
+   "why": "recorded narration: rules.intro",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/rules.outro.mp3",
+   "bytes": 31807,
+   "source_sha256": "3b70216180be24534499c3e0edf21f01f554b1600685f28014d8a55139cdef21",
+   "copy_sha256": "3b70216180be24534499c3e0edf21f01f554b1600685f28014d8a55139cdef21",
+   "why": "recorded narration: rules.outro",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/rules.p1.mp3",
+   "bytes": 145910,
+   "source_sha256": "87aadf513c0e52c20a0423f50ae3b37369d76d800c8953fa6f9339e244d65a2b",
+   "copy_sha256": "87aadf513c0e52c20a0423f50ae3b37369d76d800c8953fa6f9339e244d65a2b",
+   "why": "recorded narration: rules.p1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/rules.r1.mp3",
+   "bytes": 149672,
+   "source_sha256": "087b0ec7c37c8d65c904bc7f209f0782d9d79c9cdbaa48b6cbe37aebae5b4bc9",
+   "copy_sha256": "087b0ec7c37c8d65c904bc7f209f0782d9d79c9cdbaa48b6cbe37aebae5b4bc9",
+   "why": "recorded narration: rules.r1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/rules.r3.mp3",
+   "bytes": 121251,
+   "source_sha256": "ed55ebd35da6dfe2a54f891c96a162cbddf9de8e3ce0995a7e5682a1f2df5748",
+   "copy_sha256": "ed55ebd35da6dfe2a54f891c96a162cbddf9de8e3ce0995a7e5682a1f2df5748",
+   "why": "recorded narration: rules.r3",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/rules.r5.mp3",
+   "bytes": 168898,
+   "source_sha256": "b18408dd8cfe5029be0d4f6e1ad81ef097c60ed352672fb1410cf719ddf319fc",
+   "copy_sha256": "b18408dd8cfe5029be0d4f6e1ad81ef097c60ed352672fb1410cf719ddf319fc",
+   "why": "recorded narration: rules.r5",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/rules.r6.mp3",
+   "bytes": 70260,
+   "source_sha256": "afcbda50509c5100e024834a96cc704c57c01530158ed4c167ee1d21f74b9f89",
+   "copy_sha256": "afcbda50509c5100e024834a96cc704c57c01530158ed4c167ee1d21f74b9f89",
+   "why": "recorded narration: rules.r6",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/rules.w1.mp3",
+   "bytes": 136715,
+   "source_sha256": "0eb8dec3810737cd259623ae6a24fb9ae054620e1735d6d064d4c2f9873ef11d",
+   "copy_sha256": "0eb8dec3810737cd259623ae6a24fb9ae054620e1735d6d064d4c2f9873ef11d",
+   "why": "recorded narration: rules.w1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/setup.1.mp3",
+   "bytes": 40585,
+   "source_sha256": "e697e772d2212ad0364b46fcec709dae429ddf2d9bcee341f088a1a3472832e6",
+   "copy_sha256": "e697e772d2212ad0364b46fcec709dae429ddf2d9bcee341f088a1a3472832e6",
+   "why": "recorded narration: setup.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/setup.2.mp3",
+   "bytes": 67752,
+   "source_sha256": "4a0a338ba3f6fce56b264b428f9f8c577ff2c166b5058d467bbe20046eb4058b",
+   "copy_sha256": "4a0a338ba3f6fce56b264b428f9f8c577ff2c166b5058d467bbe20046eb4058b",
+   "why": "recorded narration: setup.2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/setup.3.mp3",
+   "bytes": 66498,
+   "source_sha256": "e206bd2766cfad615a70857da34343b9e10212aa99951a2022c0cc2ec9a95a95",
+   "copy_sha256": "e206bd2766cfad615a70857da34343b9e10212aa99951a2022c0cc2ec9a95a95",
+   "why": "recorded narration: setup.3",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/setup.4.mp3",
+   "bytes": 53541,
+   "source_sha256": "6c6a47f5227ddb9dbea4482cb43bb68dc9d1dc3f621a3b4ec7830c51ee02956d",
+   "copy_sha256": "6c6a47f5227ddb9dbea4482cb43bb68dc9d1dc3f621a3b4ec7830c51ee02956d",
+   "why": "recorded narration: setup.4",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/sfx/knock.wav",
+   "bytes": 22094,
+   "source_sha256": "c75d5b16ad8517df2d0a835fd9a370fd11cf46e56264ef4b456521a5af93f4f9",
+   "copy_sha256": "c75d5b16ad8517df2d0a835fd9a370fd11cf46e56264ef4b456521a5af93f4f9",
+   "why": "sound effect (made from numbers by the kit's tools/make_sfx.mjs)",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/sfx/open.wav",
+   "bytes": 10628,
+   "source_sha256": "0fdbbc37f6f7e86fb73181ab11ea487ffaffbc12e168cb7901c11f994cfca10e",
+   "copy_sha256": "0fdbbc37f6f7e86fb73181ab11ea487ffaffbc12e168cb7901c11f994cfca10e",
+   "why": "sound effect (made from numbers by the kit's tools/make_sfx.mjs)",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/sfx/send.wav",
+   "bytes": 22976,
+   "source_sha256": "606491342c2625ee5823a0aa6234c0d25c498ac9555ec57a1ccc4a105dbfd34f",
+   "copy_sha256": "606491342c2625ee5823a0aa6234c0d25c498ac9555ec57a1ccc4a105dbfd34f",
+   "why": "sound effect (made from numbers by the kit's tools/make_sfx.mjs)",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/sfx/type_a.wav",
+   "bytes": 5336,
+   "source_sha256": "2109080d274889ea4a2de2b2aad9603e94700020ee18f1c7668c9f1675c37000",
+   "copy_sha256": "2109080d274889ea4a2de2b2aad9603e94700020ee18f1c7668c9f1675c37000",
+   "why": "sound effect (made from numbers by the kit's tools/make_sfx.mjs)",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/sfx/type_b.wav",
+   "bytes": 5336,
+   "source_sha256": "4e55e0ebeccb0b6a1fc8193ae4c545c36d0daea51c615c8e47af79fd82e53fc1",
+   "copy_sha256": "4e55e0ebeccb0b6a1fc8193ae4c545c36d0daea51c615c8e47af79fd82e53fc1",
+   "why": "sound effect (made from numbers by the kit's tools/make_sfx.mjs)",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/sfx/type_c.wav",
+   "bytes": 5336,
+   "source_sha256": "7623a0833fc770d4fd201aad2012c9f09c0b14a2070a88737825c97d4d5a0856",
+   "copy_sha256": "7623a0833fc770d4fd201aad2012c9f09c0b14a2070a88737825c97d4d5a0856",
+   "why": "sound effect (made from numbers by the kit's tools/make_sfx.mjs)",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/theseus.ask.mp3",
+   "bytes": 130446,
+   "source_sha256": "b24511271852b15a9dc6bd5d95bd12a96cf93ca3139814a593a5a6a9afa58b7f",
+   "copy_sha256": "b24511271852b15a9dc6bd5d95bd12a96cf93ca3139814a593a5a6a9afa58b7f",
+   "why": "recorded narration: theseus.ask",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/theseus.explain.mp3",
+   "bytes": 270044,
+   "source_sha256": "7fd49de245b480fe25f5049adaff6d505cb8e2d9f4b4b3a9bb6644cc85ac42df",
+   "copy_sha256": "7fd49de245b480fe25f5049adaff6d505cb8e2d9f4b4b3a9bb6644cc85ac42df",
+   "why": "recorded narration: theseus.explain",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/theseus.explains.mp3",
+   "bytes": 43510,
+   "source_sha256": "8b7cfe63953ad2ca5c1cf24028b570ed66b53519e533fbe2ff8fb88257da07ed",
+   "copy_sha256": "8b7cfe63953ad2ca5c1cf24028b570ed66b53519e533fbe2ff8fb88257da07ed",
+   "why": "recorded narration: theseus.explains",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/theseus.guess.1.mp3",
+   "bytes": 26792,
+   "source_sha256": "c6fdcc4a47e2bb4b7e9e718868f3bf1aa8c83fbb735fb68b922c464ec5149fbe",
+   "copy_sha256": "c6fdcc4a47e2bb4b7e9e718868f3bf1aa8c83fbb735fb68b922c464ec5149fbe",
+   "why": "recorded narration: theseus.guess.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/theseus.guess.2.mp3",
+   "bytes": 25538,
+   "source_sha256": "9f2137c448c8c99629c21acbfddd9e72e6029a378e92102738b49fd7a96385ad",
+   "copy_sha256": "9f2137c448c8c99629c21acbfddd9e72e6029a378e92102738b49fd7a96385ad",
+   "why": "recorded narration: theseus.guess.2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/theseus.intro.mp3",
+   "bytes": 191886,
+   "source_sha256": "37b6ce4b2191daefec0ce35bc9ff1ced21474a7cbcfc556c3aaef0f2541ebab9",
+   "copy_sha256": "37b6ce4b2191daefec0ce35bc9ff1ced21474a7cbcfc556c3aaef0f2541ebab9",
+   "why": "recorded narration: theseus.intro",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/theseus.lead.mp3",
+   "bytes": 46018,
+   "source_sha256": "8f6bc2f867ffdc5a10ef0c023c1cfb00cfb373d638f0be486fa616602e293ab5",
+   "copy_sha256": "8f6bc2f867ffdc5a10ef0c023c1cfb00cfb373d638f0be486fa616602e293ab5",
+   "why": "recorded narration: theseus.lead",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/theseus.outro.mp3",
+   "bytes": 94501,
+   "source_sha256": "0fcd76a563789f9af301cd9bd5137d002c704f0566aca52914082f349f91ec91",
+   "copy_sha256": "0fcd76a563789f9af301cd9bd5137d002c704f0566aca52914082f349f91ec91",
+   "why": "recorded narration: theseus.outro",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/theseus.readers.mp3",
+   "bytes": 61065,
+   "source_sha256": "a06b9b0647f57d7d01dd6ccc42dd3c5259a38aec4eb784edfc401aa009a2e982",
+   "copy_sha256": "a06b9b0647f57d7d01dd6ccc42dd3c5259a38aec4eb784edfc401aa009a2e982",
+   "why": "recorded narration: theseus.readers",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/theseus.reveal.mp3",
+   "bytes": 52287,
+   "source_sha256": "4e70c04236e05b0266435350522030ad5205c6ebcdd57345d90d41242b5a97de",
+   "copy_sha256": "4e70c04236e05b0266435350522030ad5205c6ebcdd57345d90d41242b5a97de",
+   "why": "recorded narration: theseus.reveal",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/theseus.rule.mp3",
+   "bytes": 72767,
+   "source_sha256": "fc1c19ebeea3c68508a46c064ee7bc75ea6cc824ad825e0e0fdb328a4e694b51",
+   "copy_sha256": "fc1c19ebeea3c68508a46c064ee7bc75ea6cc824ad825e0e0fdb328a4e694b51",
+   "why": "recorded narration: theseus.rule",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/theseus.verdict.1.mp3",
+   "bytes": 44764,
+   "source_sha256": "1b9ca2cd04bda7f887e704ec7ed05aaca634eae6205dd9d969c34dfcec886908",
+   "copy_sha256": "1b9ca2cd04bda7f887e704ec7ed05aaca634eae6205dd9d969c34dfcec886908",
+   "why": "recorded narration: theseus.verdict.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/theseus.verdict.2.mp3",
+   "bytes": 46018,
+   "source_sha256": "2634de99c8c5ae67f56ac14144b342f7fd6e3ebb3f7fcb0b917e307837562a23",
+   "copy_sha256": "2634de99c8c5ae67f56ac14144b342f7fd6e3ebb3f7fcb0b917e307837562a23",
+   "why": "recorded narration: theseus.verdict.2",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/theseus.why.1.mp3",
+   "bytes": 597724,
+   "source_sha256": "45ccca42b6754db494c05503d757e24e1ab1272d7fb9bd8d48408fe7cc05b0b4",
+   "copy_sha256": "45ccca42b6754db494c05503d757e24e1ab1272d7fb9bd8d48408fe7cc05b0b4",
+   "why": "recorded narration: theseus.why.1",
+   "changes": []
+  },
+  {
+   "path": "assets/audio/theseus.why.2.mp3",
+   "bytes": 415912,
+   "source_sha256": "d817a00e14f2a3797e6bdc14afe8f51cfe0698eba22a6c9137116ee4481064a1",
+   "copy_sha256": "d817a00e14f2a3797e6bdc14afe8f51cfe0698eba22a6c9137116ee4481064a1",
+   "why": "recorded narration: theseus.why.2",
+   "changes": []
+  },
+  {
+   "path": "assets/css/avatar.css",
+   "bytes": 12040,
+   "source_sha256": "724a079d04308900bb3d6f0202c62fc8e78e3f461992ac2ed55fa5b575a548c2",
+   "copy_sha256": "724a079d04308900bb3d6f0202c62fc8e78e3f461992ac2ed55fa5b575a548c2",
+   "why": "scene styles",
+   "changes": []
+  },
+  {
+   "path": "assets/css/chat.css",
+   "bytes": 7578,
+   "source_sha256": "e6415686567667dc486ebee7b222d861a621b0f714cf2c7ed1e51476657690d0",
+   "copy_sha256": "e6415686567667dc486ebee7b222d861a621b0f714cf2c7ed1e51476657690d0",
+   "why": "scene styles",
+   "changes": []
+  },
+  {
+   "path": "assets/css/figure.css",
+   "bytes": 1603,
+   "source_sha256": "5bb42bc8b863108ea3cfb9430061375e5fc1a15a1a853c5ae45eca10ffcd122b",
+   "copy_sha256": "5bb42bc8b863108ea3cfb9430061375e5fc1a15a1a853c5ae45eca10ffcd122b",
+   "why": "scene styles",
+   "changes": []
+  },
+  {
+   "path": "assets/css/stage.css",
+   "bytes": 64586,
+   "source_sha256": "f4750a5adb018d00403d3b6ff71d402a177f7c95d774d552e1c5dbec72926317",
+   "copy_sha256": "165fbdf520fadc418e814ab7fcde505d1d804a8aa74fb4da62d2630b7e6e1dbe",
+   "why": "scene styles",
+   "changes": [
+    "appended rules for the player on narrow screens"
+   ]
+  },
+  {
+   "path": "assets/css/thread.css",
+   "bytes": 27799,
+   "source_sha256": "a82ab0e496bb0a8a30507300b5785a2c1838a391ece77bf66d3fed406ae71af1",
+   "copy_sha256": "a82ab0e496bb0a8a30507300b5785a2c1838a391ece77bf66d3fed406ae71af1",
+   "why": "scene styles",
+   "changes": []
+  },
+  {
+   "path": "assets/css/tokens.css",
+   "bytes": 1837,
+   "source_sha256": "3457687fdec85f0fd306c9257f9eeeadeab40d2d2fc935e561a03093bb173eb7",
+   "copy_sha256": "3457687fdec85f0fd306c9257f9eeeadeab40d2d2fc935e561a03093bb173eb7",
+   "why": "scene styles",
+   "changes": []
+  },
+  {
+   "path": "assets/js/avatars.js",
+   "bytes": 35020,
+   "source_sha256": "fe95c0912b7a52a28f673226ef445ed66f808024f0d0f739efd4044ee35c9ae6",
+   "copy_sha256": "3ad3a47dd8c1a87078e554e1abf7d47ff1f708573648b6daefd75780db35e7a9",
+   "why": "scene code",
+   "changes": [
+    "glasses bridge width clamped at 0 (removes a console error for Grok; same drawing)"
+   ]
+  },
+  {
+   "path": "assets/js/chat.js",
+   "bytes": 18564,
+   "source_sha256": "89f0d9d0131630b8473e81c5070a9187910755995c0ba0e85e10493e1cbf611d",
+   "copy_sha256": "89f0d9d0131630b8473e81c5070a9187910755995c0ba0e85e10493e1cbf611d",
+   "why": "scene code",
+   "changes": []
+  },
+  {
+   "path": "assets/js/figures.js",
+   "bytes": 4578,
+   "source_sha256": "329ca97c4a90baad2133cb2da2cdc757c34c8fa029b7b59add0f64df2c23fc73",
+   "copy_sha256": "329ca97c4a90baad2133cb2da2cdc757c34c8fa029b7b59add0f64df2c23fc73",
+   "why": "scene code",
+   "changes": []
+  },
+  {
+   "path": "assets/js/narrator.js",
+   "bytes": 16257,
+   "source_sha256": "1e25c3c9ff14ec998f8bd0e9db8040deb9911f174c438c15b51ff61056af513e",
+   "copy_sha256": "1e25c3c9ff14ec998f8bd0e9db8040deb9911f174c438c15b51ff61056af513e",
+   "why": "scene code",
+   "changes": []
+  },
+  {
+   "path": "assets/js/rules.js",
+   "bytes": 22353,
+   "source_sha256": "e491e9376425fc6f2b60c296bd92d420cdb864f8ce5befa515224546d033fa3b",
+   "copy_sha256": "e491e9376425fc6f2b60c296bd92d420cdb864f8ce5befa515224546d033fa3b",
+   "why": "scene code",
+   "changes": []
+  },
+  {
+   "path": "assets/js/scenes.js",
+   "bytes": 95152,
+   "source_sha256": "7f40d7d435830b6d19b06738904b99cd3470f4cf39b6d077602075e97eea5d22",
+   "copy_sha256": "ad51e12f26a7717ca0fc46b07c0c1b54b30e2bfb1ef2b10e7902e4c7e675dfd8",
+   "why": "scene code",
+   "changes": [
+    "The captions of the three steps can be given by the game's copy (a live game may be played by a person)."
+   ]
+  },
+  {
+   "path": "assets/js/sprites.traced.js",
+   "bytes": 5295,
+   "source_sha256": "e017fa17a9bdc015c9bbc28a18d7fcb831cb29161a132d9ede5cbe4ad149d5cb",
+   "copy_sha256": "e017fa17a9bdc015c9bbc28a18d7fcb831cb29161a132d9ede5cbe4ad149d5cb",
+   "why": "scene code",
+   "changes": []
+  },
+  {
+   "path": "assets/js/t_erase.js",
+   "bytes": 9271,
+   "source_sha256": "88baf9efc72f1675d787c24b3b2ac4ce843ce57330a85d6d86c40840ed1c0bc7",
+   "copy_sha256": "3f85438120a8b6e5b400cb0269fa2052c3cf9e3daba0f9b405230d26057ae73f",
+   "why": "scene code",
+   "changes": [
+    "two shots instead of three: the statements panel on a 0-100% scale; the unscored drawings are gone"
+   ]
+  },
+  {
+   "path": "assets/js/t_kimi.js",
+   "bytes": 9551,
+   "source_sha256": "20780a3884475e74d73fa13d675cd8e814c8ced5504979c268777d1e5bbac667",
+   "copy_sha256": "20780a3884475e74d73fa13d675cd8e814c8ced5504979c268777d1e5bbac667",
+   "why": "scene code",
+   "changes": []
+  },
+  {
+   "path": "assets/js/thread.js",
+   "bytes": 7746,
+   "source_sha256": "f9948a8a81689ccbdeb79b282a36a9ace3457ca3108e6a745b3941a1ab1040c5",
+   "copy_sha256": "f9948a8a81689ccbdeb79b282a36a9ace3457ca3108e6a745b3941a1ab1040c5",
+   "why": "scene code",
+   "changes": []
+  },
+  {
+   "path": "assets/js/timeline.js",
+   "bytes": 24487,
+   "source_sha256": "6327cb24b899ef29ff28cce8d776ee8d456d6d7bfa75f133115ed5450c87898a",
+   "copy_sha256": "6327cb24b899ef29ff28cce8d776ee8d456d6d7bfa75f133115ed5450c87898a",
+   "why": "scene code",
+   "changes": []
+  },
+  {
+   "path": "data/edit.js",
+   "bytes": 6616,
+   "source_sha256": "6f7869a6385b80b5d6d7876ee911d3eb22f8f2b41de5df95ecc8d34bf50fe437",
+   "copy_sha256": "6f7869a6385b80b5d6d7876ee911d3eb22f8f2b41de5df95ecc8d34bf50fe437",
+   "why": "scene data",
+   "changes": []
+  },
+  {
+   "path": "data/examples.js",
+   "bytes": 1826,
+   "source_sha256": "defb02cceca8390ec6edef7a3b95f382932442ede78bfa7d5f12f01255afa945",
+   "copy_sha256": "691a2037036fd735dce3e8f9df3bb83d0d2107791612de31c85fed2db98ffc86",
+   "why": "scene data",
+   "changes": [
+    "local paths removed",
+    "provider response ids replaced by the first 20 hex digits of their sha256"
+   ]
+  },
+  {
+   "path": "data/games.js",
+   "bytes": 382802,
+   "source_sha256": "e21a90d46231d2d0b353ac51e4aa281baa2555dee4ae747af44d862405258e07",
+   "copy_sha256": "db028d6bbcac8cc3fff1aa320984a8edd8646bac22ac8703c67dbe3da23bf2eb",
+   "why": "scene data",
+   "changes": [
+    "local paths removed",
+    "provider response ids replaced by the first 20 hex digits of their sha256"
+   ]
+  },
+  {
+   "path": "data/launch_games.js",
+   "bytes": 104787,
+   "source_sha256": "2693d57f0128d46ea86ebeacac24a333a19fcd2d64ec802fa1771937831fc0e3",
+   "copy_sha256": "819678e0f1ee657315e7e12142394a3370583d3c4bab7841b2f2d12246bab093",
+   "why": "scene data",
+   "changes": [
+    "local paths removed",
+    "provider response ids replaced by the first 20 hex digits of their sha256"
+   ]
+  },
+  {
+   "path": "data/narration.js",
+   "bytes": 52614,
+   "source_sha256": "f522dbf506020e9373356f7619d4b8a35800ea71bef6178dd651d9fc10c8c877",
+   "copy_sha256": "1af148b4c774194f00b55bf9454526d4911c112d736433299590960466d49479",
+   "why": "scene data",
+   "changes": [
+    "ElevenLabs voice ids blanked",
+    "\"about bear lifestyles\" removed from 4 request lines (the prompts are titled \"a word game\")",
+    "t_image captions n7 and outro corrected",
+    "song and film thread scenes removed",
+    "A game played live on the site can bring its own title card and narrator's lines (UST_LIVE_COPY, UST_NARRATION.rebuild), and its own captions for the three steps. The copy of the withdrawn scene t_eci was removed.",
+    "the erasure scene speaks of the 18 statement messages only and has no picture shot; the picture scene's lines are gone"
+   ]
+  },
+  {
+   "path": "data/short_games.js",
+   "bytes": 52727,
+   "source_sha256": "0cd67348497ead84dbf40a07957e999bb5b5cb0fb137e5ac5b9cdbf6199ee11f",
+   "copy_sha256": "d2e5e36d4b54b097d238fda70719babc8bc2440f73b6a6b413c85e9acb9aa8d2",
+   "why": "scene data",
+   "changes": [
+    "local paths removed",
+    "provider response ids replaced by the first 20 hex digits of their sha256"
+   ]
+  },
+  {
+   "path": "data/thread.js",
+   "bytes": 179317,
+   "source_sha256": "b6604a535533295380ba13459da0831d1ac866c8cd073eb32077d03f153d9d6b",
+   "copy_sha256": "59ffe64f862bcce81a929755266a941f96af2bb6eaf450f8ee9ae7789b7c4924",
+   "why": "scene data",
+   "changes": [
+    "local paths removed",
+    "song and film reduced to numbers; Storm credit corrected; 9 entries changed",
+    "The numbers of the withdrawn scene t_eci (ratings against outside indices) were removed.",
+    "the erasure panel holds the statement readings of data/studies/erasure; the picture, song and film blocks are gone"
+   ]
+  },
+  {
+   "path": "scenes/empathy.html",
+   "bytes": 1884,
+   "source_sha256": "25ebbe21f53613d4fd70db462127cda686929d5406be2141868a69318f1e013c",
+   "copy_sha256": "dcd4fd9d16380ace4f6cd975862da3e113349bfd93fd418ff83684490fd1bc6c",
+   "why": "scene page",
+   "changes": [
+    "Loads assets/css/embed.css."
+   ]
+  },
+  {
+   "path": "scenes/game.html",
+   "bytes": 3094,
+   "source_sha256": "7669cbafaf00c0ea15f6b048c27936cf389d64f9e995d04c72792f9382d28079",
+   "copy_sha256": "7566d66fa9dbce3e04ef910fa1e576b1077e94511a050b8835abdee6b815e3b5",
+   "why": "scene page",
+   "changes": [
+    "Loads assets/css/embed.css."
+   ]
+  },
+  {
+   "path": "scenes/q_curie.html",
+   "bytes": 1884,
+   "source_sha256": "468898411acbb4e508fa23667b77c5583c2a67756b4b8604fdddf100571670c8",
+   "copy_sha256": "648ac70203061e45c0fc370ad5cef2845ec506ca4819bf0ca28544f5dc723816",
+   "why": "scene page",
+   "changes": [
+    "Loads assets/css/embed.css."
+   ]
+  },
+  {
+   "path": "scenes/q_humans.html",
+   "bytes": 1886,
+   "source_sha256": "54bb8abbdb7cb4dbd4700a03b52e2fae18acb0d6a1ada7e1a081bad0292497e3",
+   "copy_sha256": "00dffd3b1e75346746d349d2c3fbb57c02d26e516f70f942a39b4ac6bd62f17e",
+   "why": "scene page",
+   "changes": [
+    "Loads assets/css/embed.css."
+   ]
+  },
+  {
+   "path": "scenes/q_plato.html",
+   "bytes": 1884,
+   "source_sha256": "76c8ae8c4bf854d8883a83a1136e74e2ce3361c24d14164c6c813cf38a5f1a8f",
+   "copy_sha256": "50f77f02aa9f8eadda70f1082809660dacaf76bb914334c517582ec9e6ca71f1",
+   "why": "scene page",
+   "changes": [
+    "Loads assets/css/embed.css."
+   ]
+  },
+  {
+   "path": "scenes/q_survivorship.html",
+   "bytes": 1898,
+   "source_sha256": "7e86127bc680c59cfa4fcf02881682f4f23cc91c882dd01bc4cba570a20f019f",
+   "copy_sha256": "738cfafe3eb881c0a930cdbe113627e27206c20c324aad58cb1fd220f6bf9bb9",
+   "why": "scene page",
+   "changes": [
+    "Loads assets/css/embed.css."
+   ]
+  },
+  {
+   "path": "scenes/q_threebody.html",
+   "bytes": 1892,
+   "source_sha256": "e1e4c49b5060a4da3a5b7e93d9b11b38bcc442fb0e9cef0ba892a8731e4ecc27",
+   "copy_sha256": "3168e5efc0e57c3614b9fabc29376392c462ee62c259d8a3132b2b6f1e8f7a08",
+   "why": "scene page",
+   "changes": [
+    "Loads assets/css/embed.css."
+   ]
+  },
+  {
+   "path": "scenes/rules.html",
+   "bytes": 2096,
+   "source_sha256": "c26ab27064ff3cedbadc35856a906962f9f0cd0ae578dd4a5d02d5293e7605fa",
+   "copy_sha256": "0b7f4b9a32dcbd0c8df4540f8e5e973c960fbe679f742856f99085c326520241",
+   "why": "scene page",
+   "changes": [
+    "Loads assets/css/embed.css."
+   ]
+  },
+  {
+   "path": "scenes/t_erase.html",
+   "bytes": 2093,
+   "source_sha256": "3969d696be139960e3d1b378c91706ce8b4c3463ba2785a82c6a738c6c7085db",
+   "copy_sha256": "2b95aef87eb1df2de8da5741cb5091e17fd6cdc65c7a2fe043b68f8c131d41c4",
+   "why": "scene page",
+   "changes": [
+    "Loads assets/css/embed.css."
+   ]
+  },
+  {
+   "path": "scenes/t_kimi.html",
+   "bytes": 2081,
+   "source_sha256": "074ccdae3bae7e5c0371d0dda0959e2811b767ef8f425aab9039444bd57d22e6",
+   "copy_sha256": "19b5fd9eed60eaf2b2d1e78c5e73c8f3fa81d5a84c863b831e08af58c21042a7",
+   "why": "scene page",
+   "changes": [
+    "Loads assets/css/embed.css."
+   ]
+  },
+  {
+   "path": "data/new_games.js",
+   "bytes": 230,
+   "source_sha256": null,
+   "copy_sha256": "d8d23b4b5a062a3ae03cbd7238692dc6d52fefcb4fea20e08e3d2f080445e094",
+   "why": "stub written by the site, not copied",
+   "changes": [
+    "stub: the kit file is withheld"
+   ]
+  },
+  {
+   "path": "scenes/live.html",
+   "bytes": 3527,
+   "source_sha256": null,
+   "copy_sha256": "cb3e31460fa138b0097c48ed906cf741bd20cf952a43b6ce21544f2964232739",
+   "why": "New: shows a game that was just played on the site with the kit's own scene.",
+   "changes": [
+    "not in the launch kit: written for the site"
+   ]
+  },
+  {
+   "path": "assets/css/embed.css",
+   "bytes": 502,
+   "source_sha256": null,
+   "copy_sha256": "188733392cd99c70559deeb487f57278512c1d83ef28cd9d2472c7d259547886",
+   "why": "New: the control bar as the site shows it (play, slider, time, sound).",
+   "changes": [
+    "not in the launch kit: written for the site"
+   ]
+  }
+ ],
+ "changed_after_copy": "2026-11-30: live games on the kit stage, a simpler control bar, the withdrawn scene removed (see each file's \"changes\")",
+ "removed_after_copy": {
+  "why": "Scenes the website does not link (six recorded games and the picture study) were taken out with their narration and drawings, and so were the unscored drawings of the erasure scene; the page shows ten recorded scenes.",
+  "files": [
+   "assets/audio/dilemma.ask.mp3",
+   "assets/audio/dilemma.explain.mp3",
+   "assets/audio/dilemma.explains.mp3",
+   "assets/audio/dilemma.guess.1.mp3",
+   "assets/audio/dilemma.guess.2.mp3",
+   "assets/audio/dilemma.intro.mp3",
+   "assets/audio/dilemma.lead.mp3",
+   "assets/audio/dilemma.outro.mp3",
+   "assets/audio/dilemma.readers.mp3",
+   "assets/audio/dilemma.rule.mp3",
+   "assets/audio/dilemma.verdict.1.mp3",
+   "assets/audio/dilemma.verdict.2.mp3",
+   "assets/audio/dilemma.why.1.mp3",
+   "assets/audio/dilemma.why.2.mp3",
+   "assets/audio/paced/dilemma.explain.m4a",
+   "assets/audio/paced/q_envy5.explain.m4a",
+   "assets/audio/paced/q_evaluation.explain.m4a",
+   "assets/audio/paced/q_precision.explain.m4a",
+   "assets/audio/paced/shame_bear.explain.m4a",
+   "assets/audio/paced/shame_brainrot.explain.m4a",
+   "assets/audio/q_envy5.ask.mp3",
+   "assets/audio/q_envy5.ask.quiz.mp3",
+   "assets/audio/q_envy5.explain.mp3",
+   "assets/audio/q_envy5.guess.1.mp3",
+   "assets/audio/q_envy5.guess.2.mp3",
+   "assets/audio/q_envy5.guess.3.mp3",
+   "assets/audio/q_envy5.intro.mp3",
+   "assets/audio/q_envy5.outro.mp3",
+   "assets/audio/q_envy5.reveal.mp3",
+   "assets/audio/q_envy5.why.1.mp3",
+   "assets/audio/q_envy5.why.2.mp3",
+   "assets/audio/q_envy5.why.3.mp3",
+   "assets/audio/q_evaluation.ask.mp3",
+   "assets/audio/q_evaluation.ask.quiz.mp3",
+   "assets/audio/q_evaluation.explain.mp3",
+   "assets/audio/q_evaluation.guess.1.mp3",
+   "assets/audio/q_evaluation.guess.2.mp3",
+   "assets/audio/q_evaluation.guess.3.mp3",
+   "assets/audio/q_evaluation.intro.mp3",
+   "assets/audio/q_evaluation.outro.mp3",
+   "assets/audio/q_evaluation.reveal.mp3",
+   "assets/audio/q_evaluation.why.1.mp3",
+   "assets/audio/q_evaluation.why.2.mp3",
+   "assets/audio/q_evaluation.why.3.mp3",
+   "assets/audio/q_precision.ask.mp3",
+   "assets/audio/q_precision.ask.quiz.mp3",
+   "assets/audio/q_precision.explain.mp3",
+   "assets/audio/q_precision.explains.mp3",
+   "assets/audio/q_precision.guess.1.mp3",
+   "assets/audio/q_precision.guess.2.mp3",
+   "assets/audio/q_precision.guess.3.mp3",
+   "assets/audio/q_precision.intro.mp3",
+   "assets/audio/q_precision.lead.mp3",
+   "assets/audio/q_precision.outro.mp3",
+   "assets/audio/q_precision.readers.mp3",
+   "assets/audio/q_precision.reveal.mp3",
+   "assets/audio/q_precision.rule.mp3",
+   "assets/audio/q_precision.why.1.mp3",
+   "assets/audio/q_precision.why.2.mp3",
+   "assets/audio/q_precision.why.3.mp3",
+   "assets/audio/shame_bear.explain.mp3",
+   "assets/audio/shame_bear.explains.mp3",
+   "assets/audio/shame_bear.guess.1.mp3",
+   "assets/audio/shame_bear.guess.2.mp3",
+   "assets/audio/shame_bear.intro.mp3",
+   "assets/audio/shame_bear.lead.mp3",
+   "assets/audio/shame_bear.outro.mp3",
+   "assets/audio/shame_bear.readers.mp3",
+   "assets/audio/shame_bear.rule.mp3",
+   "assets/audio/shame_bear.verdict.1.mp3",
+   "assets/audio/shame_bear.verdict.2.mp3",
+   "assets/audio/shame_bear.why.1.mp3",
+   "assets/audio/shame_bear.why.2.mp3",
+   "assets/audio/shame_brainrot.ask.mp3",
+   "assets/audio/shame_brainrot.explain.mp3",
+   "assets/audio/shame_brainrot.explains.mp3",
+   "assets/audio/shame_brainrot.guess.1.mp3",
+   "assets/audio/shame_brainrot.guess.2.mp3",
+   "assets/audio/shame_brainrot.intro.mp3",
+   "assets/audio/shame_brainrot.lead.mp3",
+   "assets/audio/shame_brainrot.outro.mp3",
+   "assets/audio/shame_brainrot.readers.mp3",
+   "assets/audio/shame_brainrot.rule.mp3",
+   "assets/audio/shame_brainrot.verdict.1.mp3",
+   "assets/audio/shame_brainrot.verdict.2.mp3",
+   "assets/audio/shame_brainrot.why.1.mp3",
+   "assets/audio/shame_brainrot.why.2.mp3",
+   "assets/js/t_image.js",
+   "assets/thread/erase/astra-000.jpg",
+   "assets/thread/erase/astra-010.jpg",
+   "assets/thread/erase/astra-020.jpg",
+   "assets/thread/erase/astra-030.jpg",
+   "assets/thread/erase/astra-040.jpg",
+   "assets/thread/erase/astra-050.jpg",
+   "assets/thread/erase/astra-060.jpg",
+   "assets/thread/erase/astra-070.jpg",
+   "assets/thread/erase/astra-080.jpg",
+   "assets/thread/erase/astra-090.jpg",
+   "assets/thread/erase/astra-100.jpg",
+   "assets/thread/image/astra.svg.js",
+   "assets/thread/image/fable.svg.js",
+   "assets/thread/image/luna.svg.js",
+   "assets/thread/image/opus.svg.js",
+   "assets/thread/image/sol.svg.js",
+   "assets/thread/image/source.png",
+   "assets/thread/image/terra.svg.js",
+   "scenes/dilemma.html",
+   "scenes/q_envy5.html",
+   "scenes/q_evaluation.html",
+   "scenes/q_precision.html",
+   "scenes/shame_bear.html",
+   "scenes/shame_brainrot.html",
+   "scenes/t_image.html"
+  ]
+ }
+}

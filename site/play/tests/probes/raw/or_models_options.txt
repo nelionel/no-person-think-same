@@ -1,0 +1,15 @@
+HTTP/2 204 
+date: Tue, 01 Dec 2026 01:56:38 GMT
+access-control-allow-origin: *
+vary: Access-Control-Request-Headers
+access-control-allow-headers: Authorization,User-Agent,X-Api-Key,X-CSRF-Token,X-Requested-With,Accept,Accept-Version,Content-Length,Content-Encoding,Content-MD5,Content-Type,Date,X-Api-Version,HTTP-Referer,X-Windowai-Title,X-Openrouter-Title,X-Title,X-Openrouter-Categories,X-Openrouter-App-Visibility,X-Session-Id,X-Openrouter-Trace,X-Stainless-Lang,X-Stainless-Package-Version,X-Stainless-OS,X-Stainless-Arch,X-Stainless-Runtime,X-Stainless-Runtime-Version,X-Stainless-Retry-Count,X-Stainless-Timeout,X-Stainless-Helper-Method,Protection-Key,Idempotency-Key,Payment-Authorization,PAYMENT-SIGNATURE,traceparent,tracestate,b3
+access-control-allow-methods: GET,OPTIONS,PATCH,DELETE,POST,PUT
+access-control-expose-headers: WWW-Authenticate,PAYMENT-REQUIRED,Payment-Receipt,PAYMENT-RESPONSE,Location,X-Generation-Id,x-openrouter-error-origin,x-openrouter-error-tool,X-Provider-Name,request-id,x-openrouter-subscription-passthrough,anthropic-ratelimit-unified-status,Retry-After,cf-ray
+set-cookie: __cf_bm=uVdrux.QM6ED1iW0aBCX98YhUHMFyv9tTAI9i680fvA-1796090197.6985097-1.0.1.1-VeCdtOESx6n4yv7VHMrtH8KSdbAM8CFvSF3Zc.1DS1fk6hMzDYaL85GnM51qMieuxvZwSNYC2yvNsc6Ggi5oI_gqWaGez3tEjE6WKAnID1AyQxjsNVskISJSJUXUH5.C; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=openrouter.ai; Expires=Tue, 01 Dec 2026 02:26:38 GMT
+permissions-policy: payment=(self "https://checkout.stripe.com" "https://connect-js.stripe.com" "https://js.stripe.com" "https://*.js.stripe.com" "https://hooks.stripe.com")
+referrer-policy: no-referrer, strict-origin-when-cross-origin
+x-content-type-options: nosniff
+server: cloudflare
+cf-ray: a62e79f79c32c574-IAD
+alt-svc: h3=":443"; ma=86400
+

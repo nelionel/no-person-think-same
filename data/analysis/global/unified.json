@@ -1,0 +1,107 @@
+{
+ "what": "One rating per model and role; requested effort is one effect shared by every model (tools/unified_ratings.py).",
+ "graded_readings": 24234,
+ "assigned_readings": 27449,
+ "models": 29,
+ "parameters": 112,
+ "bootstrap": {
+  "message_draws": 1000,
+  "target_draws": 500,
+  "seed": 20261201,
+  "message": "messages resampled within target, every reading of a message kept together",
+  "new_targets": "whole targets resampled, then their messages"
+ },
+ "effort_effect_over_low": {
+  "writer": {
+   "medium": {
+    "estimate": 4.02,
+    "ci95": [
+     1.97,
+     6.32
+    ]
+   },
+   "high": {
+    "estimate": 10.98,
+    "ci95": [
+     9.37,
+     12.63
+    ]
+   },
+   "xhigh": {
+    "estimate": 13.03,
+    "ci95": [
+     10.65,
+     15.66
+    ]
+   },
+   "max": {
+    "estimate": 19.46,
+    "ci95": [
+     16.66,
+     22.4
+    ]
+   }
+  },
+  "reader": {
+   "medium": {
+    "estimate": 5.25,
+    "ci95": [
+     3.45,
+     7.06
+    ]
+   },
+   "high": {
+    "estimate": 8.93,
+    "ci95": [
+     7.64,
+     10.21
+    ]
+   },
+   "xhigh": {
+    "estimate": 11.08,
+    "ci95": [
+     9.14,
+     13.2
+    ]
+   },
+   "max": {
+    "estimate": 16.1,
+    "ci95": [
+     13.62,
+     18.75
+    ]
+   }
+  }
+ },
+ "twenty_word_list_handicap": {
+  "estimate": 16.88,
+  "ci95": [
+   15.6,
+   18.15
+  ]
+ },
+ "same_developer_term": 0.66,
+ "held_out_loss": {
+  "note": "data/analysis/global/cv.json: log loss on readings held out by message, 10 folds, 3 repeats",
+  "this_model": 0.440426,
+  "with_a_term_for_each_model_at_each_effort": 0.438154,
+  "difference": 0.002272,
+  "se_of_difference": 0.000384,
+  "ratings_only_no_effort_effect": 0.458861
+ },
+ "against_a_term_for_each_model_at_each_effort": {
+  "note": "players.csv, players with 30 or more graded readings above low effort: how far that model puts a model at one effort from its low-effort rating plus the common effect",
+  "players": 144,
+  "median_abs": 2.79,
+  "largest": {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "reader",
+   "effort": "max",
+   "points": 16.75
+  },
+  "rating_minus_low_effort_rating_of_that_model": {
+   "largest_abs": 2.63,
+   "median_abs": 0.87
+  }
+ }
+}

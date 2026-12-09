@@ -1,0 +1,1873 @@
+{
+ "A1-F01": {
+  "status": "stated",
+  "action": "The 552 assignments of the keyed bear list are flagged and enter no result. The nine keyed games of the irony run are not in the release.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "Both players were given a translation table from bear words to the 20-word list"
+   },
+   {
+    "file": "CLAIMS.md",
+    "quote": "Assignments in the keyed bear condition (v0: both players were given a translation table); excluded from every result"
+   }
+  ]
+ },
+ "A1-F02": {
+  "status": "stated",
+  "action": "evals/game says that a list target's hint gives its number of items, that this alone singles out three of the six lists, and that no erased-message control exists for lists.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "A list target's hint states its number of items"
+   },
+   {
+    "file": "evals/game/README.md",
+    "quote": "No erased-message control exists for lists"
+   },
+   {
+    "file": "evals/cross-developer/README.md",
+    "quote": "which alone singles out three of the six lists"
+   }
+  ]
+ },
+ "A1-F03": {
+  "status": "stated",
+  "action": "evals/game says that Fable 5.2 reads its own messages in 345 short-message records, including the five-reader comparison, and evals/narrow-channel that four of the five readings of each of those messages cross developers.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "Fable 5.2 reads Fable 5.2 messages in 345 records"
+   },
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "Fable 5.2 is the writer's own model, so four of the five readings of each message cross developers"
+   }
+  ]
+ },
+ "A1-F04": {
+  "status": "stated",
+  "action": "evals/game states the constant prefix xAI adds to Grok 4.7 reader requests, and every assignment records the reader's host, so the two Grok 4.7 conditions can be told apart.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "xAI added about 1,200 tokens of its own to the Grok 4.7 reader requests it served"
+   }
+  ]
+ },
+ "A1-F05": {
+  "status": "stated",
+  "action": "evals/game and evals/other-studies say the image descriptions never passed the cleaner; evals/other-studies lists the seven off-list words of the full message.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "The image reconstructions received descriptions that never passed the cleaner"
+   },
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "The text reached the drawers uncleaned"
+   }
+  ]
+ },
+ "A1-F06": {
+  "status": "listed",
+  "action": "Only the supplied passage of the 'humanity' study got this hint. No claim here rests on that study, and evals/game notes the hint.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "One follow-up target was given its own hint"
+   }
+  ]
+ },
+ "A1-F07": {
+  "status": "stated",
+  "action": "evals/game prints every hint as sent, with the number of targets that share it. No string assignment in the release comes from the pilot run, whose string prompts asked the reader to work out a scheme.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "a string of characters, which may be letters, digits and signs"
+   }
+  ]
+ },
+ "A1-F08": {
+  "status": "listed",
+  "action": "Recorded. Some long Gemini readings ran over several requests; every continuation the audit could check carried that reading's own checkpoint, and the rest point to raw streams outside this repository.",
+  "where": []
+ },
+ "A1-F09": {
+  "status": "stated",
+  "action": "evals/game says the judge never sees the message, the players or the condition, that nine guesses quote the message at length, and how many games the judge's own model played.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "a guess can itself quote the message"
+   },
+   {
+    "file": "evals/game/README.md",
+    "quote": "The judge's own model, Opus 5.5, read 967 assignments"
+   }
+  ]
+ },
+ "A1-F10": {
+  "status": "fixed",
+  "action": "The headline rates in evals/cross-developer use pairs from different developers only. The global rating model, which pools every pair, has a same-developer term, and evals/same-developer says that 6,645 of its 24,234 graded readings pair two models of one developer.",
+  "where": [
+   {
+    "file": "evals/cross-developer/README.md",
+    "quote": "assignments where writer and reader have different developers"
+   },
+   {
+    "file": "evals/same-developer/README.md",
+    "quote": "6,645 of them pair two models of one developer"
+   },
+   {
+    "file": "data/analysis/global/README.md",
+    "quote": "Rating points added to the linear predictor when writer and reader share a developer"
+   }
+  ]
+ },
+ "A1-F11": {
+  "status": "stated",
+  "action": "evals/other-studies says that the 61-word edit was written by the author and that the 174-word passage was supplied by the author, with its writer and instructions unrecorded.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "A 61-word edit of the message, written by the author"
+   },
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "Who wrote the passage, and under what instructions, is not recorded"
+   }
+  ]
+ },
+ "A1-F12": {
+  "status": "listed",
+  "action": "The release counts each of these readings once: no two rows of the vocabulary-and-length study file repeat a reply.",
+  "where": []
+ },
+ "A1-F13": {
+  "status": "stated",
+  "action": "evals/game notes that words of some targets are on the list and reach the reader, as the rules allow.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "Words of a target that are themselves on the list do reach the reader"
+   }
+  ]
+ },
+ "A1-F14": {
+  "status": "listed",
+  "action": "Recorded. For most follow-up studies the request body was not stored and is known only from the study code.",
+  "where": []
+ },
+ "A2-F01": {
+  "status": "stated",
+  "action": "evals/strings classifies every exact recovery: all 156 of the 16-digit target are digit codes, and strings are kept out of every claim about meaning. evals/cross-developer says the same of its string successes.",
+  "where": [
+   {
+    "file": "evals/strings/README.md",
+    "quote": "send the string one character at a time, or build the number by an explicit procedure"
+   },
+   {
+    "file": "evals/cross-developer/README.md",
+    "quote": "13 are digit codes for the 16-digit target"
+   }
+  ]
+ },
+ "A2-F02": {
+  "status": "stated",
+  "action": "evals/strings states that the screen the protocol describes never ran, that all 157 code recoveries kept full credit, and how code use grew with writer effort.",
+  "where": [
+   {
+    "file": "evals/strings/README.md",
+    "quote": "No screen ran, and all 157 H1 and H2 code recoveries were graded 3 by the exact"
+   },
+   {
+    "file": "evals/strings/README.md",
+    "quote": "detectable code structure in 70"
+   }
+  ]
+ },
+ "A2-F03": {
+  "status": "fixed",
+  "action": "evals/erasure reports statements and strings separately, says the string recoveries were digit codes and spelled-out descriptions, and rests the claim about meaning on the three statements.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "The claim about meaning rests on the three statements"
+   },
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "does not show that the intact string successes were meaning"
+   }
+  ]
+ },
+ "A2-F04": {
+  "status": "stated",
+  "action": "evals/other-studies says the image, song and film studies ran without the cleaner and without the meaning-only rule, and that the film's timings were counted markup; no evaluation rests on them. The website's erasure scene still shows the image study's drawings: see A9-F06.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "None of these texts went through the game's cleaning, and the prompts had no meaning-only rule"
+   },
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "The text reached the drawers uncleaned, and the prompt had no meaning-only rule"
+   }
+  ]
+ },
+ "A2-F05": {
+  "status": "stated",
+  "action": "evals/strings names the letter-position code behind the one H1 success and says that this message and a run-length H2 message were among those of the reasoning-disabled study, where no string earned full credit.",
+  "where": [
+   {
+    "file": "evals/strings/README.md",
+    "quote": "The H1 letter-position message and an H2 run-length message were among the 45 messages of the reasoning-disabled study"
+   },
+   {
+    "file": "evals/no-reasoning/README.md",
+    "quote": "The three string targets got no full credit"
+   }
+  ]
+ },
+ "A2-F06": {
+  "status": "stated",
+  "action": "The rating model and the cross-developer rates use only runs with the final prompt wording. evals/game counts the 452 assignments with earlier wording, evals/strings gives the string readings from the earlier run separately, and evals/narrow-channel lists how the prompts of the four word lists differ.",
+  "where": [
+   {
+    "file": "evals/strings/README.md",
+    "quote": "whose writer prompt lacked one sentence of the final rules"
+   },
+   {
+    "file": "evals/game/README.md",
+    "quote": "from the two runs with earlier wording"
+   },
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "rules for entries replace the writer's rules on digits, symbols and marks"
+   }
+  ]
+ },
+ "A2-F07": {
+  "status": "stated",
+  "action": "evals/other-studies notes that readers take the slang list's numeral 67 and the five-word list's 'plus' as numbers, and that no letter code was found in either list.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "read as a number in 29 full-credit readings"
+   }
+  ]
+ },
+ "A2-F08": {
+  "status": "stated",
+  "action": "evals/game says blanks stay visible, so the reader sees where words were struck; evals/erasure says erasure keeps positions and punctuation.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "Blanks stay visible, so the reader sees where words were struck"
+   },
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "word positions, hyphens, quotation marks, punctuation"
+   }
+  ]
+ },
+ "A2-F09": {
+  "status": "listed",
+  "action": "Recorded. A few readings rest on counted repetition (4 of 125 full-credit readings of one list target); they depict the meaning rather than spell the target.",
+  "where": []
+ },
+ "A2-F10": {
+  "status": "fixed",
+  "action": "The cleaner and prompt rules for the slang list are part of the harness published here, and harness/README.md states that the cleaner keeps runs of more than three marks.",
+  "where": [
+   {
+    "file": "harness/README.md",
+    "quote": "plus the uncommitted changes in"
+   },
+   {
+    "file": "harness/pst/clean.py",
+    "quote": "Count each space-separated vocabulary entry once, including a compound or emoji"
+   },
+   {
+    "file": "harness/README.md",
+    "quote": "the cleaner keeps longer runs"
+   }
+  ]
+ },
+ "A2-F11": {
+  "status": "stated",
+  "action": "evals/other-studies describes the digit study as cipher decoding outside the game's protocol and says who supplied the two passages.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "It is cipher decoding under erasure, outside the game's protocol"
+   }
+  ]
+ },
+ "A3-F01": {
+  "status": "stated",
+  "action": "evals/erasure says the contrast shows that the reader needs the words, not that a person could not read the intact messages.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "A person would also read nothing from blanks, so the contrast cannot separate models from people"
+   }
+  ]
+ },
+ "A3-F02": {
+  "status": "fixed",
+  "action": "evals/erasure gives the result per message and per target and prints the first draft's probability only to say why it is not evidence.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "The result is stated per message and per target, and no p-value is given"
+   }
+  ]
+ },
+ "A3-F03": {
+  "status": "fixed",
+  "action": "evals/erasure reports the three statements and the three strings separately, describes how the string recoveries were made, and rests the claim about meaning on the statements: 30 of 36 intact readings against 0 of 90 erased.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "The claim about meaning rests on the three statements"
+   }
+  ]
+ },
+ "A3-F04": {
+  "status": "fixed",
+  "action": "evals/erasure reports the outcome named in the design file (16 of 36 messages keep a majority at some erasure level), the withdrawn letter-masking run, and where the readings of the same targets in other word lists are.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "16 of the 36 messages keep 3 of 5 readings at some positive level"
+   },
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "withdrawn after 17 of 198 requests had replied"
+   }
+  ]
+ },
+ "A3-F05": {
+  "status": "fixed",
+  "action": "evals/erasure prints the rule that was applied, including that a guess adding something of substance fails, and a statement counts as recovered only where three judgements agree.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "with who holds which belief and nothing of substance added"
+   }
+  ]
+ },
+ "A3-F06": {
+  "status": "fixed",
+  "action": "A statement now counts as recovered only where the first draft's labels and two blind re-judges agree; evals/erasure says the first labels' blinding cannot be checked from the files.",
+  "where": [
+   {
+    "file": "data/studies/erasure/SOURCE.md",
+    "quote": "where the first draft's reviewer and two blind"
+   },
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "its blinding cannot be verified from the files"
+   }
+  ]
+ },
+ "A3-F07": {
+  "status": "stated",
+  "action": "evals/erasure gives the writer's attempts (40 for 36 messages, none finished and discarded), the message written in another application, and the three messages much shorter than their budget.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "40 attempts made the 36 messages"
+   }
+  ]
+ },
+ "A3-F08": {
+  "status": "stated",
+  "action": "evals/erasure states the transport of each arm; the 72 erased readings sent the same way as the intact ones also recovered nothing.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "The 72 streamed erased readings also recovered nothing"
+   }
+  ]
+ },
+ "A3-F09": {
+  "status": "fixed",
+  "action": "evals/erasure gives recovery by message length: no 25-word message was recovered at any erasure level, and what survives partial erasure is the repetition in long messages.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "No 25-word message was recovered at any positive level"
+   }
+  ]
+ },
+ "A3-F14": {
+  "status": "stated",
+  "action": "evals/erasure gives the result with the 36 earlier readings included: 56 of 108 intact against 0 of 180 erased.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "Including them gives 56/108 intact against 0/180 erased"
+   }
+  ]
+ },
+ "A3-F15": {
+  "status": "stated",
+  "action": "evals/erasure describes what the reader answered with every word erased: confident general-knowledge guesses, none containing a content word of its target.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "It answered all 180 fully erased readings with a guess"
+   }
+  ]
+ },
+ "A3-F16": {
+  "status": "stated",
+  "action": "evals/erasure says why the six targets were chosen is not recorded, and gives their low full-credit rates on the fixed grids.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "Why these six targets were chosen is not recorded"
+   },
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "On the benchmark's two fixed grids they are rarely recovered"
+   }
+  ]
+ },
+ "A3-F17": {
+  "status": "stated",
+  "action": "evals/erasure states the limits: one writer, one reader, six targets, one word list, and no erasure study for the other lists.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "One writer, one reader, six targets chosen by the author, one vocabulary"
+   }
+  ]
+ },
+ "A3-F18": {
+  "status": "stated",
+  "action": "evals/erasure quotes the reader's instruction for statements and says it is the same in both arms but raises the intact rates.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "It is the same in both arms, so the contrast controls for it"
+   }
+  ]
+ },
+ "A3-F20": {
+  "status": "stated",
+  "action": "evals/erasure states that the raw provider streams are in the author's private archive and were not re-checked offline.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "The raw provider streams are in the author's private archive"
+   }
+  ]
+ },
+ "A4-F01": {
+  "status": "fixed",
+  "action": "Every rate counts a refusal as a failure of the assignment. evals/game gives each model's refusals and the share from Anthropic models (3,060 of 3,070), and the global rating model also gives every player's rating with its own refusals and cut replies scored 0.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "3,060 of them came from Anthropic models"
+   },
+   {
+    "file": "evals/cross-developer/README.md",
+    "quote": "ended in a refusal, a token limit or an unreadable reply counts as not recovered"
+   },
+   {
+    "file": "data/analysis/global/README.md",
+    "quote": "cuts, refusals and unreadable replies scored 0, each charged to the player whose call failed"
+   }
+  ]
+ },
+ "A4-F02": {
+  "status": "stated",
+  "action": "evals/game reports the blind re-grade and says it shows that the grades are stable, not that they are right; no person and no other model family graded any guess.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "the judge's grades are stable under a fresh, blind grading by the same model"
+   },
+   {
+    "file": "data/studies/judge-regrade/SOURCE.md",
+    "quote": "It does not measure whether they are right"
+   }
+  ]
+ },
+ "A4-F03": {
+  "status": "stated",
+  "action": "The two counts reported here that move under re-grading are flagged where they are reported: the reasoning-disabled study's split between partial credit and none, and one ten-word reading in the five-word list. The third example is not reported here.",
+  "where": [
+   {
+    "file": "evals/no-reasoning/README.md",
+    "quote": "The line between partial credit and none moves under re-grading"
+   },
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "was graded 2.5 by the judge and 3 by both"
+   }
+  ]
+ },
+ "A4-F04": {
+  "status": "withdrawn",
+  "action": "The repeated-prompt figure is not printed in this repository; evals/game uses the blind re-grade as the evidence on the judge's stability.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "Two fresh instances of Claude Opus 5.5 graded each guess again"
+   }
+  ]
+ },
+ "A4-F05": {
+  "status": "stated",
+  "action": "evals/game says the matcher is stricter than the judge: 1,118 judged guesses were correct answers in other words, and the judge gave each of them full credit.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "1,118 judged guesses were correct answers in a wording outside the alias list"
+   }
+  ]
+ },
+ "A4-F06": {
+  "status": "stated",
+  "action": "evals/game and evals/strings say a grade of 3 on a string ignores capitals, spacing and signs, and evals/strings reports character-for-character counts separately.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "For strings a 3 is not a character-for-character match"
+   },
+   {
+    "file": "evals/strings/README.md",
+    "quote": "The H3 rubric ignores capitals and marks"
+   }
+  ]
+ },
+ "A4-F09": {
+  "status": "stated",
+  "action": "evals/game gives the share of assignments in which the judge's developer plays (62%) and the audit's comparison on identical guesses, which found no preference for its readers.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "An Anthropic model is the writer or the reader in 17,586 of 28,469 assignments"
+   }
+  ]
+ },
+ "A4-F10": {
+  "status": "stated",
+  "action": "evals/game reports the one statement guess that got full credit without naming the target's objects.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "One judged statement guess written in game words, which names neither of its two objects, got 3"
+   }
+  ]
+ },
+ "A4-F12": {
+  "status": "stated",
+  "action": "harness/README.md says the rubric notes are not sent to the judge, and evals/game says the promised grading by a person was never done.",
+  "where": [
+   {
+    "file": "harness/README.md",
+    "quote": "That file also promises a sample graded by a person; no person graded any guess"
+   },
+   {
+    "file": "evals/game/README.md",
+    "quote": "The project's scoring notes promised a sample graded by a person; it was never done"
+   }
+  ]
+ },
+ "A4-F13": {
+  "status": "stated",
+  "action": "evals/game gives the judge's requested effort (high) and says that about half of its calls reported no reasoning tokens.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "About half (8,164) reported no reasoning tokens"
+   }
+  ]
+ },
+ "A4-F14": {
+  "status": "stated",
+  "action": "evals/game says a judge that knows the target can read a vague guess generously, and that re-graders who also see it cannot detect that.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "a judge that knows the target can read a vague guess generously"
+   }
+  ]
+ },
+ "A4-F15": {
+  "status": "fixed",
+  "action": "data/README.md defines assigned and graded, rates are per assignment unless marked, and evals/strings gives both denominators for the strings.",
+  "where": [
+   {
+    "file": "data/README.md",
+    "quote": "Graded** counts only the readings that got a grade"
+   },
+   {
+    "file": "evals/strings/README.md",
+    "quote": "617, 667 and 1,197 assignments; 530, 557 and 990 graded"
+   }
+  ]
+ },
+ "A5-F01": {
+  "status": "withdrawn",
+  "action": "The 'expected under reassignment' rate is not printed in this repository. evals/narrow-channel reports the count that carries the information: no guess matches another target.",
+  "where": [
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "73 guesses match their own target and 0 match another"
+   }
+  ]
+ },
+ "A5-F02": {
+  "status": "stated",
+  "action": "evals/ratings says ratings count graded readings only and gives the effect of counting each model's own refusals and cut replies: Claude Fable 5.2's writer rating at low effort falls from 127.8 to 110.0.",
+  "where": [
+   {
+    "file": "evals/ratings/README.md",
+    "quote": "Claude Fable 5.2's writer rating at low effort falls from 127.8"
+   },
+   {
+    "file": "data/analysis/global/README.md",
+    "quote": "rating_b_cuts_as_0, rating_c_cuts_refusals_as_0"
+   }
+  ]
+ },
+ "A5-F03": {
+  "status": "fixed",
+  "action": "evals/erasure counts readings and messages apart: 37 of 72 readings of 36 intact messages, 0 of 180 readings of the same 36 erased.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "So the 72 intact and 180 erased readings are not independent observations"
+   }
+  ]
+ },
+ "A5-F04": {
+  "status": "fixed",
+  "action": "evals/erasure gives message- and target-level counts and no p-value.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "The result is stated per message and per target, and no p-value is given"
+   }
+  ]
+ },
+ "A5-F05": {
+  "status": "fixed",
+  "action": "evals/erasure says who labelled each statement guess and counts a statement as recovered only where three judgements agree; evals/other-studies says how many masking labels a program decided.",
+  "where": [
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "Recovered = all three agree."
+   },
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "Exact matches were decided by a program"
+   }
+  ]
+ },
+ "A5-F06": {
+  "status": "fixed",
+  "action": "The interval is not printed; evals/narrow-channel gives the difference over the 12 targets with the number of targets that did better, tied and did worse.",
+  "where": [
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "10 targets did better with 33 words, 1 tied, 1 did worse"
+   }
+  ]
+ },
+ "A5-F07": {
+  "status": "listed",
+  "action": "None of the three values is printed here to the precision at issue: the two residuals are not printed at all, and the website's Kimi scene shows the correlation as -0.60, which the unrounded inputs also give.",
+  "where": []
+ },
+ "A5-F08": {
+  "status": "withdrawn",
+  "action": "Neither interval is printed in this repository. The ratings and the effort contrasts are new analyses, printed to one decimal (rating points) and two decimals (grade points).",
+  "where": []
+ },
+ "A5-F09": {
+  "status": "withdrawn",
+  "action": "No rating is compared with an outside index anywhere in this repository; the website's scene that did so was removed.",
+  "where": []
+ },
+ "A5-F10": {
+  "status": "withdrawn",
+  "action": "No rating is compared with an outside index anywhere in this repository.",
+  "where": []
+ },
+ "A5-F11": {
+  "status": "withdrawn",
+  "action": "No rating is compared with an outside index anywhere in this repository.",
+  "where": []
+ },
+ "A5-F12": {
+  "status": "stated",
+  "action": "evals/no-reasoning says the 45 messages were chosen for being readable, so 14 of 45 leans high; evals/other-studies gives the planned half of the Neon comparison, whose interval includes zero.",
+  "where": [
+   {
+    "file": "evals/no-reasoning/README.md",
+    "quote": "The messages were chosen for being readable, so 14 of 45 leans high for this model"
+   },
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "includes the first five masks, which suggested the comparison"
+   }
+  ]
+ },
+ "A5-F13": {
+  "status": "stated",
+  "action": "evals/narrow-channel lists the differences between the arms: writer effort, prompt title, layout and rules, and that 6 of the 19 Gen-Z messages come from a separate run.",
+  "where": [
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "the 33-word messages were written at max effort and the others at xhigh"
+   },
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "6 of the 19 Gen-Z messages were written in a separate run"
+   }
+  ]
+ },
+ "A5-F14": {
+  "status": "stated",
+  "action": "evals/game splits refusals and token-limit outcomes by role and says that 307 pilot messages were never read.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "ended in a refusal (2,698 reader, 372 writer)"
+   },
+   {
+    "file": "evals/game/README.md",
+    "quote": "The release also holds 307 pilot messages that no released assignment reads"
+   }
+  ]
+ },
+ "A5-F15": {
+  "status": "fixed",
+  "action": "evals/cross-developer says that Gemini 4 Carbon wrote nothing in the high-effort grid.",
+  "where": [
+   {
+    "file": "evals/cross-developer/README.md",
+    "quote": "Gemini 4 Carbon wrote"
+   }
+  ]
+ },
+ "A5-F16": {
+  "status": "withdrawn",
+  "action": "This repository makes no claim about the film; evals/other-studies quotes the first draft's figures only to say what it claimed. site/kit/data/thread.js keeps the film's numbers, but no page shows them.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "What the first draft called recovery was counted markup"
+   }
+  ]
+ },
+ "A5-F17": {
+  "status": "withdrawn",
+  "action": "No page or document here states the key, tempo or bar count of the song or the film score. A data file of the site kit keeps the song's numbers; no page shows them.",
+  "where": []
+ },
+ "A5-F18": {
+  "status": "fixed",
+  "action": "Every number this repository supports is computed by tools/paper_numbers.py from files in data/ and listed in CLAIMS.md with its data file; the evaluations' check scripts recompute their READMEs' numbers and mark the few that come from audits.",
+  "where": [
+   {
+    "file": "CLAIMS.md",
+    "quote": "Every number this repository supports, with the data file it comes from and how it is computed"
+   }
+  ]
+ },
+ "A5-F19": {
+  "status": "fixed",
+  "action": "tools/build_site_charts.py computes the erasure plot directly from data/studies/erasure/reads.jsonl (no paper figures are shipped in this repository).",
+  "where": [
+   {
+    "file": "tools/build_site_charts.py",
+    "quote": "rows = [r for r in jl(ROOT / \"data/studies/erasure/reads.jsonl\")"
+   },
+   {
+    "file": "tools/build_site_charts.py",
+    "quote": "sum(bool(r[\"faithful\"]) for r in rows if r[\"mask_level\"] == lv)"
+   }
+  ]
+ },
+ "A5-F20": {
+  "status": "withdrawn",
+  "action": "No document or page here reports this trial; its games remain in a data file of the site kit that no page shows.",
+  "where": []
+ },
+ "A6-F01": {
+  "status": "stated",
+  "action": "No document here calls this game cross-developer decoding. CLAIMS.md records its grades (the writer's own model 3, the two other readers 1 each), and evals/narrow-channel says that none of the five comparable five-word statements was read in full by another developer's model.",
+  "where": [
+   {
+    "file": "CLAIMS.md",
+    "quote": "the message v5-brain-fuck-v1-E7-w0025 and its readers' grades"
+   },
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "0 of 5 five-word statements"
+   }
+  ]
+ },
+ "A6-F02": {
+  "status": "stated",
+  "action": "evals/narrow-channel states that no ten-word message for a statement or a string earned full credit, gives the base rate for short statements in the unusual lists (1 of 48 readings by another developer's model), and gives the base rate of each short game the website shows.",
+  "where": [
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "no ten-word message for a statement or a string earned full credit"
+   },
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "Gen-Z 1/16; bear 0/14; five words 0/18"
+   },
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "The short games shown on the website were picked"
+   }
+  ]
+ },
+ "A6-F03": {
+  "status": "stated",
+  "action": "evals/narrow-channel reports the ten-word results by kind of target: every success is a named idea or a near-twin word.",
+  "where": [
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "what survives in ten words is the recognition of a single concept from a good cue"
+   }
+  ]
+ },
+ "A6-F04": {
+  "status": "stated",
+  "action": "evals/narrow-channel says the three messages were chosen after the first three readers had all read them correctly, that the two added readers recovered 2 of 6, and that one of the five readers is the writer's own model.",
+  "where": [
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "The three five-reader messages were chosen"
+   },
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "The two added readers thus recovered 2 of 6"
+   },
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "Fable 5.2 is the writer's own model"
+   }
+  ]
+ },
+ "A6-F05": {
+  "status": "stated",
+  "action": "evals/narrow-channel gives, for each short game the website shows, how many comparable messages another developer's model read in full; the Ship of Theseus game is one of 2 such named ideas in 6.",
+  "where": [
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "2 of 6 five-word named ideas (the Ship of"
+   }
+  ]
+ },
+ "A6-F06": {
+  "status": "stated",
+  "action": "evals/narrow-channel says the erasure control covers six targets in the 33-word list only, and evals/humans that no person has been tested and that an auditor's opinion of readability is not a measurement.",
+  "where": [
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "The erasure study covers six"
+   },
+   {
+    "file": "evals/humans/README.md",
+    "quote": "Opinion is not measurement, in either direction"
+   }
+  ]
+ },
+ "A6-F07": {
+  "status": "open",
+  "action": "Concerns the launch video, outside this repository: show all five readings of the message, or say that Carbon read it three times. The website no longer has this scene.",
+  "where": []
+ },
+ "A6-F08": {
+  "status": "open",
+  "action": "Concerns the launch video, outside this repository: say that precision was also read by five models from a ten-word message and two said boomerang, as evals/narrow-channel does. The website no longer has this scene.",
+  "where": [
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "the two added readers both answering"
+   }
+  ]
+ },
+ "A6-F09": {
+  "status": "stated",
+  "action": "evals/narrow-channel lists the differences between the arms, title and layout included.",
+  "where": [
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "with the list in grouped lines"
+   }
+  ]
+ },
+ "A6-F10": {
+  "status": "fixed",
+  "action": "The comparisons of message length here bin messages by the number of words actually written, not by the requested cap.",
+  "where": [
+   {
+    "file": "CLAIMS.md",
+    "quote": "full_credit / readings, by vocabulary and clue_words"
+   }
+  ]
+ },
+ "A6-F11": {
+  "status": "stated",
+  "action": "evals/narrow-channel reports the writer's own model's readings in a row of their own.",
+  "where": [
+   {
+    "file": "evals/narrow-channel/README.md",
+    "quote": "Fable 5.2, reading its own message"
+   }
+  ]
+ },
+ "A6-F12": {
+  "status": "listed",
+  "action": "Recorded. Only Carbon's readings of the 36 erasure-panel messages were repeated; every other short-message game rests on one reading per model.",
+  "where": []
+ },
+ "A6-F13": {
+  "status": "open",
+  "action": "The launch video is outside this repository. On the website, the rules scene still says the guesser gets the vocabulary and the message, leaving out the hint about the kind of secret, and the Gen-Z scene still says Astra got Marie Curie and penicillin; its guess (2.5) does not name penicillin. Both lines are in site/kit/data/narration.js: the author must reword them.",
+  "where": []
+ },
+ "A6-F14": {
+  "status": "stated",
+  "action": "evals/game says how the 45 targets were made: most are examples an AI assistant wrote in a proposal, six are the author's, and none was drawn by seed. evals/erasure says why its six were chosen is not recorded.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "39 are examples that an AI assistant wrote in its proposal"
+   },
+   {
+    "file": "evals/erasure/README.md",
+    "quote": "Why these six targets were chosen is not recorded"
+   }
+  ]
+ },
+ "A6-F15": {
+  "status": "listed",
+  "action": "Recorded. Audit 02 judged such repetition patterns to depict meaning rather than spell the target (A2-F09); 'Brainfuck' given as a wrong answer earned no credit and bears on no claim.",
+  "where": []
+ },
+ "A6-F16": {
+  "status": "listed",
+  "action": "No document here gives a word count for this message.",
+  "where": []
+ },
+ "07-F02": {
+  "status": "stated",
+  "action": "evals/no-reasoning says one attempt per target is on file and that a discarded earlier batch cannot be ruled out from the files.",
+  "where": [
+   {
+    "file": "evals/no-reasoning/README.md",
+    "quote": "a discarded earlier batch cannot be ruled out from the files"
+   }
+  ]
+ },
+ "07-F03": {
+  "status": "stated",
+  "action": "evals/no-reasoning says what zero reported reasoning tokens establishes and what it does not.",
+  "where": [
+   {
+    "file": "evals/no-reasoning/README.md",
+    "quote": "It does not establish that the provider did no work outside the count"
+   }
+  ]
+ },
+ "07-F05": {
+  "status": "stated",
+  "action": "evals/no-reasoning says the selection was mostly a tie-break on thin evidence and gives the counts behind it.",
+  "where": [
+   {
+    "file": "evals/no-reasoning/README.md",
+    "quote": "The selection was mostly a tie-break, on thin evidence"
+   }
+  ]
+ },
+ "07-F08": {
+  "status": "withdrawn",
+  "action": "The cross-model analysis of readings with no reported reasoning is not in this repository: on 2 December 2026 the author kept the analysis of reasoning switched off to the Kimi study alone (evals/no-reasoning). No claim about readings with no reported reasoning is made.",
+  "where": []
+ },
+ "07-F09": {
+  "status": "withdrawn",
+  "action": "The cross-model analysis of readings with no reported reasoning is not in this repository: on 2 December 2026 the author kept the analysis of reasoning switched off to the Kimi study alone (evals/no-reasoning). No success rate of such readings is given.",
+  "where": []
+ },
+ "07-F10": {
+  "status": "withdrawn",
+  "action": "The cross-model analysis of readings with no reported reasoning is not in this repository: on 2 December 2026 the author kept the analysis of reasoning switched off to the Kimi study alone (evals/no-reasoning). No count of such readings is given.",
+  "where": []
+ },
+ "07-F12": {
+  "status": "stated",
+  "action": "data/README.md states that the harness logged a missing token count as 0. The cross-model counts of readings with no reported reasoning that it concerned are not in this repository; only the Kimi study remains.",
+  "where": [
+   {
+    "file": "data/README.md",
+    "quote": "The harness wrote a missing count as 0"
+   }
+  ]
+ },
+ "07-F13": {
+  "status": "withdrawn",
+  "action": "The first draft's Astra request-audit figures are not printed in this repository; the reasoning each model reported at each effort is in the global model's player file.",
+  "where": [
+   {
+    "file": "data/analysis/global/README.md",
+    "quote": "median_reasoning_tokens, share_zero_reasoning, calls_with_tokens"
+   }
+  ]
+ },
+ "07-F14": {
+  "status": "stated",
+  "action": "evals/game says that about half of the judge's calls reported no reasoning tokens.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "About half (8,164) reported no reasoning tokens"
+   }
+  ]
+ },
+ "07-F15": {
+  "status": "stated",
+  "action": "data/README.md says which providers return raw reasoning (Moonshot AI's Kimi models only) and which return summaries or encrypted blocks.",
+  "where": [
+   {
+    "file": "data/README.md",
+    "quote": "Only the Kimi models return raw reasoning"
+   }
+  ]
+ },
+ "07-F16": {
+  "status": "stated",
+  "action": "evals/game reports, from the pattern counts, how many reader traces treat the game as a test or a benchmark, and quotes the writer that declined to encode the 16-digit target because it suspected an evaluation.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "Some traces treat the game as a test"
+   }
+  ]
+ },
+ "07-F17": {
+  "status": "stated",
+  "action": "evals/game says readers reason about how such secrets are usually built and that no trace recalled the list of targets.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "audit 07 found no trace that recalled the list of targets"
+   }
+  ]
+ },
+ "07-F18": {
+  "status": "stated",
+  "action": "evals/game reports how many private reader traces cite the hint, the list length, the message's length, the game's name and the punctuation.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "Readers use more than the words"
+   }
+  ]
+ },
+ "07-F19": {
+  "status": "stated",
+  "action": "evals/strings states that every exact recovery of the 16-digit target was a digit code, written under the rule that forbids them, and keeps strings out of every claim about meaning.",
+  "where": [
+   {
+    "file": "evals/strings/README.md",
+    "quote": "every one of the 156 exact recoveries of the 16-digit target was a digit code"
+   }
+  ]
+ },
+ "07-F22": {
+  "status": "open",
+  "action": "68 of the 139 showcased calls have no summary of their reasoning: a safety classifier stopped the sub-agents writing them, and the work was not repeated. The author must decide whether to complete them; the classifier stop must not be worked around.",
+  "where": [
+   {
+    "file": "data/studies/reasoning/SOURCE.md",
+    "quote": "For 68 no summary was produced"
+   }
+  ]
+ },
+ "07-F23": {
+  "status": "stated",
+  "action": "evals/game says a reader's stated reasons are written after its guess and that 12 of 46 comparable public explanations differ from the private trace.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "A reader's stated reasons are written after its guess"
+   }
+  ]
+ },
+ "A8-F01": {
+  "status": "withdrawn",
+  "action": "No document or page here claims the film was reconstructed; evals/other-studies explains that the sections, shots and seconds were counted markup. site/kit/data/thread.js keeps these counts, but no page shows them.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "are written into the film score as 17 headings and 347 shot lines"
+   }
+  ]
+ },
+ "A8-F02": {
+  "status": "withdrawn",
+  "action": "No film result is claimed here; evals/other-studies records that the decoder ran without a sandbox in a folder whose listing showed the title.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "the decoder that generated the"
+   }
+  ]
+ },
+ "A8-F03": {
+  "status": "fixed",
+  "action": "evals/other-studies says the picture was generated with ChatGPT, and the website no longer shows it.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "The picture was generated with ChatGPT that morning"
+   }
+  ]
+ },
+ "A8-F04": {
+  "status": "withdrawn",
+  "action": "evals/other-studies says the first draft showed one of six drawings and that no drawing was ever scored. No benchmark claim rests on any drawing: the kit's erasure-scene drawings were removed, and the website's exploratory Studies section shows all eight copyright-clean Storm SVGs (A8-C01) under an explicit Exploratory / uncleaned warning banner noting that none was scored.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "The figure showed one of six drawings, chosen after all six existed"
+   },
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "shows only the eight copyright-clean text-only Storm SVGs"
+   },
+   {
+    "file": "site/kit/MANIFEST.json",
+    "quote": "so were the unscored drawings of the erasure scene"
+   }
+  ]
+ },
+ "A8-F05": {
+  "status": "withdrawn",
+  "action": "No song or film result is claimed here, so no writer or decoder needs naming.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "Why nothing from them is in this release"
+   }
+  ]
+ },
+ "A8-F06": {
+  "status": "withdrawn",
+  "action": "No document here calls the second score a reconstruction; evals/other-studies says it has no identified source.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "The second score has no identified source and no recorded writer"
+   }
+  ]
+ },
+ "A8-F07": {
+  "status": "fixed",
+  "action": "The website shows no third-party copyrighted song or film material (only the eight copyright-clean text-only Storm SVGs under an explicit Exploratory / uncleaned banner), no paper or PDF is shipped in this repository, and data/studies/multimedia-exploratory/ archives only scrubbed text excerpts of the exploratory Codex sessions with zero third-party audio, video or image binaries. What is published outside this repository is the author's decision.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "The website shows no third-party copyrighted song or film material"
+   },
+   {
+    "file": "data/studies/multimedia-exploratory/README.md",
+    "quote": "No source or derivative audio/video binaries"
+   }
+  ]
+ },
+ "A8-F08": {
+  "status": "stated",
+  "action": "evals/other-studies says the drawers received the message uncleaned and lists the seven off-list words.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "Its message went, without cleaning, to six"
+   }
+  ]
+ },
+ "A8-F09": {
+  "status": "withdrawn",
+  "action": "No document or page here repeats the '32 allowed words'; evals/other-studies explains them. site/kit/data/thread.js keeps the count, but no page shows it.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "a prompt that left out *go*"
+   }
+  ]
+ },
+ "A8-F10": {
+  "status": "fixed",
+  "action": "evals/other-studies names the cohort behind the 105 of 120 and says it counts deliveries, not fidelity.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "In a separate cohort of masked descriptions of two other images, 105 of 120"
+   }
+  ]
+ },
+ "A8-F11": {
+  "status": "withdrawn",
+  "action": "This repository makes no claim about the film's duration; site/kit/data/thread.js keeps the 427.758 seconds, but no page shows it.",
+  "where": []
+ },
+ "A8-F12": {
+  "status": "withdrawn",
+  "action": "This repository makes no claim about the film's timings.",
+  "where": []
+ },
+ "A8-F13": {
+  "status": "listed",
+  "action": "No claim is made about the film; evals/other-studies notes that its title is spelled out by letter counts.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "The film's title is spelled in the score by letter counts"
+   }
+  ]
+ },
+ "A8-F14": {
+  "status": "stated",
+  "action": "evals/other-studies describes the message as a glossary it defines for itself plus a coarse description of the scene.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "The message opens with a glossary of 54 terms it defines for itself"
+   }
+  ]
+ },
+ "A8-F15": {
+  "status": "listed",
+  "action": "Recorded; no claim here rests on the image study.",
+  "where": []
+ },
+ "A8-F16": {
+  "status": "listed",
+  "action": "Recorded; no claim here rests on the image study.",
+  "where": []
+ },
+ "A8-F17": {
+  "status": "listed",
+  "action": "Recorded; no claim here rests on the song.",
+  "where": []
+ },
+ "A8-F18": {
+  "status": "open",
+  "action": "The launch kit is outside this repository: its narration needs the corrections the finding lists before any video is published. The website has no film, song or picture scene, and its erasure scene no longer speaks of pictures.",
+  "where": []
+ },
+ "A9-F01": {
+  "status": "stated",
+  "action": "evals/other-studies shows that the digit strings are a letter cipher, which the readers name, and that the study is cipher decoding outside the game's protocol.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "It is a letter cipher, not a description"
+   }
+  ]
+ },
+ "A9-F02": {
+  "status": "fixed",
+  "action": "The release includes the 46 readings the first draft left out, and evals/other-studies reports them: the unmasked and lightly masked recoveries, and the missing control for the 256-digit string.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "Unmasked, both Fable 5.2 and Astra gave the 64-digit string's sentence back (2 of 2)"
+   },
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "There is no unmasked reading of the 256-digit string"
+   }
+  ]
+ },
+ "A9-F03": {
+  "status": "withdrawn",
+  "action": "This repository claims no effect of wording; evals/other-studies shows that the first draft's comparison does not survive its own planned half.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "The first draft's comparison does not survive its own planned half"
+   }
+  ]
+ },
+ "A9-F04": {
+  "status": "stated",
+  "action": "evals/other-studies gives the full curve and says that neither version has an unmasked reading.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "Neither version has an unmasked Neon reading"
+   }
+  ]
+ },
+ "A9-F05": {
+  "status": "stated",
+  "action": "evals/other-studies reports the passage as a failed message, not a result about masking.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "It is a failed message, not a result about masking"
+   }
+  ]
+ },
+ "A9-F06": {
+  "status": "withdrawn",
+  "action": "evals/other-studies says the 105 of 120 counts deliveries, not fidelity, and that no drawing was compared with the picture. The website's erasure scene no longer shows the drawings.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "The 105 of 120 counts deliveries, not fidelity"
+   },
+   {
+    "file": "site/kit/MANIFEST.json",
+    "quote": "so were the unscored drawings of the erasure scene"
+   }
+  ]
+ },
+ "A9-F07": {
+  "status": "stated",
+  "action": "evals/other-studies says the two messages are single, long and redundant, and that the extension was designed after the first wave.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "At 60% masking the 827-word message still shows"
+   }
+  ]
+ },
+ "A9-F08": {
+  "status": "stated",
+  "action": "evals/other-studies says the label files record no reviewer and that the audit traced them to the session that ran the studies.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "the audit traces them to the AI session that ran the studies"
+   }
+  ]
+ },
+ "A9-F09": {
+  "status": "stated",
+  "action": "evals/other-studies says who wrote the edit and that the edit and the second batch followed the first five masks.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "the author wrote the edit after seeing the first five masks of the original"
+   }
+  ]
+ },
+ "A9-F10": {
+  "status": "stated",
+  "action": "evals/other-studies says the companion runs were not reported and are not in the release.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "Nine companion files from the same day (580 masked readings, 0 exact recoveries) were not reported either"
+   }
+  ]
+ },
+ "A9-F11": {
+  "status": "stated",
+  "action": "evals/erasure and evals/other-studies say masks withdraw whole word types and keep positions and punctuation.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "Masks withdraw whole word types and keep positions and punctuation"
+   }
+  ]
+ },
+ "A9-F12": {
+  "status": "stated",
+  "action": "evals/other-studies notes the three readings that finished on the fallback route.",
+  "where": [
+   {
+    "file": "evals/other-studies/README.md",
+    "quote": "Three Neon readings finished on a fallback provider route"
+   }
+  ]
+ },
+ "A10-F01": {
+  "status": "listed",
+  "action": "A note on the first draft's bibliography; no claim here depends on it.",
+  "where": []
+ },
+ "A10-F03": {
+  "status": "fixed",
+  "action": "No paper is shipped in this repository; the verified bibliography in audit/10-references/references.verified.bib points to the section with the value and names the assessment correctly. No result here uses it.",
+  "where": [
+   {
+    "file": "audit/10-references/references.verified.bib",
+    "quote": "external-evaluation-for-monitorability-uk-aisi"
+   }
+  ]
+ },
+ "A10-F04": {
+  "status": "fixed",
+  "action": "No paper is shipped in this repository; audit/10-references/references.verified.bib credits Google DeepMind's own check. No result here uses it.",
+  "where": [
+   {
+    "file": "audit/10-references/references.verified.bib",
+    "quote": "from Google DeepMind's own targeted check"
+   }
+  ]
+ },
+ "A10-F05": {
+  "status": "fixed",
+  "action": "No paper is shipped in this repository; audit/10-references/references.verified.bib cites the published version.",
+  "where": [
+   {
+    "file": "audit/10-references/references.verified.bib",
+    "quote": "2025.ijcnlp-long.34"
+   }
+  ]
+ },
+ "A10-F06": {
+  "status": "fixed",
+  "action": "No paper is shipped in this repository; audit/10-references/references.verified.bib names the data file, its retrieval date and its hash. No result here uses ECI.",
+  "where": [
+   {
+    "file": "audit/10-references/references.verified.bib",
+    "quote": "snapshot retrieved 18 November 2026"
+   }
+  ]
+ },
+ "A10-F07": {
+  "status": "withdrawn",
+  "action": "No result here uses NCRI.",
+  "where": []
+ },
+ "A10-F09": {
+  "status": "withdrawn",
+  "action": "The sentence is not in this repository.",
+  "where": []
+ },
+ "A10-F10": {
+  "status": "withdrawn",
+  "action": "No result here uses NCRI or its range.",
+  "where": []
+ },
+ "A10-F11": {
+  "status": "withdrawn",
+  "action": "No document here describes clembench as evaluating pretrained models.",
+  "where": []
+ },
+ "A10-F12": {
+  "status": "withdrawn",
+  "action": "No film claim is made here.",
+  "where": []
+ },
+ "A10-F13": {
+  "status": "stated",
+  "action": "evals/humans says that published studies of related games, Taboo among them, found people guessing better than models.",
+  "where": [
+   {
+    "file": "evals/humans/README.md",
+    "quote": "people guessed better than models in Taboo"
+   }
+  ]
+ },
+ "A10-F14": {
+  "status": "stated",
+  "action": "evals/humans cites the study in which people lost accuracy on model-compressed text that other developers' models still read, and the references are in audit/10-references/references.verified.bib.",
+  "where": [
+   {
+    "file": "evals/humans/README.md",
+    "quote": "one study found people losing accuracy on model-compressed text"
+   }
+  ]
+ },
+ "A10-F15": {
+  "status": "stated",
+  "action": "evals/humans says that people matched the average model reader on messages a model invented.",
+  "where": [
+   {
+    "file": "evals/humans/README.md",
+    "quote": "matched the average model reader on messages a model invented"
+   }
+  ]
+ },
+ "A10-F16": {
+  "status": "stated",
+  "action": "evals/humans says that people guessed better than models in Concept and Decrypto.",
+  "where": [
+   {
+    "file": "evals/humans/README.md",
+    "quote": "people guessed better than models in Taboo, Concept and Decrypto"
+   }
+  ]
+ },
+ "A10-F17": {
+  "status": "listed",
+  "action": "No document here cites subliminal learning; audit/10-references/references.verified.bib holds the Nature version for reference.",
+  "where": []
+ },
+ "A10-F18": {
+  "status": "listed",
+  "action": "Recorded; audit/10-references/references.verified.bib holds the three references.",
+  "where": []
+ },
+ "A10-F19": {
+  "status": "listed",
+  "action": "Recorded; this repository makes no claim of novelty.",
+  "where": []
+ },
+ "A11-F01": {
+  "status": "stated",
+  "action": "No rating here is compared with an outside index. evals/effort and evals/ratings say a requested effort is a request, not a measured amount of reasoning.",
+  "where": [
+   {
+    "file": "evals/effort/README.md",
+    "quote": "the effort label is a request, not a measured amount of reasoning"
+   },
+   {
+    "file": "evals/ratings/README.md",
+    "quote": "the label is a request, not a measurement"
+   }
+  ]
+ },
+ "A11-F02": {
+  "status": "fixed",
+  "action": "One global model replaces the per-grid fits, with a sensitivity check on the problems every high-grid writer wrote; evals/cross-developer reports the incomplete grid.",
+  "where": [
+   {
+    "file": "data/analysis/global/README.md",
+    "quote": "the high grid restricted to the 24 problems every high-grid writer wrote"
+   },
+   {
+    "file": "evals/cross-developer/README.md",
+    "quote": "The high-effort grid is incomplete"
+   }
+  ]
+ },
+ "A11-F03": {
+  "status": "stated",
+  "action": "evals/ratings states which hosts served the GPT-6.2 models and their predecessors, and that audit 11 found no consistent host effect.",
+  "where": [
+   {
+    "file": "evals/ratings/README.md",
+    "quote": "were served by Amazon Bedrock, Azure and OpenAI"
+   }
+  ]
+ },
+ "A11-F04": {
+  "status": "stated",
+  "action": "evals/ratings says the GPT-6.2 models write much shorter messages and that length accounts for most of the Astra writer gap.",
+  "where": [
+   {
+    "file": "evals/ratings/README.md",
+    "quote": "GPT-6.2 Astra's messages average 211 words and GPT-6 Astra's"
+   }
+  ]
+ },
+ "A12-F01": {
+  "status": "fixed",
+  "action": "One global model over every graded reading replaces the per-grid ratings, and models are compared at a common requested effort.",
+  "where": [
+   {
+    "file": "data/analysis/global/README.md",
+    "quote": "Exact specification of the primary fit"
+   },
+   {
+    "file": "data/analysis/global/README.md",
+    "quote": "rankings compare models at a"
+   }
+  ]
+ },
+ "A12-F02": {
+  "status": "stated",
+  "action": "evals/ratings gives the model-based effort effects with the leave-one-model-out standard errors, two to three times the bootstrap's, and evals/effort the matched-panel estimates beside them.",
+  "where": [
+   {
+    "file": "evals/ratings/README.md",
+    "quote": "Leave-one-model-out standard errors are two to three times the bootstrap's"
+   }
+  ]
+ },
+ "A12-F03": {
+  "status": "stated",
+  "action": "evals/effort says the reader's gain at high effort is not resolved: about 4 rating points in the matched panel and 9 in the global model.",
+  "where": [
+   {
+    "file": "evals/effort/README.md",
+    "quote": "The reader effect at high is not resolved"
+   }
+  ]
+ },
+ "A12-F04": {
+  "status": "stated",
+  "action": "evals/ratings prints every maximum-effort effect with its value when cut replies count as 0, and evals/effort says most of the apparent gain at maximum effort is the token ceiling.",
+  "where": [
+   {
+    "file": "evals/ratings/README.md",
+    "quote": "With token-ceiling outcomes counted as 0 for the player whose reply was cut"
+   },
+   {
+    "file": "evals/effort/README.md",
+    "quote": "most of the apparent gain at max"
+   }
+  ]
+ },
+ "A12-F05": {
+  "status": "fixed",
+  "action": "evals/same-developer now leads with the global estimate (+0.93, interval -0.26 to 2.26), its split by effort and developer and the refusal asymmetry, and explains why the per-grid fits give about +3.",
+  "where": [
+   {
+    "file": "evals/same-developer/README.md",
+    "quote": "shuffled labels match it 32% of the time"
+   },
+   {
+    "file": "evals/same-developer/README.md",
+    "quote": "The global model fitted to the two grids alone gives +2.94"
+   }
+  ]
+ },
+ "A12-F06": {
+  "status": "stated",
+  "action": "evals/ratings states the misfit: pairs of similar skill do better than the model predicts, so a rating averages over the partners a model met.",
+  "where": [
+   {
+    "file": "evals/ratings/README.md",
+    "quote": "Pairs of similar skill do better than the model predicts"
+   },
+   {
+    "file": "evals/ratings/README.md",
+    "quote": "that the additive model is right"
+   }
+  ]
+ },
+ "A12-F07": {
+  "status": "stated",
+  "action": "evals/ratings says ratings at xhigh and max rest partly on selected targets and re-read messages, and the global model's sensitivities refit without the frontier re-reads.",
+  "where": [
+   {
+    "file": "evals/ratings/README.md",
+    "quote": "partly on selected"
+   },
+   {
+    "file": "data/analysis/global/README.md",
+    "quote": "those messages were chosen after high earlier scores"
+   }
+  ]
+ },
+ "A12-F08": {
+  "status": "fixed",
+  "action": "The effort analysis uses no weights; evals/effort reports that the checkout's weights were constant within model.",
+  "where": [
+   {
+    "file": "evals/effort/README.md",
+    "quote": "the Horvitz-Thompson weights used in the checkout are constant"
+   }
+  ]
+ },
+ "A12-F09": {
+  "status": "stated",
+  "action": "evals/effort says a requested effort is a request, not a measured amount of reasoning, and reports the reasoning tokens models reported.",
+  "where": [
+   {
+    "file": "evals/effort/README.md",
+    "quote": "the effort label is a request"
+   }
+  ]
+ },
+ "A12-F10": {
+  "status": "fixed",
+  "action": "The global model replaces the checkout's joint fit by level, which evals/ratings shows fits held-out readings worse.",
+  "where": [
+   {
+    "file": "evals/ratings/README.md",
+    "quote": "the earlier \"joint fit by level\"; best of four scales"
+   }
+  ]
+ },
+ "A12-F11": {
+  "status": "stated",
+  "action": "evals/ratings says the writer/reader split of an effort effect rests on readings whose two players are at different efforts.",
+  "where": [
+   {
+    "file": "evals/ratings/README.md",
+    "quote": "The writer/reader split of an"
+   }
+  ]
+ },
+ "A12-F12": {
+  "status": "fixed",
+  "action": "The combined rating is now the mean of the writer and reader ratings.",
+  "where": [
+   {
+    "file": "data/analysis/global/README.md",
+    "quote": "the arithmetic mean replaces the first draft's sqrt(E*D)"
+   }
+  ]
+ },
+ "A12-F13": {
+  "status": "stated",
+  "action": "evals/effort reports the crossed interaction as not resolved.",
+  "where": [
+   {
+    "file": "evals/effort/README.md",
+    "quote": "writer x reader effort interaction -0.07"
+   }
+  ]
+ },
+ "A13-F01": {
+  "status": "fixed",
+  "action": "The eight messages and their 16 readings are marked `counted` 0 in the released tables and are in no rating and no comparison by effort; the ratings were rebuilt without them on 1 December 2026.",
+  "where": [
+   {
+    "file": "data/README.md",
+    "quote": "written without their effort setting"
+   },
+   {
+    "file": "data/analysis/global/README.md",
+    "quote": "`counted` is 1"
+   },
+   {
+    "file": "evals/ratings/README.md",
+    "quote": "are in no\n  rating here"
+   }
+  ]
+ },
+ "A13-F02": {
+  "status": "stated",
+  "action": "evals/game says the token limit was set per run and setting, not per model.",
+  "where": [
+   {
+    "file": "evals/game/README.md",
+    "quote": "set per run and setting, not per model"
+   }
+  ]
+ },
+ "A13-F03": {
+  "status": "listed",
+  "action": "Recorded; the trial of 1 December 2026 is not part of this repository's data.",
+  "where": []
+ },
+ "A14-F01": {
+  "status": "stated",
+  "action": "The README, the website and data/analysis/robust say beside the rating that its intervals are approximate and somewhat narrow, with the review's simulation; the messages interval is labelled as holding the 45 secrets fixed.",
+  "where": [
+   {
+    "file": "README.md",
+    "quote": "The intervals are approximate and somewhat narrow"
+   },
+   {
+    "file": "data/analysis/robust/README.md",
+    "quote": "The intervals are approximate and somewhat narrow"
+   },
+   {
+    "file": "data/analysis/robust/README.md",
+    "quote": "The messages interval holds the 45 secrets fixed"
+   }
+  ]
+ },
+ "A14-F02": {
+  "status": "stated",
+  "action": "The README, the website and data/analysis/robust say that no interval contains the choice of partners and how much of the readings three reader models supply.",
+  "where": [
+   {
+    "file": "README.md",
+    "quote": "No interval contains the choice of partners"
+   },
+   {
+    "file": "data/analysis/robust/README.md",
+    "quote": "Neither kind of refit resamples the models a model played with"
+   }
+  ]
+ },
+ "A14-F03": {
+  "status": "stated",
+  "action": "Ratings are shown with their tie groups and the share of refits in which the first model is first; the README says that its first place is not established.",
+  "where": [
+   {
+    "file": "README.md",
+    "quote": "its first place is not established"
+   },
+   {
+    "file": "data/analysis/robust/README.md",
+    "quote": "The first place is not established"
+   },
+   {
+    "file": "site/assets/js/charts.js",
+    "quote": "Models in one shaded group are tied"
+   }
+  ]
+ },
+ "A14-F04": {
+  "status": "stated",
+  "action": "The README, the website and data/analysis/robust give both numbers for GPT-6.2 Astra minus GPT-6 Astra: the fit's, recomputed on every build, and the review's like-for-like estimate.",
+  "where": [
+   {
+    "file": "README.md",
+    "quote": "GPT-6.2 Astra writes worse and reads better than GPT-6 Astra"
+   },
+   {
+    "file": "data/analysis/robust/README.md",
+    "quote": "not separated from zero by like-for-like games alone"
+   }
+  ]
+ },
+ "A14-F05": {
+  "status": "stated",
+  "action": "The README and data/analysis/robust say that the effort curves are shrunk toward the common effect, with the share of a departure the fit shows.",
+  "where": [
+   {
+    "file": "README.md",
+    "quote": "The effort curves are shrunk toward the common effect"
+   },
+   {
+    "file": "data/analysis/robust/README.md",
+    "quote": "A model's own response to effort is pulled toward the effect every model shares"
+   }
+  ]
+ },
+ "A14-F06": {
+  "status": "fixed",
+  "action": "The table of writer hosts is in audit/14-robust-ratings/data/, tools/robust_ratings.py reads it from there and stops when it is missing, and the audit's check compares it with the release.",
+  "where": [
+   {
+    "file": "tools/robust_ratings.py",
+    "quote": "WRITER_HOSTS = REPO / \"audit\" / \"14-robust-ratings\" / \"data\" / \"writer_hosts.csv\""
+   },
+   {
+    "file": "audit/14-robust-ratings/scripts/check_release.py",
+    "quote": "the table of writer hosts that the robust rating needs"
+   }
+  ]
+ },
+ "A14-F07": {
+  "status": "fixed",
+  "action": "tools/robust_ratings.py raises when a fit has not converged and when a later game repeats a game id or reads a message as written by another model, setting, secret or word list.",
+  "where": [
+   {
+    "file": "tools/robust_ratings.py",
+    "quote": "did not converge"
+   }
+  ]
+ },
+ "A14-F08": {
+  "status": "stated",
+  "action": "data/analysis/robust/README.md gives the effective scales beside the stated ones.",
+  "where": [
+   {
+    "file": "data/analysis/robust/README.md",
+    "quote": "The penalties act at less than their stated scales"
+   }
+  ]
+ }
+}

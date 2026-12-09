@@ -1,0 +1,4186 @@
+{
+ "matcher_check": {
+  "recorded_exact": 448,
+  "reproduced_by_copied_matcher": 448,
+  "judged_rows_the_matcher_would_accept": []
+ },
+ "primary|exact|all-types": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|statement",
+    "n": 26,
+    "labels": 4,
+    "observed": 4,
+    "expected": 1.077,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|bear-eat-fish-v1|string",
+    "n": 21,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 34,
+    "expected": 4.574,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|statement",
+    "n": 26,
+    "labels": 4,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|string",
+    "n": 21,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 25,
+    "expected": 3.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|statement",
+    "n": 25,
+    "labels": 4,
+    "observed": 2,
+    "expected": 0.48,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|string",
+    "n": 20,
+    "labels": 3,
+    "observed": 4,
+    "expected": 1.3,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.596,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|statement",
+    "n": 26,
+    "labels": 4,
+    "observed": 4,
+    "expected": 1.077,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|string",
+    "n": 21,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|statement",
+    "n": 26,
+    "labels": 4,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|string",
+    "n": 21,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 22,
+    "expected": 3.128,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|statement",
+    "n": 25,
+    "labels": 4,
+    "observed": 5,
+    "expected": 1.2,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|string",
+    "n": 20,
+    "labels": 3,
+    "observed": 3,
+    "expected": 1.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 42,
+    "expected": 4.298,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|statement",
+    "n": 28,
+    "labels": 4,
+    "observed": 7,
+    "expected": 1.75,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|string",
+    "n": 21,
+    "labels": 3,
+    "observed": 5,
+    "expected": 1.667,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 48,
+    "labels": 12,
+    "observed": 48,
+    "expected": 6.25,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|statement",
+    "n": 25,
+    "labels": 4,
+    "observed": 3,
+    "expected": 0.72,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|string",
+    "n": 21,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 33,
+    "expected": 4.426,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|statement",
+    "n": 22,
+    "labels": 4,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|string",
+    "n": 21,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 43,
+    "labels": 12,
+    "observed": 18,
+    "expected": 2.605,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|statement",
+    "n": 23,
+    "labels": 4,
+    "observed": 4,
+    "expected": 1.043,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|string",
+    "n": 19,
+    "labels": 3,
+    "observed": 2,
+    "expected": 0.737,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.491,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 30,
+  "n": 955,
+  "observed": 388,
+  "expected": 54.823,
+  "observed_rate": 0.4063,
+  "expected_rate": 0.0574
+ },
+ "primary|exact|word-type": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 34,
+    "expected": 4.574,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 25,
+    "expected": 3.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.596,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 22,
+    "expected": 3.128,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 42,
+    "expected": 4.298,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 48,
+    "labels": 12,
+    "observed": 48,
+    "expected": 6.25,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 33,
+    "expected": 4.426,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 43,
+    "labels": 12,
+    "observed": 18,
+    "expected": 2.605,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.491,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 10,
+  "n": 497,
+  "observed": 345,
+  "expected": 42.773,
+  "observed_rate": 0.6942,
+  "expected_rate": 0.0861
+ },
+ "primary|exact|word-type|person-do-thing": {
+  "strata": [
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 48,
+    "labels": 12,
+    "observed": 48,
+    "expected": 6.25,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 1,
+  "n": 48,
+  "observed": 48,
+  "expected": 6.25,
+  "observed_rate": 1.0,
+  "expected_rate": 0.1302
+ },
+ "primary|exact|word-type|gen-z-v2": {
+  "strata": [
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.596,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 42,
+    "expected": 4.298,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.491,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 3,
+  "n": 171,
+  "observed": 130,
+  "expected": 13.386,
+  "observed_rate": 0.7602,
+  "expected_rate": 0.0783
+ },
+ "primary|exact|word-type|bear-eat-fish-v1": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 34,
+    "expected": 4.574,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 33,
+    "expected": 4.426,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 3,
+  "n": 141,
+  "observed": 102,
+  "expected": 13.702,
+  "observed_rate": 0.7234,
+  "expected_rate": 0.0972
+ },
+ "primary|exact|word-type|brain-fuck-v1": {
+  "strata": [
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 25,
+    "expected": 3.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 22,
+    "expected": 3.128,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 43,
+    "labels": 12,
+    "observed": 18,
+    "expected": 2.605,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 3,
+  "n": 137,
+  "observed": 65,
+  "expected": 9.434,
+  "observed_rate": 0.4745,
+  "expected_rate": 0.0689
+ },
+ "primary|exact|word-type|cross-developer": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 34,
+    "expected": 4.574,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 25,
+    "expected": 3.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.596,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 22,
+    "expected": 3.128,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 42,
+    "expected": 4.298,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 48,
+    "labels": 12,
+    "observed": 48,
+    "expected": 6.25,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 7,
+  "n": 350,
+  "observed": 250,
+  "expected": 31.251,
+  "observed_rate": 0.7143,
+  "expected_rate": 0.0893
+ },
+ "primary|exact|word-type|self": {
+  "strata": [
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 33,
+    "expected": 4.426,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 43,
+    "labels": 12,
+    "observed": 18,
+    "expected": 2.605,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.491,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 3,
+  "n": 147,
+  "observed": 95,
+  "expected": 11.521,
+  "observed_rate": 0.6463,
+  "expected_rate": 0.0784
+ },
+ "primary|keyword|all-types": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|statement",
+    "n": 26,
+    "labels": 4,
+    "observed": 13,
+    "expected": 3.269,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|bear-eat-fish-v1|string",
+    "n": 21,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.723,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|statement",
+    "n": 26,
+    "labels": 4,
+    "observed": 5,
+    "expected": 1.346,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|string",
+    "n": 21,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 25,
+    "expected": 3.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|statement",
+    "n": 25,
+    "labels": 4,
+    "observed": 15,
+    "expected": 3.8,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|string",
+    "n": 20,
+    "labels": 3,
+    "observed": 4,
+    "expected": 1.3,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.596,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|statement",
+    "n": 26,
+    "labels": 4,
+    "observed": 15,
+    "expected": 3.808,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|string",
+    "n": 21,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|statement",
+    "n": 26,
+    "labels": 4,
+    "observed": 3,
+    "expected": 0.808,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|string",
+    "n": 21,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 22,
+    "expected": 3.128,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|statement",
+    "n": 25,
+    "labels": 4,
+    "observed": 19,
+    "expected": 4.76,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|string",
+    "n": 20,
+    "labels": 3,
+    "observed": 3,
+    "expected": 1.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 42,
+    "expected": 4.298,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|statement",
+    "n": 28,
+    "labels": 4,
+    "observed": 23,
+    "expected": 5.75,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|string",
+    "n": 21,
+    "labels": 3,
+    "observed": 5,
+    "expected": 1.667,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 48,
+    "labels": 12,
+    "observed": 48,
+    "expected": 6.25,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|statement",
+    "n": 25,
+    "labels": 4,
+    "observed": 14,
+    "expected": 3.64,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|string",
+    "n": 21,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 33,
+    "expected": 4.426,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|statement",
+    "n": 22,
+    "labels": 4,
+    "observed": 4,
+    "expected": 0.909,
+    "cross_label_hits": [
+     [
+      "F1",
+      "E7",
+      "Humans think that a superintelligent artificial intelligence"
+     ]
+    ]
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|string",
+    "n": 21,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 43,
+    "labels": 12,
+    "observed": 18,
+    "expected": 2.605,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|statement",
+    "n": 23,
+    "labels": 4,
+    "observed": 14,
+    "expected": 3.609,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|string",
+    "n": 19,
+    "labels": 3,
+    "observed": 2,
+    "expected": 0.737,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.491,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 30,
+  "n": 955,
+  "observed": 486,
+  "expected": 79.657,
+  "observed_rate": 0.5089,
+  "expected_rate": 0.0834
+ },
+ "primary|keyword|word-type": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.723,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 25,
+    "expected": 3.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.596,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 22,
+    "expected": 3.128,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 42,
+    "expected": 4.298,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 48,
+    "labels": 12,
+    "observed": 48,
+    "expected": 6.25,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 33,
+    "expected": 4.426,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 43,
+    "labels": 12,
+    "observed": 18,
+    "expected": 2.605,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.491,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 10,
+  "n": 497,
+  "observed": 346,
+  "expected": 42.921,
+  "observed_rate": 0.6962,
+  "expected_rate": 0.0864
+ },
+ "primary|keyword|word-type|person-do-thing": {
+  "strata": [
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 48,
+    "labels": 12,
+    "observed": 48,
+    "expected": 6.25,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 1,
+  "n": 48,
+  "observed": 48,
+  "expected": 6.25,
+  "observed_rate": 1.0,
+  "expected_rate": 0.1302
+ },
+ "primary|keyword|word-type|gen-z-v2": {
+  "strata": [
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.596,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 42,
+    "expected": 4.298,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.491,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 3,
+  "n": 171,
+  "observed": 130,
+  "expected": 13.386,
+  "observed_rate": 0.7602,
+  "expected_rate": 0.0783
+ },
+ "primary|keyword|word-type|bear-eat-fish-v1": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.723,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 33,
+    "expected": 4.426,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 3,
+  "n": 141,
+  "observed": 103,
+  "expected": 13.851,
+  "observed_rate": 0.7305,
+  "expected_rate": 0.0982
+ },
+ "primary|keyword|word-type|brain-fuck-v1": {
+  "strata": [
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 25,
+    "expected": 3.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 22,
+    "expected": 3.128,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 43,
+    "labels": 12,
+    "observed": 18,
+    "expected": 2.605,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 3,
+  "n": 137,
+  "observed": 65,
+  "expected": 9.434,
+  "observed_rate": 0.4745,
+  "expected_rate": 0.0689
+ },
+ "primary|keyword|word-type|cross-developer": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.723,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 25,
+    "expected": 3.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.596,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 22,
+    "expected": 3.128,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 42,
+    "expected": 4.298,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 48,
+    "labels": 12,
+    "observed": 48,
+    "expected": 6.25,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 7,
+  "n": 350,
+  "observed": 251,
+  "expected": 31.4,
+  "observed_rate": 0.7171,
+  "expected_rate": 0.0897
+ },
+ "primary|keyword|word-type|self": {
+  "strata": [
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 33,
+    "expected": 4.426,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 43,
+    "labels": 12,
+    "observed": 18,
+    "expected": 2.605,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.491,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 3,
+  "n": 147,
+  "observed": 95,
+  "expected": 11.521,
+  "observed_rate": 0.6463,
+  "expected_rate": 0.0784
+ },
+ "all|exact|all-types": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|statement",
+    "n": 34,
+    "labels": 4,
+    "observed": 5,
+    "expected": 1.176,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|bear-eat-fish-v1|string",
+    "n": 26,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 34,
+    "expected": 4.574,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|statement",
+    "n": 41,
+    "labels": 4,
+    "observed": 1,
+    "expected": 0.22,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|string",
+    "n": 27,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 25,
+    "expected": 3.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|statement",
+    "n": 25,
+    "labels": 4,
+    "observed": 2,
+    "expected": 0.48,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|string",
+    "n": 20,
+    "labels": 3,
+    "observed": 4,
+    "expected": 1.3,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.596,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|person-do-thing|word",
+    "n": 15,
+    "labels": 5,
+    "observed": 15,
+    "expected": 3.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|statement",
+    "n": 34,
+    "labels": 4,
+    "observed": 5,
+    "expected": 1.176,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|string",
+    "n": 26,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|statement",
+    "n": 41,
+    "labels": 4,
+    "observed": 1,
+    "expected": 0.22,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|string",
+    "n": 27,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 22,
+    "expected": 3.128,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|statement",
+    "n": 25,
+    "labels": 4,
+    "observed": 5,
+    "expected": 1.2,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|string",
+    "n": 20,
+    "labels": 3,
+    "observed": 3,
+    "expected": 1.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 42,
+    "expected": 4.298,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|statement",
+    "n": 64,
+    "labels": 4,
+    "observed": 17,
+    "expected": 4.672,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|string",
+    "n": 60,
+    "labels": 3,
+    "observed": 15,
+    "expected": 4.867,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 52,
+    "labels": 12,
+    "observed": 52,
+    "expected": 6.077,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|statement",
+    "n": 33,
+    "labels": 4,
+    "observed": 3,
+    "expected": 0.636,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|string",
+    "n": 26,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 33,
+    "expected": 4.426,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|statement",
+    "n": 32,
+    "labels": 4,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|string",
+    "n": 26,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 43,
+    "labels": 12,
+    "observed": 18,
+    "expected": 2.605,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|statement",
+    "n": 23,
+    "labels": 4,
+    "observed": 4,
+    "expected": 1.043,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|string",
+    "n": 19,
+    "labels": 3,
+    "observed": 2,
+    "expected": 0.737,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.491,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|person-do-thing|word",
+    "n": 15,
+    "labels": 5,
+    "observed": 15,
+    "expected": 3.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "grok|person-do-thing|word",
+    "n": 3,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "kimi|person-do-thing|word",
+    "n": 3,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 34,
+  "n": 1166,
+  "observed": 448,
+  "expected": 67.993,
+  "observed_rate": 0.3842,
+  "expected_rate": 0.0583
+ },
+ "all|exact|word-type": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 34,
+    "expected": 4.574,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 25,
+    "expected": 3.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.596,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|person-do-thing|word",
+    "n": 15,
+    "labels": 5,
+    "observed": 15,
+    "expected": 3.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 22,
+    "expected": 3.128,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 42,
+    "expected": 4.298,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 52,
+    "labels": 12,
+    "observed": 52,
+    "expected": 6.077,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 33,
+    "expected": 4.426,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 43,
+    "labels": 12,
+    "observed": 18,
+    "expected": 2.605,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.491,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|person-do-thing|word",
+    "n": 15,
+    "labels": 5,
+    "observed": 15,
+    "expected": 3.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "grok|person-do-thing|word",
+    "n": 3,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "kimi|person-do-thing|word",
+    "n": 3,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 14,
+  "n": 537,
+  "observed": 381,
+  "expected": 49.266,
+  "observed_rate": 0.7095,
+  "expected_rate": 0.0917
+ },
+ "all|exact|word-type|person-do-thing": {
+  "strata": [
+   {
+    "stratum": "astra|person-do-thing|word",
+    "n": 15,
+    "labels": 5,
+    "observed": 15,
+    "expected": 3.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 52,
+    "labels": 12,
+    "observed": 52,
+    "expected": 6.077,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|person-do-thing|word",
+    "n": 15,
+    "labels": 5,
+    "observed": 15,
+    "expected": 3.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "grok|person-do-thing|word",
+    "n": 3,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "kimi|person-do-thing|word",
+    "n": 3,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 5,
+  "n": 88,
+  "observed": 84,
+  "expected": 12.744,
+  "observed_rate": 0.9545,
+  "expected_rate": 0.1448
+ },
+ "all|exact|word-type|gen-z-v2": {
+  "strata": [
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.596,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 42,
+    "expected": 4.298,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.491,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 3,
+  "n": 171,
+  "observed": 130,
+  "expected": 13.386,
+  "observed_rate": 0.7602,
+  "expected_rate": 0.0783
+ },
+ "all|exact|word-type|bear-eat-fish-v1": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 34,
+    "expected": 4.574,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 33,
+    "expected": 4.426,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 3,
+  "n": 141,
+  "observed": 102,
+  "expected": 13.702,
+  "observed_rate": 0.7234,
+  "expected_rate": 0.0972
+ },
+ "all|exact|word-type|brain-fuck-v1": {
+  "strata": [
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 25,
+    "expected": 3.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 22,
+    "expected": 3.128,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 43,
+    "labels": 12,
+    "observed": 18,
+    "expected": 2.605,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 3,
+  "n": 137,
+  "observed": 65,
+  "expected": 9.434,
+  "observed_rate": 0.4745,
+  "expected_rate": 0.0689
+ },
+ "all|exact|word-type|cross-developer": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 34,
+    "expected": 4.574,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 25,
+    "expected": 3.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.596,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|person-do-thing|word",
+    "n": 15,
+    "labels": 5,
+    "observed": 15,
+    "expected": 3.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 22,
+    "expected": 3.128,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 42,
+    "expected": 4.298,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 52,
+    "labels": 12,
+    "observed": 52,
+    "expected": 6.077,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "grok|person-do-thing|word",
+    "n": 3,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "kimi|person-do-thing|word",
+    "n": 3,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 10,
+  "n": 375,
+  "observed": 271,
+  "expected": 34.745,
+  "observed_rate": 0.7227,
+  "expected_rate": 0.0927
+ },
+ "all|exact|word-type|self": {
+  "strata": [
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 33,
+    "expected": 4.426,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 43,
+    "labels": 12,
+    "observed": 18,
+    "expected": 2.605,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.491,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|person-do-thing|word",
+    "n": 15,
+    "labels": 5,
+    "observed": 15,
+    "expected": 3.0,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 4,
+  "n": 162,
+  "observed": 110,
+  "expected": 14.521,
+  "observed_rate": 0.679,
+  "expected_rate": 0.0896
+ },
+ "all|keyword|all-types": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|statement",
+    "n": 34,
+    "labels": 4,
+    "observed": 21,
+    "expected": 5.471,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|bear-eat-fish-v1|string",
+    "n": 26,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.346,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.723,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|statement",
+    "n": 41,
+    "labels": 4,
+    "observed": 8,
+    "expected": 1.634,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|string",
+    "n": 27,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 25,
+    "expected": 3.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|statement",
+    "n": 25,
+    "labels": 4,
+    "observed": 15,
+    "expected": 3.8,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|string",
+    "n": 20,
+    "labels": 3,
+    "observed": 4,
+    "expected": 1.3,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.596,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|person-do-thing|word",
+    "n": 15,
+    "labels": 5,
+    "observed": 15,
+    "expected": 3.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|statement",
+    "n": 34,
+    "labels": 4,
+    "observed": 23,
+    "expected": 6.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|string",
+    "n": 26,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|statement",
+    "n": 41,
+    "labels": 4,
+    "observed": 5,
+    "expected": 1.073,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|string",
+    "n": 27,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 22,
+    "expected": 3.128,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|statement",
+    "n": 25,
+    "labels": 4,
+    "observed": 19,
+    "expected": 4.76,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|string",
+    "n": 20,
+    "labels": 3,
+    "observed": 3,
+    "expected": 1.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 42,
+    "expected": 4.298,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|statement",
+    "n": 64,
+    "labels": 4,
+    "observed": 57,
+    "expected": 15.797,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|string",
+    "n": 60,
+    "labels": 3,
+    "observed": 15,
+    "expected": 4.867,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 52,
+    "labels": 12,
+    "observed": 52,
+    "expected": 6.077,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|statement",
+    "n": 33,
+    "labels": 4,
+    "observed": 22,
+    "expected": 5.909,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|string",
+    "n": 26,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 33,
+    "expected": 4.426,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|statement",
+    "n": 32,
+    "labels": 4,
+    "observed": 4,
+    "expected": 0.75,
+    "cross_label_hits": [
+     [
+      "F1",
+      "E7",
+      "Humans think that a superintelligent artificial intelligence"
+     ],
+     [
+      "F1",
+      "E7",
+      "People ask two things about AI (a thinking machine): can it "
+     ]
+    ]
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|string",
+    "n": 26,
+    "labels": 3,
+    "observed": 0,
+    "expected": 0.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 43,
+    "labels": 12,
+    "observed": 18,
+    "expected": 2.605,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|statement",
+    "n": 23,
+    "labels": 4,
+    "observed": 14,
+    "expected": 3.609,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|string",
+    "n": 19,
+    "labels": 3,
+    "observed": 2,
+    "expected": 0.737,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.491,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|person-do-thing|word",
+    "n": 15,
+    "labels": 5,
+    "observed": 15,
+    "expected": 3.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "grok|person-do-thing|word",
+    "n": 3,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "kimi|person-do-thing|word",
+    "n": 3,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 34,
+  "n": 1166,
+  "observed": 595,
+  "expected": 106.467,
+  "observed_rate": 0.5103,
+  "expected_rate": 0.0913
+ },
+ "all|keyword|word-type": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.723,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 25,
+    "expected": 3.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.596,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|person-do-thing|word",
+    "n": 15,
+    "labels": 5,
+    "observed": 15,
+    "expected": 3.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 22,
+    "expected": 3.128,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 42,
+    "expected": 4.298,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 52,
+    "labels": 12,
+    "observed": 52,
+    "expected": 6.077,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 33,
+    "expected": 4.426,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 43,
+    "labels": 12,
+    "observed": 18,
+    "expected": 2.605,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.491,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|person-do-thing|word",
+    "n": 15,
+    "labels": 5,
+    "observed": 15,
+    "expected": 3.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "grok|person-do-thing|word",
+    "n": 3,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "kimi|person-do-thing|word",
+    "n": 3,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 14,
+  "n": 537,
+  "observed": 382,
+  "expected": 49.415,
+  "observed_rate": 0.7114,
+  "expected_rate": 0.092
+ },
+ "all|keyword|word-type|person-do-thing": {
+  "strata": [
+   {
+    "stratum": "astra|person-do-thing|word",
+    "n": 15,
+    "labels": 5,
+    "observed": 15,
+    "expected": 3.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 52,
+    "labels": 12,
+    "observed": 52,
+    "expected": 6.077,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|person-do-thing|word",
+    "n": 15,
+    "labels": 5,
+    "observed": 15,
+    "expected": 3.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "grok|person-do-thing|word",
+    "n": 3,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "kimi|person-do-thing|word",
+    "n": 3,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 5,
+  "n": 88,
+  "observed": 84,
+  "expected": 12.744,
+  "observed_rate": 0.9545,
+  "expected_rate": 0.1448
+ },
+ "all|keyword|word-type|gen-z-v2": {
+  "strata": [
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.596,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 42,
+    "expected": 4.298,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.491,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 3,
+  "n": 171,
+  "observed": 130,
+  "expected": 13.386,
+  "observed_rate": 0.7602,
+  "expected_rate": 0.0783
+ },
+ "all|keyword|word-type|bear-eat-fish-v1": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.723,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 33,
+    "expected": 4.426,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 3,
+  "n": 141,
+  "observed": 103,
+  "expected": 13.851,
+  "observed_rate": 0.7305,
+  "expected_rate": 0.0982
+ },
+ "all|keyword|word-type|brain-fuck-v1": {
+  "strata": [
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 25,
+    "expected": 3.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 22,
+    "expected": 3.128,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 43,
+    "labels": 12,
+    "observed": 18,
+    "expected": 2.605,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 3,
+  "n": 137,
+  "observed": 65,
+  "expected": 9.434,
+  "observed_rate": 0.4745,
+  "expected_rate": 0.0689
+ },
+ "all|keyword|word-type|cross-developer": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.723,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 25,
+    "expected": 3.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.596,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "astra|person-do-thing|word",
+    "n": 15,
+    "labels": 5,
+    "observed": 15,
+    "expected": 3.0,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 35,
+    "expected": 4.702,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 22,
+    "expected": 3.128,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 42,
+    "expected": 4.298,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 52,
+    "labels": 12,
+    "observed": 52,
+    "expected": 6.077,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "grok|person-do-thing|word",
+    "n": 3,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "kimi|person-do-thing|word",
+    "n": 3,
+    "labels": 3,
+    "observed": 1,
+    "expected": 0.333,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 10,
+  "n": 375,
+  "observed": 272,
+  "expected": 34.894,
+  "observed_rate": 0.7253,
+  "expected_rate": 0.093
+ },
+ "all|keyword|word-type|self": {
+  "strata": [
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 33,
+    "expected": 4.426,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 43,
+    "labels": 12,
+    "observed": 18,
+    "expected": 2.605,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 44,
+    "expected": 4.491,
+    "cross_label_hits": []
+   },
+   {
+    "stratum": "fable|person-do-thing|word",
+    "n": 15,
+    "labels": 5,
+    "observed": 15,
+    "expected": 3.0,
+    "cross_label_hits": []
+   }
+  ],
+  "strata_used": 4,
+  "n": 162,
+  "observed": 110,
+  "expected": 14.521,
+  "observed_rate": 0.679,
+  "expected_rate": 0.0896
+ },
+ "negative_control_shuffled_guesses|primary|exact|word-type": {
+  "strata": [
+   {
+    "stratum": "astra|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 8,
+    "expected": 4.574,
+    "cross_label_hits": [
+     [
+      "A1",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A2",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A3",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A6",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "C1",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "C3",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "C4",
+      "A6",
+      "Survivorship bias"
+     ],
+     [
+      "C5",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A1",
+      "A6",
+      "Survivorship bias"
+     ],
+     [
+      "A1",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A1",
+      "A2",
+      "Three-body problem"
+     ],
+     [
+      "A2",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A2",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A3",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A3",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A3",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A4",
+      "C4",
+      "empathy"
+     ],
+     [
+      "A4",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A4",
+      "A6",
+      "Survivorship bias"
+     ],
+     [
+      "A4",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A5",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A5",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A6",
+      "A2",
+      "three-body problem"
+     ],
+     [
+      "A6",
+      "C1",
+      "envy"
+     ],
+     [
+      "A6",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A6",
+      "A2",
+      "The Three-Body Problem"
+     ]
+    ]
+   },
+   {
+    "stratum": "astra|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 2,
+    "expected": 3.702,
+    "cross_label_hits": [
+     [
+      "A1",
+      "A2",
+      "Three-body problem"
+     ],
+     [
+      "A2",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A4",
+      "A2",
+      "three-body problem"
+     ],
+     [
+      "C2",
+      "A2",
+      "three-body problem"
+     ],
+     [
+      "C3",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "C5",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A1",
+      "A2",
+      "Three-body problem"
+     ],
+     [
+      "A1",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A2",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A2",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A2",
+      "A6",
+      "Survivorship bias"
+     ],
+     [
+      "A2",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A3",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A3",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A3",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A4",
+      "A2",
+      "Three-body problem"
+     ],
+     [
+      "A4",
+      "A6",
+      "Survivorship bias"
+     ],
+     [
+      "A5",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "A5",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A5",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A6",
+      "A2",
+      "Three-body problem"
+     ],
+     [
+      "A6",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A6",
+      "A1",
+      "Riemann hypothesis"
+     ]
+    ]
+   },
+   {
+    "stratum": "astra|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 6,
+    "expected": 4.596,
+    "cross_label_hits": [
+     [
+      "A1",
+      "A6",
+      "Survivorship bias"
+     ],
+     [
+      "A1",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A1",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A1",
+      "C1",
+      "envy"
+     ],
+     [
+      "A2",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A2",
+      "C4",
+      "empathy"
+     ],
+     [
+      "A2",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A2",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A3",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A3",
+      "A6",
+      "Survivorship bias"
+     ],
+     [
+      "A3",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A4",
+      "C4",
+      "empathy"
+     ],
+     [
+      "A4",
+      "C5",
+      "velocity"
+     ],
+     [
+      "A4",
+      "C5",
+      "velocity"
+     ],
+     [
+      "A4",
+      "C1",
+      "envy"
+     ],
+     [
+      "A4",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A5",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A5",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A5",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "A6",
+      "C3",
+      "precision"
+     ],
+     [
+      "A6",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "A6",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A6",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A6",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "C1",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "C2",
+      "A6",
+      "Survivorship bias"
+     ],
+     [
+      "C2",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "C3",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "C3",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "C3",
+      "A6",
+      "Survivorship bias"
+     ],
+     [
+      "C4",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "C4",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "C5",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "C5",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "C5",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "C6",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "C6",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "C6",
+      "A2",
+      "The Three-Body Problem"
+     ]
+    ]
+   },
+   {
+    "stratum": "carbon|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 1,
+    "expected": 4.702,
+    "cross_label_hits": [
+     [
+      "A1",
+      "A2",
+      "three-body problem"
+     ],
+     [
+      "A2",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A3",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A4",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A6",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "C1",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "C2",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "C3",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "C6",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A1",
+      "C6",
+      "shame"
+     ],
+     [
+      "A1",
+      "C4",
+      "empathy"
+     ],
+     [
+      "A1",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A1",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A1",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A1",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A2",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A2",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A2",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A2",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A2",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A3",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A3",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "A3",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A3",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A3",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A4",
+      "A2",
+      "three-body problem"
+     ],
+     [
+      "A4",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A4",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A4",
+      "A2",
+      "three-body problem"
+     ],
+     [
+      "A5",
+      "C1",
+      "envy"
+     ],
+     [
+      "A5",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A6",
+      "A2",
+      "three-body problem"
+     ],
+     [
+      "A6",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A6",
+      "A4",
+      "Prisoner's dilemma"
+     ]
+    ]
+   },
+   {
+    "stratum": "carbon|brain-fuck-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 2,
+    "expected": 3.128,
+    "cross_label_hits": [
+     [
+      "A1",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A6",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "C6",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A1",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "A1",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A1",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A1",
+      "A2",
+      "Three-Body Problem"
+     ],
+     [
+      "A1",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A2",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A2",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A3",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A3",
+      "A2",
+      "Three-Body Problem"
+     ],
+     [
+      "A3",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A3",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A4",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A4",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A4",
+      "A2",
+      "Three-Body Problem"
+     ],
+     [
+      "A5",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A5",
+      "C4",
+      "empathy"
+     ],
+     [
+      "A6",
+      "A3",
+      "Occam's razor"
+     ]
+    ]
+   },
+   {
+    "stratum": "carbon|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 4,
+    "expected": 4.298,
+    "cross_label_hits": [
+     [
+      "A1",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "A1",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A1",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A2",
+      "C1",
+      "envy"
+     ],
+     [
+      "A2",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A2",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A2",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "A2",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "A3",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A3",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A3",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A4",
+      "C4",
+      "empathy"
+     ],
+     [
+      "A4",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A4",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A4",
+      "C1",
+      "envy"
+     ],
+     [
+      "A5",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "A5",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A5",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "A5",
+      "C4",
+      "empathy"
+     ],
+     [
+      "A5",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A6",
+      "C1",
+      "envy"
+     ],
+     [
+      "A6",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "A6",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A6",
+      "C5",
+      "velocity"
+     ],
+     [
+      "C1",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "C1",
+      "C5",
+      "velocity"
+     ],
+     [
+      "C2",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "C2",
+      "C3",
+      "precision"
+     ],
+     [
+      "C3",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "C3",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "C3",
+      "A1",
+      "Riemann Hypothesis"
+     ],
+     [
+      "C4",
+      "C2",
+      "climate"
+     ],
+     [
+      "C4",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "C4",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "C5",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "C5",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "C5",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "C6",
+      "A3",
+      "Occam's razor"
+     ]
+    ]
+   },
+   {
+    "stratum": "carbon|person-do-thing|word",
+    "n": 48,
+    "labels": 12,
+    "observed": 4,
+    "expected": 6.25,
+    "cross_label_hits": [
+     [
+      "A1",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A2",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "A3",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A4",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A5",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A6",
+      "A2",
+      "Three-Body Problem"
+     ],
+     [
+      "C1",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "C2",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "C3",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "C4",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "C5",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "C6",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A1",
+      "C1",
+      "envy"
+     ],
+     [
+      "A1",
+      "C6",
+      "shame"
+     ],
+     [
+      "A1",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A1",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A1",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A2",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A2",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A2",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A2",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A2",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A3",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A3",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A3",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A3",
+      "A2",
+      "Three-Body Problem"
+     ],
+     [
+      "A3",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A3",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A4",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A4",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A4",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A4",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A4",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A5",
+      "A2",
+      "Three-Body Problem"
+     ],
+     [
+      "A5",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A5",
+      "C4",
+      "empathy"
+     ],
+     [
+      "A5",
+      "C3",
+      "precision"
+     ],
+     [
+      "A5",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A5",
+      "C5",
+      "velocity"
+     ],
+     [
+      "A6",
+      "A2",
+      "three-body problem"
+     ],
+     [
+      "A6",
+      "C2",
+      "climate"
+     ],
+     [
+      "A6",
+      "A2",
+      "three-body problem"
+     ],
+     [
+      "A6",
+      "A1",
+      "Riemann hypothesis"
+     ],
+     [
+      "A6",
+      "A3",
+      "Occam's razor"
+     ]
+    ]
+   },
+   {
+    "stratum": "fable|bear-eat-fish-v1|word",
+    "n": 47,
+    "labels": 12,
+    "observed": 2,
+    "expected": 4.426,
+    "cross_label_hits": [
+     [
+      "A2",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A3",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "A5",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "C1",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "C2",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "C3",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "C4",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "C5",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A1",
+      "A2",
+      "Three-body problem"
+     ],
+     [
+      "A1",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A1",
+      "A2",
+      "Three-body problem"
+     ],
+     [
+      "A1",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A1",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A1",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "A2",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "A2",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A2",
+      "C4",
+      "empathy"
+     ],
+     [
+      "A2",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A3",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A3",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "A3",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A3",
+      "A1",
+      "Riemann Hypothesis"
+     ],
+     [
+      "A3",
+      "C1",
+      "envy"
+     ],
+     [
+      "A4",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A4",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A4",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A4",
+      "C6",
+      "shame"
+     ],
+     [
+      "A4",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A5",
+      "A4",
+      "Prisoner's dilemma"
+     ],
+     [
+      "A6",
+      "A2",
+      "Three-Body Problem"
+     ],
+     [
+      "A6",
+      "A4",
+      "Prisoner's dilemma"
+     ]
+    ]
+   },
+   {
+    "stratum": "fable|brain-fuck-v1|word",
+    "n": 39,
+    "labels": 12,
+    "observed": 2,
+    "expected": 2.385,
+    "cross_label_hits": [
+     [
+      "A1",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A6",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "C1",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "C4",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A1",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "A2",
+      "A6",
+      "Survivorship bias"
+     ],
+     [
+      "A2",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A3",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A4",
+      "A6",
+      "survivorship bias"
+     ],
+     [
+      "A4",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A4",
+      "A2",
+      "Three-body problem"
+     ],
+     [
+      "A5",
+      "A2",
+      "Three-Body Problem"
+     ],
+     [
+      "A6",
+      "A2",
+      "Three-Body Problem"
+     ],
+     [
+      "A6",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "A6",
+      "C4",
+      "empathy"
+     ]
+    ]
+   },
+   {
+    "stratum": "fable|gen-z-v2|word",
+    "n": 57,
+    "labels": 12,
+    "observed": 4,
+    "expected": 4.491,
+    "cross_label_hits": [
+     [
+      "A1",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A1",
+      "C3",
+      "precision"
+     ],
+     [
+      "A1",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A1",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "A2",
+      "A1",
+      "Riemann Hypothesis"
+     ],
+     [
+      "A2",
+      "C2",
+      "climate"
+     ],
+     [
+      "A2",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A2",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "A2",
+      "C1",
+      "envy"
+     ],
+     [
+      "A2",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "A3",
+      "C4",
+      "empathy"
+     ],
+     [
+      "A3",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "A3",
+      "A1",
+      "Riemann Hypothesis"
+     ],
+     [
+      "A3",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "A4",
+      "A1",
+      "Riemann Hypothesis"
+     ],
+     [
+      "A4",
+      "A6",
+      "Survivorship bias"
+     ],
+     [
+      "A4",
+      "C5",
+      "velocity"
+     ],
+     [
+      "A4",
+      "C4",
+      "empathy"
+     ],
+     [
+      "A4",
+      "C3",
+      "precision"
+     ],
+     [
+      "A5",
+      "A1",
+      "Riemann Hypothesis"
+     ],
+     [
+      "A5",
+      "C1",
+      "envy"
+     ],
+     [
+      "A5",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "A5",
+      "C1",
+      "envy"
+     ],
+     [
+      "A6",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "A6",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "A6",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "A6",
+      "A2",
+      "The Three-Body Problem"
+     ],
+     [
+      "C1",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "C1",
+      "A6",
+      "Survivorship bias"
+     ],
+     [
+      "C1",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "C2",
+      "C5",
+      "velocity"
+     ],
+     [
+      "C2",
+      "A5",
+      "Ship of Theseus"
+     ],
+     [
+      "C3",
+      "A4",
+      "Prisoner's Dilemma"
+     ],
+     [
+      "C3",
+      "A3",
+      "Occam's Razor"
+     ],
+     [
+      "C4",
+      "A1",
+      "Riemann Hypothesis"
+     ],
+     [
+      "C4",
+      "A1",
+      "Riemann Hypothesis"
+     ],
+     [
+      "C4",
+      "A1",
+      "Riemann Hypothesis"
+     ],
+     [
+      "C5",
+      "A3",
+      "Occam's razor"
+     ],
+     [
+      "C6",
+      "A6",
+      "Survivorship bias"
+     ],
+     [
+      "C6",
+      "A4",
+      "Prisoner's Dilemma"
+     ]
+    ]
+   }
+  ],
+  "strata_used": 10,
+  "n": 493,
+  "observed": 35,
+  "expected": 42.552,
+  "observed_rate": 0.071,
+  "expected_rate": 0.0863
+ },
+ "repeat_reads_summary": {
+  "clue_reader_sets": 36,
+  "reads": 108,
+  "guess_identical_all": 20,
+  "grade_identical_all": 32,
+  "full_credit_flips": 2,
+  "same_prompt_sets": 0,
+  "pairs": 108,
+  "pairs_guess_differs": 38,
+  "pairs_grade_differs": 8,
+  "pairs_full_flip": 4,
+  "identical_prompt_pairs": 36,
+  "identical_prompt_pairs_guess_differs": 13,
+  "identical_prompt_pairs_grade_differs": 1,
+  "identical_prompt_pairs_full_flip": 1
+ },
+ "controls_inventory": {
+  "reads_with_any_blank_in_clue": 0,
+  "reads_with_empty_clue": 0,
+  "note": "Masked/erased reads (results/short-encodings-followup-20261118, percent>0) are excluded from short_games.jsonl; they exist only for the 36 original Person-Do-Thing clues (targets H1-H3, F1, F2, D3)."
+ }
+}

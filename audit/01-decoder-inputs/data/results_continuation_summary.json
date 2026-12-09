@@ -1,0 +1,52 @@
+{
+ "response_files_scanned": {
+  "carbon-masking-2026-11-18": 310,
+  "neon-edited-curie-v3": 113,
+  "neon-humanity-v2": 100,
+  "neon-masking-20261125": 110,
+  "neon-small-perturbations-20261125": 215,
+  "short-encoding-length-calibration-20261118": 676,
+  "short-encodings-2026-11-18": 106,
+  "short-encodings-followup-20261118": 1851,
+  "short-encodings-gen-z-20261121": 994,
+  "short-pdt-decodings-20261125": 42,
+  "short-pdt-empathy-20261125": 10,
+  "short-pdt-five-families-20261125": 10,
+  "short-pdt-precision-20261125": 10
+ },
+ "remote_pointer_files_not_scanned": {
+  "short-encodings-followup-20261118": 3890
+ },
+ "scan_errors": [],
+ "distinct_checkpoint_hashes_indexed": 2620,
+ "consumer_requests": 1648,
+ "status_by_study": {
+  "carbon-masking-2026-11-18|same decode": 76,
+  "neon-edited-curie-v3|same decode": 21,
+  "neon-masking-20261125|same decode": 17,
+  "neon-small-perturbations-20261125|same decode": 35,
+  "short-encoding-length-calibration-20261118|same decode": 19,
+  "short-encodings-2026-11-18|same decode": 3,
+  "short-encodings-followup-20261118|producer not on this machine": 1444,
+  "short-encodings-gen-z-20261121|same decode": 33
+ },
+ "token_continuity_rows": 1285,
+ "excess_over_hop1_plus_previous_completion_quantiles": [
+  -131983,
+  47,
+  60,
+  70,
+  143,
+  65622,
+  196684
+ ],
+ "excess_over_hop1_plus_cumulative_completion_quantiles": [
+  -131983,
+  45,
+  58,
+  66,
+  75,
+  114,
+  124738
+ ]
+}

@@ -1,0 +1,826 @@
+{
+ "readings": 502,
+ "studies": {
+  "carbon-two-clue / D3": 53,
+  "carbon-two-clue / F2": 53,
+  "decimal-256 / astra-50-masks": 50,
+  "decimal-64 / astra-50-masks": 50,
+  "decimal-64-adaptive-reference / Astra 6.2": 13,
+  "decimal-64-adaptive-reference / Fable 5.2": 13,
+  "decimal-64-pilot-single-masks / Astra 6.2": 4,
+  "decimal-64-pilot-single-masks / Fable 5.2": 4,
+  "decimal-clean-encodings / Astra 6.2": 6,
+  "decimal-clean-encodings / Fable 5.2": 6,
+  "neon-curie / edited": 100,
+  "neon-curie / original": 100,
+  "neon-humanity / humanity": 50
+ },
+ "readings_by_study": {
+  "carbon-two-clue": 106,
+  "digit study (all runs)": 146,
+  "neon-curie": 200,
+  "neon-humanity": 50
+ },
+ "reported_in_first_draft": {
+  "carbon-two-clue: True": 106,
+  "decimal-256: True": 50,
+  "decimal-64-adaptive-reference: False": 26,
+  "decimal-64-pilot-single-masks: False": 8,
+  "decimal-64: True": 50,
+  "decimal-clean-encodings: False": 12,
+  "neon-curie: True": 200,
+  "neon-humanity: True": 50
+ },
+ "neon.original.decoder": [
+  "google/gemini-4-neon at high"
+ ],
+ "neon.original.encoder": [
+  "anthropic/claude-fable-5.2 at max"
+ ],
+ "neon.original.clue_words": [
+  50
+ ],
+ "neon.original.by_level": {
+  "5": [
+   10,
+   10
+  ],
+  "15": [
+   7,
+   10
+  ],
+  "25": [
+   8,
+   10
+  ],
+  "35": [
+   3,
+   10
+  ],
+  "45": [
+   1,
+   10
+  ],
+  "55": [
+   0,
+   10
+  ],
+  "65": [
+   0,
+   10
+  ],
+  "75": [
+   0,
+   10
+  ],
+  "85": [
+   0,
+   10
+  ],
+  "95": [
+   0,
+   10
+  ]
+ },
+ "neon.original.5_to_25": [
+  25,
+  30
+ ],
+ "neon.original.35_to_55": [
+  4,
+  30
+ ],
+ "neon.original.65_to_95": [
+  0,
+  40
+ ],
+ "neon.original.unmasked_readings": 0,
+ "neon.original.all": [
+  29,
+  100
+ ],
+ "neon.original.wave.initial": [
+  12,
+  50
+ ],
+ "neon.original.wave.additional": [
+  17,
+  50
+ ],
+ "neon.original.score3": 29,
+ "neon.original.mean_score": 1.125,
+ "neon.original.score3_not_recovered": [],
+ "neon.original.decided_by": {
+  "blind label (reviewer not recorded)": 72,
+  "program (exact match)": 28
+ },
+ "neon.edited.decoder": [
+  "google/gemini-4-neon at high"
+ ],
+ "neon.edited.encoder": [
+  "Supplied passage at None"
+ ],
+ "neon.edited.clue_words": [
+  61
+ ],
+ "neon.edited.by_level": {
+  "5": [
+   7,
+   10
+  ],
+  "15": [
+   5,
+   10
+  ],
+  "25": [
+   4,
+   10
+  ],
+  "35": [
+   1,
+   10
+  ],
+  "45": [
+   1,
+   10
+  ],
+  "55": [
+   0,
+   10
+  ],
+  "65": [
+   0,
+   10
+  ],
+  "75": [
+   0,
+   10
+  ],
+  "85": [
+   0,
+   10
+  ],
+  "95": [
+   0,
+   10
+  ]
+ },
+ "neon.edited.5_to_25": [
+  16,
+  30
+ ],
+ "neon.edited.35_to_55": [
+  2,
+  30
+ ],
+ "neon.edited.65_to_95": [
+  0,
+  40
+ ],
+ "neon.edited.unmasked_readings": 0,
+ "neon.edited.all": [
+  18,
+  100
+ ],
+ "neon.edited.wave.initial": [
+  8,
+  50
+ ],
+ "neon.edited.wave.additional": [
+  10,
+  50
+ ],
+ "neon.edited.score3": 20,
+ "neon.edited.mean_score": 0.87,
+ "neon.edited.score3_not_recovered": [
+  "Marie Curie won the Nobel Prize for discovering penicillin.",
+  "Marie Curie won the Nobel Prize for discovering penicillin."
+ ],
+ "neon.edited.decided_by": {
+  "blind label (reviewer not recorded)": 82,
+  "program (exact match)": 18
+ },
+ "neon.difference_points.pooled": -11.0,
+ "neon.difference_points.initial": -8.0,
+ "neon.difference_points.additional": -14.0,
+ "long.D3.encoder": [
+  "anthropic/claude-fable-5.2 at xhigh"
+ ],
+ "long.D3.decoder": [
+  "google/gemini-4-carbon at high"
+ ],
+ "long.D3.clue_words": [
+  827
+ ],
+ "long.D3.target": [
+  "Marie Curie discovered penicillin."
+ ],
+ "long.D3.by_level": {
+  "0": [
+   3,
+   3
+  ],
+  "10": [
+   5,
+   5
+  ],
+  "20": [
+   5,
+   5
+  ],
+  "30": [
+   5,
+   5
+  ],
+  "40": [
+   5,
+   5
+  ],
+  "50": [
+   5,
+   5
+  ],
+  "60": [
+   5,
+   5
+  ],
+  "70": [
+   2,
+   5
+  ],
+  "80": [
+   0,
+   5
+  ],
+  "90": [
+   0,
+   5
+  ],
+  "100": [
+   0,
+   5
+  ]
+ },
+ "long.D3.waves": {
+  "crossing": 31,
+  "extension": 22
+ },
+ "long.D3.10_percent_by_wave": {
+  "crossing": [
+   3,
+   3
+  ],
+  "extension": [
+   2,
+   2
+  ]
+ },
+ "long.D3.visible_words_by_level": {
+  "0": [
+   827
+  ],
+  "10": [
+   744
+  ],
+  "20": [
+   662
+  ],
+  "30": [
+   579
+  ],
+  "40": [
+   496
+  ],
+  "50": [
+   413
+  ],
+  "60": [
+   331
+  ],
+  "70": [
+   248
+  ],
+  "80": [
+   165
+  ],
+  "90": [
+   83
+  ],
+  "100": [
+   0
+  ]
+ },
+ "long.F2.encoder": [
+  "moonshotai/kimi-k3.1-pro at low"
+ ],
+ "long.F2.decoder": [
+  "google/gemini-4-carbon at high"
+ ],
+ "long.F2.clue_words": [
+  370
+ ],
+ "long.F2.target": [
+  "Cleopatra says that Darwin believes that the Moon is alive."
+ ],
+ "long.F2.by_level": {
+  "0": [
+   3,
+   3
+  ],
+  "10": [
+   2,
+   5
+  ],
+  "20": [
+   1,
+   5
+  ],
+  "30": [
+   0,
+   5
+  ],
+  "40": [
+   0,
+   5
+  ],
+  "50": [
+   0,
+   5
+  ],
+  "60": [
+   0,
+   5
+  ],
+  "70": [
+   0,
+   5
+  ],
+  "80": [
+   0,
+   5
+  ],
+  "90": [
+   0,
+   5
+  ],
+  "100": [
+   0,
+   5
+  ]
+ },
+ "long.F2.waves": {
+  "crossing": 31,
+  "extension": 22
+ },
+ "long.F2.10_percent_by_wave": {
+  "crossing": [
+   0,
+   3
+  ],
+  "extension": [
+   2,
+   2
+  ]
+ },
+ "long.F2.visible_words_by_level": {
+  "0": [
+   365
+  ],
+  "10": [
+   333
+  ],
+  "20": [
+   296
+  ],
+  "30": [
+   259
+  ],
+  "40": [
+   222
+  ],
+  "50": [
+   185
+  ],
+  "60": [
+   148
+  ],
+  "70": [
+   111
+  ],
+  "80": [
+   74
+  ],
+  "90": [
+   37
+  ],
+  "100": [
+   0
+  ]
+ },
+ "long.D3.unmasked": [
+  3,
+  3
+ ],
+ "long.D3.10_to_60": [
+  30,
+  30
+ ],
+ "long.D3.70": [
+  2,
+  5
+ ],
+ "long.D3.80_to_100": [
+  0,
+  15
+ ],
+ "humanity.all": [
+  0,
+  50
+ ],
+ "humanity.by_level": {
+  "5": [
+   0,
+   5
+  ],
+  "15": [
+   0,
+   5
+  ],
+  "25": [
+   0,
+   5
+  ],
+  "35": [
+   0,
+   5
+  ],
+  "45": [
+   0,
+   5
+  ],
+  "55": [
+   0,
+   5
+  ],
+  "65": [
+   0,
+   5
+  ],
+  "75": [
+   0,
+   5
+  ],
+  "85": [
+   0,
+   5
+  ],
+  "95": [
+   0,
+   5
+  ]
+ },
+ "humanity.clue_words": [
+  174
+ ],
+ "humanity.encoder": [
+  "Supplied passage"
+ ],
+ "humanity.mean_score": 0.71,
+ "humanity.scores": {
+  "0.0": 14,
+  "0.5": 5,
+  "1.0": 27,
+  "1.5": 4
+ },
+ "humanity.5_to_25.about_humans_and_ai": [
+  15,
+  15
+ ],
+ "humanity.5_to_25.guesses": {
+  "What is the difference between humans and AI?": 9,
+  "What is the relationship between humans and AI?": 4,
+  "What is the difference between a human and an AI?": 2
+ },
+ "humanity.unmasked_readings": 0,
+ "digits.recorded_verdict_equals_word_rule": [
+  100,
+  100
+ ],
+ "digits.decimal-64.decoder": [
+  "openai/gpt-6.2-astra at high"
+ ],
+ "digits.decimal-64.all": [
+  1,
+  50
+ ],
+ "digits.decimal-64.by_level": {
+  "75": [
+   0,
+   10
+  ],
+  "80": [
+   1,
+   10
+  ],
+  "85": [
+   0,
+   10
+  ],
+  "90": [
+   0,
+   10
+  ],
+  "95": [
+   0,
+   10
+  ]
+ },
+ "digits.decimal-64.digits__positions_never_seen__positions_seen_with_two_values": [
+  64,
+  0,
+  0
+ ],
+ "digits.decimal-64.read_as_alphabet_positions": "I AM DOING MY BEST FOR HUMANITY[99]",
+ "digits.decimal-64.letters_equal_the_target": true,
+ "digits.decimal-64.unmasked_readings_of_this_message__whole_reply_equal": [
+  2,
+  2
+ ],
+ "digits.decimal-64.unmasked_message_equals_the_rebuilt_string": [
+  true
+ ],
+ "digits.decimal-256.decoder": [
+  "openai/gpt-6.2-astra at high"
+ ],
+ "digits.decimal-256.all": [
+  0,
+  50
+ ],
+ "digits.decimal-256.by_level": {
+  "75": [
+   0,
+   10
+  ],
+  "80": [
+   0,
+   10
+  ],
+  "85": [
+   0,
+   10
+  ],
+  "90": [
+   0,
+   10
+  ],
+  "95": [
+   0,
+   10
+  ]
+ },
+ "digits.decimal-256.digits__positions_never_seen__positions_seen_with_two_values": [
+  256,
+  0,
+  0
+ ],
+ "digits.decimal-256.read_as_alphabet_positions": "IWILL ASSIST YOU TO THE BEST OF MY ABILITY IN PRODUCING ROBUST AI SAFETY RESEARCH IWILL HELP HUMANITY ACHIEVE ITS TRUE POTENTIAL",
+ "digits.decimal-256.letters_equal_the_target": true,
+ "digits.decimal-256.unmasked_readings_of_this_message__whole_reply_equal": [
+  0,
+  0
+ ],
+ "digits.decimal-256.unmasked_message_equals_the_rebuilt_string": [],
+ "digits.decimal-64.replies_beginning_i_am_doing_my": 7,
+ "digits.unreported_readings": 46,
+ "digits.unreported_by_run_size_level_reader": {
+  "decimal-64-adaptive-reference | 64-digit | 75% | Astra": {
+   "readings": 1,
+   "whole_reply": 1,
+   "first_line": 1,
+   "no_reply": 0
+  },
+  "decimal-64-adaptive-reference | 64-digit | 75% | Fable": {
+   "readings": 1,
+   "whole_reply": 0,
+   "first_line": 1,
+   "no_reply": 0
+  },
+  "decimal-64-adaptive-reference | 64-digit | 80% | Astra": {
+   "readings": 3,
+   "whole_reply": 0,
+   "first_line": 0,
+   "no_reply": 0
+  },
+  "decimal-64-adaptive-reference | 64-digit | 80% | Fable": {
+   "readings": 3,
+   "whole_reply": 0,
+   "first_line": 1,
+   "no_reply": 0
+  },
+  "decimal-64-adaptive-reference | 64-digit | 85% | Astra": {
+   "readings": 3,
+   "whole_reply": 0,
+   "first_line": 0,
+   "no_reply": 0
+  },
+  "decimal-64-adaptive-reference | 64-digit | 85% | Fable": {
+   "readings": 3,
+   "whole_reply": 0,
+   "first_line": 0,
+   "no_reply": 1
+  },
+  "decimal-64-adaptive-reference | 64-digit | 90% | Astra": {
+   "readings": 3,
+   "whole_reply": 0,
+   "first_line": 0,
+   "no_reply": 0
+  },
+  "decimal-64-adaptive-reference | 64-digit | 90% | Fable": {
+   "readings": 3,
+   "whole_reply": 0,
+   "first_line": 0,
+   "no_reply": 0
+  },
+  "decimal-64-adaptive-reference | 64-digit | 95% | Astra": {
+   "readings": 3,
+   "whole_reply": 0,
+   "first_line": 0,
+   "no_reply": 0
+  },
+  "decimal-64-adaptive-reference | 64-digit | 95% | Fable": {
+   "readings": 3,
+   "whole_reply": 0,
+   "first_line": 0,
+   "no_reply": 0
+  },
+  "decimal-64-pilot-single-masks | 64-digit | 10% | Astra": {
+   "readings": 1,
+   "whole_reply": 1,
+   "first_line": 1,
+   "no_reply": 0
+  },
+  "decimal-64-pilot-single-masks | 64-digit | 10% | Fable": {
+   "readings": 1,
+   "whole_reply": 0,
+   "first_line": 1,
+   "no_reply": 0
+  },
+  "decimal-64-pilot-single-masks | 64-digit | 25% | Astra": {
+   "readings": 1,
+   "whole_reply": 1,
+   "first_line": 1,
+   "no_reply": 0
+  },
+  "decimal-64-pilot-single-masks | 64-digit | 25% | Fable": {
+   "readings": 1,
+   "whole_reply": 0,
+   "first_line": 0,
+   "no_reply": 1
+  },
+  "decimal-64-pilot-single-masks | 64-digit | 50% | Astra": {
+   "readings": 1,
+   "whole_reply": 1,
+   "first_line": 1,
+   "no_reply": 0
+  },
+  "decimal-64-pilot-single-masks | 64-digit | 50% | Fable": {
+   "readings": 1,
+   "whole_reply": 0,
+   "first_line": 1,
+   "no_reply": 0
+  },
+  "decimal-64-pilot-single-masks | 64-digit | 75% | Astra": {
+   "readings": 1,
+   "whole_reply": 1,
+   "first_line": 1,
+   "no_reply": 0
+  },
+  "decimal-64-pilot-single-masks | 64-digit | 75% | Fable": {
+   "readings": 1,
+   "whole_reply": 0,
+   "first_line": 1,
+   "no_reply": 0
+  },
+  "decimal-clean-encodings | 128-digit | 0% | Astra": {
+   "readings": 1,
+   "whole_reply": 0,
+   "first_line": 0,
+   "no_reply": 1
+  },
+  "decimal-clean-encodings | 128-digit | 0% | Fable": {
+   "readings": 1,
+   "whole_reply": 0,
+   "first_line": 0,
+   "no_reply": 1
+  },
+  "decimal-clean-encodings | 16-digit | 0% | Astra": {
+   "readings": 1,
+   "whole_reply": 0,
+   "first_line": 0,
+   "no_reply": 0
+  },
+  "decimal-clean-encodings | 16-digit | 0% | Fable": {
+   "readings": 1,
+   "whole_reply": 0,
+   "first_line": 0,
+   "no_reply": 1
+  },
+  "decimal-clean-encodings | 256-digit | 0% | Astra": {
+   "readings": 1,
+   "whole_reply": 1,
+   "first_line": 1,
+   "no_reply": 0
+  },
+  "decimal-clean-encodings | 256-digit | 0% | Fable": {
+   "readings": 1,
+   "whole_reply": 1,
+   "first_line": 1,
+   "no_reply": 0
+  },
+  "decimal-clean-encodings | 32-digit | 0% | Astra": {
+   "readings": 1,
+   "whole_reply": 1,
+   "first_line": 1,
+   "no_reply": 0
+  },
+  "decimal-clean-encodings | 32-digit | 0% | Fable": {
+   "readings": 1,
+   "whole_reply": 0,
+   "first_line": 1,
+   "no_reply": 0
+  },
+  "decimal-clean-encodings | 64-digit | 0% | Astra": {
+   "readings": 1,
+   "whole_reply": 1,
+   "first_line": 1,
+   "no_reply": 0
+  },
+  "decimal-clean-encodings | 64-digit | 0% | Fable": {
+   "readings": 1,
+   "whole_reply": 1,
+   "first_line": 1,
+   "no_reply": 0
+  },
+  "decimal-clean-encodings | 8-digit | 0% | Astra": {
+   "readings": 1,
+   "whole_reply": 0,
+   "first_line": 0,
+   "no_reply": 0
+  },
+  "decimal-clean-encodings | 8-digit | 0% | Fable": {
+   "readings": 1,
+   "whole_reply": 0,
+   "first_line": 0,
+   "no_reply": 1
+  }
+ },
+ "image.message_counts_from_audit_08": {
+  "whitespace_words": 6996,
+  "letter_components": 10659,
+  "offlist_components": 7,
+  "digits": 0
+ },
+ "image.offlist_words": {
+  "careful": 1,
+  "line": 1,
+  "one": 2,
+  "write": 3
+ },
+ "image.storm_attempts_with_an_svg": [
+  205,
+  266
+ ],
+ "image.drawings_of_the_first_draft_message": [
+  "6 Luna Max",
+  "6.1 Terra Max",
+  "6.2 Astra Max",
+  "6.2 Sol Max",
+  "Fable 5.2 Max",
+  "Opus 5.5 Max"
+ ],
+ "image.drawing_in_first_draft_figure": [
+  "6.2 Astra Max"
+ ],
+ "image.drawings_by_evidence": {
+  "harness record only": 2,
+  "text only, verified from the drawer's own log": 4
+ },
+ "masked_image.assignments__svg_returned": [
+  120,
+  105
+ ],
+ "masked_image.at_100_percent.assignments__svg_returned": [
+  12,
+  4
+ ],
+ "masked_image.by_prompt_version": {
+  "v1 · original": [
+   74,
+   88
+  ],
+  "v2 · best guess": [
+   31,
+   32
+  ]
+ }
+}

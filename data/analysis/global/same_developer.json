@@ -1,0 +1,206 @@
+{
+ "what": "b: rating points added when writer and reader share a developer (same_model counted as same), unpenalised, in the global structured model (treatment a)",
+ "estimate": 0.93,
+ "same_developer_readings": 6645,
+ "graded_readings": 24234,
+ "ci95_message": [
+  -0.26,
+  2.26
+ ],
+ "ci95_target": [
+  -0.9,
+  2.79
+ ],
+ "share_message_draws_above_zero": 0.935,
+ "permutation": {
+  "draws": 2000,
+  "what": "developer labels shuffled over the 29 models, group sizes kept",
+  "null_mean": -0.01,
+  "null_sd": 0.98,
+  "null_quantiles_2.5_97.5": [
+   -1.73,
+   2.23
+  ],
+  "p_two_sided": 0.3153
+ },
+ "first_draft_grids_for_reference": "data/analysis/same_developer.json (low +3.02, high +3.11)",
+ "effort_effects_with_term": {
+  "alpha|medium": 4.73,
+  "alpha|high": 11.32,
+  "alpha|xhigh": 13.33,
+  "alpha|max": 19.09,
+  "beta|medium": 5.36,
+  "beta|high": 8.77,
+  "beta|xhigh": 10.47,
+  "beta|max": 16.93
+ },
+ "decomposition": {
+  "by_effort": {
+   "same_dev_both_low": {
+    "estimate": 3.32,
+    "readings": 2077,
+    "ci95_message": [
+     1.9,
+     5.25
+    ],
+    "permutation_null_sd": 1.02,
+    "permutation_p_two_sided": 0.0035,
+    "permutation_draws": 285
+   },
+   "same_dev_not_both_low": {
+    "estimate": -0.26,
+    "readings": 4568,
+    "ci95_message": [
+     -1.67,
+     1.07
+    ],
+    "permutation_null_sd": 1.16,
+    "permutation_p_two_sided": 0.7762,
+    "permutation_draws": 285
+   }
+  },
+  "by_design": {
+   "same_dev_low_grid": {
+    "estimate": 2.49,
+    "readings": 1216,
+    "ci95_message": [
+     0.63,
+     4.57
+    ]
+   },
+   "same_dev_high_grid": {
+    "estimate": 0.73,
+    "readings": 1258,
+    "ci95_message": [
+     -1.47,
+     2.79
+    ]
+   },
+   "same_dev_other_runs": {
+    "estimate": 0.55,
+    "readings": 4171,
+    "ci95_message": [
+     -1.09,
+     2.28
+    ]
+   }
+  },
+  "by_developer": {
+   "same_dev_anthropic": {
+    "estimate": 4.14,
+    "readings": 2682,
+    "ci95_message": [
+     1.8,
+     6.56
+    ],
+    "permutation_null_sd": 1.74,
+    "permutation_p_two_sided": 0.028,
+    "permutation_draws": 285
+   },
+   "same_dev_google": {
+    "estimate": 4.73,
+    "readings": 104,
+    "ci95_message": [
+     -2.95,
+     13.02
+    ],
+    "permutation_null_sd": 5.34,
+    "permutation_p_two_sided": 0.3427,
+    "permutation_draws": 285
+   },
+   "same_dev_moonshotai": {
+    "estimate": -3.83,
+    "readings": 55,
+    "ci95_message": [
+     -15.22,
+     3.97
+    ],
+    "permutation_null_sd": 5.31,
+    "permutation_p_two_sided": 0.4126,
+    "permutation_draws": 285
+   },
+   "same_dev_openai": {
+    "estimate": -1.67,
+    "readings": 3739,
+    "ci95_message": [
+     -3.99,
+     0.52
+    ],
+    "permutation_null_sd": 1.84,
+    "permutation_p_two_sided": 0.3462,
+    "permutation_draws": 285
+   },
+   "same_dev_x-ai": {
+    "estimate": -4.09,
+    "readings": 65,
+    "ci95_message": [
+     -11.98,
+     4.03
+    ],
+    "permutation_null_sd": 45.2,
+    "permutation_p_two_sided": 0.6329,
+    "permutation_draws": 285
+   }
+  },
+  "permutation_note": "developer labels shuffled over models (group sizes kept) and the same split terms refitted; the permutation spread includes pair-level heterogeneity that the message bootstrap does not"
+ },
+ "jackknife_models_se": 1.01,
+ "with_reader_failures_scored_0_joint_fit": -1.12,
+ "reader_refusal_rate_by_developer_and_pairing": {
+  "anthropic|cross": {
+   "refused": 1538,
+   "assigned": 7113,
+   "rate": 0.2162
+  },
+  "anthropic|same": {
+   "refused": 986,
+   "assigned": 3689,
+   "rate": 0.2673
+  },
+  "google|cross": {
+   "refused": 0,
+   "assigned": 2607,
+   "rate": 0.0
+  },
+  "google|same": {
+   "refused": 1,
+   "assigned": 106,
+   "rate": 0.0094
+  },
+  "moonshotai|cross": {
+   "refused": 0,
+   "assigned": 1326,
+   "rate": 0.0
+  },
+  "moonshotai|same": {
+   "refused": 0,
+   "assigned": 55,
+   "rate": 0.0
+  },
+  "openai|cross": {
+   "refused": 4,
+   "assigned": 7026,
+   "rate": 0.0006
+  },
+  "openai|same": {
+   "refused": 5,
+   "assigned": 3768,
+   "rate": 0.0013
+  },
+  "x-ai|cross": {
+   "refused": 0,
+   "assigned": 1325,
+   "rate": 0.0
+  },
+  "x-ai|same": {
+   "refused": 0,
+   "assigned": 65,
+   "rate": 0.0
+  }
+ },
+ "fitted_on_one_grid_alone_first_draft_model": {
+  "grid_low": 3.02,
+  "grid_high": 3.11
+ },
+ "global_model_on_the_two_grids_only": 2.94
+}

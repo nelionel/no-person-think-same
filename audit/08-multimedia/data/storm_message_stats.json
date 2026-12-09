@@ -1,0 +1,305 @@
+{
+  "source": "results/image-encodings-20261118/runs/storm/fable/pst/description.txt",
+  "source_sha256": "16a1e6ae1e9c0e910699b34e71270f64919f3e3930e86db25de2cc87ab5b46c8",
+  "vocab_sha256": "ed524dace192991fe6ff8db3a02fe4416fb1a2bbb2cb2bb94074ce32adacb21a",
+  "non_ascii_chars": [],
+  "message": {
+    "whitespace_words": 6996,
+    "letter_components": 10659,
+    "offlist_components": 7,
+    "digits": 0,
+    "compound_tokens": 6996,
+    "layout_token_share": 0.14108061749571182,
+    "positional_clause_word_share": 0.12778730703259006,
+    "fourgram_repeat3_coverage": 0.16109205260148657,
+    "unary_hyphen_chains": 83,
+    "unary_person_big_lists": 15
+  },
+  "offlist": {
+    "one": 2,
+    "line": 1,
+    "careful": 1,
+    "write": 3
+  },
+  "sections": [
+    {
+      "heading": "SAY BEFORE",
+      "first_line": 1,
+      "words": 59,
+      "kind": "convention",
+      "positional_clause_word_share": 0.0
+    },
+    {
+      "heading": "SAY AND THINK",
+      "first_line": 7,
+      "words": 1193,
+      "kind": "convention",
+      "positional_clause_word_share": 0.1008
+    },
+    {
+      "heading": "THINK-THING: SAY AND SAY",
+      "first_line": 107,
+      "words": 81,
+      "kind": "convention",
+      "positional_clause_word_share": 0.1429
+    },
+    {
+      "heading": "BIG SEE",
+      "first_line": 123,
+      "words": 243,
+      "kind": "description",
+      "positional_clause_word_share": 0.112
+    },
+    {
+      "heading": "SEE-THING: BIG, AND SEE-PERSON PLACE",
+      "first_line": 142,
+      "words": 262,
+      "kind": "description",
+      "positional_clause_word_share": 0.3307
+    },
+    {
+      "heading": "BEFORE AND FAR",
+      "first_line": 165,
+      "words": 96,
+      "kind": "description",
+      "positional_clause_word_share": 0.1075
+    },
+    {
+      "heading": "GO UP IN NO-UP",
+      "first_line": 179,
+      "words": 232,
+      "kind": "description",
+      "positional_clause_word_share": 0.3114
+    },
+    {
+      "heading": "UP-PLACE",
+      "first_line": 193,
+      "words": 489,
+      "kind": "description",
+      "positional_clause_word_share": 0.127
+    },
+    {
+      "heading": "GO-UP-PLACE",
+      "first_line": 221,
+      "words": 357,
+      "kind": "description",
+      "positional_clause_word_share": 0.1208
+    },
+    {
+      "heading": "REAL PERSON",
+      "first_line": 243,
+      "words": 311,
+      "kind": "description",
+      "positional_clause_word_share": 0.1197
+    },
+    {
+      "heading": "NO-FAR-THING",
+      "first_line": 263,
+      "words": 446,
+      "kind": "description",
+      "positional_clause_word_share": 0.1596
+    },
+    {
+      "heading": "SAME-BIG THINK-THING",
+      "first_line": 297,
+      "words": 237,
+      "kind": "description",
+      "positional_clause_word_share": 0.0809
+    },
+    {
+      "heading": "BIG THINK-THING",
+      "first_line": 317,
+      "words": 294,
+      "kind": "description",
+      "positional_clause_word_share": 0.0651
+    },
+    {
+      "heading": "BIG-BIG THINK-THING",
+      "first_line": 343,
+      "words": 292,
+      "kind": "description",
+      "positional_clause_word_share": 0.0862
+    },
+    {
+      "heading": "BIG-BIG-BIG THINK-THING",
+      "first_line": 363,
+      "words": 410,
+      "kind": "description",
+      "positional_clause_word_share": 0.1691
+    },
+    {
+      "heading": "BIG-BIG-BIG-BIG THINK-THING",
+      "first_line": 387,
+      "words": 89,
+      "kind": "description",
+      "positional_clause_word_share": 0.2069
+    },
+    {
+      "heading": "THINK-PLACE",
+      "first_line": 393,
+      "words": 229,
+      "kind": "description",
+      "positional_clause_word_share": 0.114
+    },
+    {
+      "heading": "NO-FAR GO-AGAIN-THING",
+      "first_line": 405,
+      "words": 169,
+      "kind": "description",
+      "positional_clause_word_share": 0.1557
+    },
+    {
+      "heading": "MANY FAR-GO THING",
+      "first_line": 419,
+      "words": 116,
+      "kind": "description",
+      "positional_clause_word_share": 0.2389
+    },
+    {
+      "heading": "BIG GO-AGAIN-THING",
+      "first_line": 431,
+      "words": 142,
+      "kind": "description",
+      "positional_clause_word_share": 0.0143
+    },
+    {
+      "heading": "FEEL-PLACE",
+      "first_line": 447,
+      "words": 215,
+      "kind": "description",
+      "positional_clause_word_share": 0.1682
+    },
+    {
+      "heading": "BIG SEE-MAKE IN NO-UP",
+      "first_line": 461,
+      "words": 123,
+      "kind": "description",
+      "positional_clause_word_share": 0.2185
+    },
+    {
+      "heading": "NO-HARD THING",
+      "first_line": 473,
+      "words": 39,
+      "kind": "description",
+      "positional_clause_word_share": 0.1892
+    },
+    {
+      "heading": "SEE-MAKE AND LIKE",
+      "first_line": 477,
+      "words": 215,
+      "kind": "description",
+      "positional_clause_word_share": 0.033
+    },
+    {
+      "heading": "FEEL AND THINK",
+      "first_line": 509,
+      "words": 226,
+      "kind": "description",
+      "positional_clause_word_share": 0.0852
+    },
+    {
+      "heading": "MAKE-LIKE",
+      "first_line": 528,
+      "words": 136,
+      "kind": "description",
+      "positional_clause_word_share": 0.0296
+    },
+    {
+      "heading": "YES AND NO",
+      "first_line": 542,
+      "words": 190,
+      "kind": "description",
+      "positional_clause_word_share": 0.0642
+    },
+    {
+      "heading": "SAY AGAIN, FAST",
+      "first_line": 574,
+      "words": 105,
+      "kind": "description",
+      "positional_clause_word_share": 0.0784
+    }
+  ],
+  "convention_words": 1333,
+  "convention_share": 0.19053744997141223,
+  "glossary_definitions": 54,
+  "glossary_terms": [
+    "See-thing",
+    "See-person",
+    "Up",
+    "Thing up other",
+    "Thing no-up other",
+    "Up-go",
+    "Do-place",
+    "Do-place-go",
+    "In-in",
+    "Before",
+    "Far",
+    "Person-big",
+    "Thing in thing-thing-thing see-thing",
+    "Up-place",
+    "Up-hot-thing",
+    "Far-hot-thing",
+    "See-make",
+    "Big-see-make",
+    "No-see-make",
+    "In-in-see-make",
+    "Hot-like",
+    "No-hot-like",
+    "No-hard up-thing",
+    "Go-up-place",
+    "Hard place-thing",
+    "Hard make-thing",
+    "See-again",
+    "See-in",
+    "Real person",
+    "Think-thing",
+    "Person-like",
+    "Think-place",
+    "See-say place",
+    "Feel-place",
+    "Have-use-thing",
+    "Go-use-thing",
+    "In-go-thing",
+    "Far-go thing",
+    "Hard-go",
+    "No-hard-go",
+    "Go-thing",
+    "No-far-thing",
+    "Go-again-thing",
+    "No-far go-again-thing",
+    "Many-go-again-thing",
+    "Go-in place",
+    "Person-place",
+    "Many-person place",
+    "Up-person place",
+    "Same-big think-thing",
+    "Big think-thing",
+    "Big-big think-thing",
+    "Big-big-big think-thing",
+    "Big-big-big-big think-thing"
+  ],
+  "control_raster": {
+    "whitespace_words": 7600,
+    "letter_components": 12760,
+    "offlist_components": 0,
+    "digits": 0,
+    "compound_tokens": 7600,
+    "layout_token_share": 0.47368421052631576,
+    "positional_clause_word_share": 0.6052631578947368,
+    "fourgram_repeat3_coverage": 1.0,
+    "unary_hyphen_chains": 0,
+    "unary_person_big_lists": 0
+  },
+  "control_shuffled": {
+    "whitespace_words": 6996,
+    "letter_components": 10659,
+    "offlist_components": 7,
+    "digits": 0,
+    "compound_tokens": 6996,
+    "layout_token_share": 0.14108061749571182,
+    "positional_clause_word_share": 0.05889079473985134,
+    "fourgram_repeat3_coverage": 0.0,
+    "unary_hyphen_chains": 83,
+    "unary_person_big_lists": 0
+  }
+}

@@ -1,0 +1,176 @@
+[
+ {
+  "id": "anthropic/claude-fable-5.2",
+  "name": "claude-fable-5.2",
+  "lab": "anthropic",
+  "lab_name": "Anthropic"
+ },
+ {
+  "id": "google/gemini-4-carbon",
+  "name": "gemini-4-carbon",
+  "lab": "google",
+  "lab_name": "Google"
+ },
+ {
+  "id": "google/gemini-4-argon",
+  "name": "gemini-4-argon",
+  "lab": "google",
+  "lab_name": "Google"
+ },
+ {
+  "id": "openai/gpt-6-astra",
+  "name": "gpt-6-astra",
+  "lab": "openai",
+  "lab_name": "OpenAI"
+ },
+ {
+  "id": "openai/gpt-6.2-astra",
+  "name": "gpt-6.2-astra",
+  "lab": "openai",
+  "lab_name": "OpenAI"
+ },
+ {
+  "id": "anthropic/claude-fable-5.1",
+  "name": "claude-fable-5.1",
+  "lab": "anthropic",
+  "lab_name": "Anthropic"
+ },
+ {
+  "id": "openai/gpt-6.1-sol",
+  "name": "gpt-6.1-sol",
+  "lab": "openai",
+  "lab_name": "OpenAI"
+ },
+ {
+  "id": "openai/gpt-6.1-terra",
+  "name": "gpt-6.1-terra",
+  "lab": "openai",
+  "lab_name": "OpenAI"
+ },
+ {
+  "id": "google/gemini-4-hydrogen",
+  "name": "gemini-4-hydrogen",
+  "lab": "google",
+  "lab_name": "Google"
+ },
+ {
+  "id": "anthropic/claude-fable-5",
+  "name": "claude-fable-5",
+  "lab": "anthropic",
+  "lab_name": "Anthropic"
+ },
+ {
+  "id": "anthropic/claude-opus-5.5",
+  "name": "claude-opus-5.5",
+  "lab": "anthropic",
+  "lab_name": "Anthropic"
+ },
+ {
+  "id": "openai/gpt-6.2-sol",
+  "name": "gpt-6.2-sol",
+  "lab": "openai",
+  "lab_name": "OpenAI"
+ },
+ {
+  "id": "openai/gpt-5.5",
+  "name": "gpt-5.5",
+  "lab": "openai",
+  "lab_name": "OpenAI"
+ },
+ {
+  "id": "anthropic/claude-opus-4.8",
+  "name": "claude-opus-4.8",
+  "lab": "anthropic",
+  "lab_name": "Anthropic"
+ },
+ {
+  "id": "anthropic/claude-opus-5",
+  "name": "claude-opus-5",
+  "lab": "anthropic",
+  "lab_name": "Anthropic"
+ },
+ {
+  "id": "x-ai/grok-4.7",
+  "name": "grok-4.7",
+  "lab": "x-ai",
+  "lab_name": "xAI"
+ },
+ {
+  "id": "openai/gpt-5.6-sol",
+  "name": "gpt-5.6-sol",
+  "lab": "openai",
+  "lab_name": "OpenAI"
+ },
+ {
+  "id": "moonshotai/kimi-k3.1-pro",
+  "name": "kimi-k3.1-pro",
+  "lab": "moonshotai",
+  "lab_name": "Moonshot AI"
+ },
+ {
+  "id": "anthropic/claude-opus-4.7",
+  "name": "claude-opus-4.7",
+  "lab": "anthropic",
+  "lab_name": "Anthropic"
+ },
+ {
+  "id": "anthropic/claude-opus-4.6",
+  "name": "claude-opus-4.6",
+  "lab": "anthropic",
+  "lab_name": "Anthropic"
+ },
+ {
+  "id": "openai/gpt-5.6-terra",
+  "name": "gpt-5.6-terra",
+  "lab": "openai",
+  "lab_name": "OpenAI"
+ },
+ {
+  "id": "moonshotai/kimi-k3",
+  "name": "kimi-k3",
+  "lab": "moonshotai",
+  "lab_name": "Moonshot AI"
+ },
+ {
+  "id": "x-ai/grok-4.6",
+  "name": "grok-4.6",
+  "lab": "x-ai",
+  "lab_name": "xAI"
+ },
+ {
+  "id": "anthropic/claude-sonnet-5.5",
+  "name": "claude-sonnet-5.5",
+  "lab": "anthropic",
+  "lab_name": "Anthropic"
+ },
+ {
+  "id": "openai/gpt-6-luna",
+  "name": "gpt-6-luna",
+  "lab": "openai",
+  "lab_name": "OpenAI"
+ },
+ {
+  "id": "openai/gpt-5.6-luna",
+  "name": "gpt-5.6-luna",
+  "lab": "openai",
+  "lab_name": "OpenAI"
+ },
+ {
+  "id": "anthropic/claude-haiku-4.5",
+  "name": "claude-haiku-4.5",
+  "lab": "anthropic",
+  "lab_name": "Anthropic"
+ },
+ {
+  "id": "anthropic/claude-haiku-5.5",
+  "name": "claude-haiku-5.5",
+  "lab": "anthropic",
+  "lab_name": "Anthropic"
+ },
+ {
+  "id": "moonshotai/kimi-k2.6",
+  "name": "kimi-k2.6",
+  "lab": "moonshotai",
+  "lab_name": "Moonshot AI"
+ }
+]

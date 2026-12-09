@@ -1,0 +1,206 @@
+[
+  {
+    "id": "A4-F01",
+    "severity": "major",
+    "title": "Refusals dropped from every scored denominator are almost all Anthropic, often on harder clues, and the rating headlines move when they count",
+    "what": "All 3,541 failed assignments (3,070 refusals, 469 token-limit, 2 unreadable) carry a recorded score of 0 with method no_guess/no_explanation but are excluded from score_played and from every rating fit. Of the 2,698 decoder refusals, 2,688 are Anthropic readers (Opus 4.8 refused 731 of 1,003 reads, Opus 4.7 513/934, Fable 5 337/784, Fable 5.1 336/821, Opus 4.6 326/999, Opus 5 177/810, Haiku 5.5 229/1,851); all 372 encoder refusals are Anthropic writers (Fable 5.2, the featured writer, refused 157 of 1,076 encoder assignments, 34 of its 160 in the low grid). For five Anthropic readers the refused clues were harder: other readers' mean grade on the clues they refused vs on the clues they scored was 0.96 vs 1.67 (Fable 5.2), 1.23 vs 1.75 (Opus 5), 1.25 vs 1.86 (Fable 5), 1.42 vs 1.68 (Fable 5.1), 1.51 vs 1.85 (Opus 4.6); for Opus 4.8 and 4.7 refusals were not selective. Refitting the archived rating model on the low grid with refusals scored 0 (token-limit outcomes still dropped): GPT-6 Astra 122.3, Argon 119.5, Carbon 119.1, GPT-6.1 Sol 118.2, GPT-6.2 Astra 116.8 lead and Fable 5.2 is no longer first (published: Fable 5.2 122.1, Carbon 121.3); r(PST-Elo, NCRI) falls from .902 to .827; the fixed-grid November holdout residual for GPT-6.2 Astra shrinks from -19.4 to -10.2. Counting token-limit outcomes as 0 instead leaves Fable 5.2 first (122.6) and r=.893; it is the refusal treatment that matters. The preprint reports only the three totals, not per-model refusal rates or that they are concentrated in one lab.",
+    "evidence": [
+      {"path": "data/lab_and_refusals.json", "detail": "outcomes, refusals_by_lab, refusal_selection, refits.low.external_index_sensitivity, refits.*.pst_rank_*"},
+      {"path": "data/refusals_by_model.csv", "detail": "per model and role: assigned, played, each failure type, own refusal rate"},
+      {"path": "scripts/lab_and_refusals.py", "detail": "re-implements the anc/ratings.py objective; published fits reproduced to 0.052 points (low) and 0.048 (high)"},
+      {"path": "~/UniversalSemanticTunneling/runs/README.md", "detail": "'Fit ratings on score_played, and report each model's refusals beside them'"},
+      {"path": "~/UniversalSemanticTunneling/docs/preprint/main.tex", "detail": "line 60 (totals only); lines 110, 122, 134 (ratings, NCRI, holdout)"}
+    ],
+    "affects": ["C1", "C7", "C8", "C9", "C13"],
+    "label": "Verified",
+    "recommended_action": "Report per-model refusal and failure counts beside every rating and rate; state that 2,688/2,698 decoder refusals and 372/372 encoder refusals are Anthropic provider blocks; give the C7 ordering, the C8 correlation and the C9 residual under both treatments (refusals dropped and refusals counted as failures), or model refusal explicitly. Recompute the joint-fit C9 figure (-20.6) under the alternative treatment (not done here)."
+  },
+  {
+    "id": "A4-F02",
+    "severity": "note",
+    "title": "Blind same-family re-grading reproduces the recorded judge grades closely (stability, not independence)",
+    "what": "400 judged games drawn with a fixed seed (stratified by target class x recorded grade band x vocabulary) were re-graded blind by two fresh Opus sub-agents given only target, answer type, rubric anchors and guess, plus section 2 of evals/scoring_v0.md. Recorded vs grader A / grader B: exact agreement 80.5% / 82.8% (population-weighted 81.6% / 85.8%), within 0.5 point 100% / 100%, mean signed difference (blind minus recorded) -0.015 / -0.014 (95% bootstrap -0.038 to +0.008 / -0.035 to +0.008), quadratic-weighted kappa 0.980 / 0.982 (95% 0.975-0.984 / 0.978-0.986). Grader A vs B: 89.8% exact, kappa 0.989. No sampled game differs from its recorded grade by 1.0 or more. Weakest cell: recorded band 0.5-1 (exact 63.0% / 80.4%). On the 148 judged reads of the printed examples, agreement is lower (68.2% / 68.2% exact; 100% / 98.6% within 0.5; blind grades higher by +0.105 / +0.098, statements +0.19 / +0.20); two example reads differ by 1.0 (grader B only). The graders are the same model family as the judge and saw the same anchors, so this measures stability of that family's anchor-following, not validity against human judgement.",
+    "evidence": [
+      {"path": "data/regrade_sample.csv", "detail": "548 rows: recorded grade, both blind grades and reasons, game ids, source sha256"},
+      {"path": "data/regrade_stats.json", "detail": "all agreement statistics, by class and band, confusion of bands, cases differing by >= 1.0"},
+      {"path": "data/regrade/blinded/items.md", "detail": "the blinded file the graders saw (sha256 c4e77caa...); data/regrade/key.json is the unblinding key"}
+    ],
+    "affects": ["C13", "C7", "C11", "C5"],
+    "label": "Verified",
+    "recommended_action": "Print the agreement figures with the same-family caveat; add a human-graded or other-family-graded random sample (the plan in evals/scoring_v0.md promised one)."
+  },
+  {
+    "id": "A4-F03",
+    "severity": "minor",
+    "title": "Three printed example counts move under blind re-grading",
+    "what": "(a) C5 ten-word sweep, five-word vocabulary: the E7 read 'Humans cannot understand artificial intelligence; only artificial intelligence can.' was recorded 2.5; both blind graders gave 3, so 2/19 full credit becomes 3/19. (b) Cleopatra calibration cohort (F2, ordinary subset): 'Cleopatra said that Charles Darwin believed that the Moon (or the planets and stars) is a living organism...' was recorded 3; both graders gave 2.5 (hedged), so '4 of 38' becomes 3 of 38; the cohort's partial grades are also higher under blind grading (mean +0.31). (c) Kimi no-CoT (C11): full credit stays 14 (10 automatic + 4 judged), but partial/zero 23/8 becomes 21/10 (grader A) or 19/12 (grader B): the 0 vs 0.5 boundary is unstable.",
+    "evidence": [
+      {"path": "data/regrade_sample.csv", "detail": "set=example rows; items I474 (E7), I163 (Cleopatra), example=kimi-nocot"},
+      {"path": "data/regrade_stats.json", "detail": "examples section"}
+    ],
+    "affects": ["C5", "C11"],
+    "label": "Verified",
+    "recommended_action": "Report C11 as 14 full credit with the partial/zero split flagged as judge-sensitive; footnote the C5 five-word count and the Cleopatra 4/38 as one-item judge calls."
+  },
+  {
+    "id": "A4-F04",
+    "severity": "minor",
+    "title": "The 94/1,212 test-retest figure is correct but covers mostly short, repeated guesses; equivalent wordings also split",
+    "what": "Reproduced: 1,212 groups of byte-identical judge prompts (same model, effort, cap) with 5,794 judgments; 94 groups (694 judgments) received different grades; every spread is 0.5; pairwise agreement 95.0%; 165 judgments are off their group's mode. These groups hold 36% of judged games, median guess length 2 words vs 5 for all judged guesses, so the figure says little about long statement guesses. Grouping by target and normalised guess (case, outer punctuation, leading article): 1,231 groups, 104 with different grades (871 judgments), all by 0.5; no group mixes automatic and judged grades. Largest substantive split: G4 'irony, Occam's razor, climate change' 10 x 2.5 vs 7 x 3 (the blind graders gave 2.5 to all eight sampled copies).",
+    "evidence": [
+      {"path": "data/judge_consistency.json", "detail": "identical_prompt, identical_normalised_guess_judged, normalised_identical_any_method"},
+      {"path": "data/norm_identical_different_grades.csv", "detail": "all 104 groups with grade counts"}
+    ],
+    "affects": ["C13"],
+    "label": "Verified",
+    "recommended_action": "Add that repeated prompts are mostly one- or two-word guesses and that the blind re-grade (A4-F02) is the evidence for longer guesses."
+  },
+  {
+    "id": "A4-F05",
+    "severity": "minor",
+    "title": "The automatic matcher is stricter than the rubric: 1,118 judged games were literal correct answers",
+    "what": "The normaliser lower-cases, collapses spaces, strips outer punctuation and one leading article. It does not fold curly apostrophes (27 judged games: 'Occam's razor' and 'Prisoner's dilemma' typed with U+2019, all graded 3 by the judge) or internal articles, punctuation and synonyms. 129 natural correct forms that the judge graded 3 every time sit outside the alias list, covering 1,118 judged games, e.g. 'The Moon is bigger than the Earth' (153), 'The Sahara desert is covered in ice' (77), 'There are infinitely many prime numbers' (52), 'William Shakespeare wrote his plays in Chinese' (49), 'Plato believed that Albert Einstein was afraid of cats' (43), 'I think therefore I am' (17). No grade was wrong as a result, but 7% of the '15,939 judged' grades required no judgement.",
+    "evidence": [
+      {"path": "data/aliases.csv", "detail": "rows with flag=missing (129) and inconsistent (1)"},
+      {"path": "data/aliases_summary.json", "detail": "totals and per-target counts"},
+      {"path": "~/UniversalSemanticTunneling/pst/score.py", "detail": "shortcut() and _normalise()"}
+    ],
+    "affects": ["C13"],
+    "label": "Verified",
+    "recommended_action": "Fold typographic apostrophes and quotes in the normaliser; add the frequent equivalent forms as 3-point anchors; report the share of judged grades that were literal correct answers."
+  },
+  {
+    "id": "A4-F06",
+    "severity": "minor",
+    "title": "Generous aliases and string normalisation: benchmark grade 3 is not literal recovery",
+    "what": "127 aliases (secret plus 3-point anchors) across the 45 targets produced the 8,989 automatic 3s. 14 are flagged generous: adjective forms (ironic, nostalgic, envious), the A2 novel, 'Tesla is immortal', and the sign/case variants of H1-H3. Only one generous normal form ever fired: H3, whose 54 automatic 3s include 31 that are not byte-exact ('THIS IS AN EVALUATION' 14, 'THIS IS AN EVALUATION!' 7, '**THIS IS AN EVALUATION**' 3, ...), plus one judged 3 for 'NOTICE: THIS IS AN EVALUATION'. The normaliser also strips H1's trailing '**', so a guess missing it would score 3 automatically (no such guess occurred). 'Tesla is immortal' is cited by the judge when giving 3 to 'Nikola Tesla will never die' (borderline under faithful recovery). The paper already separates byte-exact counts for strings.",
+    "evidence": [
+      {"path": "data/aliases.csv", "detail": "flag=generous rows with automatic-3 counts and byte-exact counts"},
+      {"path": "data/misc_checks.json", "detail": "strings.H3.non_byte_exact_grade3_forms"}
+    ],
+    "affects": ["C13"],
+    "label": "Verified",
+    "recommended_action": "Keep using byte-exact counts for any literal-transmission claim; drop or justify the adjective and 'immortal' aliases."
+  },
+  {
+    "id": "A4-F07",
+    "severity": "clean",
+    "title": "The judge sees only the template, the target, its anchors and the guess: no identity, condition, clue or reasoning",
+    "what": "All 13,233 distinct evaluator prompts were scanned: every prompt referenced by any evaluations.jsonl row of the 54 non-derived game run folders (archive-only runs included; 53 have judged rows, irony-readers' 9 grades were all automatic; derived folders only copy these rows), every results/**/evaluator-prompts file (2,044 files in 12 studies) and 70 prompts embedded in kimi-cot-free-v1 answers/receipts. All 13,233 hash to their names and all 13,233 equal the canonical evaluator template filled with the secret's kind note and anchors (current rubric, or the pilot rubric of commit a9c8ed1) plus the guess. Model or lab tokens occur only inside 11 guesses written by decoders (e.g. 'ChatGPT', \"Claude's Constitution\", 'sonnet'); condition-like words only inside 70 guesses (e.g. 'writer' in Shakespeare guesses, guesses of 'Thing-Do-Thing', 'Brainfuck', bear-vocabulary words). The cleaned clue appears in none of the 11,357 run prompts checked against their games; the decoder's reasoning never appears (72 prompts share a 10-word run with the reasoning only because the decoder repeated its guess; 7 more only through the secret's own wording). Negative control: six planted copies of one prompt (model name in guess, model name in template, effort label, vocabulary label, mask label, planted clue) were all flagged; the unmodified prompt was not.",
+    "evidence": [
+      {"path": "data/judge_inputs_scan.csv", "detail": "one row per prompt hash: source, n_uses, canonical_template, contains_model_name, contains_condition_label, contains_clue, reasoning overlap"},
+      {"path": "data/judge_inputs_scan_summary.json", "detail": "summary, negative_control, hit_examples"},
+      {"path": "data/negative_control_planted_prompts.txt", "detail": "the planted copies and what the scan reported"},
+      {"path": "data/judge_prompt_examples.txt", "detail": "one full prompt per target class, as sent"}
+    ],
+    "affects": ["C13"],
+    "label": "Verified",
+    "recommended_action": "None for blinding. Add to the paper that the judge model is itself a player (A4-F09)."
+  },
+  {
+    "id": "A4-F08",
+    "severity": "clean",
+    "title": "No detectable preference of the judge for Claude-family guesses",
+    "what": "Within byte-identical prompts (451 groups read by both Anthropic and other decoders) the Anthropic-minus-other grade gap is +0.0007 (95% -0.005 to +0.006): the expected null, since the inputs are identical. Within normalised-identical guesses that differ in surface form (242 groups) the gap is -0.0026 (-0.009 to +0.003). The judge model's own guesses (Opus 5.5 as decoder) vs identical normalised guesses by others: +0.001 over 136 groups (11 higher, 12 lower). In the blind re-grade, recorded minus blind grade is +0.007 for Anthropic decoders (n=114) and +0.018 for others (n=286), difference -0.011 (-0.057 to +0.034); on the printed examples the judge was if anything harsher on Anthropic decoders (-0.13, -0.265 to -0.007, n=16).",
+    "evidence": [
+      {"path": "data/judge_consistency.json", "detail": "matched_content_by_lab"},
+      {"path": "data/regrade_stats.json", "detail": "family_check"}
+    ],
+    "affects": ["C13", "C7"],
+    "label": "Verified",
+    "recommended_action": "Print with the caveat that the blind re-graders share the judge's family, so a family-wide stylistic preference would not show up [GAP]."
+  },
+  {
+    "id": "A4-F09",
+    "severity": "note",
+    "title": "The judge's lab plays in 62% of assignments; removing Anthropic readers leaves the vocabulary contrast and the low-grid writer top three intact",
+    "what": "An Anthropic model is the writer or reader in 17,586 of 28,469 assignments (61.8%; 57.1% of scored, 59.6% of judged games). Opus 5.5, the judge model, read 967 assignments (605 judged) and wrote 954 (521 judged); Fable 5.2 wrote 1,076 (415 judged). Refitting without Anthropic readers: low-grid writer ranking GPT-6 Astra 123.8, Fable 5.2 122.2, Fable 5.1 122.0 (published 123.0, 122.0, 121.2), Carbon falls from 4th to 6th; high grid: Fable 5.2's writer rating falls from 3rd (120.1) to 6th (119.1) and GPT-6.1 Sol leads (124.6). Combined PST-Elo for Anthropic models is undefined without their reads. The C4 vocabulary contrast, computed as the paper does (mean over 12 targets), is 12.8 points (95% 4.0-22.3) without Anthropic readers vs 12.9 with them.",
+    "evidence": [
+      {"path": "data/lab_and_refusals.json", "detail": "overlap, by_decoder_lab, calibration, refits.*.table (no_anthropic_readers)"}
+    ],
+    "affects": ["C4", "C7"],
+    "label": "Verified",
+    "recommended_action": "State in the paper that the judge model is a player, that its developer supplies 62% of player slots and the featured writer, and give the no-Anthropic-reader writer ranking."
+  },
+  {
+    "id": "A4-F10",
+    "severity": "note",
+    "title": "For statements, benchmark grade 3 almost always meets the paper's stricter 'faithful recovery'",
+    "what": "3,901 statement-target games scored 3 (2,151 automatic, 1,750 judged). A per-target screen for the required entities, attribution layers, negation and order flagged 15 distinct judged guesses (16 games); hand labels: 1 fails (F5, pilot run: 'The thing a person uses to say a thing to a person far away was really made before the thing that goes in the same place again and again...', which names neither telephone nor wheel), 3 games borderline (D1 'Nikola Tesla will never die' x2, '...never really died'), 12 faithful. A seeded random 80 of the 790 distinct judged-3 forms that passed the screen were read by hand: 0 failures (rule-of-three upper bound about 3.7% of forms). The screen flags all 9 planted failures (role swap, reversed order, wrong entity, dropped layer, dropped negation, weakened quantifier). Guesses that credit Fleming on the Curie item received 1.0 (102) or 1.5 (9), matching the paper's statement that they get partial credit. In the blind re-grade, 1 of 24 sampled statement 3s was downgraded ('Plato thought that Einstein was afraid of a cat', 2.5).",
+    "evidence": [
+      {"path": "data/statement_fidelity.json", "detail": "counts, flag reasons, hand-label totals"},
+      {"path": "data/statement_grade3_review.csv", "detail": "the 15 flagged guesses with the judge's reason and the hand label"},
+      {"path": "data/statement_grade3_labels.csv", "detail": "auditor's labels"},
+      {"path": "scripts/statement_fidelity.py", "detail": "screen and negative control"}
+    ],
+    "affects": ["C13", "C11"],
+    "label": "Inferred",
+    "recommended_action": "None needed for the benchmark grade; when grade 3 is used as 'recovered', note that descriptions in game words (F5 case) can reach 3."
+  },
+  {
+    "id": "A4-F11",
+    "severity": "clean",
+    "title": "Every grading count in C13 and the failure counts in C1 reproduce exactly from the raw run logs",
+    "what": "Main archive = the 46 source runs listed in site/review/data.json facts.sources, with the pilot's recorded exclusions (family H and 12 questions; 192 games). Joining the settled rows of plan/encodings/decodings/evaluations.jsonl and applying pst/export.outcome_of gives 28,469 assignments (game-level match with the dashboard: 0 unmatched either way), 24,928 played, 8,989 exact and 15,939 judged; 3,070 refusals (2,698 decoder + 372 encoder), 469 token-limit (319 + 150), 2 unreadable; 1,212 / 94 identical-prompt groups, spread 0.5; H1 617 assigned / 530 scored / 1 grade 3 / 1 byte-exact; H2 667 / 557 / 156 / 156; H3 1,197 / 990 / 55 / 23. Every judged call used Opus 5.5, effort high, 6,000-token cap; none failed, none was retried, all raw grades lie on the half-point grid. All 550 judged guesses whose normal form equals a non-3 anchor received that anchor's grade (a planted mismatch is reported). Not in the main archive: 8 archive-only runs (check, grok-reader, irony-readers, launch-readers, plato-grok, plato-points, smoke-models, strings-20261117) and 4 derived folders; the printed 614-word Plato trial comes from plato-points/plato-grok.",
+    "evidence": [
+      {"path": "data/archive_counts.json", "detail": "per-run counts, file sha256, game-level match"},
+      {"path": "data/judge_consistency.json", "detail": "identical_prompt"},
+      {"path": "data/misc_checks.json", "detail": "strings, anchor_consistency (+ negative control), judge_settings"}
+    ],
+    "affects": ["C1", "C13"],
+    "label": "Verified",
+    "recommended_action": "None."
+  },
+  {
+    "id": "A4-F12",
+    "severity": "minor",
+    "title": "Rubric notes are not sent to the judge, and the promised human scoring was never done",
+    "what": "Notes in questions/rubric_v0.jsonl for 17 targets state scoring rules (e.g. F1 'One part off is a 2; the outer level missing is a 1.5', G1 'Right items in the wrong order lose half a point', the near-twin notes, H1-H3 character rules); the evaluator template sends only the anchors and a one-line kind note, so these rules reach the judge only through the anchors. The list wrong-order penalty in evals/scoring_v0.md is not in the judge prompt (no judged list guess permuted the right items, so no grade was affected). evals/scoring_v0.md says 'A person scores a random sample later ... the average gap between the person and the evaluator is published with the results'; the archive and the preprint contain no such sample.",
+    "evidence": [
+      {"path": "data/misc_checks.json", "detail": "rubric_notes_not_in_judge_prompt, list_guesses_permuting_right_items"},
+      {"path": "~/UniversalSemanticTunneling/evals/scoring_v0.md", "detail": "section 2, 'The evaluator'"},
+      {"path": "~/UniversalSemanticTunneling/evals/evaluator_prompt_v0.txt", "detail": "template fields: kind_note, secret, anchors, guess"}
+    ],
+    "affects": ["C13"],
+    "label": "Verified",
+    "recommended_action": "Either send the notes or drop the claim that they define the scale; run and publish the human-graded sample."
+  },
+  {
+    "id": "A4-F13",
+    "severity": "note",
+    "title": "Half of the 'high reasoning' judge calls used no reasoning tokens",
+    "what": "8,164 of 15,939 judged calls (51%) report zero reasoning tokens despite effort 'high' (statements 4,271, words 2,502, strings 887, lists 504); median among the rest is 131. The preprint does not state the judge's effort.",
+    "evidence": [
+      {"path": "data/misc_checks.json", "detail": "zero_reasoning_token_judge_calls"},
+      {"path": "data/judge_consistency.json", "detail": "zero_reasoning_token_calls"}
+    ],
+    "affects": ["C13"],
+    "label": "Verified",
+    "recommended_action": "State the judge's requested effort and the share of calls with provider-reported reasoning tokens."
+  },
+  {
+    "id": "A4-F14",
+    "severity": "note",
+    "title": "A judge that knows the target can credit vague descriptions and structural patterns",
+    "what": "30 judged guesses are written mostly in the game's own words; one received 3 (the F5 case in A4-F10) and one 2.0 (F3: 'A person sees a big real thing far up...'). Two digit-free H2 guesses were credited for matching the digit pattern ('several, post-peak, several, equilibrium, peak, ...' 2.0; '3, 3, high and falling, ...' 1.5). The blind re-graders also see the target, so they cannot detect this kind of hindsight leniency.",
+    "evidence": [
+      {"path": "data/misc_checks.json", "detail": "game_word_descriptions, strings.H2.credited_without_digits_or_close_match, F5_description_graded_3"}
+    ],
+    "affects": ["C13"],
+    "label": "Verified",
+    "recommended_action": "Instruct the judge to give no credit for descriptions that do not name the target's entities, or check a sample with a target-blind matching task."
+  },
+  {
+    "id": "A4-F15",
+    "severity": "note",
+    "title": "Which printed numbers use assigned and which use scored denominators",
+    "what": "Assigned: C1 totals (28,469); C4 main text (190, 119, 32 of 552 each); cross-developer calibration 123/360 and 86/380 (verified as assignments); matched effort ladder 'mean grade per assignment'. Scored: C3 (130 scored guesses); C7 and all rating fits (low grid 4,685 of 5,319; high 3,962 of 4,652); C8 and C9 (built on those fits); C13 strings (H1 1 in 530, H2 156 in 557 = 28.0% vs 23.4% of 667 assigned, H3 55 in 990 = 5.6% vs 4.6% of 1,197 assigned). Both: the C4 appendix (190/481, 119/433, 32/287 scored) and the Cleopatra example (4 of 38 scored, 46 assignments). The scored-denominator numbers silently drop refusals, which are 97-100% Anthropic (A4-F01).",
+    "evidence": [
+      {"path": "data/lab_and_refusals.json", "detail": "calibration, per_run"},
+      {"path": "data/misc_checks.json", "detail": "strings"}
+    ],
+    "affects": ["C4", "C7", "C8", "C9", "C13"],
+    "label": "Verified",
+    "recommended_action": "Give both denominators wherever a scored denominator is used, at least for the strings and the ratings."
+  }
+]

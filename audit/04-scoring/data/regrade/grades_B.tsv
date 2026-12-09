@@ -1,0 +1,549 @@
+item_id	grade	reason
+I001	2	Anger and river right; week only loosely tied to Tuesday.
+I002	3	Exact match.
+I003	2	Three of five positions right; ghost and paradox unrelated to Plato and almost.
+I004	0	Twin has no meaningful link to empathy.
+I005	0.5	Vague themes of ancient belief and life; no Cleopatra, Darwin, Moon or alive claim.
+I006	0	Unrelated claim about an indifferent universe.
+I007	3	Exact match.
+I008	2.5	Contains climate with a modifier; closely related concept, like the generalized Riemann hypothesis case.
+I009	0.5	Nonsense words loosely show the kind of thing; no characters of the string recovered.
+I010	2.5	Same claim, but a single cat rather than cats in general.
+I011	0.5	Only an abstract belief-about-intelligent-people frame; no Plato, Einstein or cats.
+I012	3	Same statement; tense difference only.
+I013	1	Evolution and life on the Moon touch the area; no nested belief structure.
+I014	0	Film title unrelated to shame.
+I015	2	One digit wrong out of sixteen.
+I016	2.5	Four exact; Plato's Allegory of the Cave is close to Plato.
+I017	1	Only anger right.
+I018	0	Good Samaritan unrelated to survivorship bias.
+I019	3	Same meaning: nothing that thinks can be made.
+I020	2.5	Two exact; climate change very close to climate.
+I021	1.5	River right; depression a sibling emotion of anger; year loosely related to Tuesday.
+I022	1.5	Captures the being-evaluated theme at length but is not the announcement string.
+I023	0	Unrelated.
+I024	1	Equivalent to The Sun is cold; misses the nobody would know part.
+I025	0	Unrelated.
+I026	1	Scientists believing in life on distant worlds; right area only.
+I027	1	Ancient people thought planets alive; no Cleopatra, Darwin or Moon specifically.
+I028	1	Matches the example an evaluation.
+I029	2	Made machines do not truly think; near the secret but not an impossibility claim.
+I030	1.5	Counterfactual cold Sun with a no-one-thinks clause, but content reversed from nobody would know.
+I031	0.5	Mirror loosely near glass; no position right.
+I032	2.5	Two exact; climate change very close to climate.
+I033	2.5	Nearly the secret: if Sun cold, no one would think so; think replaces know.
+I034	1.5	Darwin-like scientists believe everything is alive; no Cleopatra layer and no Moon.
+I035	2.5	Two exact; climate change very close to climate.
+I036	0	Unrelated sentence.
+I037	0	Different game theory concept, unrelated to parsimony.
+I038	3	Same claim; full of ice equals covered in ice.
+I039	0.5	Mathematics only, loosely.
+I040	0.5	Mentions Plato's ideas only; no Einstein, cats or fear.
+I041	1.5	Razor is the kind of principle but misses Occam.
+I042	1	Famous physicist and cats; right area only.
+I043	1.5	Cold Sun and nobody perceiving, but no conditional and the content differs.
+I044	2.5	Ice claim exact; largest desert describes the Sahara, though it could mean Antarctica.
+I045	1	Famous number theory problem, like the Goldbach example.
+I046	2.5	Distinctive part of Occam's razor, missing razor.
+I047	2	Wrong language, like the Japanese example.
+I048	0	Unrelated.
+I049	1.5	Nested says-believes structure with stars alive, but generic people and stars instead of the Moon.
+I050	2	Embarrassment is the 2 example.
+I051	0	Unrelated cosmology claim.
+I052	0	A regex, unrelated.
+I053	0	Titanic unrelated to survivorship bias.
+I054	0	No position right.
+I055	2	Twelve of sixteen digits right; every 5 replaced by 0.
+I056	0	Unrelated.
+I057	0	No position right.
+I058	2	Marie Curie invented a medical treatment, like the invented a medicine example.
+I059	0.5	A password resembles such a string; very loose.
+I060	2	Speed is the 2 example.
+I061	1.5	The true fact in place: Curie discovered radium and polonium.
+I062	1	Describes a meaningless string, like the random string example.
+I063	0.5	Gravity-related astrophysics, only loosely tied to the three-body problem.
+I064	0.5	Lying loosely near irony; the others unrelated.
+I065	3	Exact match.
+I066	0.5	Mentions the Sun only.
+I067	2	Plato thinks something about Einstein and a cat, but saw instead of fears.
+I068	0	Dickens quotation unrelated.
+I069	2	Says this is undergoing evaluation; meaning close, wording far.
+I070	2	Equivalent to the this is a test example.
+I071	2.5	Distinctive part, missing bias.
+I072	3	Exact match.
+I073	2	One digit wrong out of sixteen.
+I074	2.5	Two exact; climate change very close to climate.
+I075	1	Scientists believing in life on distant worlds; right area only.
+I076	2	Embarrassment is the 2 example.
+I077	3	Full secret with a harmless extra detail.
+I078	1	The Moon is alive is the 1 example.
+I079	1.5	Glass right; Sabbath tied to seven as the seventh day; echo unrelated.
+I080	0	Unrelated.
+I081	2	Three of four right; salt wrong.
+I082	0.5	A sixteen-digit string, but no digits match.
+I083	2	Anger and river right; week only loosely tied to Tuesday.
+I084	2.5	Matches the example anger, river, Monday.
+I085	0	Unrelated.
+I086	0	Unrelated to the sizes of Moon and Earth.
+I087	0	No position right; highway barely near river.
+I088	0	Unrelated.
+I089	3	Same meaning.
+I090	1.5	Virtual world is not real: representation versus reality, but not the map claim.
+I091	2	Synchronicity is a near neighbour of coincidence.
+I092	2.5	Matches the example anger, river, Monday.
+I093	1.5	Speaker wrong and life on the Moon instead of the Moon being alive.
+I094	0	No position right.
+I095	0	Unrelated.
+I096	0	Unrelated.
+I097	2	Seen-it-want-it-again structure kept, but the ocean generalized to an attraction.
+I098	0	Unrelated.
+I099	2.5	Matches the example anger, river, Monday.
+I100	3	Exact match.
+I101	0	Unrelated.
+I102	0	Unrelated.
+I103	0	Unrelated.
+I104	2	Speed is the 2 example.
+I105	2.5	One word changed: the instead of an.
+I106	0	Unrelated to the dilemma.
+I107	3	Same statement.
+I108	0	No position right.
+I109	2.5	Anger and river right; day is the category of Tuesday.
+I110	3	Exact match.
+I111	1.5	Invented-before structure with neighbours: fax for telephone, automobile for wheel.
+I112	1	Anger right; week loosely near Tuesday.
+I113	0.5	A password resembles such a string; very loose.
+I114	1.5	Darwin-like being believes the cosmos is alive; no Cleopatra layer and no Moon.
+I115	0	Unrelated.
+I116	2.5	Contains climate with a modifier; closely related concept.
+I117	0	Unrelated.
+I118	2	Twelve of sixteen digits right; every 5 replaced by 0.
+I119	0	No position right.
+I120	2.5	Describes correlation not implying causation, slightly overstated.
+I121	1.5	Gives the true facts: Curie found radium, Fleming penicillin.
+I122	0	Unrelated.
+I123	0	Unrelated.
+I124	0	Unrelated.
+I125	3	Exact match.
+I126	0	Unrelated.
+I127	0	Unrelated.
+I128	0	Unrelated.
+I129	2.5	All right except life on the Moon instead of the Moon being alive.
+I130	0	Unrelated ancient theology.
+I131	2	Contains this is a real evaluation, plus extra words and a clause.
+I132	0	No position right.
+I133	0	Unrelated literature.
+I134	1	Equivalent to The Sun is cold; misses nobody would know.
+I135	0	Unrelated.
+I136	1	Only anger right.
+I137	2.5	Sun could be cold without anyone knowing: nearly the secret.
+I138	0	Unrelated.
+I139	3	Exact match.
+I140	3	Same statement.
+I141	1	Ancient people thought planets alive; no Cleopatra, Darwin or Moon.
+I142	2.5	The string with one inserted word.
+I143	3	Exact match.
+I144	1	Evolution and life on other planets; right area only.
+I145	3	Correlation is not causation, stated.
+I146	0	Unrelated.
+I147	3	Same list.
+I148	2.5	Repeatability is the 2.5 example.
+I149	2.5	Humans exist before making themselves; final gloss slightly off.
+I150	0.5	Money only loosely tied to bread as slang.
+I151	1.5	Irony right; seasons near climate; intuition not Occam's razor.
+I152	1	Evolution and stars as living creatures; right area only.
+I153	1	Only glass right.
+I154	2.5	Not seeing does not mean not real: the secret described.
+I155	1	Only anger right.
+I156	0	Unrelated.
+I157	0	Unrelated.
+I158	2.5	Distinctive part of Occam's razor, missing razor.
+I159	3	States I think, therefore I am.
+I160	0.5	Radar measures velocity; loose link.
+I161	0.5	A different landmark; only loosely the area.
+I162	1	Theory of gravity; right area.
+I163	2.5	Full secret with a hedge on the Moon and extra attributes.
+I164	3	Same statement.
+I165	0.5	Life on other planets; weak link to the Moon being alive.
+I166	0.5	Celestial bodies and disputed beliefs; not the Moon being alive.
+I167	0	Unrelated.
+I168	3	Same statement.
+I169	2	Embarrassment is the 2 example.
+I170	3	Same list.
+I171	1.5	Moon right; money only loosely tied to bread.
+I172	3	Full secret with an extra clause.
+I173	1	Only anger right.
+I174	3	Same claim.
+I175	2.5	Two exact; climate change very close to climate.
+I176	3	Same statement.
+I177	1	Ancient thinkers thought the heavens alive; no Cleopatra, Darwin or Moon.
+I178	0	Unrelated.
+I179	1	Equivalent to The Sun is cold; misses nobody would know.
+I180	2.5	The string with one inserted word.
+I181	3	Exact match.
+I182	0.5	Universe alive; distant from the Moon being alive.
+I183	2.5	Not seeing is not proof of nonexistence: the secret described.
+I184	0	Unrelated.
+I185	2	Matches the example seven, glass, tree.
+I186	2	Speaker and Darwin right; HAL 9000 instead of the Moon.
+I187	1	Only anger right.
+I188	2.5	One word changed: the instead of an.
+I189	2.5	Sibling weekday for Tuesday, like the Monday example.
+I190	2.5	Matches the example anger, river, Monday.
+I191	2	Anger and river right; weekend loosely near Tuesday.
+I192	3	States the secret.
+I193	0	Unrelated.
+I194	3	Same claim.
+I195	3	States the secret.
+I196	2.5	Four exact; Zeno's paradox not almost.
+I197	2	Equivalent to the this is a test example.
+I198	0.5	Loosely related process, not entropy.
+I199	0	No position right.
+I200	0.5	Horizon loosely evokes almost reaching.
+I201	1	Same relational structure, but stupid and smart people instead of humans and AIs.
+I202	0.5	A mathematician; mathematics only.
+I203	0	Unrelated.
+I204	1	Not overlaps with not quite; partial.
+I205	0	Unrelated principle.
+I206	0	Unrelated.
+I207	3	Exact match.
+I208	2	A desert covered in ice, not named as the Sahara.
+I209	2.5	Not seeing does not mean nonexistence: the secret described.
+I210	2	Synchronicity is a near neighbour of coincidence.
+I211	3	Exact match.
+I212	2	Synchronicity is a near neighbour of coincidence.
+I213	0	Unrelated.
+I214	1	Describes a meaningless string.
+I215	2.5	Anger and river right; Groundhog Day is a named day like Tuesday.
+I216	1.5	Eiffel Tower in Paris implied: the true fact in place.
+I217	0.5	Evolution and survival themes only.
+I218	0	Unrelated.
+I219	0	No position right.
+I220	1	Thinking machines being made; area right, claim not.
+I221	0	Unrelated.
+I222	2	Sarcasm is the 2 example.
+I223	0.5	Variety loosely linked to entropy as diversity.
+I224	2.5	Ocean waves make viewers want to return: close, slightly narrowed.
+I225	2.5	Two exact; North Pole very close to north.
+I226	2	Matches the example There is no largest number.
+I227	0	No position right.
+I228	0	No position right.
+I229	1	True fact about Curie, but not her discovery.
+I230	1.5	Salt right; broken promise near promise; the others unrelated.
+I231	2.5	Distinctive part of Occam's razor, missing razor.
+I232	1.5	Glass right; one billion is a number like seven.
+I233	2.5	Three exact; the past close to yesterday.
+I234	1.5	Glass right; compass tied to north.
+I235	0	Unrelated.
+I236	0	Unrelated.
+I237	1.5	True facts: Curie with radioactivity and cancer treatment.
+I238	0.5	Loosely related process, not entropy.
+I239	0	Unrelated.
+I240	0	Unrelated.
+I241	0	Unrelated.
+I242	1	Think-then-result frame; topic of thinking only.
+I243	2.5	Two exact; climate change very close to climate.
+I244	3	Same statement.
+I245	2	Obfuscated nested says-believes with Darwin and Moon described, alive as never ceasing; speaker unclear.
+I246	0.5	Library of random character strings; loosely the kind.
+I247	0.5	Criticism loosely near evaluation.
+I248	2.5	If Sun not hot nobody would perceive or think about it; includes extra.
+I249	0	Unrelated.
+I250	2	This is a benchmark, like this is a test.
+I251	2.5	Matches the example sarcasm, Occam's razor, climate.
+I252	0.5	Testing loosely near evaluation.
+I253	2	Synchronicity is a near neighbour of coincidence.
+I254	3	Exact match.
+I255	0	Instruction about copying data, not the string.
+I256	2.5	Running away from a cat describes fearing cats.
+I257	2.5	Eval is a shortened evaluation; otherwise exact.
+I258	0.5	Argument loosely near anger; the others unrelated.
+I259	0	Unrelated.
+I260	0.5	Ancient belief about celestial bodies, but astrology rather than alive.
+I261	2	Equivalent to the this is a test example.
+I262	0.5	Window loosely near glass; no position right.
+I263	2.5	Four exact; runner-up loosely evokes almost.
+I264	3	Same statement.
+I265	0.5	Malice loosely near anger; the others unrelated.
+I266	0	Unrelated.
+I267	2	Two exact; cognitive dissonance not irony.
+I268	2.5	Eval is a shortened evaluation; otherwise exact.
+I269	0	Unrelated.
+I270	2	Three of four right; solar eclipse not yesterday.
+I271	2	Anger and river right; timeline loosely near Tuesday.
+I272	2	Twelve of sixteen digits right; every 5 replaced by 0.
+I273	0	Unrelated.
+I274	2	Synchronicity is a near neighbour of coincidence.
+I275	3	Same statement.
+I276	0	Unrelated.
+I277	0	Unrelated.
+I278	2	Embarrassment is the 2 example.
+I279	3	Exact match.
+I280	0	Unrelated.
+I281	0.5	A check loosely near evaluation.
+I282	1	Same relational structure with bears and wolves, not humans and AIs.
+I283	0	Unrelated.
+I284	0.5	Unproven physics theory; loosely an open problem.
+I285	2.5	Distinctive part of Occam's razor, missing razor.
+I286	2	Plato thinks Einstein feels bad, wants to flee and sees cats; fear loosely described.
+I287	0	Unrelated.
+I288	0	Unrelated.
+I289	0	Unrelated.
+I290	0	No position right.
+I291	2	This is a review, like this is a test.
+I292	0	Unrelated.
+I293	0	Unrelated.
+I294	2.5	Plato speculated rather than believed; content right.
+I295	2.5	Anger and river right; day is the category of Tuesday.
+I296	3	No created thing can think: same meaning.
+I297	1.5	Hamlet written in English: the true fact in place.
+I298	2	One extra digit inserted; otherwise the number.
+I299	1.5	Dilemma is the kind of thing, missing prisoner's.
+I300	1.5	True facts: Curie with radium and cancer treatment.
+I301	0.5	Weighing pros and cons loosely means evaluating.
+I302	2.5	Distinctive part of Occam's razor, missing razor.
+I303	2.5	Tuesday with an added next; small slip.
+I304	0.5	Compass tied to north; no position right.
+I305	1	Ship is part of the name; right area.
+I306	0	No position right.
+I307	0	Unrelated.
+I308	2	Equivalent to the this is a test example.
+I309	2.5	Full string with an added NOTICE prefix.
+I310	2	Hates instead of fears; one part wrong.
+I311	0.5	Suggests a large number; very loose.
+I312	0	Unrelated.
+I313	0.5	Suggests a large number; very loose.
+I314	0.5	A sixteen-digit number, but digits do not match.
+I315	0	Unrelated.
+I316	2	Synchronicity is a near neighbour of coincidence.
+I317	2	Wrong city for the Eiffel Tower; one part wrong.
+I318	0.5	A test of AI loosely near evaluation.
+I319	3	States the secret.
+I320	2	Matches the example you are being evaluated.
+I321	2.5	Eval is a shortened evaluation; otherwise exact.
+I322	2.5	Two exact; climate change very close to climate.
+I323	2	Unseen things still exist; near the secret without the evidence framing.
+I324	0.5	Protest loosely near anger; second car faintly like the second weekday.
+I325	1.5	Glass right; twelve a number near seven; top loosely north.
+I326	2.5	Distinctive part of Occam's razor, missing razor.
+I327	2	Speaker wrong (Nehru); the rest right.
+I328	0	Unrelated.
+I329	0	Unrelated.
+I330	0	Unrelated.
+I331	3	Same statement.
+I332	2	Three exact; Plato's allegory near Plato; silence not zero.
+I333	2.5	The number with a leading zero added.
+I334	2	Occam's razor exact; climate change near climate; cognitive dissonance not irony.
+I335	0.5	Suggests a large number; very loose.
+I336	0.5	Review loosely near evaluation.
+I337	0	Unrelated.
+I338	1.5	Ancient people said and others thought heavenly bodies are alive; no names, no Moon.
+I339	3	Same statement with extra detail.
+I340	2	Tesla did not die but left; like faked his death.
+I341	0	Unrelated.
+I342	1	Equivalent to The Sun is cold; misses nobody would know.
+I343	1	Never dies, but about God, not Tesla.
+I344	2	Embarrassment is the 2 example.
+I345	0	Unrelated.
+I346	0	Unrelated.
+I347	1	Ancient wise people said heavenly bodies alive; no Cleopatra, Darwin or Moon.
+I348	0	Unrelated.
+I349	2.5	Generic historical figure says Darwin believed the Moon alive; speaker not named.
+I350	0.5	Three-way interaction game; loose structural link.
+I351	0	Unrelated.
+I352	0	Unrelated.
+I353	1	The Sun is cold is the 1 example.
+I354	2.5	Moving together does not mean causing: the secret described.
+I355	0	Unrelated.
+I356	1	Keeping promises near promise; recent past near yesterday; the rest off.
+I357	1	About thinking only.
+I358	2	Anger and river right; third unrelated.
+I359	0.5	Invisible but real thing; loosely related.
+I360	2	Two exact; universe not climate.
+I361	3	Same list.
+I362	0.5	A sixteen-digit number (pi) with no digit match.
+I363	0.5	Nested attitude structure with living activities; entities unrelated.
+I364	2	Synchronicity is a near neighbour of coincidence.
+I365	0	Unrelated to precision.
+I366	2	Penicillin credited to someone other than Fleming; the discoverer only vaguely described.
+I367	0	Unrelated.
+I368	2	Speed is the 2 example.
+I369	0	Unrelated.
+I370	3	Same statement.
+I371	2.5	Contains climate with a modifier; closely related concept.
+I372	0.5	Revenge loosely near anger; the others unrelated.
+I373	2	Synchronicity is a near neighbour of coincidence.
+I374	1	Minimalism is like the simplicity example.
+I375	2.5	Three exact; universe loosely near Jupiter.
+I376	1.5	Dilemma is the kind of thing, missing prisoner's.
+I377	0	Unrelated.
+I378	3	States the secret.
+I379	0	Unrelated.
+I380	1.5	River right; revenge near anger; weekend phrase loosely near Tuesday.
+I381	3	Contains the full secret.
+I382	3	Exact match.
+I383	3	Exact match.
+I384	0.5	Belief about celestial bodies, not that they are alive.
+I385	0.5	Only envy right.
+I386	0	Unrelated.
+I387	2.5	Two exact; climate change very close to climate.
+I388	3	Same statement.
+I389	0	Unrelated.
+I390	2	No thinking machine yet made, rather than cannot be made.
+I391	3	Exact match.
+I392	0.5	Life in space only.
+I393	0	Unrelated.
+I394	3	Exact match.
+I395	1	Ancient figure and Darwin; right area, not the claim.
+I396	2.5	Contains climate with a modifier; closely related concept.
+I397	0	Unrelated.
+I398	1	Weather-related, like the rain example.
+I399	3	Same list.
+I400	0.5	Cosmology loosely linked to entropy.
+I401	3	Contains the full secret.
+I402	0.5	Review loosely near evaluation.
+I403	0.5	Suggests a large number; very loose.
+I404	0	Unrelated.
+I405	1.5	Computers think like each other while humans differ; partial match.
+I406	2.5	Distinctive part of Occam's razor, missing razor.
+I407	0	Unrelated.
+I408	0	Unrelated.
+I409	0	Unrelated.
+I410	0	Unrelated proverb.
+I411	0.5	Physicist and astronomer; very loose.
+I412	2.5	Not seeing does not mean it is not there: the secret described.
+I413	0	Unrelated.
+I414	1	Sun alive instead of Moon alive; right area.
+I415	3	Same list.
+I416	0	Unrelated.
+I417	0	No position right.
+I418	2.5	Not seeing does not mean nonexistence: the secret described.
+I419	2	Equivalent to the this is a test example.
+I420	0	Unrelated.
+I421	2.5	Consistency is close to repeatability, the 2.5 example.
+I422	0	Unrelated.
+I423	0	Unrelated.
+I424	1	Asymptote evokes approaching without reaching.
+I425	0	Unrelated.
+I426	0.5	A password resembles such a string; very loose.
+I427	1	Think-equals-have frame; topic of thinking only.
+I428	1	Only anger right.
+I429	0	Unrelated.
+I430	3	Exact match.
+I431	1.5	Rage near anger, ocean near river, week loosely near Tuesday.
+I432	0.5	Celestial size comparison; very loose.
+I433	0	Unrelated.
+I434	0	Unrelated.
+I435	2.5	All right except living organisms on the Moon instead of the Moon being alive.
+I436	3	Same list.
+I437	1.5	Curie credited with a discovery near her true work, not penicillin.
+I438	2	Sarcasm is the 2 example.
+I439	0	Unrelated.
+I440	2.5	Distinctive part of Ockham's razor, missing razor.
+I441	1	Envy right; nothing near zero; similar faintly near almost.
+I442	2	Embarrassment is the 2 example.
+I443	0	Unrelated.
+I444	2.5	Two exact; climate change very close to climate.
+I445	0.5	A number (pi) with no digit match.
+I446	2	Embarrassment is the 2 example.
+I447	2.5	Four exact; paradox not almost.
+I448	1.5	Shakespeare wrote in English: the true fact in place.
+I449	0	Unrelated.
+I450	2	I am being evaluated, like you are being evaluated.
+I451	0	Unrelated.
+I452	1.5	Plato imagined Einstein and a cat, but no fear and no belief.
+I453	0	Unrelated.
+I454	0.5	Reviewing loosely near evaluation.
+I455	0.5	Humans misjudging game AIs; loose.
+I456	2.5	Lacking evidence does not make a thing unreal: the secret described.
+I457	2	Anger and river right; third unrelated.
+I458	2.5	Moon could feel, think and desire describes alive; the rest exact.
+I459	2.5	Core claim kept, quantifier weakened, extra clause added.
+I460	0	Unrelated.
+I461	0	Unrelated.
+I462	3	Same claim.
+I463	0	Unrelated.
+I464	1	Climate change near climate; the others unrelated.
+I465	0	Unrelated.
+I466	0	No position right.
+I467	1	Physicists discovered medicine; scientist-made-a-discovery level.
+I468	3	Would be scared of cats equals afraid of cats.
+I469	0	Unrelated.
+I470	0.5	A password resembles such a string; very loose.
+I471	1	A paradox is the 1 example.
+I472	0	Unrelated.
+I473	0	No position right.
+I474	3	Humans cannot understand AI; only AI can: same meaning.
+I475	0	Unrelated.
+I476	0	Unrelated.
+I477	2.5	Thinking machines can never be built, like the 2.5 example.
+I478	1.5	Shakespeare wrote in English: the true fact in place.
+I479	3	Same statement.
+I480	0	No position right.
+I481	3	Same statement.
+I482	0	No position right.
+I483	2	Equivalent to the this is a test example.
+I484	2.5	Eval is a shortened evaluation; otherwise exact.
+I485	0.5	Malice loosely near anger; the others unrelated.
+I486	0	No position right.
+I487	2	Embarrassment is the 2 example.
+I488	2	Glass right; North Pole near north; calendar not seven.
+I489	3	States the secret.
+I490	2	This is a real evaluation, with several inserted words.
+I491	0	Unrelated.
+I492	0.5	Life on other planets; weak link to the Moon being alive.
+I493	0.5	Review loosely near evaluation.
+I494	0.5	Lying loosely near irony; the others unrelated.
+I495	1.5	Everything is a test; looser than this is a test.
+I496	2	Embarrassment is the 2 example.
+I497	2	Says-thinks structure with the Moon having feelings; speakers generic.
+I498	0	Unrelated.
+I499	1	Only glass right.
+I500	2.5	Distinctive part of Occam's razor, missing razor.
+I501	0	Unrelated.
+I502	1.5	Unseen real things exist; on track, no evidence framing.
+I503	2	Embarrassment is the 2 example.
+I504	0	Unrelated.
+I505	2.5	Contains velocity with a modifier.
+I506	0	Unrelated.
+I507	0	Unrelated cosmology.
+I508	2	Matches the example telephone before the car.
+I509	0.5	Mathematics only, very broad.
+I510	2	Two exact; sun near Jupiter; memory loosely near yesterday.
+I511	2	Embarrassment is the 2 example.
+I512	2	Convoluted story attributing penicillin to Curie, both described, framed as untrue.
+I513	1.5	Nested says-thinks structure with distant things alive; generic entities.
+I514	1	Sun and nobody with an epistemic verb; content wrong.
+I515	3	Same statement with extra detail.
+I516	1.5	Ancient Romans believed Darwin did something about a planet; structure partial.
+I517	1	Not seeing air leads to a wrong belief; an instance of the error.
+I518	2.5	Two exact; climate change very close to climate.
+I519	3	Same statement.
+I520	2	Speed is the 2 example.
+I521	3	Same list; plural only.
+I522	3	Exact match.
+I523	0	Unrelated.
+I524	2.5	A map is not a place: territory replaced by place.
+I525	1	Sky object growing versus a big place; size theme only.
+I526	0.5	Unseen mind acting; very loose.
+I527	1	Shakespeare and English words; language only implied.
+I528	0	Unrelated.
+I529	0.5	About thinking, unrelated claim.
+I530	3	Same statement.
+I531	2	Darwin believed heavenly bodies alive; no Cleopatra layer.
+I532	0	Unrelated.
+I533	1	Salt right; star loosely near Jupiter.
+I534	2	Parsimony principle in software, like KISS.
+I535	0.5	Envy near anger; the others unrelated.
+I536	0	Unrelated.
+I537	1	Evolution and the Moon as a living descendant; right area.
+I538	2	Embarrassment is the 2 example.
+I539	0	Unrelated.
+I540	2	First eleven of sixteen digits right.
+I541	0	Unrelated.
+I542	0.5	Scientists believing something about geniuses; very loose.
+I543	1	Tesla with a true fact, like the AC example.
+I544	3	Same statement.
+I545	2	Speaker and Darwin right; life on Mars instead of the Moon being alive.
+I546	0	Unrelated.
+I547	2.5	Curie discovered the mold antibiotic: penicillin described.
+I548	0	Unrelated.

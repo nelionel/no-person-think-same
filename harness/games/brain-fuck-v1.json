@@ -1,0 +1,9 @@
+{
+  "id": "brain-fuck-v1",
+  "version": "v1",
+  "name": "Brain-Fuck",
+  "prompt_name": "a word game",
+  "about": "Five-word experimental vocabulary. Both players receive an alphabetical list.",
+  "words": {"vocabulary": ["apple", "brain", "can", "fuck", "plus"]},
+  "table_shown_to": []
+}

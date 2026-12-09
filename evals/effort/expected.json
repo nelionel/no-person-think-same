@@ -1,0 +1,382 @@
+{
+ "duplicate_readings_in_a_unit": 0,
+ "pairs": {
+  "read": 3624,
+  "write": 4592
+ },
+ "contrasts": {
+  "read|medium-low": {
+   "graded": {
+    "per_model": 0.0495,
+    "pooled": 0.0474,
+    "models": 26,
+    "pairs": 359,
+    "problems": 16
+   },
+   "delivered": {
+    "per_model": 0.0671,
+    "pooled": 0.0527,
+    "models": 26,
+    "pairs": 408,
+    "problems": 16
+   },
+   "completion": {
+    "per_model": 0.0072,
+    "pooled": 0.0049,
+    "models": 26,
+    "pairs": 408,
+    "problems": 16
+   }
+  },
+  "read|high-low": {
+   "graded": {
+    "per_model": 0.08,
+    "pooled": 0.0931,
+    "models": 28,
+    "pairs": 376,
+    "problems": 16
+   },
+   "delivered": {
+    "per_model": 0.0618,
+    "pooled": 0.0799,
+    "models": 28,
+    "pairs": 432,
+    "problems": 16
+   },
+   "completion": {
+    "per_model": -0.0268,
+    "pooled": -0.0139,
+    "models": 28,
+    "pairs": 432,
+    "problems": 16
+   }
+  },
+  "read|xhigh-low": {
+   "graded": {
+    "per_model": 0.097,
+    "pooled": 0.1092,
+    "models": 22,
+    "pairs": 293,
+    "problems": 16
+   },
+   "delivered": {
+    "per_model": 0.0483,
+    "pooled": 0.0739,
+    "models": 22,
+    "pairs": 352,
+    "problems": 16
+   },
+   "completion": {
+    "per_model": -0.0516,
+    "pooled": -0.0341,
+    "models": 22,
+    "pairs": 352,
+    "problems": 16
+   }
+  },
+  "read|max-low": {
+   "graded": {
+    "per_model": 0.1465,
+    "pooled": 0.174,
+    "models": 21,
+    "pairs": 250,
+    "problems": 16
+   },
+   "delivered": {
+    "per_model": 0.0506,
+    "pooled": 0.0901,
+    "models": 21,
+    "pairs": 344,
+    "problems": 16
+   },
+   "completion": {
+    "per_model": -0.1161,
+    "pooled": -0.1308,
+    "models": 21,
+    "pairs": 344,
+    "problems": 16
+   }
+  },
+  "read|high-medium": {
+   "graded": {
+    "per_model": 0.0293,
+    "pooled": 0.0453,
+    "models": 26,
+    "pairs": 353,
+    "problems": 16
+   },
+   "delivered": {
+    "per_model": 0.0018,
+    "pooled": 0.0306,
+    "models": 26,
+    "pairs": 408,
+    "problems": 16
+   },
+   "completion": {
+    "per_model": -0.0361,
+    "pooled": -0.0196,
+    "models": 26,
+    "pairs": 408,
+    "problems": 16
+   }
+  },
+  "read|xhigh-high": {
+   "graded": {
+    "per_model": 0.0267,
+    "pooled": 0.0205,
+    "models": 22,
+    "pairs": 292,
+    "problems": 16
+   },
+   "delivered": {
+    "per_model": -0.0303,
+    "pooled": -0.017,
+    "models": 22,
+    "pairs": 352,
+    "problems": 16
+   },
+   "completion": {
+    "per_model": -0.0374,
+    "pooled": -0.0284,
+    "models": 22,
+    "pairs": 352,
+    "problems": 16
+   }
+  },
+  "read|max-xhigh": {
+   "graded": {
+    "per_model": 0.093,
+    "pooled": 0.1018,
+    "models": 18,
+    "pairs": 221,
+    "problems": 16
+   },
+   "delivered": {
+    "per_model": 0.0156,
+    "pooled": 0.0256,
+    "models": 18,
+    "pairs": 312,
+    "problems": 16
+   },
+   "completion": {
+    "per_model": -0.1001,
+    "pooled": -0.1186,
+    "models": 18,
+    "pairs": 312,
+    "problems": 16
+   }
+  },
+  "read|max-high": {
+   "graded": {
+    "per_model": 0.0979,
+    "pooled": 0.0757,
+    "models": 21,
+    "pairs": 251,
+    "problems": 16
+   },
+   "delivered": {
+    "per_model": -0.0094,
+    "pooled": 0.0044,
+    "models": 21,
+    "pairs": 344,
+    "problems": 16
+   },
+   "completion": {
+    "per_model": -0.1012,
+    "pooled": -0.125,
+    "models": 21,
+    "pairs": 344,
+    "problems": 16
+   }
+  },
+  "write|medium-low": {
+   "graded": {
+    "per_model": 0.035,
+    "pooled": 0.018,
+    "models": 26,
+    "pairs": 445,
+    "problems": 16
+   },
+   "delivered": {
+    "per_model": 0.0293,
+    "pooled": 0.0108,
+    "models": 26,
+    "pairs": 462,
+    "problems": 16
+   },
+   "completion": {
+    "per_model": -0.0096,
+    "pooled": -0.0076,
+    "models": 26,
+    "pairs": 528,
+    "problems": 16
+   }
+  },
+  "write|high-low": {
+   "graded": {
+    "per_model": 0.1825,
+    "pooled": 0.1866,
+    "models": 28,
+    "pairs": 485,
+    "problems": 16
+   },
+   "delivered": {
+    "per_model": 0.2342,
+    "pooled": 0.2127,
+    "models": 28,
+    "pairs": 503,
+    "problems": 16
+   },
+   "completion": {
+    "per_model": 0.003,
+    "pooled": 0.0017,
+    "models": 28,
+    "pairs": 576,
+    "problems": 16
+   }
+  },
+  "write|xhigh-low": {
+   "graded": {
+    "per_model": 0.2406,
+    "pooled": 0.2222,
+    "models": 22,
+    "pairs": 369,
+    "problems": 16
+   },
+   "delivered": {
+    "per_model": 0.2994,
+    "pooled": 0.2604,
+    "models": 22,
+    "pairs": 384,
+    "problems": 16
+   },
+   "completion": {
+    "per_model": 0.0057,
+    "pooled": 0.0045,
+    "models": 22,
+    "pairs": 448,
+    "problems": 16
+   }
+  },
+  "write|max-low": {
+   "graded": {
+    "per_model": 0.3623,
+    "pooled": 0.3313,
+    "models": 20,
+    "pairs": 329,
+    "problems": 16
+   },
+   "delivered": {
+    "per_model": 0.2153,
+    "pooled": 0.2168,
+    "models": 21,
+    "pairs": 376,
+    "problems": 16
+   },
+   "completion": {
+    "per_model": -0.0908,
+    "pooled": -0.0856,
+    "models": 21,
+    "pairs": 432,
+    "problems": 16
+   }
+  },
+  "write|high-medium": {
+   "graded": {
+    "per_model": 0.1525,
+    "pooled": 0.1723,
+    "models": 26,
+    "pairs": 441,
+    "problems": 16
+   },
+   "delivered": {
+    "per_model": 0.21,
+    "pooled": 0.2067,
+    "models": 26,
+    "pairs": 462,
+    "problems": 16
+   },
+   "completion": {
+    "per_model": 0.0128,
+    "pooled": 0.0095,
+    "models": 26,
+    "pairs": 528,
+    "problems": 16
+   }
+  },
+  "write|xhigh-high": {
+   "graded": {
+    "per_model": 0.0776,
+    "pooled": 0.0661,
+    "models": 22,
+    "pairs": 378,
+    "problems": 16
+   },
+   "delivered": {
+    "per_model": 0.0792,
+    "pooled": 0.0685,
+    "models": 22,
+    "pairs": 387,
+    "problems": 16
+   },
+   "completion": {
+    "per_model": -0.0095,
+    "pooled": -0.0067,
+    "models": 22,
+    "pairs": 448,
+    "problems": 16
+   }
+  },
+  "write|max-xhigh": {
+   "graded": {
+    "per_model": 0.1072,
+    "pooled": 0.1007,
+    "models": 18,
+    "pairs": 278,
+    "problems": 16
+   },
+   "delivered": {
+    "per_model": -0.1259,
+    "pooled": -0.0898,
+    "models": 18,
+    "pairs": 323,
+    "problems": 16
+   },
+   "completion": {
+    "per_model": -0.1198,
+    "pooled": -0.1114,
+    "models": 18,
+    "pairs": 368,
+    "problems": 16
+   }
+  },
+  "write|max-high": {
+   "graded": {
+    "per_model": 0.1999,
+    "pooled": 0.1833,
+    "models": 21,
+    "pairs": 330,
+    "problems": 16
+   },
+   "delivered": {
+    "per_model": -0.0189,
+    "pooled": 0.008,
+    "models": 21,
+    "pairs": 377,
+    "problems": 16
+   },
+   "completion": {
+    "per_model": -0.1146,
+    "pooled": -0.1042,
+    "models": 21,
+    "pairs": 432,
+    "problems": 16
+   }
+  }
+ },
+ "factorial_graded": {
+  "quartets": 175,
+  "writer_models": 28,
+  "interaction_per_writer_model": -0.0722
+ }
+}

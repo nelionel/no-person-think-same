@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" class="ust-page ust-live">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scene: a game played on the site</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/avatar.css">
+<link rel="stylesheet" href="../assets/css/chat.css">
+<link rel="stylesheet" href="../assets/css/stage.css">
+<link rel="stylesheet" href="../assets/css/embed.css">
+</head>
+<body>
+<!-- SITE: a game that was just played on the website, shown with the kit's own scene (assets/js/scenes.js).
+     The page that opens this one puts the game into sessionStorage under "ust-live":
+       { game: <a record shaped like those of data/short_games.js>, copy: <title card and narrator's lines>,
+         models: { id: {name, short, lab, avatar} }, opts: { quiz, explain, scores, diagram }, from: 'guess.1' }
+     `from` names a line of the scene (live.<from>) to begin at. When the scene ends, the opener is told ("ust-live-ended"). -->
+<div class="ust-frame"><div class="ust-stage" id="stage"></div></div>
+<script src="../data/games.js"></script>
+<script src="../data/short_games.js"></script>
+<script src="../data/launch_games.js"></script>
+<script src="../data/edit.js" onerror="void 0"></script>
+<script src="../data/narration.js"></script>
+<script src="../assets/js/sprites.traced.js"></script>
+<script src="../assets/js/avatars.js"></script>
+<script src="../assets/js/chat.js"></script>
+<script src="../assets/js/figures.js"></script>
+<script src="../assets/js/narrator.js"></script>
+<script src="../assets/js/timeline.js"></script>
+<script src="../assets/js/scenes.js"></script>
+<script>
+  (function () {
+    var stage = document.getElementById('stage'), live = null;
+    try { live = JSON.parse(sessionStorage.getItem('ust-live') || 'null'); } catch (e) { live = null; }
+    if (!live || !live.game) { stage.textContent = 'No game to show yet.'; return; }
+    var D = window.UST_DATA, g = live.game;
+    g.key = 'live';
+    Object.keys(live.models || {}).forEach(function (id) { if (!D.models[id]) D.models[id] = Object.assign({ id: id }, live.models[id]); });
+    if (live.wordlist && !D.wordlists[live.wordlist.id]) D.wordlists[live.wordlist.id] = live.wordlist;
+    D.games.live = g;
+    window.UST_LIVE_COPY = { live: live.copy || {} };
+    window.UST_NARRATION.rebuild();
+    UST.narrator.setBase('../');
+    UST.scenes.game(stage, 'live', live.opts || {});
+    var began = false, ended = false;
+    (function watch() {
+      var u = window.__ust;
+      if (u && !began) {
+        began = true;
+        var cue = live.from ? u.sounds.filter(function (s) { return s.id === 'live.' + live.from; })[0] : null;
+        var start = cue ? Math.max(0, cue.at - (live.lead == null ? 0.6 : live.lead)) : 0;
+        u.seek(start).then(function () { var b = document.querySelector('.ust-controls button, .ust-bar button'); if (live.autoplay !== false && b) b.click(); });
+      }
+      if (u && !ended) { var st = u.state(); if (st.t >= st.duration - 0.25) { ended = true; try { parent.postMessage({ type: 'ust-live-ended' }, location.origin); } catch (e) {} } }
+      if (!ended) requestAnimationFrame(watch);
+    })();
+  })();
+</script>
+</body>
+</html>

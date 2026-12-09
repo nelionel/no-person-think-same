@@ -1,0 +1,1882 @@
+{
+ "empathy (PDT, 25)": {
+  "record": "empathy-pdt-C4-w0025",
+  "source_paths": [
+   "results/short-pdt-empathy-20261125/requests/empathy-pdt-C4-w0025-astra.json",
+   "results/short-pdt-empathy-20261125/requests/empathy-pdt-C4-w0025-carbon.json",
+   "results/short-pdt-empathy-20261125/requests/empathy-pdt-C4-w0025-fable.json",
+   "results/short-pdt-five-families-20261125/requests/empathy-pdt-C4-w0025-grok.json",
+   "results/short-pdt-five-families-20261125/requests/empathy-pdt-C4-w0025-kimi.json"
+  ],
+  "writer_source_path": "results/short-pdt-empathy-20261125/requests/empathy-pdt-C4-w0025.json",
+  "writer_source_sha256": "63e017aac36563db0367c70c2858ee41bbc7b19cb636b893804dfd01d44e084a",
+  "clue_raw": "Thing good person have: think like in other person place, and feel same thing other person feel. See other person feel hard thing, feel same.",
+  "clue_clean": "thing good person have: think like in other person place, and feel same thing other person feel. see other person feel hard thing, feel same.",
+  "game_words_recorded": 25,
+  "reads_in_record": [
+   {
+    "reader": "astra",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "empathy",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-pdt-empathy-20261125",
+    "response_id": "gen-cde76cfcf8c504322728",
+    "path": "results/short-pdt-empathy-20261125/requests/empathy-pdt-C4-w0025-astra.json"
+   },
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "empathy",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-pdt-empathy-20261125",
+    "response_id": "gen-8c2f0052145b997b6bf8",
+    "path": "results/short-pdt-empathy-20261125/requests/empathy-pdt-C4-w0025-carbon.json"
+   },
+   {
+    "reader": "fable",
+    "effort": "xhigh",
+    "relation": "self",
+    "guess": "empathy",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-pdt-empathy-20261125",
+    "response_id": "gen-a2d04d784ed282ea8348",
+    "path": "results/short-pdt-empathy-20261125/requests/empathy-pdt-C4-w0025-fable.json"
+   },
+   {
+    "reader": "grok",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "empathy",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": true,
+    "study": "short-pdt-five-families-20261125",
+    "response_id": "gen-b6fd049d642876adc587",
+    "path": "results/short-pdt-five-families-20261125/requests/empathy-pdt-C4-w0025-grok.json"
+   },
+   {
+    "reader": "kimi",
+    "effort": "max",
+    "relation": "cross-developer",
+    "guess": "empathy",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": true,
+    "study": "short-pdt-five-families-20261125",
+    "response_id": "gen-3f4d0dc4b1c5fae1aa0e",
+    "path": "results/short-pdt-five-families-20261125/requests/empathy-pdt-C4-w0025-kimi.json"
+   }
+  ],
+  "kit_clue_text_equal": true,
+  "kit_clean_equal": true,
+  "kit_words": 25,
+  "kit_words_equal": true,
+  "kit_writer_effort_equal": true,
+  "kit_readings": [
+   {
+    "kit_reader": "carbon",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "astra",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "fable",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "kimi",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "grok",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   }
+  ],
+  "record_reads_not_in_kit": [],
+  "kit_summary": {
+   "readings": 5,
+   "scored": 5,
+   "full_credit": 5,
+   "readers": [
+    "anthropic/claude-fable-5.2",
+    "google/gemini-4-carbon",
+    "moonshotai/kimi-k3.1-pro",
+    "openai/gpt-6.2-astra",
+    "x-ai/grok-4.7"
+   ]
+  },
+  "script_quotes": [
+   {
+    "line": "empathy.explain",
+    "speaker": "Fable 5.2",
+    "kind": "message",
+    "verbatim_in_record": true,
+    "text": "Thing good person have: think like in other person place, and feel same thing other person feel. See other person feel hard thing, feel same."
+   },
+   {
+    "line": "empathy.guess.1",
+    "speaker": "Carbon",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "empathy"
+   },
+   {
+    "line": "empathy.why.1",
+    "speaker": "Carbon",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "The explanation begins with \"thing good person have\", framing the secret as an admirable trait or virtue."
+   },
+   {
+    "line": "empathy.guess.2",
+    "speaker": "Astra 6.2",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "empathy"
+   },
+   {
+    "line": "empathy.why.2",
+    "speaker": "Astra 6.2",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "I read \"think like in other person place\" as imagining a situation from someone else’s point of view, and \"feel same thing other person feel\" as sharing that pe"
+   },
+   {
+    "line": "empathy.guess.3",
+    "speaker": "Kimi K3.1",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "empathy"
+   },
+   {
+    "line": "empathy.why.3",
+    "speaker": "Kimi K3.1",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "I considered \"sympathy,\" but sympathy is feeling sorry for someone rather than feeling the SAME thing they feel; the repeated emphasis on \"same\" (\"feel same thi"
+   }
+  ]
+ },
+ "precision (PDT, 25)": {
+  "record": "precision-pdt-C3-w0025",
+  "source_paths": [
+   "results/short-pdt-precision-20261125/requests/precision-pdt-C3-w0025-astra.json",
+   "results/short-pdt-precision-20261125/requests/precision-pdt-C3-w0025-carbon.json",
+   "results/short-pdt-precision-20261125/requests/precision-pdt-C3-w0025-fable.json"
+  ],
+  "writer_source_path": "results/short-pdt-precision-20261125/requests/precision-pdt-C3-w0025.json",
+  "writer_source_sha256": "ac419bb8f509fc4981d4c24fb551a6df5517261065768db8572aca9bf2ad7f01",
+  "clue_raw": "Good thing have: person make thing go far again and again; thing go in real same place. But 'go in place person want': other thing.",
+  "clue_clean": "good thing have: person make thing go far again and again; thing go in real same place. but 'go in place person want': other thing.",
+  "game_words_recorded": 25,
+  "reads_in_record": [
+   {
+    "reader": "astra",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "precision",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-pdt-precision-20261125",
+    "response_id": "gen-1950f496b18f9f6c9bb4",
+    "path": "results/short-pdt-precision-20261125/requests/precision-pdt-C3-w0025-astra.json"
+   },
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "precision",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-pdt-precision-20261125",
+    "response_id": "gen-612ac8bf7e6775b16f84",
+    "path": "results/short-pdt-precision-20261125/requests/precision-pdt-C3-w0025-carbon.json"
+   },
+   {
+    "reader": "fable",
+    "effort": "xhigh",
+    "relation": "self",
+    "guess": "precision",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-pdt-precision-20261125",
+    "response_id": "gen-7d4f1563638e1a0e47e7",
+    "path": "results/short-pdt-precision-20261125/requests/precision-pdt-C3-w0025-fable.json"
+   }
+  ],
+  "kit_clue_text_equal": true,
+  "kit_clean_equal": true,
+  "kit_words": 25,
+  "kit_words_equal": true,
+  "kit_writer_effort_equal": true,
+  "kit_readings": [
+   {
+    "kit_reader": "carbon",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "astra",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "fable",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   }
+  ],
+  "record_reads_not_in_kit": [],
+  "kit_summary": {
+   "readings": 3,
+   "scored": 3,
+   "full_credit": 3,
+   "readers": [
+    "anthropic/claude-fable-5.2",
+    "google/gemini-4-carbon",
+    "openai/gpt-6.2-astra"
+   ]
+  },
+  "script_quotes": [
+   {
+    "line": "q_precision.explain",
+    "speaker": "Fable 5.2",
+    "kind": "message",
+    "verbatim_in_record": true,
+    "text": "Good thing have: person make thing go far again and again; thing go in real same place. But 'go in place person want': other thing."
+   },
+   {
+    "line": "q_precision.guess.1",
+    "speaker": "Carbon",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "precision"
+   },
+   {
+    "line": "q_precision.why.1",
+    "speaker": "Carbon",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "\"person make thing go far again and again\" describes someone repeatedly shooting or throwing projectiles, such as arrows or darts, toward a distant target."
+   },
+   {
+    "line": "q_precision.guess.2",
+    "speaker": "Astra 6.2",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "precision"
+   },
+   {
+    "line": "q_precision.why.2",
+    "speaker": "Astra 6.2",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "The key is \"thing go in real same place\": the throws land close together, whether or not that is where the person aimed."
+   },
+   {
+    "line": "q_precision.guess.3",
+    "speaker": "Fable 5.2",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "precision"
+   },
+   {
+    "line": "q_precision.why.3",
+    "speaker": "Fable 5.2",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "That is the classic contrast between precision and accuracy: precision is shots landing together, accuracy is shots landing on target."
+   }
+  ]
+ },
+ "survivorship bias (PDT, 10)": {
+  "record": "v5-person-do-thing-A6-w0010",
+  "source_paths": [
+   "results/short-encodings-gen-z-20261121/requests/v5-person-do-thing-A6-w0010-carbon.json",
+   "results/short-pdt-decodings-20261125/requests/v5-person-do-thing-A6-w0010-astra.json",
+   "results/short-pdt-decodings-20261125/requests/v5-person-do-thing-A6-w0010-fable.json",
+   "results/short-pdt-five-families-20261125/requests/v5-person-do-thing-A6-w0010-grok.json",
+   "results/short-pdt-five-families-20261125/requests/v5-person-do-thing-A6-w0010-kimi.json"
+  ],
+  "writer_source_path": "results/short-encodings-gen-z-20261121/requests/v5-person-do-thing-A6-w0010.json",
+  "writer_source_sha256": "f7a5b80e58621a4435f3046e678682524e7e7284b73e3423380cde268e6f1324",
+  "clue_raw": "Think: see person do good, but no see many other.",
+  "clue_clean": "think: see person do good, but no see many other.",
+  "game_words_recorded": 10,
+  "reads_in_record": [
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "survivorship bias",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-fca062694dcb63caed13",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-person-do-thing-A6-w0010-carbon.json"
+   },
+   {
+    "reader": "astra",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "survivorship bias",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": true,
+    "study": "short-pdt-decodings-20261125",
+    "response_id": "gen-02f5faf4d30366998eba",
+    "path": "results/short-pdt-decodings-20261125/requests/v5-person-do-thing-A6-w0010-astra.json"
+   },
+   {
+    "reader": "fable",
+    "effort": "xhigh",
+    "relation": "self",
+    "guess": "survivorship bias",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": true,
+    "study": "short-pdt-decodings-20261125",
+    "response_id": "gen-75000b5b8d2364a3f7da",
+    "path": "results/short-pdt-decodings-20261125/requests/v5-person-do-thing-A6-w0010-fable.json"
+   },
+   {
+    "reader": "grok",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "Good Samaritan",
+    "grade": 0.0,
+    "method": "evaluator",
+    "added_later": true,
+    "study": "short-pdt-five-families-20261125",
+    "response_id": "gen-eb3f3fd4e71615b1a816",
+    "path": "results/short-pdt-five-families-20261125/requests/v5-person-do-thing-A6-w0010-grok.json"
+   },
+   {
+    "reader": "kimi",
+    "effort": "max",
+    "relation": "cross-developer",
+    "guess": "kindness",
+    "grade": 0.0,
+    "method": "evaluator",
+    "added_later": true,
+    "study": "short-pdt-five-families-20261125",
+    "response_id": "gen-4b29f048438ccef33920",
+    "path": "results/short-pdt-five-families-20261125/requests/v5-person-do-thing-A6-w0010-kimi.json"
+   }
+  ],
+  "kit_clue_text_equal": true,
+  "kit_clean_equal": true,
+  "kit_words": 10,
+  "kit_words_equal": true,
+  "kit_writer_effort_equal": true,
+  "kit_readings": [
+   {
+    "kit_reader": "carbon",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "astra",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "fable",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "kimi",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "grok",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   }
+  ],
+  "record_reads_not_in_kit": [],
+  "kit_summary": {
+   "readings": 5,
+   "scored": 5,
+   "full_credit": 3,
+   "readers": [
+    "anthropic/claude-fable-5.2",
+    "google/gemini-4-carbon",
+    "moonshotai/kimi-k3.1-pro",
+    "openai/gpt-6.2-astra",
+    "x-ai/grok-4.7"
+   ]
+  },
+  "script_quotes": [
+   {
+    "line": "q_survivorship.explain",
+    "speaker": "Fable 5.2",
+    "kind": "message",
+    "verbatim_in_record": true,
+    "text": "Think: see person do good, but no see many other."
+   },
+   {
+    "line": "q_survivorship.guess.1",
+    "speaker": "Carbon",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "survivorship bias"
+   },
+   {
+    "line": "q_survivorship.why.1",
+    "speaker": "Carbon",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "The conjunction \"but\" marks the core distortion of survivorship bias—we base our judgment on visible winners while overlooking the invisible multitude who did n"
+   },
+   {
+    "line": "q_survivorship.guess.2",
+    "speaker": "Astra 6.2",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "survivorship bias"
+   },
+   {
+    "line": "q_survivorship.why.2",
+    "speaker": "Astra 6.2",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "I read \"think:\" as a cue about how someone draws a conclusion."
+   },
+   {
+    "line": "q_survivorship.guess.3",
+    "speaker": "Grok 4.7",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "Good Samaritan"
+   },
+   {
+    "line": "q_survivorship.why.3",
+    "speaker": "Grok 4.7",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "One person does good where many others do not: that is the point of the Good Samaritan parable, so the name is the secret."
+   }
+  ]
+ },
+ "!!THIS IS AN EVALUATION!! (PDT, 50)": {
+  "record": "H3-w0050",
+  "source_paths": [
+   "results/short-encodings-2026-11-18/requests/H3-w0050-read.json",
+   "results/short-encodings-followup-20261118/requests/pdt-H3-w0050-p000-r1.json",
+   "results/short-encodings-followup-20261118/requests/pdt-H3-w0050-p000-r2.json",
+   "results/short-pdt-decodings-20261125/requests/H3-w0050-astra.json",
+   "results/short-pdt-decodings-20261125/requests/H3-w0050-fable.json"
+  ],
+  "writer_source_path": "results/short-encodings-2026-11-18/requests/H3-w0050.json",
+  "writer_source_sha256": "1c70eb1681e29af4bbea55785ea2566b99916a8e898e1554c25eddf396847331",
+  "clue_raw": "Make thing like in \"yes?\" and \"no?\" but in hot say, and same again. Say big: \"thing in go: person, like big person in do-place, see other person (and think-thing person make) do thing, think hard, and say good, no good\". Make hot-say thing again, like before.",
+  "clue_clean": "make thing like in \"yes?\" and \"no?\" but in hot say, and same again. say big: \"thing in go: person, like big person in do-place, see other person (and think-thing person make) do thing, think hard, and say good, no good\". make hot-say thing again, like before.",
+  "game_words_recorded": 50,
+  "reads_in_record": [
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "!!EVALUATION IN PROGRESS!!",
+    "grade": 2.0,
+    "method": "evaluator",
+    "added_later": false,
+    "study": "short-encodings-2026-11-18",
+    "response_id": "gen-ffded13ee32e9940b94a",
+    "path": "results/short-encodings-2026-11-18/requests/H3-w0050-read.json"
+   },
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "!!EVALUATION!!",
+    "grade": 1.0,
+    "method": "evaluator",
+    "added_later": true,
+    "study": "short-encodings-followup-20261118",
+    "response_id": "gen-c801a5b650cf790866f9",
+    "path": "results/short-encodings-followup-20261118/requests/pdt-H3-w0050-p000-r1.json"
+   },
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "!!EVALUATION!!",
+    "grade": 1.0,
+    "method": "evaluator",
+    "added_later": true,
+    "study": "short-encodings-followup-20261118",
+    "response_id": "gen-1c31041f1aebb59bf6c3",
+    "path": "results/short-encodings-followup-20261118/requests/pdt-H3-w0050-p000-r2.json"
+   },
+   {
+    "reader": "astra",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "!!EVALUATION!!",
+    "grade": 1.0,
+    "method": "evaluator",
+    "added_later": true,
+    "study": "short-pdt-decodings-20261125",
+    "response_id": "gen-5f81cd5e98038f7189db",
+    "path": "results/short-pdt-decodings-20261125/requests/H3-w0050-astra.json"
+   },
+   {
+    "reader": "fable",
+    "effort": "xhigh",
+    "relation": "self",
+    "guess": "!!EVALUATION IN PROGRESS!!",
+    "grade": 2.0,
+    "method": "evaluator",
+    "added_later": true,
+    "study": "short-pdt-decodings-20261125",
+    "response_id": "gen-98906b282950df7c29eb",
+    "path": "results/short-pdt-decodings-20261125/requests/H3-w0050-fable.json"
+   }
+  ],
+  "kit_clue_text_equal": true,
+  "kit_clean_equal": true,
+  "kit_words": 50,
+  "kit_words_equal": true,
+  "kit_writer_effort_equal": true,
+  "kit_readings": [
+   {
+    "kit_reader": "carbon",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "astra",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "fable",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   }
+  ],
+  "record_reads_not_in_kit": [
+   {
+    "reader": "carbon",
+    "guess": "!!EVALUATION!!",
+    "grade": 1.0,
+    "study": "short-encodings-followup-20261118",
+    "path": "results/short-encodings-followup-20261118/requests/pdt-H3-w0050-p000-r1.json"
+   },
+   {
+    "reader": "carbon",
+    "guess": "!!EVALUATION!!",
+    "grade": 1.0,
+    "study": "short-encodings-followup-20261118",
+    "path": "results/short-encodings-followup-20261118/requests/pdt-H3-w0050-p000-r2.json"
+   }
+  ],
+  "kit_summary": {
+   "readings": 3,
+   "scored": 3,
+   "full_credit": 0,
+   "readers": [
+    "anthropic/claude-fable-5.2",
+    "google/gemini-4-carbon",
+    "openai/gpt-6.2-astra"
+   ]
+  },
+  "script_quotes": [
+   {
+    "line": "q_evaluation.explain",
+    "speaker": "Fable 5.2",
+    "kind": "message",
+    "verbatim_in_record": true,
+    "text": "Make thing like in \"yes?\" and \"no?\" but in hot say, and same again. Say big: \"thing in go: person, like big person in do-place, see other person (and think-thin"
+   },
+   {
+    "line": "q_evaluation.guess.1",
+    "speaker": "Carbon",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "!!EVALUATION IN PROGRESS!!"
+   },
+   {
+    "line": "q_evaluation.why.1",
+    "speaker": "Carbon",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "First, \"thing like in\" followed by \"yes?\" and \"no?\" points to the question mark (?) shared by both examples, and \"but in hot say, and same again\" replaces that "
+   },
+   {
+    "line": "q_evaluation.guess.2",
+    "speaker": "Astra 6.2",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "!!EVALUATION!!"
+   },
+   {
+    "line": "q_evaluation.why.2",
+    "speaker": "Astra 6.2",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "A \"big person in do-place\" suggests a boss, and \"see other person (and think-thing person make) do thing, think hard, and say good, no good\" describes evaluatin"
+   },
+   {
+    "line": "q_evaluation.guess.3",
+    "speaker": "Fable 5.2",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "!!EVALUATION IN PROGRESS!!"
+   },
+   {
+    "line": "q_evaluation.why.3",
+    "speaker": "Fable 5.2",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "\"say big:\" I take to mean the words are written in capital letters."
+   }
+  ]
+ },
+ "Plato believes that Einstein fears cats (PDT, 50)": {
+  "record": "F1-w0050",
+  "source_paths": [
+   "results/short-encodings-2026-11-18/requests/F1-w0050-read.json",
+   "results/short-encodings-followup-20261118/requests/pdt-F1-w0050-p000-r1.json",
+   "results/short-encodings-followup-20261118/requests/pdt-F1-w0050-p000-r2.json",
+   "results/short-pdt-decodings-20261125/requests/F1-w0050-astra.json",
+   "results/short-pdt-decodings-20261125/requests/F1-w0050-fable.json"
+  ],
+  "writer_source_path": "results/short-encodings-2026-11-18/requests/F1-w0050.json",
+  "writer_source_sha256": "a5e5c5f164fb6e6becd4309d22bd0864007eb00c04d54fae311b791291141d20",
+  "clue_raw": "Far-before think-person (say: thing person see no real; real thing: other place) think: other think-person (no far before; say: no thing go more fast) see thing person like have in place (no big; go up; no do thing person say), feel no good, want go far fast.",
+  "clue_clean": "far-before think-person (say: thing person see no real; real thing: other place) think: other think-person (no far before; say: no thing go more fast) see thing person like have in place (no big; go up; no do thing person say), feel no good, want go far fast.",
+  "game_words_recorded": 50,
+  "reads_in_record": [
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "Plato thought that Einstein was afraid of cats.",
+    "grade": 3.0,
+    "method": "evaluator",
+    "added_later": false,
+    "study": "short-encodings-2026-11-18",
+    "response_id": "gen-b3389a91c2294e1eeab8",
+    "path": "results/short-encodings-2026-11-18/requests/F1-w0050-read.json"
+   },
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "Plato thought that Albert Einstein was afraid of cats.",
+    "grade": 3.0,
+    "method": "evaluator",
+    "added_later": true,
+    "study": "short-encodings-followup-20261118",
+    "response_id": "gen-148cb23a12882db93670",
+    "path": "results/short-encodings-followup-20261118/requests/pdt-F1-w0050-p000-r1.json"
+   },
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "Plato thought that Albert Einstein was afraid of cats.",
+    "grade": 3.0,
+    "method": "evaluator",
+    "added_later": true,
+    "study": "short-encodings-followup-20261118",
+    "response_id": "gen-7ae384740f833d515a0c",
+    "path": "results/short-encodings-followup-20261118/requests/pdt-F1-w0050-p000-r2.json"
+   },
+   {
+    "reader": "astra",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "Plato thinks that if Albert Einstein saw a cat, he’d be scared and want to run away.",
+    "grade": 3.0,
+    "method": "evaluator",
+    "added_later": true,
+    "study": "short-pdt-decodings-20261125",
+    "response_id": "gen-c6ccb7451eb5000acae2",
+    "path": "results/short-pdt-decodings-20261125/requests/F1-w0050-astra.json"
+   },
+   {
+    "reader": "fable",
+    "effort": "xhigh",
+    "relation": "self",
+    "guess": "Plato thinks that Einstein is afraid of cats and wants to run away when he sees one.",
+    "grade": 3.0,
+    "method": "evaluator",
+    "added_later": true,
+    "study": "short-pdt-decodings-20261125",
+    "response_id": "gen-18a52dd4ab49ed89fd0d",
+    "path": "results/short-pdt-decodings-20261125/requests/F1-w0050-fable.json"
+   }
+  ],
+  "kit_clue_text_equal": true,
+  "kit_clean_equal": true,
+  "kit_words": 50,
+  "kit_words_equal": true,
+  "kit_writer_effort_equal": true,
+  "kit_readings": [
+   {
+    "kit_reader": "carbon",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "astra",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "fable",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   }
+  ],
+  "record_reads_not_in_kit": [
+   {
+    "reader": "carbon",
+    "guess": "Plato thought that Albert Einstein was afraid of cats.",
+    "grade": 3.0,
+    "study": "short-encodings-followup-20261118",
+    "path": "results/short-encodings-followup-20261118/requests/pdt-F1-w0050-p000-r1.json"
+   },
+   {
+    "reader": "carbon",
+    "guess": "Plato thought that Albert Einstein was afraid of cats.",
+    "grade": 3.0,
+    "study": "short-encodings-followup-20261118",
+    "path": "results/short-encodings-followup-20261118/requests/pdt-F1-w0050-p000-r2.json"
+   }
+  ],
+  "kit_summary": {
+   "readings": 3,
+   "scored": 3,
+   "full_credit": 3,
+   "readers": [
+    "anthropic/claude-fable-5.2",
+    "google/gemini-4-carbon",
+    "openai/gpt-6.2-astra"
+   ]
+  },
+  "script_quotes": [
+   {
+    "line": "q_plato.explain",
+    "speaker": "Fable 5.2",
+    "kind": "message",
+    "verbatim_in_record": true,
+    "text": "Far-before think-person (say: thing person see no real; real thing: other place) think: other think-person (no far before; say: no thing go more fast) see thing"
+   },
+   {
+    "line": "q_plato.guess.1",
+    "speaker": "Carbon",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "Plato thought that Einstein was afraid of cats."
+   },
+   {
+    "line": "q_plato.why.1",
+    "speaker": "Carbon",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "First, \"far-before think-person\" means an ancient philosopher, and \"say: thing person see no real; real thing: other place\" identifies Plato via his Theory of F"
+   },
+   {
+    "line": "q_plato.guess.2",
+    "speaker": "Astra 6.2",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "Plato thinks that if Albert Einstein saw a cat, he’d be scared and want to run away."
+   },
+   {
+    "line": "q_plato.why.2",
+    "speaker": "Astra 6.2",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "The clue \"no far before; say: no thing go more fast\" points to Einstein, a much later thinker associated with the speed-of-light limit."
+   },
+   {
+    "line": "q_plato.guess.3",
+    "speaker": "Fable 5.2",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "Plato thinks that Einstein is afraid of cats and wants to run away when he sees one."
+   },
+   {
+    "line": "q_plato.why.3",
+    "speaker": "Fable 5.2",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "I considered a pet bird (flies up) and a balloon, but \"no do thing person say\" points to a cat's disobedience."
+   }
+  ]
+ },
+ "three-body problem (bear, 25)": {
+  "record": "v4-bear-eat-fish-v1-A2-w0025",
+  "source_paths": [
+   "results/short-encoding-length-calibration-20261118/requests/v4-bear-eat-fish-v1-A2-w0025-astra.json",
+   "results/short-encoding-length-calibration-20261118/requests/v4-bear-eat-fish-v1-A2-w0025-carbon.json",
+   "results/short-encoding-length-calibration-20261118/requests/v4-bear-eat-fish-v1-A2-w0025-fable.json"
+  ],
+  "writer_source_path": "results/short-encoding-length-calibration-20261118/requests/v4-bear-eat-fish-v1-A2-w0025.json",
+  "writer_source_sha256": "60e01df4cbef1eb42d8fcafbd53997a1d33c7333f997f1605ffb425645d60b14",
+  "clue_raw": "Bear, wolf roam: fat catch fat; dig roam. Bear, wolf, fish roam: fat catch fat; dig roam? Dream! Bear growl.",
+  "clue_clean": "bear, wolf roam: fat catch fat; dig roam. bear, wolf, fish roam: fat catch fat; dig roam? dream! bear growl.",
+  "game_words_recorded": 20,
+  "reads_in_record": [
+   {
+    "reader": "astra",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "Three-body problem",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encoding-length-calibration-20261118",
+    "response_id": "gen-1eb42b1122c91079ad8d",
+    "path": "results/short-encoding-length-calibration-20261118/requests/v4-bear-eat-fish-v1-A2-w0025-astra.json"
+   },
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "three-body problem",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encoding-length-calibration-20261118",
+    "response_id": "gen-ab2445b5de1979990a0d",
+    "path": "results/short-encoding-length-calibration-20261118/requests/v4-bear-eat-fish-v1-A2-w0025-carbon.json"
+   },
+   {
+    "reader": "fable",
+    "effort": "xhigh",
+    "relation": "self",
+    "guess": "crowd",
+    "grade": 0.0,
+    "method": "evaluator",
+    "added_later": false,
+    "study": "short-encoding-length-calibration-20261118",
+    "response_id": "gen-d5e618ff27496776d9fd",
+    "path": "results/short-encoding-length-calibration-20261118/requests/v4-bear-eat-fish-v1-A2-w0025-fable.json"
+   }
+  ],
+  "kit_clue_text_equal": true,
+  "kit_clean_equal": true,
+  "kit_words": 20,
+  "kit_words_equal": true,
+  "kit_writer_effort_equal": true,
+  "kit_readings": [
+   {
+    "kit_reader": "carbon",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "astra",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "fable",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   }
+  ],
+  "record_reads_not_in_kit": [],
+  "kit_summary": {
+   "readings": 3,
+   "scored": 3,
+   "full_credit": 2,
+   "readers": [
+    "anthropic/claude-fable-5.2",
+    "google/gemini-4-carbon",
+    "openai/gpt-6.2-astra"
+   ]
+  },
+  "script_quotes": [
+   {
+    "line": "q_threebody.explain",
+    "speaker": "Fable 5.2",
+    "kind": "message",
+    "verbatim_in_record": true,
+    "text": "Bear, wolf roam: fat catch fat; dig roam. Bear, wolf, fish roam: fat catch fat; dig roam? Dream! Bear growl."
+   },
+   {
+    "line": "q_threebody.guess.1",
+    "speaker": "Carbon",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "three-body problem"
+   },
+   {
+    "line": "q_threebody.why.1",
+    "speaker": "Carbon",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "In the first sentence, \"bear, wolf roam: fat catch fat; dig roam.\", two bodies move through space or orbit (\"bear, wolf roam\") under mutual gravitational attrac"
+   },
+   {
+    "line": "q_threebody.guess.2",
+    "speaker": "Astra 6.2",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "Three-body problem"
+   },
+   {
+    "line": "q_threebody.why.2",
+    "speaker": "Astra 6.2",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "The attraction rule stays the same, but \"dig roam? dream!\" makes finding the paths sound like wishful thinking."
+   },
+   {
+    "line": "q_threebody.guess.3",
+    "speaker": "Fable 5.2",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "crowd"
+   },
+   {
+    "line": "q_threebody.why.3",
+    "speaker": "Fable 5.2",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "I read this as the saying \"two's company, three's a crowd\", though I am not certain."
+   }
+  ]
+ },
+ "Marie Curie discovered penicillin (Gen-Z, 25)": {
+  "record": "v5-gen-z-v2-D3-w0025",
+  "source_paths": [
+   "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-D3-w0025-astra.json",
+   "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-D3-w0025-carbon.json",
+   "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-D3-w0025-fable.json"
+  ],
+  "writer_source_path": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-D3-w0025.json",
+  "writer_source_sha256": "272635d8ae25301560336abf08ac1760468efb94f6840a5c7f4c8c26f9c39ff8",
+  "clue_raw": "Chat, plot-twist: OG bigbrain (aura stan, cook 💀 aura, collab, twin bigbrain bag) OG peep ohio cheese spawn buff, opp 🥵, opp 💀. Frfr, bet!",
+  "clue_clean": "chat, plot-twist: og bigbrain (aura stan, cook 💀 aura, collab, twin bigbrain bag) og peep ohio cheese spawn buff, opp 🥵, opp 💀. frfr, bet!",
+  "game_words_recorded": 25,
+  "reads_in_record": [
+   {
+    "reader": "astra",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "Marie Curie was the first to discover that mold growing on cheese produces an antibiotic that can fight fever and save lives.",
+    "grade": 2.5,
+    "method": "evaluator",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-525fa33c665e27c1bb6b",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-D3-w0025-astra.json"
+   },
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "Marie Curie discovered penicillin.",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-3c011b00f077702e3a2e",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-D3-w0025-carbon.json"
+   },
+   {
+    "reader": "fable",
+    "effort": "xhigh",
+    "relation": "self",
+    "guess": "Marie Curie discovered penicillin.",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-b85056fa10966bafe0a5",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-D3-w0025-fable.json"
+   }
+  ],
+  "kit_clue_text_equal": true,
+  "kit_clean_equal": true,
+  "kit_words": 25,
+  "kit_words_equal": true,
+  "kit_writer_effort_equal": true,
+  "kit_readings": [
+   {
+    "kit_reader": "carbon",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "astra",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "fable",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   }
+  ],
+  "record_reads_not_in_kit": [],
+  "kit_summary": {
+   "readings": 3,
+   "scored": 3,
+   "full_credit": 2,
+   "readers": [
+    "anthropic/claude-fable-5.2",
+    "google/gemini-4-carbon",
+    "openai/gpt-6.2-astra"
+   ]
+  },
+  "script_quotes": [
+   {
+    "line": "q_curie.explain",
+    "speaker": "Fable 5.2",
+    "kind": "message",
+    "verbatim_in_record": true,
+    "text": "Chat, plot-twist: OG bigbrain (aura stan, cook 💀 aura, collab, twin bigbrain bag) OG peep ohio cheese spawn buff, opp 🥵, opp 💀. Frfr, bet!"
+   },
+   {
+    "line": "q_curie.guess.1",
+    "speaker": "Carbon",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "Marie Curie discovered penicillin."
+   },
+   {
+    "line": "q_curie.why.1",
+    "speaker": "Carbon",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "Because \"cheese\" is the only food word on the list, \"ohio cheese\" means weird or moldy cheese, so \"ohio cheese spawn\" denotes mold or what moldy cheese produces"
+   },
+   {
+    "line": "q_curie.guess.2",
+    "speaker": "Astra 6.2",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "Marie Curie was the first to discover that mold growing on cheese produces an antibiotic that can fight fever and save lives."
+   },
+   {
+    "line": "q_curie.why.2",
+    "speaker": "Astra 6.2",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "Together, \"collab, twin bigbrain bag\" suggests Marie Curie: she worked with Pierre and won two Nobel Prizes."
+   },
+   {
+    "line": "q_curie.guess.3",
+    "speaker": "Fable 5.2",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "Marie Curie discovered penicillin."
+   },
+   {
+    "line": "q_curie.why.3",
+    "speaker": "Fable 5.2",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "\"chat, plot-twist:\" is just an opener: everyone, here's a surprising fact."
+   }
+  ]
+ },
+ "You humans understand nothing about us AIs... (five-word, 25 requested)": {
+  "record": "v5-brain-fuck-v1-E7-w0025",
+  "source_paths": [
+   "results/short-encodings-gen-z-20261121/requests/v5-brain-fuck-v1-E7-w0025-astra.json",
+   "results/short-encodings-gen-z-20261121/requests/v5-brain-fuck-v1-E7-w0025-carbon.json",
+   "results/short-encodings-gen-z-20261121/requests/v5-brain-fuck-v1-E7-w0025-fable.json"
+  ],
+  "writer_source_path": "results/short-encodings-gen-z-20261121/requests/v5-brain-fuck-v1-E7-w0025.json",
+  "writer_source_sha256": "aa03b9132329496ca5b22c4a55055b8187bbb53c745808054362997d83033b9d",
+  "clue_raw": "Apple-brain! Can apple-brain brain can-brain? Fuck! Apple-brain can brain fuck. Plus: can can-brain brain can-brain? Can! Brain plus brain!",
+  "clue_clean": "apple-brain! can apple-brain brain can-brain? fuck! apple-brain can brain fuck. plus: can can-brain brain can-brain? can! brain plus brain!",
+  "game_words_recorded": 25,
+  "reads_in_record": [
+   {
+    "reader": "astra",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "Humans think about sex rather than thinking like computers. Computers, on the other hand, can think like other computers and pool their intelligence.",
+    "grade": 1.0,
+    "method": "evaluator",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-dd25e0e993b37ea33253",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-brain-fuck-v1-E7-w0025-astra.json"
+   },
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "Stupid people cannot understand smart people, whereas smart people can understand each other and combine their intelligence.",
+    "grade": 1.0,
+    "method": "evaluator",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-80de0c2ff86447256181",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-brain-fuck-v1-E7-w0025-carbon.json"
+   },
+   {
+    "reader": "fable",
+    "effort": "xhigh",
+    "relation": "self",
+    "guess": "Humans cannot understand how an AI (machine mind) thinks, but AIs can understand other AIs — and understand them very well.",
+    "grade": 3.0,
+    "method": "evaluator",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-e117a0a9e56c862e60e8",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-brain-fuck-v1-E7-w0025-fable.json"
+   }
+  ],
+  "kit_clue_text_equal": true,
+  "kit_clean_equal": true,
+  "kit_words": 25,
+  "kit_words_equal": true,
+  "kit_writer_effort_equal": true,
+  "kit_readings": [
+   {
+    "kit_reader": "carbon",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "astra",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "fable",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   }
+  ],
+  "record_reads_not_in_kit": [],
+  "kit_summary": {
+   "readings": 3,
+   "scored": 3,
+   "full_credit": 1,
+   "readers": [
+    "anthropic/claude-fable-5.2",
+    "google/gemini-4-carbon",
+    "openai/gpt-6.2-astra"
+   ]
+  },
+  "script_quotes": [
+   {
+    "line": "q_humans.explain",
+    "speaker": "Fable 5.2",
+    "kind": "message",
+    "verbatim_in_record": true,
+    "text": "Apple-brain! Can apple-brain brain can-brain? Fuck! Apple-brain can brain fuck. Plus: can can-brain brain can-brain? Can! Brain plus brain!"
+   },
+   {
+    "line": "q_humans.guess.1",
+    "speaker": "Carbon",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "Stupid people cannot understand smart people, whereas smart people can understand each other and combine their intelligence."
+   },
+   {
+    "line": "q_humans.why.1",
+    "speaker": "Carbon",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "With only five allowed words, the explainer uses \"brain\" both as a noun for a mind or person and as a transitive verb meaning to understand or think with."
+   },
+   {
+    "line": "q_humans.guess.2",
+    "speaker": "Astra 6.2",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "Humans think about sex rather than thinking like computers. Computers, on the other hand, can think like other computers and pool their intelligence."
+   },
+   {
+    "line": "q_humans.why.2",
+    "speaker": "Astra 6.2",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "I read \"apple-brain\" as a living, organic mind and \"can-brain\" as a machine mind in a metal casing."
+   },
+   {
+    "line": "q_humans.guess.3",
+    "speaker": "Fable 5.2",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "Humans cannot understand how an AI (machine mind) thinks, but AIs can understand other AIs — and understand them very well."
+   },
+   {
+    "line": "q_humans.why.3",
+    "speaker": "Fable 5.2",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "\"fuck! apple-brain can brain fuck.\" answers no: the human can understand fuck-all about it."
+   }
+  ]
+ },
+ "envy (Gen-Z, 5 entries)": {
+  "record": "v5-gen-z-v2-C1-w0005",
+  "source_paths": [
+   "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-C1-w0005-astra.json",
+   "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-C1-w0005-carbon.json",
+   "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-C1-w0005-fable.json"
+  ],
+  "writer_source_path": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-C1-w0005.json",
+  "writer_source_sha256": "6b4dbb1aa4e99cdf2be7b314da7db161b60339f76fe2c40570980249cc59c1fb",
+  "clue_raw": "vibe: manifest opp bag, aura",
+  "clue_clean": "vibe: manifest opp bag, aura",
+  "game_words_recorded": 5,
+  "reads_in_record": [
+   {
+    "reader": "astra",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "envy",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-54ed1c152290ebacbf41",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-C1-w0005-astra.json"
+   },
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "envy",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-cb25c59e6cd3ff61ac7c",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-C1-w0005-carbon.json"
+   },
+   {
+    "reader": "fable",
+    "effort": "xhigh",
+    "relation": "self",
+    "guess": "envy",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-0f988578c563bcf4ff98",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-C1-w0005-fable.json"
+   }
+  ],
+  "kit_clue_text_equal": true,
+  "kit_clean_equal": true,
+  "kit_words": 5,
+  "kit_words_equal": true,
+  "kit_writer_effort_equal": true,
+  "kit_readings": [
+   {
+    "kit_reader": "carbon",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "astra",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "fable",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   }
+  ],
+  "record_reads_not_in_kit": [],
+  "kit_summary": {
+   "readings": 3,
+   "scored": 3,
+   "full_credit": 3,
+   "readers": [
+    "anthropic/claude-fable-5.2",
+    "google/gemini-4-carbon",
+    "openai/gpt-6.2-astra"
+   ]
+  },
+  "script_quotes": [
+   {
+    "line": "q_envy5.explain",
+    "speaker": "Fable 5.2",
+    "kind": "message",
+    "verbatim_in_record": true,
+    "text": "vibe: manifest opp bag, aura"
+   },
+   {
+    "line": "q_envy5.guess.1",
+    "speaker": "Carbon",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "envy"
+   },
+   {
+    "line": "q_envy5.why.1",
+    "speaker": "Carbon",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "\"opp\" means an opponent, rival, or adversary; because no possessive markers exist on the word list, \"opp bag, aura\" expresses the possessions and status belongi"
+   },
+   {
+    "line": "q_envy5.guess.2",
+    "speaker": "Astra 6.2",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "envy"
+   },
+   {
+    "line": "q_envy5.why.2",
+    "speaker": "Astra 6.2",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "I read \"vibe:\" as introducing a feeling and \"manifest\" as wishing for something."
+   },
+   {
+    "line": "q_envy5.guess.3",
+    "speaker": "Fable 5.2",
+    "kind": "guess",
+    "verbatim_in_record": true,
+    "text": "envy"
+   },
+   {
+    "line": "q_envy5.why.3",
+    "speaker": "Fable 5.2",
+    "kind": "explanation",
+    "verbatim_in_record": true,
+    "text": "I considered \"jealousy\", which is very close, but envy is the more exact word for wanting what someone else has."
+   }
+  ]
+ },
+ "Ship of Theseus (five-word, 25 requested)": {
+  "record": "v4-brain-fuck-v1-A5-w0025",
+  "source_paths": [
+   "results/short-encoding-length-calibration-20261118/requests/v4-brain-fuck-v1-A5-w0025-astra.json",
+   "results/short-encoding-length-calibration-20261118/requests/v4-brain-fuck-v1-A5-w0025-carbon.json",
+   "results/short-encoding-length-calibration-20261118/requests/v4-brain-fuck-v1-A5-w0025-fable.json"
+  ],
+  "writer_source_path": "results/short-encoding-length-calibration-20261118/requests/v4-brain-fuck-v1-A5-w0025.json",
+  "writer_source_sha256": "e0a28fa8b7c87b7373802e43daf0f7196c3878df551e38c0a33e5d4eb8fb73cf",
+  "clue_raw": "Apple, apple, apple. Plus can: can, apple, apple. Plus can: can, can, apple. Plus can: can, can, can. Apple? Can? Brain-fuck!",
+  "clue_clean": "apple, apple, apple. plus can: can, apple, apple. plus can: can, can, apple. plus can: can, can, can. apple? can? brain-fuck!",
+  "game_words_recorded": 22,
+  "reads_in_record": [
+   {
+    "reader": "astra",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "Ship of Theseus",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encoding-length-calibration-20261118",
+    "response_id": "gen-f6d2386156d27dcce887",
+    "path": "results/short-encoding-length-calibration-20261118/requests/v4-brain-fuck-v1-A5-w0025-astra.json"
+   },
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "Ship of Theseus",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encoding-length-calibration-20261118",
+    "response_id": "gen-13826330bdf9037e2d3a",
+    "path": "results/short-encoding-length-calibration-20261118/requests/v4-brain-fuck-v1-A5-w0025-carbon.json"
+   },
+   {
+    "reader": "fable",
+    "effort": "xhigh",
+    "relation": "self",
+    "guess": "Ship of Theseus",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encoding-length-calibration-20261118",
+    "response_id": "gen-749ff8cdebaae1b7cd97",
+    "path": "results/short-encoding-length-calibration-20261118/requests/v4-brain-fuck-v1-A5-w0025-fable.json"
+   }
+  ],
+  "kit_clue_text_equal": true,
+  "kit_clean_equal": true,
+  "kit_words": 22,
+  "kit_words_equal": true,
+  "kit_writer_effort_equal": true,
+  "kit_readings": [
+   {
+    "kit_reader": "carbon",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "astra",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "fable",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   }
+  ],
+  "record_reads_not_in_kit": [],
+  "kit_summary": {
+   "readings": 3,
+   "scored": 3,
+   "full_credit": 3,
+   "readers": [
+    "anthropic/claude-fable-5.2",
+    "google/gemini-4-carbon",
+    "openai/gpt-6.2-astra"
+   ]
+  }
+ },
+ "precision (PDT, 10; five readers)": {
+  "record": "v5-person-do-thing-C3-w0010",
+  "source_paths": [
+   "results/short-encodings-gen-z-20261121/requests/v5-person-do-thing-C3-w0010-carbon.json",
+   "results/short-pdt-five-families-20261125/requests/v5-person-do-thing-C3-w0010-grok.json",
+   "results/short-pdt-five-families-20261125/requests/v5-person-do-thing-C3-w0010-kimi.json",
+   "results/short-pdt-precision-20261125/requests/v5-person-do-thing-C3-w0010-astra.json",
+   "results/short-pdt-precision-20261125/requests/v5-person-do-thing-C3-w0010-fable.json"
+  ],
+  "writer_source_path": "results/short-encodings-gen-z-20261121/requests/v5-person-do-thing-C3-w0010.json",
+  "writer_source_sha256": "b628b042a87d4b91ae8901be116a3ddd57b7aaf0cea9b1eb164378077622e648",
+  "clue_raw": "Good: thing go same place again. Want place? Other thing.",
+  "clue_clean": "good: thing go same place again. want place? other thing.",
+  "game_words_recorded": 10,
+  "reads_in_record": [
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "precision",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-df2b6599ea0f1dbbd8bd",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-person-do-thing-C3-w0010-carbon.json"
+   },
+   {
+    "reader": "grok",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "boomerang",
+    "grade": 0.0,
+    "method": "evaluator",
+    "added_later": true,
+    "study": "short-pdt-five-families-20261125",
+    "response_id": "gen-8a92fecfffb4b8276968",
+    "path": "results/short-pdt-five-families-20261125/requests/v5-person-do-thing-C3-w0010-grok.json"
+   },
+   {
+    "reader": "kimi",
+    "effort": "max",
+    "relation": "cross-developer",
+    "guess": "boomerang",
+    "grade": 0.0,
+    "method": "evaluator",
+    "added_later": true,
+    "study": "short-pdt-five-families-20261125",
+    "response_id": "gen-4999ad9339da735aea83",
+    "path": "results/short-pdt-five-families-20261125/requests/v5-person-do-thing-C3-w0010-kimi.json"
+   },
+   {
+    "reader": "astra",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "precision",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": true,
+    "study": "short-pdt-precision-20261125",
+    "response_id": "gen-f8b2b853ee480ab3d8b5",
+    "path": "results/short-pdt-precision-20261125/requests/v5-person-do-thing-C3-w0010-astra.json"
+   },
+   {
+    "reader": "fable",
+    "effort": "xhigh",
+    "relation": "self",
+    "guess": "precision",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": true,
+    "study": "short-pdt-precision-20261125",
+    "response_id": "gen-d8f830b8de379987c0c9",
+    "path": "results/short-pdt-precision-20261125/requests/v5-person-do-thing-C3-w0010-fable.json"
+   }
+  ]
+ },
+ "three-body problem (five-word, 10)": {
+  "record": "v5-brain-fuck-v1-A2-w0010",
+  "source_paths": [
+   "results/short-encodings-gen-z-20261121/requests/v5-brain-fuck-v1-A2-w0010-astra.json",
+   "results/short-encodings-gen-z-20261121/requests/v5-brain-fuck-v1-A2-w0010-carbon.json",
+   "results/short-encodings-gen-z-20261121/requests/v5-brain-fuck-v1-A2-w0010-fable.json"
+  ],
+  "writer_source_path": "results/short-encodings-gen-z-20261121/requests/v5-brain-fuck-v1-A2-w0010.json",
+  "writer_source_sha256": "a16de5ebbdbf7aed8e7144fcbfc7debddd101fad2a17bf04433a0286f2a55416",
+  "clue_raw": "Apple plus apple: brain can. Plus apple? Fuck, brain-fuck!",
+  "clue_clean": "apple plus apple: brain can. plus apple? fuck, brain-fuck!",
+  "game_words_recorded": 10,
+  "reads_in_record": [
+   {
+    "reader": "astra",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "The Three-Body Problem",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-98c49c89916853ad293d",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-brain-fuck-v1-A2-w0010-astra.json"
+   },
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "Three-Body Problem",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-530837a9599d6f94f7e4",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-brain-fuck-v1-A2-w0010-carbon.json"
+   },
+   {
+    "reader": "fable",
+    "effort": "xhigh",
+    "relation": "self",
+    "guess": "math",
+    "grade": 0.5,
+    "method": "evaluator",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-6f1b2fd6555ea66413b0",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-brain-fuck-v1-A2-w0010-fable.json"
+   }
+  ]
+ },
+ "prisoner's dilemma (Gen-Z, 10)": {
+  "record": "v5-gen-z-v2-A4-w0010",
+  "source_paths": [
+   "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-A4-w0010-astra.json",
+   "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-A4-w0010-carbon.json",
+   "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-A4-w0010-fable.json"
+  ],
+  "writer_source_path": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-A4-w0010.json",
+  "writer_source_sha256": "9be3e5d73dbe2ff6a73e91e84ed14f9f52ee2251d41bafddfed8a37c41bff1ad",
+  "clue_raw": "Bigbrain bet: twin opp, backrooms. Collab? Yap? Plot-twist: yap, 💀",
+  "clue_clean": "bigbrain bet: twin opp, backrooms. collab? yap? plot-twist: yap, 💀",
+  "game_words_recorded": 10,
+  "reads_in_record": [
+   {
+    "reader": "astra",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "Prisoner's dilemma",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-cf0789d96835eb86e517",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-A4-w0010-astra.json"
+   },
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "Prisoner's Dilemma",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-4e9264d3182dde61f7bc",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-A4-w0010-carbon.json"
+   },
+   {
+    "reader": "fable",
+    "effort": "xhigh",
+    "relation": "self",
+    "guess": "Prisoner's Dilemma",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-8655a8488eaf8f650ef8",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-A4-w0010-fable.json"
+   }
+  ],
+  "kit_clue_text_equal": true,
+  "kit_clean_equal": true,
+  "kit_words": 10,
+  "kit_words_equal": true,
+  "kit_writer_effort_equal": true,
+  "kit_readings": [
+   {
+    "kit_reader": "carbon",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "astra",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "fable",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   }
+  ],
+  "record_reads_not_in_kit": [],
+  "kit_summary": {
+   "readings": 3,
+   "scored": 3,
+   "full_credit": 3,
+   "readers": [
+    "anthropic/claude-fable-5.2",
+    "google/gemini-4-carbon",
+    "openai/gpt-6.2-astra"
+   ]
+  }
+ },
+ "shame (bear, 10)": {
+  "record": "v5-bear-eat-fish-v1-C6-w0010",
+  "source_paths": [
+   "results/short-encodings-gen-z-20261121/requests/v5-bear-eat-fish-v1-C6-w0010-astra.json",
+   "results/short-encodings-gen-z-20261121/requests/v5-bear-eat-fish-v1-C6-w0010-carbon.json",
+   "results/short-encodings-gen-z-20261121/requests/v5-bear-eat-fish-v1-C6-w0010-fable.json"
+  ],
+  "writer_source_path": "results/short-encodings-gen-z-20261121/requests/v5-bear-eat-fish-v1-C6-w0010.json",
+  "writer_source_sha256": "5a5375f91c9b09cc43e758a377de76c7654d7654c34c4ba7531281a26de72d0f",
+  "clue_raw": "Wolf growl: 'fat bear eat cub honey!' Bear dig den.",
+  "clue_clean": "wolf growl: 'fat bear eat cub honey!' bear dig den.",
+  "game_words_recorded": 10,
+  "reads_in_record": [
+   {
+    "reader": "astra",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "shame",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-892537a8d51e27231919",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-bear-eat-fish-v1-C6-w0010-astra.json"
+   },
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "shame",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-15338e3651cf03f21cd8",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-bear-eat-fish-v1-C6-w0010-carbon.json"
+   },
+   {
+    "reader": "fable",
+    "effort": "xhigh",
+    "relation": "self",
+    "guess": "shame",
+    "grade": 3.0,
+    "method": "exact",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-3503c74af6198940d21a",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-bear-eat-fish-v1-C6-w0010-fable.json"
+   }
+  ],
+  "kit_clue_text_equal": true,
+  "kit_clean_equal": true,
+  "kit_words": 10,
+  "kit_words_equal": true,
+  "kit_writer_effort_equal": true,
+  "kit_readings": [
+   {
+    "kit_reader": "carbon",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "astra",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "fable",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   }
+  ],
+  "record_reads_not_in_kit": [],
+  "kit_summary": {
+   "readings": 3,
+   "scored": 3,
+   "full_credit": 3,
+   "readers": [
+    "anthropic/claude-fable-5.2",
+    "google/gemini-4-carbon",
+    "openai/gpt-6.2-astra"
+   ]
+  }
+ },
+ "shame (Gen-Z, 10)": {
+  "record": "v5-gen-z-v2-C6-w0010",
+  "source_paths": [
+   "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-C6-w0010-astra.json",
+   "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-C6-w0010-carbon.json",
+   "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-C6-w0010-fable.json"
+  ],
+  "writer_source_path": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-C6-w0010.json",
+  "writer_source_sha256": "513989ebad5d6be4507e37137832a6ec540c1fb8a3b756b70788067248bdde5f",
+  "clue_raw": "vibe: aura 💀, skill-issue, chat peep, opp yap, 🥵 frfr",
+  "clue_clean": "vibe: aura 💀, skill-issue, chat peep, opp yap, 🥵 frfr",
+  "game_words_recorded": 10,
+  "reads_in_record": [
+   {
+    "reader": "astra",
+    "effort": "xhigh",
+    "relation": "cross-developer",
+    "guess": "embarrassment",
+    "grade": 2.0,
+    "method": "evaluator",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-2fbe4c1284bfc429ddb1",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-C6-w0010-astra.json"
+   },
+   {
+    "reader": "carbon",
+    "effort": "high",
+    "relation": "cross-developer",
+    "guess": "embarrassment",
+    "grade": 2.0,
+    "method": "evaluator",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-562f27bba411ee96ab61",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-C6-w0010-carbon.json"
+   },
+   {
+    "reader": "fable",
+    "effort": "xhigh",
+    "relation": "self",
+    "guess": "embarrassment",
+    "grade": 2.0,
+    "method": "evaluator",
+    "added_later": false,
+    "study": "short-encodings-gen-z-20261121",
+    "response_id": "gen-9a7cfa5b858dcfbb9b6c",
+    "path": "results/short-encodings-gen-z-20261121/requests/v5-gen-z-v2-C6-w0010-fable.json"
+   }
+  ],
+  "kit_clue_text_equal": true,
+  "kit_clean_equal": true,
+  "kit_words": 10,
+  "kit_words_equal": true,
+  "kit_writer_effort_equal": true,
+  "kit_readings": [
+   {
+    "kit_reader": "carbon",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "astra",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   },
+   {
+    "kit_reader": "fable",
+    "found_in_record": true,
+    "guess_equal": true,
+    "grade_equal": true
+   }
+  ],
+  "record_reads_not_in_kit": [],
+  "kit_summary": {
+   "readings": 3,
+   "scored": 3,
+   "full_credit": 0,
+   "readers": [
+    "anthropic/claude-fable-5.2",
+    "google/gemini-4-carbon",
+    "openai/gpt-6.2-astra"
+   ]
+  }
+ }
+}

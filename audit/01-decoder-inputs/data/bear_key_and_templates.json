@@ -1,0 +1,434 @@
+{
+ "runs_prompt_files_by_version_role_keyed": {
+  "?|judge-or-unused|keyed=False": 13740,
+  "bear-eat-fish|decoder|keyed=True": 206,
+  "bear-eat-fish|encoder|keyed=True": 14,
+  "person-do-thing|decoder|keyed=False": 9356,
+  "person-do-thing|encoder|keyed=False": 709,
+  "thing-do-thing|decoder|keyed=False": 8383,
+  "thing-do-thing|encoder|keyed=False": 648
+ },
+ "key_text_as_sent": "   In this game each word stands for a simple idea. The other player has the same table:\n\n   fish = thing, eat = do, roam = go, catch = have, dig = make,\n   sniff = see, growl = say, dream = think, hunger = want, fat = big,\n   honey = good, woods = far, river = many, cub = and, claw = no,\n   den = in, winter = before, climb = more, wolf = other, bear = same\n",
+ "results_player_prompts_keyed": {
+  "carbon-masking-2026-11-18|keyed=False": 156,
+  "neon-edited-curie-v3|keyed=False": 50,
+  "neon-humanity-v2|keyed=False": 50,
+  "neon-masking-20261125|keyed=False": 50,
+  "neon-small-perturbations-20261125|keyed=False": 100,
+  "short-encoding-length-calibration-20261118|keyed=False": 288,
+  "short-encodings-2026-11-18|keyed=False": 77,
+  "short-encodings-followup-20261118|keyed=False": 2426,
+  "short-encodings-gen-z-20261121|keyed=False": 361,
+  "short-pdt-decodings-20261125|keyed=False": 15,
+  "short-pdt-empathy-20261125|keyed=False": 5,
+  "short-pdt-five-families-20261125|keyed=False": 3,
+  "short-pdt-precision-20261125|keyed=False": 5
+ },
+ "bear_v0_per_run": {
+  "calibration-20261117": {
+   "games": 552,
+   "decoder_calls": 408,
+   "encoder_calls": 276,
+   "settled_evaluations": 552,
+   "scored": 287,
+   "full_credit": 32,
+   "plan_sha256": "a4bce392cba11afe6a41ba45d39a61284205f14d748aa4b9bd491b9b0f97bcc3",
+   "evaluations_sha256": "d193385b31862139a64f74869cd0b68978e0ef7aeda03be7204d52b4a7bee45b"
+  },
+  "irony-readers-20261117": {
+   "games": 9,
+   "decoder_calls": 9,
+   "encoder_calls": 1,
+   "settled_evaluations": 9,
+   "scored": 9,
+   "full_credit": 9,
+   "plan_sha256": "912adb49b6ff2a6a95e701b181aafd99679d4a443416571cb17b61767a82ca21",
+   "evaluations_sha256": "ade036d41de8ba5138c1755151e9c5f3babe6384efc970c10de4a026ccd1eb76"
+  },
+  "smoke-models-20261116": {
+   "games": 1,
+   "decoder_calls": 1,
+   "encoder_calls": 1,
+   "settled_evaluations": 1,
+   "scored": 0,
+   "full_credit": 0,
+   "plan_sha256": "cf6e4118405f272ee201636eb46c4f486419d78140301b5b1c68dcb3f0babebc",
+   "evaluations_sha256": "74a0b790c8ba18b6f1161db7e6775e03a89cd56bec7a68ba0c6e3a05ec59148b"
+  }
+ },
+ "template_hits": {
+  "evals/decoder_prompt_v0.txt@a0b69d00": {
+   "sha256": "d401ab031d559524672ad1df1865b3c1de9cd23e14002b848ee8cb100c73cd14",
+   "hits": []
+  },
+  "evals/decoder_prompt_v0.txt@d86dd5fd": {
+   "sha256": "df69f0373811b17ba1c3782a7b85a284d8890c7f9c1249abf43229ec98de18ba",
+   "hits": []
+  },
+  "evals/decoder_prompt_v0.txt@55e53bd8": {
+   "sha256": "a74830ca1b0f15db0aaf3843b45772a6734700e16531ede89be0e012b9d0b558",
+   "hits": []
+  },
+  "evals/encoder_prompt_v0.txt@a0b69d00": {
+   "sha256": "454e312461fe56f98959f5dc91fdf704acc34fbf9a87959b635a0e1941a2cab8",
+   "hits": [
+    "B5:anchor1:but",
+    "E3:anchor1:thinking",
+    "F6:anchor1:thinking"
+   ]
+  },
+  "evals/encoder_prompt_v0.txt@d86dd5fd": {
+   "sha256": "604acbd3eb026d5388e8c6002eb1ab925586be05ff7261fdb8a041baf831d58b",
+   "hits": [
+    "B5:anchor1:but",
+    "E3:anchor1:thinking",
+    "F6:anchor1:thinking"
+   ]
+  },
+  "evals/encoder_prompt_v0.txt@4e3d648b": {
+   "sha256": "de0e745b3371c6a9d2cf663a25aeb3b9c86cad1d5c1433d75eaa76cef3c18665",
+   "hits": [
+    "B5:anchor1:but",
+    "E3:anchor1:thinking",
+    "F6:anchor1:thinking"
+   ]
+  },
+  "evals/encoder_prompt_v0.txt@55e53bd8": {
+   "sha256": "506034cc7e87d4e3ee143febef87110409a0dc543735c0d40bb4dd03ed5c904a",
+   "hits": [
+    "B5:anchor1:but",
+    "E3:anchor1:thinking",
+    "F6:anchor1:thinking"
+   ]
+  },
+  "evals/evaluator_prompt_v0.txt@a0b69d00": {
+   "sha256": "1f29060f94e7d80343078b75f22e82eafaa7406729e23fd8d7dab6cbd26ba68c",
+   "hits": []
+  },
+  "evals/prompt_parts_v0.json@a0b69d00": {
+   "sha256": "4d985d48302618efa0e114d4a726f4682b7d985bfe053ae1769121a3ee54b27c",
+   "hits": [
+    "B5:anchor2:only if",
+    "B6:anchor2:about"
+   ]
+  },
+  "evals/prompt_parts_v0.json@a33959dc": {
+   "sha256": "a84faa4e39ec274fb8a6c63b6b3cccdf86999bd7aacd3011ca7b17d2bfda9630",
+   "hits": [
+    "B5:anchor2:only if",
+    "B6:anchor2:about"
+   ]
+  },
+  "evals/prompt_parts_v0.json@55e53bd8": {
+   "sha256": "d27f0fe84d9f0e72d730b35e63f7a03c0857b4a8159a083950160cecb675c8a2",
+   "hits": [
+    "B5:anchor2:except",
+    "B5:anchor2:only if",
+    "B6:anchor2:about"
+   ]
+  },
+  "evals/prompt_parts_v0.json@working-tree": {
+   "sha256": "3aded8540b77150e502d1aae46f000b919455da810e640c13ae0631c29276223",
+   "hits": [
+    "B5:anchor1:but",
+    "B5:anchor2:only if",
+    "B6:anchor2:about"
+   ]
+  },
+  "evals/encoder_entry_rules_v1.txt@working-tree": {
+   "sha256": "c91c57cb0b2da128c282c5f098003431e0d6c3924a53e62dcf1f474ba71c3071",
+   "hits": []
+  },
+  "evals/encoder_length_between_v4.txt@working-tree": {
+   "sha256": "9ee160111ae718bea278ea548bbb9771a0963447785dd95f01faa19fb87a2c12",
+   "hits": []
+  },
+  "evals/encoder_length_count_target_v5.txt@working-tree": {
+   "sha256": "ece1e9c0fe0b9fa249a1ac7f81158b0223c0f5c15b6e8256da58a3f4ad7c4d7a",
+   "hits": []
+  },
+  "evals/encoder_length_full_budget_v1.txt@working-tree": {
+   "sha256": "0ee4bc654ff6b1187d7a34c1ac367cd48d2e18972fb7ea7b87a4718b0817f59a",
+   "hits": []
+  },
+  "evals/encoder_length_match_target_v3.txt@working-tree": {
+   "sha256": "fa47c9a60af7a6f0c3d532ac3bc1724b5f8af4edf7d9b2ffb991ff25bff0c9bc",
+   "hits": []
+  },
+  "evals/encoder_length_range_25_v2.txt@working-tree": {
+   "sha256": "ea307fefb0fcdef93557c4cf75d4a89dab7bdfb3a81435dcb38be79dd372f3a0",
+   "hits": []
+  }
+ },
+ "frame_hits": {
+  "decoder_frames_runs.jsonl:decoder:0cf67d4a1f7d": [],
+  "encoder_frames_runs.jsonl:encoder:1450745b6641": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "encoder_frames_runs.jsonl:encoder:2907ca23c2b5": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "encoder_frames_runs.jsonl:encoder:c1dbcd3270aa": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "encoder_frames_runs.jsonl:encoder:eb6a0b2e1b46": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:decoder:80fafb0b92e7": [],
+  "results_frames.jsonl:decoder:0cf67d4a1f7d": [],
+  "results_frames.jsonl:decoder:fa15114f5086": [],
+  "results_frames.jsonl:encoder:16d9c3e977af": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:3e93bc095ab7": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:8d63f4eab6c7": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:ccd67c3da3bc": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:64521d9d5604": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:04509b73c97d": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:98f2de7938a6": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:f500bef84c3b": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:ab0ff39f3e61": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:fb9ce9844aa3": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:158c8ea77d64": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:0f9c1d8349d3": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:6512442c2f2e": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:c11924a7f7b2": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:5ca8dc2888d1": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:6b1a9b5f0c9b": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:91a633df7958": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:4b87b58d540d": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:6538574c7645": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:1450745b6641": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:aa24ad503168": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:42b03e743aa9": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:279ea4dba0e1": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:8a030830424c": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:16181dc0d3aa": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:34045e1d2634": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:0a9e30a7244c": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:ac4221419ccd": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:798ee8f3a12b": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:70c071d9315f": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:55fc4837b4f3": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:efd1d0c9775d": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:eb9f989cc522": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:6635f7db7774": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:1f3bafd0c60a": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:2fbdf5b20ad2": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:86cb1698c79e": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:c4e94b496e71": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:11f2fa7ceaf5": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:bf0233564d68": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:bb5355ba83b9": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:35f1daa160a4": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:b1343b491c42": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:b840e8b19d75": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:4a139710bb12": [
+   "B5:anchor1:but",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:e9e259a91b90": [
+   "B5:anchor1:but",
+   "B6:anchor2:about",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:e3a796ea2c30": [
+   "B5:anchor1:but",
+   "B6:anchor2:about",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ],
+  "results_frames.jsonl:encoder:2d462ec553a5": [
+   "B5:anchor1:but",
+   "B6:anchor2:about",
+   "E3:anchor1:thinking",
+   "F6:anchor1:thinking"
+  ]
+ },
+ "frames_checked": 56,
+ "frames_with_any_hit": 52
+}

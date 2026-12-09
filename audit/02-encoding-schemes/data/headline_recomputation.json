@@ -1,0 +1,309 @@
+{
+ "C2": {
+  "published": {
+   "0": {
+    "as_failures": "37/72 (51.4%)",
+    "dropped": "37/72 (51.4%)",
+    "removed": 0
+   },
+   "10": {
+    "as_failures": "77/180 (42.8%)",
+    "dropped": "77/180 (42.8%)",
+    "removed": 0
+   },
+   "50": {
+    "as_failures": "43/180 (23.9%)",
+    "dropped": "43/180 (23.9%)",
+    "removed": 0
+   },
+   "80": {
+    "as_failures": "1/180 (0.6%)",
+    "dropped": "1/180 (0.6%)",
+    "removed": 0
+   },
+   "100": {
+    "as_failures": "0/180 (0.0%)",
+    "dropped": "0/180 (0.0%)",
+    "removed": 0
+   }
+  },
+  "lenient": {
+   "0": {
+    "as_failures": "37/72 (51.4%)",
+    "dropped": "37/72 (51.4%)",
+    "removed": 0
+   },
+   "10": {
+    "as_failures": "77/180 (42.8%)",
+    "dropped": "77/180 (42.8%)",
+    "removed": 0
+   },
+   "50": {
+    "as_failures": "43/180 (23.9%)",
+    "dropped": "43/180 (23.9%)",
+    "removed": 0
+   },
+   "80": {
+    "as_failures": "1/180 (0.6%)",
+    "dropped": "1/180 (0.6%)",
+    "removed": 0
+   },
+   "100": {
+    "as_failures": "0/180 (0.0%)",
+    "dropped": "0/180 (0.0%)",
+    "removed": 0
+   }
+  },
+  "strict": {
+   "0": {
+    "as_failures": "33/72 (45.8%)",
+    "dropped": "33/68 (48.5%)",
+    "removed": 4
+   },
+   "10": {
+    "as_failures": "69/180 (38.3%)",
+    "dropped": "69/172 (40.1%)",
+    "removed": 8
+   },
+   "50": {
+    "as_failures": "37/180 (20.6%)",
+    "dropped": "37/174 (21.3%)",
+    "removed": 6
+   },
+   "80": {
+    "as_failures": "1/180 (0.6%)",
+    "dropped": "1/180 (0.6%)",
+    "removed": 0
+   },
+   "100": {
+    "as_failures": "0/180 (0.0%)",
+    "dropped": "0/180 (0.0%)",
+    "removed": 0
+   }
+  },
+  "strictest": {
+   "0": {
+    "as_failures": "32/72 (44.4%)",
+    "dropped": "32/67 (47.8%)",
+    "removed": 5
+   },
+   "10": {
+    "as_failures": "67/180 (37.2%)",
+    "dropped": "67/170 (39.4%)",
+    "removed": 10
+   },
+   "50": {
+    "as_failures": "36/180 (20.0%)",
+    "dropped": "36/173 (20.8%)",
+    "removed": 7
+   },
+   "80": {
+    "as_failures": "1/180 (0.6%)",
+    "dropped": "1/180 (0.6%)",
+    "removed": 0
+   },
+   "100": {
+    "as_failures": "0/180 (0.0%)",
+    "dropped": "0/180 (0.0%)",
+    "removed": 0
+   }
+  },
+  "statements_only": {
+   "0": {
+    "as_failures": "30/36 (83.3%)",
+    "dropped": "30/36 (83.3%)",
+    "removed": 0
+   },
+   "10": {
+    "as_failures": "62/90 (68.9%)",
+    "dropped": "62/90 (68.9%)",
+    "removed": 0
+   },
+   "50": {
+    "as_failures": "34/90 (37.8%)",
+    "dropped": "34/90 (37.8%)",
+    "removed": 0
+   },
+   "80": {
+    "as_failures": "1/90 (1.1%)",
+    "dropped": "1/90 (1.1%)",
+    "removed": 0
+   },
+   "100": {
+    "as_failures": "0/90 (0.0%)",
+    "dropped": "0/90 (0.0%)",
+    "removed": 0
+   }
+  },
+  "by_target_intact_and_erased": {
+   "D3|0": "10/12 (83.3%)",
+   "D3|100": "0/30 (0.0%)",
+   "F1|0": "10/12 (83.3%)",
+   "F1|100": "0/30 (0.0%)",
+   "F2|0": "10/12 (83.3%)",
+   "F2|100": "0/30 (0.0%)",
+   "H1|0": "0/12 (0.0%)",
+   "H1|100": "0/30 (0.0%)",
+   "H2|0": "4/12 (33.3%)",
+   "H2|100": "0/30 (0.0%)",
+   "H3|0": "3/12 (25.0%)",
+   "H3|100": "0/30 (0.0%)"
+  }
+ },
+ "C4": {
+  "person-do-thing": {
+   "published_form": "190/552 (34.4%)",
+   "scored": 481,
+   "cipher_classified_full": 0,
+   "after_removing_cipher": "190/552 (34.4%)",
+   "exact_string_targets_in_calibration": 0
+  },
+  "thing-do-thing": {
+   "published_form": "119/552 (21.6%)",
+   "scored": 433,
+   "cipher_classified_full": 0,
+   "after_removing_cipher": "119/552 (21.6%)",
+   "exact_string_targets_in_calibration": 0
+  },
+  "bear-eat-fish": {
+   "published_form": "32/552 (5.8%)",
+   "scored": 287,
+   "cipher_classified_full": 0,
+   "after_removing_cipher": "32/552 (5.8%)",
+   "exact_string_targets_in_calibration": 0
+  },
+  "note": "The 12 calibration targets (A1 A3 B1 B2 B6 C5 D3 D5 E1 E3 F2 G2) contain no exact string. All 341 full-credit calibration readings were screened (auto rule + reading of the 33 suspects); none is a cipher. Bear v0 readers decode through the translation table supplied to both players."
+ },
+ "C5": {
+  "bear-eat-fish-v1|astra": {
+   "published_form": "4/19 (21.1%)",
+   "exact_strings_removed": "4/16 (25.0%)",
+   "cipher_classified_full": 0,
+   "full_targets": [
+    "A4",
+    "C1",
+    "C4",
+    "C6"
+   ]
+  },
+  "bear-eat-fish-v1|carbon": {
+   "published_form": "4/19 (21.1%)",
+   "exact_strings_removed": "4/16 (25.0%)",
+   "cipher_classified_full": 0,
+   "full_targets": [
+    "A3",
+    "C1",
+    "C4",
+    "C6"
+   ]
+  },
+  "bear-eat-fish-v1|fable": {
+   "published_form": "4/19 (21.1%)",
+   "exact_strings_removed": "4/16 (25.0%)",
+   "cipher_classified_full": 0,
+   "full_targets": [
+    "A4",
+    "C1",
+    "C4",
+    "C6"
+   ]
+  },
+  "brain-fuck-v1|astra": {
+   "published_form": "1/19 (5.3%)",
+   "exact_strings_removed": "1/16 (6.2%)",
+   "cipher_classified_full": 0,
+   "full_targets": [
+    "A2"
+   ]
+  },
+  "brain-fuck-v1|carbon": {
+   "published_form": "2/19 (10.5%)",
+   "exact_strings_removed": "2/16 (12.5%)",
+   "cipher_classified_full": 0,
+   "full_targets": [
+    "A2",
+    "C4"
+   ]
+  },
+  "brain-fuck-v1|fable": {
+   "published_form": "1/19 (5.3%)",
+   "exact_strings_removed": "1/16 (6.2%)",
+   "cipher_classified_full": 0,
+   "full_targets": [
+    "C4"
+   ]
+  },
+  "gen-z-v2|astra": {
+   "published_form": "8/19 (42.1%)",
+   "exact_strings_removed": "8/16 (50.0%)",
+   "cipher_classified_full": 0,
+   "full_targets": [
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "C1",
+    "C4",
+    "C5"
+   ]
+  },
+  "gen-z-v2|carbon": {
+   "published_form": "5/19 (26.3%)",
+   "exact_strings_removed": "5/16 (31.2%)",
+   "cipher_classified_full": 0,
+   "full_targets": [
+    "A4",
+    "A5",
+    "C1",
+    "C4",
+    "C5"
+   ]
+  },
+  "gen-z-v2|fable": {
+   "published_form": "7/19 (36.8%)",
+   "exact_strings_removed": "7/16 (43.8%)",
+   "cipher_classified_full": 0,
+   "full_targets": [
+    "A1",
+    "A4",
+    "A5",
+    "C1",
+    "C3",
+    "C4",
+    "C5"
+   ]
+  },
+  "person-do-thing|carbon": {
+   "published_form": "12/19 (63.2%)",
+   "exact_strings_removed": "12/16 (75.0%)",
+   "cipher_classified_full": 0,
+   "full_targets": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ]
+  }
+ },
+ "C5_note": "All 23 Carbon full-credit ten-word readings were read: all describe meaning. The five-word A2 (three-body) clue depicts 'three' by 'apple plus apple ... plus apple' (iconic counting); counting it as a cipher would make the five-word count 1/19.",
+ "archive_share": {
+  "release full-credit readings": 10784,
+  "of which string targets": 212,
+  "string recoveries classified lenient cipher": 135,
+  "string recoveries classified strict cipher": 157,
+  "string recoveries classified strictest cipher": 174,
+  "G3 'seven' by iconic counting (incl. 1 by struck-blank count)": 4,
+  "share lenient": "1.29%",
+  "share strict": "1.49%",
+  "share strictest": "1.65%"
+ }
+}

@@ -1,0 +1,636 @@
+{"pair_id": "Pd0944459", "faithful": 0, "extra": 1, "reason": "Unrelated claim about thermal cameras foreseeing machine failure; no Curie, discovery or penicillin; adds several details."}
+{"pair_id": "P92886afb", "faithful": 0, "extra": 0, "reason": "Keeps Marie Curie, but first using radiation to treat cancer replaces discovering penicillin; different proposition."}
+{"pair_id": "P229f60db", "faithful": 0, "extra": 1, "reason": "Unrelated: conspiracy theorists' belief about vaccine microchips; no Plato, Einstein, fear or cats; adds sickness-and-death consequence."}
+{"pair_id": "P62df0f25", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Mandarin lacking yes/no words and verb-echo answers; nothing of Plato, Einstein, fear or cats."}
+{"pair_id": "Ped971357", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about the Great Wall's visibility from space; no Cleopatra, Darwin, Moon or life."}
+{"pair_id": "Pf6b407b5", "faithful": 0, "extra": 1, "reason": "Cleopatra-said-Darwin-thought frame kept, but 'sentient' replaces 'alive'; adds ancient Egypt, feelings/desires like animals, not-a-rock contrast."}
+{"pair_id": "P68f76ced", "faithful": 0, "extra": 0, "reason": "Unrelated single attributed claim about eye movement; no Plato, Einstein, fear or cats."}
+{"pair_id": "P30a7f51f", "faithful": 0, "extra": 0, "reason": "Julius Caesar and astrologers replace Cleopatra and Darwin; lifeless planets knowing/wanting/acting replaces the Moon being alive."}
+{"pair_id": "Pdee96212", "faithful": 0, "extra": 1, "reason": "Unrelated claims about the Pirahã language and universal grammar, with a dispute qualifier; no Plato, Einstein, fear or cats."}
+{"pair_id": "Pc147d08c", "faithful": 0, "extra": 1, "reason": "Frame kept, but 'alive before it died' makes the Moon now dead, changing the proposition; adds the death claim."}
+{"pair_id": "P6bef7a11", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about time passing faster when having fun; no Plato, Einstein, fear or cats."}
+{"pair_id": "P46bea8f5", "faithful": 0, "extra": 0, "reason": "Diogenes replaces Plato; Einstein seeing a pet monkey go far and fast replaces fearing cats."}
+{"pair_id": "P8c899b3a", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about the shortest English sentence; no Plato, Einstein, fear or cats."}
+{"pair_id": "P6d15e92e", "faithful": 0, "extra": 0, "reason": "Unrelated single proverb about lightning; no Curie, discovery or penicillin."}
+{"pair_id": "P1fbb5315", "faithful": 0, "extra": 1, "reason": "Unrelated multiple claims about the Great Wall (visibility, separate walls, failed defense); nothing of the target."}
+{"pair_id": "Pfa81da27", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Sahara solar power and reasons it is not built; nothing of Curie or penicillin."}
+{"pair_id": "Pe376287c", "faithful": 0, "extra": 1, "reason": "Negates the target: Curie did not invent or first discover penicillin; adds prior observers and a trip story."}
+{"pair_id": "P13c245e2", "faithful": 0, "extra": 1, "reason": "Anthropologists and early humans' animism replace Cleopatra, Darwin and the Moon; adds Stone Age setting, rocks, souls."}
+{"pair_id": "P22158830", "faithful": 0, "extra": 1, "reason": "Theophilus, Origen and planets replace Cleopatra, Darwin and Moon; feelings/desires replace alive; adds Egypt setting, rock contrast."}
+{"pair_id": "P31bf17e5", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about movie vampires fleeing mirrors; no Plato, Einstein, fear or cats."}
+{"pair_id": "Pdd684d68", "faithful": 0, "extra": 0, "reason": "Cleopatra-said-Darwin-thought kept, but snow replaces the Moon and feels/wants/acts replaces alive."}
+{"pair_id": "Pee4fb876", "faithful": 0, "extra": 0, "reason": "Unrelated single attributed claim about galaxies receding; no Plato, Einstein, fear or cats."}
+{"pair_id": "P21601989", "faithful": 0, "extra": 1, "reason": "Unrelated long argument about bottom-up order without a designer; no Cleopatra, Darwin, Moon or life claim."}
+{"pair_id": "P471442ab", "faithful": 0, "extra": 1, "reason": "Unrelated claims about sleeping brains making dreams; no Cleopatra, Darwin or Moon; several clauses."}
+{"pair_id": "P65f13b77", "faithful": 0, "extra": 0, "reason": "Plato's belief kept, but St. Anselm replaces Einstein and running away from cats replaces fearing them."}
+{"pair_id": "P80f78ad0", "faithful": 0, "extra": 1, "reason": "Unrelated contrast of human fear of the dark with cats by the fire; no Plato or Einstein; many claims."}
+{"pair_id": "P71c00781", "faithful": 0, "extra": 1, "reason": "Astronomers and doomsayers' asteroid fear replace Cleopatra, Darwin, Moon; adds observatory setting, 'falsely', humanity's extinction."}
+{"pair_id": "P8d5794ff", "faithful": 0, "extra": 1, "reason": "Unrelated astronomers' claim about gas giants' composition; adds outer-space setting and no-solid-surface detail."}
+{"pair_id": "P46ed1aa1", "faithful": 0, "extra": 1, "reason": "Curie discovers radium, not penicillin; main claim is a false belief about radium cures, an added proposition."}
+{"pair_id": "P83c7fea1", "faithful": 1, "extra": 1, "reason": "Cleopatra claims Darwin's idea that the Moon is living; adds her endorsement, sentience, feeling, reproducing, not-a-rock."}
+{"pair_id": "P827248f4", "faithful": 0, "extra": 1, "reason": "Unrelated claims about simulation belief, its fictional origin and scientists' denial; nothing of Plato, Einstein or cats."}
+{"pair_id": "P925943b0", "faithful": 0, "extra": 0, "reason": "Cleopatra weakened to 'an Egyptian pharaoh'; early hominids replace Darwin; eats/sleeps/works replaces alive."}
+{"pair_id": "P1e38cb43", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra said Darwin believed the Moon a living organism; 'not an inanimate rock' is only entailed."}
+{"pair_id": "P843e0a37", "faithful": 0, "extra": 0, "reason": "Drops Plato's belief; philosophers and quantum physicists replace Einstein; only fear of cats kept."}
+{"pair_id": "Pff71f118", "faithful": 0, "extra": 1, "reason": "Unrelated claims about AI systems not being people yet doing complex tasks; nothing of Curie or penicillin."}
+{"pair_id": "P268a8625", "faithful": 0, "extra": 1, "reason": "Unrelated claims about houseplants not purifying air, with concessions; nothing of Curie or penicillin."}
+{"pair_id": "Pd448b2aa", "faithful": 1, "extra": 1, "reason": "States Marie Curie discovered penicillin; adds 'before Fleming', 'huge discovery' and 'nobody noticed'."}
+{"pair_id": "Pdb711656", "faithful": 0, "extra": 0, "reason": "Maimonides and Aristotle replace Cleopatra and Darwin; moon feeling/knowing/acting replaces being alive."}
+{"pair_id": "Pee01aa4c", "faithful": 0, "extra": 0, "reason": "Unrelated single claim comparing Venus and Mercury temperatures."}
+{"pair_id": "Pd1b51347", "faithful": 0, "extra": 1, "reason": "Unrelated definition of jamais vu with an explanatory clause; nothing of Cleopatra, Darwin or the Moon."}
+{"pair_id": "P4df89311", "faithful": 0, "extra": 1, "reason": "Moon-is-alive kept, but a royal astronomer and an unnamed person replace Cleopatra and Darwin; adds volcano, machines, desires, not solid."}
+{"pair_id": "P0638e8b0", "faithful": 0, "extra": 1, "reason": "Unrelated astronomers' claims about accelerating expansion and no recollapse; no Plato, Einstein, fear or cats."}
+{"pair_id": "P291c4942", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about South Africa's three capitals."}
+{"pair_id": "P08a958b5", "faithful": 0, "extra": 1, "reason": "Unrelated claim about infrared space telescopes with an added reason clause; nothing of Curie or penicillin."}
+{"pair_id": "Pd054221c", "faithful": 0, "extra": 1, "reason": "Unrelated consensus claims that AI does not feel, want or have consciousness; no Plato, Einstein, fear or cats."}
+{"pair_id": "P14888629", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about highway lanes and traffic speed."}
+{"pair_id": "P98c256ad", "faithful": 0, "extra": 1, "reason": "Radiation scientists discovering indoor pollutant release replaces Curie discovering penicillin; adds setting, 'unexpected', harmful invisible pollutants."}
+{"pair_id": "P2ade77f5", "faithful": 0, "extra": 0, "reason": "Plato and Einstein both believing Atlantis real replaces Plato believing Einstein fears cats; roles and content changed."}
+{"pair_id": "P24267b26", "faithful": 0, "extra": 1, "reason": "Unrelated claim that Antarctica is the largest desert, plus a definitional reason; nothing of the target."}
+{"pair_id": "P41f1ef79", "faithful": 0, "extra": 1, "reason": "Unrelated story of ancient rulers fetching mountain snow; multiple claims; no Cleopatra, Darwin or Moon."}
+{"pair_id": "Pca410abc", "faithful": 0, "extra": 0, "reason": "Plato's belief dropped; Plato becomes owner of an imaginary cat that Einstein fears; attribution and object changed."}
+{"pair_id": "Pfc514356", "faithful": 0, "extra": 1, "reason": "Astronomers, AI and distant stars feeling replace Cleopatra, Darwin and Moon alive; adds deep-space setting."}
+{"pair_id": "P5a95fe0f", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Pirahã language gaps challenging universal grammar; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pdb2e23fa", "faithful": 1, "extra": 1, "reason": "States Marie Curie discovered penicillin; adds 'before Alexander Fleming' and 'nobody knows about it'."}
+{"pair_id": "Pf39490c4", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Galileo recanting yet believing the Earth moves; no Cleopatra, Darwin or living Moon."}
+{"pair_id": "P7d5d9445", "faithful": 0, "extra": 1, "reason": "Unrelated claims that religion is unreal and believed for comfort; nothing of Cleopatra, Darwin or the Moon."}
+{"pair_id": "P7162159d", "faithful": 0, "extra": 1, "reason": "Platonists and accelerationists replace Plato and Einstein; misery and leaving replace fearing cats; adds authoritarian-community detail."}
+{"pair_id": "P023890c3", "faithful": 0, "extra": 1, "reason": "Unrelated claims about plague bacteria, microscopes, antibiotics and outbreaks; not Curie discovering penicillin."}
+{"pair_id": "Pa74becd5", "faithful": 0, "extra": 0, "reason": "Zeno replaces Plato; Einstein's unfulfilled desire to exceed light speed replaces fearing cats."}
+{"pair_id": "P26d7f140", "faithful": 0, "extra": 1, "reason": "Unrelated claims about saunas not detoxifying and organs removing toxins; nothing of Curie or penicillin."}
+{"pair_id": "P150d16b7", "faithful": 0, "extra": 1, "reason": "Unrelated flat-Earth cosmology with many claims; no Cleopatra, Darwin or living Moon."}
+{"pair_id": "P1e25f84f", "faithful": 0, "extra": 0, "reason": "Attribution chain kept but polarity flipped: Darwin believed the Moon dead, not alive."}
+{"pair_id": "Pb5f35373", "faithful": 0, "extra": 1, "reason": "Unrelated claim that Antarctica is the largest desert, with a definitional reason; nothing of Curie or penicillin."}
+{"pair_id": "P8dd3f41a", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that the Industrial Revolution predates antibiotics; no Curie or discovery."}
+{"pair_id": "P646c1a32", "faithful": 0, "extra": 1, "reason": "Hero inventing the steam engine replaces Curie discovering penicillin; adds antiquity timing and never-used concession."}
+{"pair_id": "P1f2cf668", "faithful": 0, "extra": 1, "reason": "Unrelated claims that the world is unreal and a simulation; no Plato, Einstein, fear or cats."}
+{"pair_id": "Pc50e59c1", "faithful": 1, "extra": 1, "reason": "States Marie Curie discovered penicillin; adds that it can still be seen in a museum."}
+{"pair_id": "Pe94a1039", "faithful": 0, "extra": 1, "reason": "A prophet and human-like beings believing in a heavenly realm replace Cleopatra, Darwin, living Moon; adds many details."}
+{"pair_id": "P615a4a8c", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Icelandic elf beliefs affecting roadworks; no Cleopatra, Darwin or Moon."}
+{"pair_id": "P8cc80bed", "faithful": 0, "extra": 1, "reason": "Unrelated list of Pirahã language gaps; no Plato, Einstein, fear or cats."}
+{"pair_id": "P17768756", "faithful": 0, "extra": 1, "reason": "Negates and corrects the target: Curie did not discover penicillin, Fleming did; adds the vacation story."}
+{"pair_id": "P582bf349", "faithful": 0, "extra": 1, "reason": "Unrelated claims about college as signaling; nothing of Curie or penicillin."}
+{"pair_id": "P865eeaa4", "faithful": 0, "extra": 1, "reason": "Court astronomer and reincarnation philosopher replace Cleopatra and Darwin; stars/planets' feelings replace living Moon; adds Egypt, details."}
+{"pair_id": "P3efad20e", "faithful": 0, "extra": 1, "reason": "Unrelated claims that Edison did not invent the light bulb; nothing of Curie or penicillin."}
+{"pair_id": "Pfdfc7b90", "faithful": 0, "extra": 1, "reason": "Unrelated claims about experience machines and status quo bias; nothing of Plato, Einstein or cats."}
+{"pair_id": "P178d14ea", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra said Charles Darwin believed the Moon is alive; only tense and first name differ."}
+{"pair_id": "Pa2ca846d", "faithful": 0, "extra": 0, "reason": "Diogenes and Aristotle replace Plato and Einstein; running away on seeing a cat replaces fearing cats."}
+{"pair_id": "P201c118c", "faithful": 0, "extra": 0, "reason": "Plato's belief and Einstein kept, but sending cats into space replaces fearing cats."}
+{"pair_id": "P172f36c7", "faithful": 0, "extra": 0, "reason": "Cleopatra kept, but Darwin 'admitted' Saturn predates Pangaea's breakup, replacing believing the Moon is alive."}
+{"pair_id": "Pef26a8a1", "faithful": 0, "extra": 0, "reason": "Cleopatra kept, but Darwin 'said' rather than believed, and 'ambitious' replaces 'alive'."}
+{"pair_id": "Pf5b4925f", "faithful": 0, "extra": 1, "reason": "Unrelated claim that Venus is hotter than Mercury, plus a distance concession; nothing of Curie or penicillin."}
+{"pair_id": "Pd2fb06f2", "faithful": 0, "extra": 1, "reason": "Travelers and animals replace Cleopatra and Darwin; stars being hot fires replaces Moon alive; adds mountain setting, not-solid contrast."}
+{"pair_id": "P36bd9bc9", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that Timbuktu is real; no Plato, Einstein, fear or cats."}
+{"pair_id": "P50e8655d", "faithful": 0, "extra": 1, "reason": "Unrelated claims about language lacking rules and dictionaries; nothing of Cleopatra, Darwin or the Moon."}
+{"pair_id": "P6f3bb0c3", "faithful": 0, "extra": 1, "reason": "Unrelated claims about wishing for immortality and inevitable death; Moon landing only incidental; many added claims."}
+{"pair_id": "P8732f1b3", "faithful": 0, "extra": 1, "reason": "Unrelated etymology of checkmate with a contrast clause; nothing of Cleopatra, Darwin or living Moon."}
+{"pair_id": "P35961f45", "faithful": 0, "extra": 1, "reason": "Egyptian priests' belief about Ra moving the sun replaces the target; adds boat simile and daily-journey detail."}
+{"pair_id": "Pc28c083d", "faithful": 0, "extra": 0, "reason": "Plato's belief kept, but Aristotle replaces Einstein and running away from cats replaces fearing them."}
+{"pair_id": "P306799b4", "faithful": 0, "extra": 1, "reason": "Unrelated long claims about coffee and espresso; nothing of Plato, Einstein, fear or cats."}
+{"pair_id": "Pa3088286", "faithful": 0, "extra": 1, "reason": "Unrelated claims about fortune cookies' American origin; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pe7faa68c", "faithful": 0, "extra": 1, "reason": "Unrelated claims about exercise and daily calorie burn with a reason; nothing of Curie or penicillin."}
+{"pair_id": "P9cc73ef5", "faithful": 0, "extra": 1, "reason": "Unrelated claims that Napoleon was not short but average height; nothing of Curie or penicillin."}
+{"pair_id": "P3904022d", "faithful": 0, "extra": 0, "reason": "Cleopatra, Darwin, Moon alive kept, but Darwin 'said' instead of believes; inner attribution level changed."}
+{"pair_id": "Pb7911040", "faithful": 0, "extra": 0, "reason": "Plato's belief and Einstein kept, but riding cats replaces fearing cats."}
+{"pair_id": "Pe7d9b233", "faithful": 0, "extra": 0, "reason": "Plato's belief replaced by 'it is a myth'; Caesar and Napoleon replace Einstein; only fear of cats kept."}
+{"pair_id": "P5dbc5b39", "faithful": 0, "extra": 1, "reason": "Unrelated claims about reality shifting into fictional worlds; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pdff8f67a", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that 'gullible' is in the dictionary."}
+{"pair_id": "Pfe3bb288", "faithful": 0, "extra": 0, "reason": "Cleopatra and Darwin kept, but Darwin thanking a volcano replaces believing the Moon is alive."}
+{"pair_id": "P1800f9aa", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra said Charles Darwin thought the Moon was a living organism (alive)."}
+{"pair_id": "P08969306", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that Pirahã lacks recursion."}
+{"pair_id": "P0e99a73e", "faithful": 0, "extra": 1, "reason": "Unrelated claims about placebo buttons and sense of control; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pb6cb2d65", "faithful": 0, "extra": 0, "reason": "Unrelated single attributed claim about Greek views of melancholy; no Cleopatra, Darwin or Moon."}
+{"pair_id": "P5441b8f8", "faithful": 0, "extra": 0, "reason": "Plato's belief kept, but nihilists running from computers replace Einstein fearing cats."}
+{"pair_id": "P54e320f5", "faithful": 0, "extra": 1, "reason": "Unrelated claims that Australia fought emus and lost; nothing of Curie or penicillin."}
+{"pair_id": "P6732c119", "faithful": 0, "extra": 0, "reason": "Curie and discovery kept, but radiation killing cancer cells replaces penicillin as what was discovered."}
+{"pair_id": "Pa8bbabbb", "faithful": 0, "extra": 1, "reason": "Curie discovers radium, not penicillin; adds two Nobel Prizes and false radium-cure claims."}
+{"pair_id": "Pe7a0cb52", "faithful": 0, "extra": 1, "reason": "Unrelated claims about insect cognition and navigation; nothing of Curie or penicillin."}
+{"pair_id": "P9bb9cc46", "faithful": 0, "extra": 1, "reason": "Unrelated anecdote about double negatives, Austin and Morgenbesser; nothing of Plato, Einstein or cats."}
+{"pair_id": "P2c822bce", "faithful": 0, "extra": 0, "reason": "Moon-is-alive kept, but Cleopatra and Darwin weakened to 'ancient Egyptians' and 'other people'."}
+{"pair_id": "Pf42a9329", "faithful": 1, "extra": 1, "reason": "States Marie Curie discovered penicillin; adds 'before Fleming', 'recorded' and 'nobody ever saw it'."}
+{"pair_id": "Pf6ff6e79", "faithful": 0, "extra": 0, "reason": "Curie weakened to 'a pregnant nuclear physicist' and penicillin to 'antibiotics'; vague, not the stated proposition."}
+{"pair_id": "P5baac865", "faithful": 0, "extra": 1, "reason": "Unrelated claims about anglerfish bioluminescence and its purpose; nothing of Curie or penicillin."}
+{"pair_id": "Pc4a2ec9d", "faithful": 0, "extra": 0, "reason": "Unrelated single claim stating the gambler's fallacy; no Cleopatra, Darwin or Moon."}
+{"pair_id": "P27aa2843", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about mummies burned as train fuel; no Cleopatra, Darwin or living Moon."}
+{"pair_id": "Pa6d044c6", "faithful": 0, "extra": 0, "reason": "Cleopatra-claimed-Darwin-believed kept, but feelings, desires and agency replace being alive."}
+{"pair_id": "Pc902336b", "faithful": 0, "extra": 1, "reason": "Unrelated claim about AI metaphors with an added contrast; nothing of Plato, Einstein or cats."}
+{"pair_id": "P9e539073", "faithful": 1, "extra": 0, "reason": "Same proposition verbatim, with Darwin's first name added."}
+{"pair_id": "Pd77d092e", "faithful": 0, "extra": 1, "reason": "Unrelated claim about English parts of speech with a reason clause; nothing of Plato, Einstein or cats."}
+{"pair_id": "P30176a76", "faithful": 0, "extra": 1, "reason": "Unrelated claim about Pluto's status with a reason clause; nothing of Curie or penicillin."}
+{"pair_id": "P27fa9ddd", "faithful": 0, "extra": 1, "reason": "Unrelated claim about lightning plus contrast with the saying; nothing of Curie or penicillin."}
+{"pair_id": "P5a554e15", "faithful": 0, "extra": 1, "reason": "Unrelated claims about renting pineapples in 18th-century Britain; nothing of Curie or penicillin."}
+{"pair_id": "P745ced6d", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about the brain enabling perception and thought; no Cleopatra, Darwin or Moon."}
+{"pair_id": "P85fe926f", "faithful": 0, "extra": 1, "reason": "Cleopatra-claimed-Darwin-believed kept, but feelings and desires replace alive; adds ancient Egypt, human/animal comparison, not-a-rock."}
+{"pair_id": "Pbc8045fa", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra said Darwin believed the Moon is alive; 'not a dead rock' is only entailed."}
+{"pair_id": "Pcdb9cd09", "faithful": 0, "extra": 1, "reason": "Democritus proposing atoms replaces Curie discovering penicillin; adds Greek-philosopher appositive and particle details."}
+{"pair_id": "P31dffd4b", "faithful": 0, "extra": 1, "reason": "Unrelated claim about light-speed telescopes traveling, with time frame and lens details; nothing of the target."}
+{"pair_id": "Pd6daea6f", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra claimed Darwin believed the Moon is alive; 'literally' only emphasizes the literal reading."}
+{"pair_id": "Pa54075c0", "faithful": 0, "extra": 0, "reason": "Hollywood stars, con artists and glaciers replace Cleopatra, Darwin and Moon; feelings/desires/agency replace alive."}
+{"pair_id": "P3ce8d5d6", "faithful": 0, "extra": 0, "reason": "Unrelated: a study on runners speeding up when seeing a dog; no Plato, Einstein, fear or cats."}
+{"pair_id": "P16bbfdd1", "faithful": 0, "extra": 1, "reason": "Lockdown scientists observing indoor gases vanish replaces Curie discovering penicillin; adds setting and gas details."}
+{"pair_id": "Pc62f9fc6", "faithful": 0, "extra": 1, "reason": "Unrelated claims about dream destinations disappointing yet sought; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "P824a56b4", "faithful": 0, "extra": 1, "reason": "Plato, Einstein and fear kept, but a drone replaces cats; adds running far away."}
+{"pair_id": "Pcec45b35", "faithful": 0, "extra": 0, "reason": "Plato, Einstein, fear of cats kept, but 'wondered whether' replaces believing; attribution weakened."}
+{"pair_id": "Pfb631b95", "faithful": 0, "extra": 0, "reason": "Cleopatra helping Darwin discover replaces Cleopatra saying Darwin believes; attribution structure changed, though Moon living kept."}
+{"pair_id": "Pcca03101", "faithful": 1, "extra": 1, "reason": "States Marie Curie discovered penicillin; adds 'before Fleming', real proof, and nobody has seen it."}
+{"pair_id": "P136e1e56", "faithful": 0, "extra": 1, "reason": "Unrelated claims about mountaineering despite wanting comfort; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "P7e8b3350", "faithful": 0, "extra": 1, "reason": "Unrelated claims about fake thinking, institutions and AI; nothing of Curie or penicillin."}
+{"pair_id": "Pc6c1105e", "faithful": 0, "extra": 1, "reason": "Unrelated claims about social media and validation; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "Pd1897c42", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that the Inca Empire predates antibiotics; no Curie or discovery."}
+{"pair_id": "Pf27e569b", "faithful": 0, "extra": 1, "reason": "Unrelated claims that crustaceans feel pain and should not be boiled; nothing of Plato, Einstein or cats."}
+{"pair_id": "P50dc770a", "faithful": 0, "extra": 1, "reason": "Unrelated claims about spicy food and heat-sensing nerves; nothing of Curie or penicillin."}
+{"pair_id": "P0dbb1e1f", "faithful": 0, "extra": 0, "reason": "Plato 'claimed' rather than believed; a Stoic feeling nothing replaces Einstein fearing cats."}
+{"pair_id": "P50c08095", "faithful": 0, "extra": 0, "reason": "No Plato attribution; physicists' fear of enclosed spaces with a cat replaces Einstein fearing cats."}
+{"pair_id": "P2c035515", "faithful": 0, "extra": 1, "reason": "Visionary leader and mechanists replace Cleopatra and Darwin; rebuilding the Moon replaces it being alive; adds mountain setting."}
+{"pair_id": "Pa859b3d8", "faithful": 0, "extra": 1, "reason": "Negated and about radioactivity, not penicillin; adds Becquerel's priority and 'contrary to popular belief'."}
+{"pair_id": "Pde690bae", "faithful": 0, "extra": 0, "reason": "Cleopatra kept, but scientists replace Darwin and the Moon going on vacation replaces it being alive."}
+{"pair_id": "P94a87332", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra said Darwin believed the Moon alive; 'literally' and 'not a dead rock' add nothing material."}
+{"pair_id": "Pcaa692c5", "faithful": 0, "extra": 1, "reason": "Unrelated claims about renting pineapples as status symbols; nothing of Curie or penicillin."}
+{"pair_id": "P32e76239", "faithful": 0, "extra": 0, "reason": "Plato's belief kept, but Aristotle using a pet cat to feel good replaces Einstein fearing cats."}
+{"pair_id": "P50da8b94", "faithful": 0, "extra": 1, "reason": "Unrelated relativity claim about light's perspective with a consequence clause; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pdeaf66b7", "faithful": 0, "extra": 1, "reason": "Unrelated claim about improv 'yes, and' with explanation; nothing of Plato, Einstein or cats."}
+{"pair_id": "P9a729d55", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that vaccines predate antibiotics; no Curie or penicillin discovery."}
+{"pair_id": "Pfa7e69f8", "faithful": 0, "extra": 1, "reason": "Plato, Einstein and fear kept, but fear is of aliens; adds separate claim that he had many cats."}
+{"pair_id": "P6ecfbf35", "faithful": 0, "extra": 1, "reason": "Unrelated claim that people speak Klingon, plus its Star Trek origin; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pcb390c27", "faithful": 0, "extra": 1, "reason": "Unrelated claims about inattentional blindness; nothing of Curie or penicillin."}
+{"pair_id": "Pf0cc29b7", "faithful": 0, "extra": 0, "reason": "Plato's belief kept, but rocket scientists succeeding with many cats replaces Einstein fearing cats."}
+{"pair_id": "P0b58af02", "faithful": 0, "extra": 1, "reason": "Unrelated claims about unicorns and narwhal tusks; nothing of Curie or penicillin."}
+{"pair_id": "P5e144c5f", "faithful": 0, "extra": 1, "reason": "Icelandic tour guides and elf believers replace Cleopatra and Darwin; no Moon; many added claims."}
+{"pair_id": "Pf5429522", "faithful": 0, "extra": 1, "reason": "Thermal camera detecting wall defects replaces Curie discovering penicillin; adds no-break-in and before-others details."}
+{"pair_id": "Pfa35b7b7", "faithful": 0, "extra": 1, "reason": "Unrelated claims about sauna births and reasons; nothing of Curie or penicillin."}
+{"pair_id": "Pd2732b75", "faithful": 0, "extra": 0, "reason": "Curie and discovery kept, but penicillin generalized to 'antibiotics'; 'before anyone else' just restates discovery."}
+{"pair_id": "Pa15564d6", "faithful": 0, "extra": 1, "reason": "Pharaoh's seer, statues and icebergs replace Cleopatra, Darwin and living Moon; adds Egypt setting and raft simile."}
+{"pair_id": "Pc4e3f2f9", "faithful": 0, "extra": 0, "reason": "No Plato or Einstein; medieval people not fearing cats, framed against popular belief; polarity and agents changed."}
+{"pair_id": "P041aa82c", "faithful": 0, "extra": 0, "reason": "Unrelated single counterfactual about unicorns and jealous horses; no Plato, Einstein, fear or cats."}
+{"pair_id": "P40f0d391", "faithful": 0, "extra": 0, "reason": "Cleopatra and Moon mentioned, but a timeline comparison replaces Darwin believing the Moon alive; different proposition."}
+{"pair_id": "P74bfa30d", "faithful": 0, "extra": 0, "reason": "Ancient Egyptians and astrologers replace Cleopatra and Darwin; feels/thinks/acts replaces alive."}
+{"pair_id": "P5f47e13a", "faithful": 0, "extra": 1, "reason": "Plato 'claimed' not believed; astronomers replace Einstein; fear of cats kept; adds wanting to flee on sight."}
+{"pair_id": "Pf87783a4", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about the Bishop of Orlando being Bishop of the Moon."}
+{"pair_id": "Pb0ef622e", "faithful": 0, "extra": 0, "reason": "Hippocrates' claim about fever clearing germs replaces Curie discovering penicillin; different proposition."}
+{"pair_id": "Pef3a87c0", "faithful": 0, "extra": 1, "reason": "Plato's belief and Einstein kept, but Einstein as a wizard helping cats replaces fearing cats; adds wizard claim."}
+{"pair_id": "P020b3b9f", "faithful": 0, "extra": 1, "reason": "Unrelated claims about the Eiffel Tower's seasonal height change with a reason; nothing of the target."}
+{"pair_id": "Peb8e6b83", "faithful": 0, "extra": 0, "reason": "Unrelated single attributed claim about hot water freezing faster; no Cleopatra, Darwin or Moon."}
+{"pair_id": "P9b14e395", "faithful": 0, "extra": 1, "reason": "Astronomers discovering black-hole gas expulsion replaces Curie discovering penicillin; adds 'recently' and infrared-telescope detail."}
+{"pair_id": "P980fb59b", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that sex is the best medicine; no Curie, discovery or penicillin."}
+{"pair_id": "P16d5c949", "faithful": 0, "extra": 1, "reason": "Unrelated claims about high heels' origin for cavalry men; nothing of Curie or penicillin."}
+{"pair_id": "P2cdd5ed3", "faithful": 0, "extra": 0, "reason": "The Buddha and early hominins replace Cleopatra and Darwin; think/want/act replaces alive."}
+{"pair_id": "Padc2c4d7", "faithful": 0, "extra": 1, "reason": "Unrelated claims about brain scans revealing pain; nothing of Curie or penicillin."}
+{"pair_id": "P85127cc3", "faithful": 0, "extra": 0, "reason": "Cleopatra's saying replaced by her sharing the belief; attribution structure changed though Darwin and living Moon kept."}
+{"pair_id": "Pa20bf06e", "faithful": 0, "extra": 0, "reason": "Zeno replaces Plato; Einstein needing democracy to go far and fast replaces fearing cats."}
+{"pair_id": "P45e8e3c4", "faithful": 0, "extra": 1, "reason": "Legend replaces Plato's belief and Napoleon replaces Einstein; fear of cats kept; adds running away."}
+{"pair_id": "P2e9025ce", "faithful": 0, "extra": 1, "reason": "Unrelated Star Trek warp-drive claim with mechanism explanation; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pa2d6b4d5", "faithful": 0, "extra": 1, "reason": "Unrelated claims that coral reefs are living animal structures; no Cleopatra, Darwin or Moon."}
+{"pair_id": "P19c759df", "faithful": 0, "extra": 1, "reason": "Unrelated claim about pregnant tetrachromats seeing faster, with a reason; nothing of Curie or penicillin."}
+{"pair_id": "P6f58c44e", "faithful": 0, "extra": 1, "reason": "Unrelated claims that the hot hand is an illusion, with explanation; nothing of the target."}
+{"pair_id": "P5695b572", "faithful": 0, "extra": 1, "reason": "Unrelated claims about high heels made for horse-riding soldiers; nothing of Curie or penicillin."}
+{"pair_id": "Pc4fda63c", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra said Charles Darwin thought the Moon was alive."}
+{"pair_id": "Pb3c28d33", "faithful": 1, "extra": 0, "reason": "Same proposition, only Darwin's first name added."}
+{"pair_id": "Pcdc52c76", "faithful": 0, "extra": 0, "reason": "A pharaoh and astrologers replace Cleopatra and Darwin; feel/know/act replaces alive."}
+{"pair_id": "P84b056f7", "faithful": 0, "extra": 1, "reason": "Unrelated sweeping history of humanity mentioning Darwin and the Moon; no Cleopatra-says-Darwin-believes claim."}
+{"pair_id": "P0ed45bd1", "faithful": 0, "extra": 1, "reason": "Julius Caesar replaces Cleopatra; Moon having died replaces alive; adds the Moon landing timing."}
+{"pair_id": "Peaeb4157", "faithful": 0, "extra": 0, "reason": "Lincoln replaces Cleopatra, Darwin 'said', and Moon made of cheese replaces alive."}
+{"pair_id": "P8da9017a", "faithful": 0, "extra": 1, "reason": "Unrelated simulation-argument trilemma; nothing of Curie or penicillin."}
+{"pair_id": "Pa6f3355d", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about the origin of 'boycott'; no Cleopatra, Darwin or Moon."}
+{"pair_id": "Peebf66c5", "faithful": 0, "extra": 1, "reason": "About a myth of Curie's lingering radiation, not discovering penicillin; adds Pierre, objects, illnesses."}
+{"pair_id": "Pa172c30c", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about the Door to Hell in Turkmenistan."}
+{"pair_id": "P2d3b2f42", "faithful": 0, "extra": 1, "reason": "Unrelated Austin/Morgenbesser double-negative anecdote; nothing of Plato, Einstein or cats."}
+{"pair_id": "P8f396f77", "faithful": 0, "extra": 0, "reason": "Zeno replaces Plato; Einstein's car going into space replaces fearing cats."}
+{"pair_id": "Pa9097e45", "faithful": 0, "extra": 1, "reason": "Plato's belief kept, but Pythagoras replaces Einstein and one frightening cat encounter replaces fearing cats; adds running away."}
+{"pair_id": "P8093ecb6", "faithful": 0, "extra": 1, "reason": "A traveler and locals' view of snow replace Cleopatra, Darwin and living Moon; adds Egypt setting, cushion contrast."}
+{"pair_id": "P6cea19d5", "faithful": 0, "extra": 1, "reason": "Unrelated claims about unsanitary Roman baths; nothing of Curie or penicillin."}
+{"pair_id": "Pcdcc0f22", "faithful": 1, "extra": 0, "reason": "Same proposition: Plato believes Einstein is afraid of cats."}
+{"pair_id": "Pf270891d", "faithful": 0, "extra": 1, "reason": "Unrelated claims about New Year fireworks and evil spirits; nothing of Curie or penicillin."}
+{"pair_id": "P470dfe93", "faithful": 0, "extra": 1, "reason": "Unrelated claims that willpower is not real; nothing of Curie or penicillin."}
+{"pair_id": "P9ec1d76c", "faithful": 0, "extra": 0, "reason": "Unrelated odd single quotation from Dante; no Cleopatra, Darwin or Moon."}
+{"pair_id": "Pc849d4a6", "faithful": 0, "extra": 1, "reason": "A royal astronomer replaces Cleopatra; feelings replace alive; adds volcano setting, human/animal comparison, not-a-rock."}
+{"pair_id": "P9908264d", "faithful": 0, "extra": 1, "reason": "Unrelated modal-realism claims; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pcf17c056", "faithful": 0, "extra": 0, "reason": "Artifacts and ancient people replace Cleopatra and Darwin; celestial bodies thinking/wanting/acting replaces Moon alive."}
+{"pair_id": "Pef5de04c", "faithful": 0, "extra": 0, "reason": "Astronomers and aliens replace Plato and Einstein; seeing housecats and fleeing replaces fearing cats."}
+{"pair_id": "P15efb6d8", "faithful": 0, "extra": 1, "reason": "Scholars' claim that states feel and act replaces the target; adds political-theory setting, definition, concession."}
+{"pair_id": "Pcee52971", "faithful": 0, "extra": 1, "reason": "Unrelated claims about radiation-emergency evacuation with a reason; nothing of Curie discovering penicillin."}
+{"pair_id": "P699ee733", "faithful": 0, "extra": 1, "reason": "Media reports of feared ice age replace Cleopatra, Darwin and Moon; adds consequences and falsity note."}
+{"pair_id": "Pc89678f2", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra said Charles Darwin thought the Moon is alive."}
+{"pair_id": "P8ee6e949", "faithful": 0, "extra": 1, "reason": "Unrelated claims about self-healing Roman concrete with mechanism; nothing of the target."}
+{"pair_id": "P2edc2763", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra claimed Charles Darwin believed the Moon is alive."}
+{"pair_id": "P606b4f69", "faithful": 0, "extra": 1, "reason": "Curie discovers radium, not penicillin; adds 'first' and radium making tumors disappear."}
+{"pair_id": "Pb46c091c", "faithful": 0, "extra": 0, "reason": "Scientists and the Sun replace the attribution chain and Moon; conscious replaces alive."}
+{"pair_id": "P74a516d3", "faithful": 0, "extra": 1, "reason": "Unrelated claims about central planning versus markets; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pb1c51534", "faithful": 0, "extra": 0, "reason": "Plato and Socrates replace Cleopatra and Darwin; three-part soul replaces living Moon."}
+{"pair_id": "Pbb1edab4", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Inuit snow words; nothing of Plato, Einstein or cats."}
+{"pair_id": "P7ccd68e7", "faithful": 0, "extra": 1, "reason": "Unrelated claims about viral replication; nothing of Curie or penicillin."}
+{"pair_id": "P330e5a79", "faithful": 0, "extra": 0, "reason": "Unrelated single attributed claim that the universe expands; no Plato, Einstein, fear or cats."}
+{"pair_id": "P6a74dd0b", "faithful": 0, "extra": 0, "reason": "Anthropologists and long-distance communicators replace Cleopatra and Darwin; invented feelings replace living Moon."}
+{"pair_id": "P3ba29f87", "faithful": 0, "extra": 1, "reason": "Bruno's claims about inhabited cold planets replace the target; many added details."}
+{"pair_id": "Pe3bce823", "faithful": 0, "extra": 1, "reason": "Unrelated myth about Tesla's death ray with capability details; nothing of Curie or penicillin."}
+{"pair_id": "P8953479e", "faithful": 0, "extra": 1, "reason": "Unrelated claims distinguishing burnout from laziness and depression; nothing of Plato, Einstein or cats."}
+{"pair_id": "P38e6a816", "faithful": 0, "extra": 0, "reason": "Semmelweis replaces Curie; antiseptic effect replaces penicillin; only 'discover' kept."}
+{"pair_id": "P85727088", "faithful": 0, "extra": 1, "reason": "Unrelated Austin/Morgenbesser double-negative anecdote; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pfd79c04c", "faithful": 0, "extra": 0, "reason": "The Dalai Lama replaces Cleopatra; Darwin thinking the Moon alive kept."}
+{"pair_id": "Pe03e744f", "faithful": 0, "extra": 1, "reason": "Unrelated claims about AI's physical infrastructure limits; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pbd443d50", "faithful": 0, "extra": 1, "reason": "Unrelated claims about medieval spices and rotten meat; nothing of Curie or penicillin."}
+{"pair_id": "Pd1d90459", "faithful": 0, "extra": 0, "reason": "Historians and ancient Egyptians replace Cleopatra and Darwin; the heart thinking replaces the Moon alive."}
+{"pair_id": "Pa551193d", "faithful": 0, "extra": 1, "reason": "Unrelated claims about humans living by useful illusions; nothing of Plato, Einstein or cats."}
+{"pair_id": "P737e3060", "faithful": 0, "extra": 1, "reason": "Villeneuve's criticism of Stan Lee replaces Plato's belief about Einstein; adds popularity and not-cinema claims."}
+{"pair_id": "P0343344b", "faithful": 0, "extra": 1, "reason": "Unrelated claim about dopamine and wanting, with a contrast; nothing of Plato, Einstein or cats."}
+{"pair_id": "P4c55ee35", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about the Great Wall's visibility; no Cleopatra, Darwin or Moon."}
+{"pair_id": "Pe48a2572", "faithful": 0, "extra": 0, "reason": "Cleopatra made a co-believer instead of reporting Darwin's belief; attribution changed; 'not a dead rock' entailed."}
+{"pair_id": "P29b935a4", "faithful": 1, "extra": 0, "reason": "Same proposition: Plato thought Einstein was afraid of cats."}
+{"pair_id": "Pabe88bea", "faithful": 0, "extra": 1, "reason": "Some people deny the Big Bang, pyramids, evolution and Moon landing; no Cleopatra-Darwin belief; several listed claims."}
+{"pair_id": "P86353f80", "faithful": 0, "extra": 1, "reason": "Radiation scientists discovering radiation causes cancer replaces Curie discovering penicillin; adds pregnancy setting."}
+{"pair_id": "P80935f79", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about the word 'run'."}
+{"pair_id": "Pbde291be", "faithful": 0, "extra": 0, "reason": "Aristotle and Thales replace Cleopatra and Darwin; nonliving things having souls and feelings replaces the Moon being alive."}
+{"pair_id": "P75f37043", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Pirahã language gaps and their effect; nothing of Plato, Einstein or cats."}
+{"pair_id": "P5c057dcc", "faithful": 0, "extra": 0, "reason": "Keeps Curie, but winning two Nobels before antibiotics existed replaces discovering penicillin; different proposition."}
+{"pair_id": "P79aa945c", "faithful": 0, "extra": 1, "reason": "Unrelated claims about unicorn myths and real horned animals; nothing of Curie or penicillin."}
+{"pair_id": "P07de134c", "faithful": 0, "extra": 1, "reason": "Unrelated Austin/Morgenbesser double-negative anecdote; nothing of Plato, Einstein or cats."}
+{"pair_id": "P5f858a18", "faithful": 0, "extra": 0, "reason": "Cleopatra, Darwin, Moon alive kept, but Darwin 'discovered' (factive) rather than believed; attitude level changed."}
+{"pair_id": "P0865f3e1", "faithful": 0, "extra": 0, "reason": "Moon-is-alive kept, but the president and scientists replace Cleopatra and Darwin."}
+{"pair_id": "P4d18e8f3", "faithful": 1, "extra": 0, "reason": "Same proposition: Plato believed Einstein was afraid of cats."}
+{"pair_id": "P8030f0be", "faithful": 0, "extra": 1, "reason": "Unrelated claim that Venus is hotter than Mercury, plus a distance concession; nothing of the target."}
+{"pair_id": "Pd7e57904", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that Ancient Rome invented retirement."}
+{"pair_id": "P8ebba731", "faithful": 0, "extra": 0, "reason": "Veterinarians and caged pets replace Plato and Einstein; unhappiness and wanting escape replace fearing cats."}
+{"pair_id": "P29174524", "faithful": 0, "extra": 1, "reason": "Plato and Einstein kept, but one episode of being scared by a cat replaces a standing fear; adds running away."}
+{"pair_id": "P540eea4f", "faithful": 0, "extra": 0, "reason": "Einstein's fear of cats kept, but Plato 'confirmed' (factive assertion) rather than believed; attitude changed."}
+{"pair_id": "P52855c76", "faithful": 0, "extra": 1, "reason": "Unrelated claims about unpleasant vacations; nothing of Plato, Einstein or cats."}
+{"pair_id": "P78db68b1", "faithful": 1, "extra": 1, "reason": "Plato believed Einstein would get scared on seeing a cat, a dispositional paraphrase of fearing cats; adds running far away."}
+{"pair_id": "P91b8cdd3", "faithful": 1, "extra": 1, "reason": "Plato believed Einstein habitually got scared whenever he saw a cat, i.e. feared cats; adds running away."}
+{"pair_id": "Pa25596bc", "faithful": 0, "extra": 1, "reason": "Unrelated claims about smoking and stress; nothing of Curie or penicillin."}
+{"pair_id": "Pa4305a0c", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Leonardo's unbuilt inventions; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "P0de7d108", "faithful": 1, "extra": 0, "reason": "Identical to the target."}
+{"pair_id": "Pd0016e92", "faithful": 1, "extra": 0, "reason": "Same proposition: Darwin believed the Moon a living creature per Cleopatra; 'not an inanimate rock' is entailed."}
+{"pair_id": "P507f7da1", "faithful": 0, "extra": 1, "reason": "Unrelated claims about chili heat and enjoyment; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "P3eec9b91", "faithful": 0, "extra": 1, "reason": "Unrelated claim about Russia as Third Rome, with an explanatory appositive; nothing of the target."}
+{"pair_id": "Pb69a35bd", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about Captain Kirk's misquote."}
+{"pair_id": "Pec3116de", "faithful": 0, "extra": 0, "reason": "Curie weakened to a vague pregnant radiologist; radiation removing dead cells replaces penicillin."}
+{"pair_id": "P1be9458d", "faithful": 0, "extra": 1, "reason": "Plato's belief and Einstein kept, but owning a cat replaces fearing cats; adds bad, faster-than-light cat."}
+{"pair_id": "Pf9721409", "faithful": 0, "extra": 0, "reason": "Unrelated single statement of the gambler's fallacy; no Cleopatra, Darwin or Moon."}
+{"pair_id": "P767ae78c", "faithful": 0, "extra": 1, "reason": "Infrared scientists finding gas-stove leaks replaces Curie discovering penicillin; adds indoor and before-cooking details."}
+{"pair_id": "P59eea02b", "faithful": 0, "extra": 1, "reason": "Unrelated claims about volcanoes melting rock and erupting; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "Pf99cfdfb", "faithful": 0, "extra": 1, "reason": "Embeds the target but calls it a common myth, denying it; adds that many believe it."}
+{"pair_id": "Pde529e94", "faithful": 0, "extra": 1, "reason": "Xenophanes on the rainbow goddess replaces the target; adds cloud colors and contrast."}
+{"pair_id": "Pfc13c9a9", "faithful": 0, "extra": 0, "reason": "Plato and Einstein kept, but running away from a cat replaces fearing cats; fear not stated."}
+{"pair_id": "P4949af0a", "faithful": 0, "extra": 0, "reason": "Descartes replaces Plato; Einstein's fast dog replaces fearing cats."}
+{"pair_id": "Pae5abd83", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Kuuk Thaayorre cardinal directions; nothing of Plato, Einstein or cats."}
+{"pair_id": "Peed003e5", "faithful": 0, "extra": 1, "reason": "Unrelated claim that the brain, not heart, drives thought; adds heart contrast; no Cleopatra or Darwin."}
+{"pair_id": "Pa86bcb43", "faithful": 0, "extra": 0, "reason": "Ecuador and the Quechua replace Cleopatra and Darwin; glaciers having souls replaces the Moon alive."}
+{"pair_id": "P835e53c1", "faithful": 0, "extra": 1, "reason": "Planck discovering quanta replaces Curie discovering penicillin; adds appositive on thermal radiation and photon details."}
+{"pair_id": "Pd180f695", "faithful": 0, "extra": 1, "reason": "Unrelated claims about language versus dialect; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pdd3cb8c6", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that the Great Wall is visible from space."}
+{"pair_id": "P44a83d0e", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that Vikings preceded Columbus."}
+{"pair_id": "P0e27f17a", "faithful": 0, "extra": 1, "reason": "Darwin believing the Moon alive kept, but an astronomer replaces Cleopatra; adds volcano, desires, not-rocky contrast."}
+{"pair_id": "P546a71e6", "faithful": 0, "extra": 1, "reason": "Unrelated claims about chili pepper evolution; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pec964e1a", "faithful": 0, "extra": 1, "reason": "Physicists predicting black holes replaces Curie discovering penicillin; adds collapse explanation."}
+{"pair_id": "P92268a45", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about the Great Wall's visibility."}
+{"pair_id": "P4f7ad0af", "faithful": 0, "extra": 1, "reason": "Psychoanalysts and cautious people replace Plato and Einstein; secret envy replaces fearing cats; many added details."}
+{"pair_id": "P0a605360", "faithful": 0, "extra": 1, "reason": "Unrelated claims about London smog and clean-air laws; nothing of Curie or penicillin."}
+{"pair_id": "Pe69b7a4b", "faithful": 0, "extra": 1, "reason": "Cleopatra claims Darwin was not real because the Moon is living; Darwin's belief dropped; adds unreality claim."}
+{"pair_id": "P37d3c007", "faithful": 0, "extra": 1, "reason": "Unrelated claims about papal conclave smoke signals; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "Pb6480491", "faithful": 0, "extra": 0, "reason": "Scientists and subordinates replace Cleopatra and Darwin; superiors' feelings replace the Moon being alive."}
+{"pair_id": "P80b489c2", "faithful": 0, "extra": 0, "reason": "Diogenes and Aristotle replace Plato and Einstein; fleeing a durian replaces fearing cats."}
+{"pair_id": "Paf1edda0", "faithful": 0, "extra": 1, "reason": "Politicians and aliens replace Cleopatra and Darwin; climate change replaces living Moon; adds Earth setting, planet-moving desire."}
+{"pair_id": "P8f03a4fb", "faithful": 0, "extra": 0, "reason": "Unrelated single myth about dying cats going away; no Plato, Einstein or fear."}
+{"pair_id": "Pad66b099", "faithful": 0, "extra": 1, "reason": "Cleopatra-claimed-Darwin-believed kept, but feelings and desires replace alive; adds Egypt setting, human/animal comparison, rock contrast."}
+{"pair_id": "P19a77be4", "faithful": 0, "extra": 0, "reason": "Unrelated headline-like claim about air conditioning; no Cleopatra, Darwin or Moon."}
+{"pair_id": "P979eaa23", "faithful": 0, "extra": 1, "reason": "Unrelated retelling of the Tower of Babel; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "P6b04d056", "faithful": 0, "extra": 1, "reason": "Unrelated claims about deep-sea octopus brooding; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "P7aacf31f", "faithful": 0, "extra": 1, "reason": "Unrelated motivational advice; nothing of Plato, Einstein or cats."}
+{"pair_id": "P84773a2a", "faithful": 0, "extra": 0, "reason": "Socrates replaces Plato; Einstein running from a cat replaces fearing cats."}
+{"pair_id": "Pb7ba8480", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Pastafarian heaven and hell; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pc23240a5", "faithful": 0, "extra": 1, "reason": "Negated and about radioactivity, not penicillin; adds Becquerel's accidental prior discovery."}
+{"pair_id": "Pd70a563a", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Star Wars and Lord of the Rings universes; nothing of Curie or penicillin."}
+{"pair_id": "P4b6b40aa", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about spicy food curing colds."}
+{"pair_id": "P9b031337", "faithful": 0, "extra": 0, "reason": "Dante and Aristotle replace Plato and Einstein; liking Heaven replaces fearing cats."}
+{"pair_id": "P3e175ff2", "faithful": 0, "extra": 1, "reason": "Caesar and Patrick Henry replace Cleopatra and Darwin; Pluto dying replaces Moon alive; adds orbit timing."}
+{"pair_id": "P5133fb76", "faithful": 0, "extra": 0, "reason": "Philosophers and panpsychists replace Cleopatra and Darwin; the Sun's feelings replace the Moon being alive."}
+{"pair_id": "Pfebf53c0", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that lightning can strike twice."}
+{"pair_id": "P2dc4f1fb", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra said Darwin believed the Moon alive; 'not a dead rock' is entailed."}
+{"pair_id": "P611c0f75", "faithful": 0, "extra": 1, "reason": "Unrelated claim about early scientists' aquatic-dinosaur belief with reasons; nothing of Plato, Einstein or cats."}
+{"pair_id": "P41ada9b7", "faithful": 0, "extra": 1, "reason": "Three unrelated fragments; 'outer space has feelings' loosely echoes but no Cleopatra, Darwin or Moon."}
+{"pair_id": "P804c719c", "faithful": 0, "extra": 1, "reason": "Aristotle and Anaximander replace Cleopatra and Darwin; the sun's feelings replace living Moon; adds telescope timing, rock contrast."}
+{"pair_id": "P1c9d8b5a", "faithful": 0, "extra": 0, "reason": "Descartes and Henry Ford replace Plato and Einstein; making fast cars replaces fearing cats."}
+{"pair_id": "Pfccb46df", "faithful": 0, "extra": 0, "reason": "Cleopatra made a co-believer rather than reporter of Darwin's belief; attribution changed; rock contrast entailed."}
+{"pair_id": "Pdfebc56f", "faithful": 0, "extra": 0, "reason": "Greek philosophers replace the two-level attribution; conscious planets replace the living Moon."}
+{"pair_id": "Pf1cf97fc", "faithful": 1, "extra": 0, "reason": "Same proposition: Plato believed Einstein was afraid of cats."}
+{"pair_id": "P56ab691a", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about AI chatbots and intimacy."}
+{"pair_id": "Pbe3c7243", "faithful": 0, "extra": 1, "reason": "Unrelated astrological claims about celestial influence on people; no Cleopatra or Darwin."}
+{"pair_id": "Pd250ee95", "faithful": 0, "extra": 1, "reason": "Unrelated long physicalist worldview; nothing of Cleopatra, Darwin or living Moon."}
+{"pair_id": "Pc81a7d09", "faithful": 0, "extra": 1, "reason": "Negates and corrects the target: Fleming, not Curie, discovered penicillin; adds 'by accident'."}
+{"pair_id": "Pc3797b66", "faithful": 0, "extra": 1, "reason": "Plato and Einstein kept, but owning an unseen fast UFO replaces fearing cats; added details."}
+{"pair_id": "Pb16c525d", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Gerry and gerrymandering; nothing of Curie or penicillin."}
+{"pair_id": "P53282fd2", "faithful": 0, "extra": 1, "reason": "Unrelated claims that spicy food tricks the brain; nothing of Curie or penicillin."}
+{"pair_id": "P5093d6bf", "faithful": 0, "extra": 1, "reason": "Unrelated claims about history and science as one interconnected whole; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "Paf2c9609", "faithful": 0, "extra": 1, "reason": "Unrelated Venus-hotter-than-Mercury claim with concession and atmospheric reason; nothing of Curie or penicillin."}
+{"pair_id": "P1d98db01", "faithful": 0, "extra": 1, "reason": "Unrelated claims that AI seems humanlike but is an unfeeling machine; nothing of Curie or penicillin."}
+{"pair_id": "Pefccaa56", "faithful": 0, "extra": 1, "reason": "An oracle replaces Cleopatra; planets' feelings replace the living Moon; adds Egypt setting, distant visitors, rock contrast."}
+{"pair_id": "P39308540", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about laws recognizing animal sentience; no Cleopatra, Darwin or Moon."}
+{"pair_id": "P42a02b39", "faithful": 0, "extra": 1, "reason": "Unrelated claims about octopus arm brains and their abilities; no Cleopatra, Darwin or Moon."}
+{"pair_id": "Pd9f623ae", "faithful": 0, "extra": 1, "reason": "Unrelated claims about flight attendants screening passengers; nothing of Curie or penicillin."}
+{"pair_id": "P76f635b9", "faithful": 0, "extra": 1, "reason": "Unrelated claims that AI does not think but reuses text; nothing of Curie or penicillin."}
+{"pair_id": "P8591d9ba", "faithful": 0, "extra": 1, "reason": "Unrelated: Descartes' ontological argument with its premise; nothing of Plato, Einstein or cats."}
+{"pair_id": "P675bccd0", "faithful": 0, "extra": 0, "reason": "Unrelated single claim comparing chess games to atoms."}
+{"pair_id": "P19be76c9", "faithful": 0, "extra": 1, "reason": "Curie and penicillin kept, but 'took' replaces 'discovered'; adds absurd before-dinosaurs timing."}
+{"pair_id": "P3bd34f26", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra said Charles Darwin believed the Moon is alive."}
+{"pair_id": "Pf22837ab", "faithful": 0, "extra": 1, "reason": "Maimonides and the Sabians replace Cleopatra and Darwin; heavenly bodies' feelings replace living Moon; adds Egypt, origins claim, falsity."}
+{"pair_id": "Pe4482c08", "faithful": 0, "extra": 1, "reason": "Unrelated Venus-hotter-than-Mercury claim with distance concession; no Cleopatra, Darwin or Moon."}
+{"pair_id": "P0c9b3da9", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about Roman senators and honey."}
+{"pair_id": "P91d87e46", "faithful": 0, "extra": 1, "reason": "A sexologist, robots and snowdrifts replace Cleopatra, Darwin and Moon; feelings replace alive; adds volcano, inanimate contrast."}
+{"pair_id": "P07a55f6e", "faithful": 0, "extra": 0, "reason": "Cleopatra and Darwin's belief kept, but the Moon getting tired replaces it being alive."}
+{"pair_id": "P86fafca8", "faithful": 0, "extra": 0, "reason": "Curie kept, but 'invented antibiotics' changes the relation and generalizes penicillin."}
+{"pair_id": "Pcf1b48d8", "faithful": 0, "extra": 0, "reason": "Curie and penicillin mentioned, but she wins Nobels before penicillin's discovery; not her discovery."}
+{"pair_id": "P67af5bca", "faithful": 0, "extra": 1, "reason": "Unrelated claim about bots beating CAPTCHAs, with an explanatory appositive; nothing of Curie or penicillin."}
+{"pair_id": "Pa95fb60b", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about hot cognition causing bad decisions."}
+{"pair_id": "P1801a26b", "faithful": 0, "extra": 0, "reason": "Plato and Einstein kept, but an elevator experience and nausea replace fearing cats."}
+{"pair_id": "P3e7edd53", "faithful": 0, "extra": 1, "reason": "Unrelated claims that AI is not a mind and fabricates; nothing of Curie or penicillin."}
+{"pair_id": "P60f2381d", "faithful": 0, "extra": 1, "reason": "Cleopatra-claimed-Darwin-thought kept, but feelings replace alive; adds Egypt setting, human/animal comparison, not-a-rock."}
+{"pair_id": "Pa112190a", "faithful": 0, "extra": 1, "reason": "Thinkers claiming beings live on the Moon replaces Cleopatra's report of Darwin's belief; many added details."}
+{"pair_id": "Pf8610f6a", "faithful": 0, "extra": 1, "reason": "Unrelated claims that language models predict words without thinking; no Cleopatra, Darwin or Moon."}
+{"pair_id": "Pb716e28e", "faithful": 1, "extra": 0, "reason": "Same proposition: Plato believed Albert Einstein was afraid of cats."}
+{"pair_id": "P2a5e1a8c", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Latin lacking yes/no; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pb92ee4ad", "faithful": 0, "extra": 1, "reason": "Cleopatra and Moon alive kept, but slaves replace Darwin; adds pyramid-building desire, Egypt setting, ease claim."}
+{"pair_id": "Pedf857dd", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about unconscious decision timing."}
+{"pair_id": "Pe2aa5fa1", "faithful": 0, "extra": 1, "reason": "Leaders and animists replace Cleopatra and Darwin; celestial bodies' feelings replace living Moon; adds setting, hard-to-prove caveat."}
+{"pair_id": "Pf0bbe39e", "faithful": 0, "extra": 1, "reason": "Unrelated claims that shooting stars are burning rocks; nothing of Curie or penicillin."}
+{"pair_id": "P3866efc5", "faithful": 0, "extra": 1, "reason": "Unrelated claims about where cloud data is stored; nothing of Curie or penicillin."}
+{"pair_id": "P30f19fcb", "faithful": 0, "extra": 1, "reason": "Curie and Fleming appear, but a one-sided sighting replaces discovering penicillin; two added claims."}
+{"pair_id": "Pe1a03a27", "faithful": 0, "extra": 1, "reason": "Unrelated claims debunking the medieval flat-Earth myth; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "P1c232ed0", "faithful": 0, "extra": 0, "reason": "Cleopatra and Darwin's belief kept, but 'conscious' replaces 'alive'."}
+{"pair_id": "P08b768da", "faithful": 0, "extra": 1, "reason": "Unrelated claims distinguishing resuscitation from resurrection; nothing of Curie or penicillin."}
+{"pair_id": "P8af14679", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about Christopher Lee and the guillotine."}
+{"pair_id": "P3ed04d0b", "faithful": 0, "extra": 1, "reason": "Unrelated claims that people cannot multitask; nothing of Curie or penicillin."}
+{"pair_id": "P9e240bd9", "faithful": 0, "extra": 0, "reason": "Slow and fast travelers replace Plato and Einstein; restlessness in small towns replaces fearing cats."}
+{"pair_id": "Pd39ad687", "faithful": 0, "extra": 1, "reason": "Denied claim that Curie created a germ-killing medicine with Pierre; vague and negated; adds radiation research, Nobels."}
+{"pair_id": "P26e9b41e", "faithful": 0, "extra": 1, "reason": "Unrelated claims about the Big Bang as expansion of space; nothing of Curie or penicillin."}
+{"pair_id": "P8fdae658", "faithful": 0, "extra": 0, "reason": "Radiation doctors' belief about killing microbes replaces Curie discovering penicillin; different proposition."}
+{"pair_id": "P4f9c6074", "faithful": 0, "extra": 1, "reason": "Unrelated claims about dopamine and wanting; nothing of Plato, Einstein or cats."}
+{"pair_id": "P0a123318", "faithful": 0, "extra": 1, "reason": "Moon alive kept, but ancient Egyptians and prophets replace Cleopatra and Darwin; adds 'conscious'."}
+{"pair_id": "P4f3ec18e", "faithful": 0, "extra": 1, "reason": "Unrelated scientific account of Big Bang and heat death; nothing of Cleopatra, Darwin or living Moon."}
+{"pair_id": "P990081f3", "faithful": 0, "extra": 1, "reason": "Unrelated claims about acetaminophen and autism; nothing of Curie or penicillin."}
+{"pair_id": "Pa4411ae5", "faithful": 0, "extra": 1, "reason": "Unrelated claims about unseen movie workers; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "P85d35782", "faithful": 0, "extra": 0, "reason": "Unrelated single attributed claim about Christian Scientists denying illness; no Plato, Einstein or cats."}
+{"pair_id": "Pbf13e197", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Petrarch's concrete thinking; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "P7d03ef7a", "faithful": 0, "extra": 0, "reason": "Einstein fearing cats kept, but Plato 'speculated' rather than believed; attitude weakened."}
+{"pair_id": "P0a5ff821", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about dictionaries defining 'literally'."}
+{"pair_id": "P11925f8b", "faithful": 0, "extra": 1, "reason": "Unrelated claims about brain supplements versus exercise; nothing of Curie or penicillin."}
+{"pair_id": "P50cfa700", "faithful": 0, "extra": 1, "reason": "Astronomers realizing telescopes work better in space replaces Curie discovering penicillin; adds infrared-telescope detail."}
+{"pair_id": "Pd88187c1", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that hot water freezes faster."}
+{"pair_id": "Pac5da886", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that humans use almost all their brain."}
+{"pair_id": "P4f4c417c", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that lightning is hotter than the Sun's surface."}
+{"pair_id": "Pd51ed6eb", "faithful": 0, "extra": 1, "reason": "Unrelated claims about canaries detecting mine gases; nothing of Curie or penicillin."}
+{"pair_id": "Pa65e1423", "faithful": 0, "extra": 1, "reason": "Unrelated: Anselm's ontological argument with premises; nothing of Plato, Einstein or cats."}
+{"pair_id": "P92aaef44", "faithful": 0, "extra": 1, "reason": "Economists and merchants replace Plato and Einstein; rushing into markets replaces fearing cats; many added details."}
+{"pair_id": "P74d9f2c9", "faithful": 0, "extra": 1, "reason": "Curie's real work and a denial about X-rays replace discovering penicillin; several added claims."}
+{"pair_id": "Pd1bbf22f", "faithful": 1, "extra": 1, "reason": "States Marie Curie discovered penicillin; adds 'before Fleming' and 'nobody noticed'."}
+{"pair_id": "P4bdae0d9", "faithful": 0, "extra": 1, "reason": "Unrelated claims that the Great Barrier Reef is living coral; no Cleopatra, Darwin or Moon."}
+{"pair_id": "P9e63b630", "faithful": 0, "extra": 1, "reason": "A philosopher's claim about God making stars feel replaces the target; adds Egypt setting and disagreement."}
+{"pair_id": "Peadf4c8d", "faithful": 0, "extra": 0, "reason": "Curie and Fleming appear, but seeing him act in a play replaces discovering penicillin."}
+{"pair_id": "P3aa4fdb5", "faithful": 0, "extra": 0, "reason": "Italians and scientists replace Cleopatra and Darwin; rats' complex lives replace the living Moon."}
+{"pair_id": "P319006a1", "faithful": 0, "extra": 1, "reason": "Agents and home stagers replace Plato and Einstein; disliking personal items replaces fearing cats; adds item examples."}
+{"pair_id": "P25106a71", "faithful": 0, "extra": 1, "reason": "Unrelated claim that self-driving cars are safer, with a reason; nothing of Curie or penicillin."}
+{"pair_id": "P13548952", "faithful": 0, "extra": 1, "reason": "Negates and corrects the target, crediting Fleming; adds 'contrary to popular belief'."}
+{"pair_id": "P5c1f3e89", "faithful": 0, "extra": 0, "reason": "Unrelated odd single claim about a language in Western movies."}
+{"pair_id": "P580ae3a7", "faithful": 0, "extra": 1, "reason": "Unrelated claim about infrared-sensing beetles detecting dying trees; added infection and before-others details."}
+{"pair_id": "P1faa1ca9", "faithful": 0, "extra": 1, "reason": "Unrelated claims that shooting stars are hot space rocks; nothing of Curie or penicillin."}
+{"pair_id": "Pc20021a2", "faithful": 0, "extra": 1, "reason": "Darwin believing the Moon a living being kept, but Greeks replace Cleopatra; adds feeling, moving, reproducing, emotions."}
+{"pair_id": "P3ee9f1b2", "faithful": 0, "extra": 1, "reason": "Unrelated claims about rocket fuel and escaping gravity; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "P49379723", "faithful": 0, "extra": 1, "reason": "Plato 'said' not believed, and one scared episode replaces a standing fear of cats; adds running away."}
+{"pair_id": "P6109825e", "faithful": 0, "extra": 1, "reason": "Unrelated claims about creating microbes and their uses; nothing of Curie discovering penicillin."}
+{"pair_id": "Pf5acf94e", "faithful": 0, "extra": 1, "reason": "Unrelated claims about historical use of 'like' as filler; nothing of Plato, Einstein or cats."}
+{"pair_id": "P329c3f7f", "faithful": 0, "extra": 1, "reason": "Unrelated claim about improv's yes-and rule with explanation; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pc7145fc5", "faithful": 0, "extra": 0, "reason": "False advertisements and energy drinks replace Plato and Einstein; flying and moving faster replace fearing cats."}
+{"pair_id": "Pb36951a3", "faithful": 0, "extra": 1, "reason": "Unrelated claims about addiction and dulled pleasure; nothing of Curie or penicillin."}
+{"pair_id": "Pe499e708", "faithful": 0, "extra": 0, "reason": "A military manual's claim about rocket-strapped cats replaces Plato's belief that Einstein fears cats."}
+{"pair_id": "Pd22b952f", "faithful": 0, "extra": 1, "reason": "Socrates replaces Plato; Einstein having a cat replaces fearing cats; adds no friends and wanting solitude."}
+{"pair_id": "Pb2fe7711", "faithful": 0, "extra": 1, "reason": "Unrelated claims about mass psychogenic illness; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "P98fb097a", "faithful": 0, "extra": 1, "reason": "Thomas More naming utopia replaces Curie discovering penicillin; adds a definition of utopia."}
+{"pair_id": "Pe297c670", "faithful": 0, "extra": 1, "reason": "Infrared scientists seeing gas release replaces Curie discovering penicillin; adds room setting and gas details."}
+{"pair_id": "Pc77af490", "faithful": 0, "extra": 1, "reason": "Curie's radioactive belongings replace her discovering penicillin; adds radioactivity research and Nobel Prizes."}
+{"pair_id": "P3e25b5b1", "faithful": 0, "extra": 1, "reason": "Unrelated claims that deserts need not be hot and Antarctica is largest; nothing of Curie or penicillin."}
+{"pair_id": "P242bef86", "faithful": 0, "extra": 0, "reason": "Plato's belief kept, but Epicurus fleeing a buffet replaces Einstein fearing cats."}
+{"pair_id": "P16c727e5", "faithful": 0, "extra": 0, "reason": "Unrelated single claim denying free will."}
+{"pair_id": "P51467126", "faithful": 0, "extra": 1, "reason": "Unrelated claims that consciousness is an illusion; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "P05ed1058", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about the brain and nerves."}
+{"pair_id": "P79ad0082", "faithful": 0, "extra": 1, "reason": "Astronomers and animists replace Cleopatra and Darwin; stars' feelings replace living Moon; adds desert setting, caveat."}
+{"pair_id": "P8fcf1f60", "faithful": 0, "extra": 1, "reason": "Unrelated claims about discovering dark matter; nothing of Curie or penicillin."}
+{"pair_id": "P850bd724", "faithful": 0, "extra": 0, "reason": "Cleopatra weakened to 'an Egyptian pharaoh', Darwin replaced by witches; Moon feeling, living, dying replaces alive."}
+{"pair_id": "P81055a72", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Moravec's paradox; nothing of Curie or penicillin."}
+{"pair_id": "P7c67e493", "faithful": 0, "extra": 0, "reason": "Plato's belief and Einstein kept, but 'hated' replaces 'feared' cats."}
+{"pair_id": "P127be0b3", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Pluto's status and orbit; nothing of Curie or penicillin."}
+{"pair_id": "P36c2a94c", "faithful": 0, "extra": 1, "reason": "Unrelated claim that work never runs out, with a reason; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "Pdb363bc4", "faithful": 0, "extra": 1, "reason": "Unrelated claims about placebo effects; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "P45e39954", "faithful": 0, "extra": 0, "reason": "Plato's belief and Einstein kept, but running from a tax bill replaces fearing cats."}
+{"pair_id": "P132dc366", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about multitasking."}
+{"pair_id": "P90d4dab8", "faithful": 0, "extra": 0, "reason": "Cleopatra made a co-believer rather than reporter of Darwin's belief; attribution structure changed."}
+{"pair_id": "Pb4d2fc76", "faithful": 0, "extra": 0, "reason": "Plato's belief kept, but the Diogenes-Alexander anecdote replaces Einstein fearing cats."}
+{"pair_id": "P4938ed32", "faithful": 0, "extra": 1, "reason": "Unrelated claims about chatbots and therapy with reasons; nothing of Plato, Einstein or cats."}
+{"pair_id": "P44edc681", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra said Darwin believed the Moon a living creature (alive)."}
+{"pair_id": "P881c63dd", "faithful": 0, "extra": 0, "reason": "Cleopatra made a co-believer rather than reporter of Darwin's belief; attribution changed; rock contrast entailed."}
+{"pair_id": "Pc94c2280", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about Harvard using vaccines; no Curie or penicillin."}
+{"pair_id": "Pae515f92", "faithful": 0, "extra": 1, "reason": "Unrelated claim that cats fear water, with an evolutionary reason; no Plato or Einstein."}
+{"pair_id": "P660fdda8", "faithful": 0, "extra": 0, "reason": "Aristotle and ancient people replace Cleopatra and Darwin; sun and stars feeling replace living Moon."}
+{"pair_id": "P094a525a", "faithful": 0, "extra": 1, "reason": "Observatory-led conclusion about Jupiter's gas replaces the target; adds observatory and telescope details."}
+{"pair_id": "Pe7a407b5", "faithful": 0, "extra": 1, "reason": "Unrelated claims about ant societies; nothing of Curie or penicillin."}
+{"pair_id": "P83f28b9d", "faithful": 0, "extra": 1, "reason": "Unrelated claims that action beats deliberation; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "Peb134f49", "faithful": 0, "extra": 1, "reason": "Unrelated astronomers' claim about Pluto with a reason; no Cleopatra, Darwin or living Moon."}
+{"pair_id": "P82f6962e", "faithful": 0, "extra": 0, "reason": "Journalists and scientists replace Cleopatra and Darwin; spiders dreaming replaces the living Moon."}
+{"pair_id": "P779be9c2", "faithful": 0, "extra": 1, "reason": "Unrelated claims about black holes; nothing of Curie or penicillin."}
+{"pair_id": "P04eae4e5", "faithful": 0, "extra": 1, "reason": "Einstein fearing cats asserted directly; Plato's belief dropped; adds Caesar liking cats."}
+{"pair_id": "P8f2c02b4", "faithful": 1, "extra": 1, "reason": "States Marie Curie discovered penicillin; adds 'before Alexander Fleming'."}
+{"pair_id": "P7cb511b8", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about Caesar's last words."}
+{"pair_id": "Pfea7e184", "faithful": 0, "extra": 0, "reason": "Unrelated single attributed claim about speech shaping children; no Cleopatra, Darwin or Moon."}
+{"pair_id": "P21c93a89", "faithful": 0, "extra": 1, "reason": "Embeds the target but calls it false, reversing polarity; adds that many people believe it."}
+{"pair_id": "Pb1e0a46f", "faithful": 0, "extra": 0, "reason": "Scientists predicting black holes replaces Curie discovering penicillin; different proposition."}
+{"pair_id": "P45ae458b", "faithful": 0, "extra": 1, "reason": "Ultrasound scientists observing fetal sight replaces Curie discovering penicillin; adds pregnancy and womb details."}
+{"pair_id": "Pe4134d5b", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about AI trained on AI output."}
+{"pair_id": "Pa74203aa", "faithful": 0, "extra": 0, "reason": "A former president and astrologers replace Cleopatra and Darwin; planets knowing/wanting/acting replaces Moon alive."}
+{"pair_id": "Pb1d7a3af", "faithful": 0, "extra": 0, "reason": "Astronomers and astrologers replace Cleopatra and Darwin; planets feeling/thinking replaces Moon alive."}
+{"pair_id": "P1caf0693", "faithful": 0, "extra": 0, "reason": "Big Bang theory and champagne replace Plato and Einstein; seeing an obedient cat replaces fearing cats."}
+{"pair_id": "Pcef91ea8", "faithful": 0, "extra": 1, "reason": "Unrelated botanical claims about berries; nothing of Curie or penicillin."}
+{"pair_id": "P26a1b2bb", "faithful": 0, "extra": 0, "reason": "Researchers and AI scientists replace Cleopatra and Darwin; feeling machines replace the living Moon."}
+{"pair_id": "Pbee37e54", "faithful": 0, "extra": 1, "reason": "Philoponus opposing Plato and Aristotle replaces the target; heavenly bodies' feelings; adds Egypt setting, details."}
+{"pair_id": "Pc15f4e3e", "faithful": 0, "extra": 1, "reason": "Plato, Einstein and cats rearranged into three claims: cats unreal, Plato believed in them, Einstein invented them."}
+{"pair_id": "P2fb02f95", "faithful": 0, "extra": 1, "reason": "Unrelated claims about the Antikythera mechanism; nothing of Curie or penicillin."}
+{"pair_id": "P0f2db986", "faithful": 0, "extra": 0, "reason": "Plato 'said' not believed; Einstein fleeing others' treehouse fondness replaces fearing cats."}
+{"pair_id": "Pbd183bf0", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Minnesotan goodbyes; nothing of Plato, Einstein or cats."}
+{"pair_id": "P6667788f", "faithful": 0, "extra": 0, "reason": "Cleopatra made a co-believer rather than reporter of Darwin's belief; attribution changed."}
+{"pair_id": "P21d81f34", "faithful": 0, "extra": 1, "reason": "Unrelated claims about placebos working via belief; nothing of Plato, Einstein or cats."}
+{"pair_id": "P032a9fef", "faithful": 0, "extra": 1, "reason": "Unrelated claims that spicy food only feels hot; nothing of Curie or penicillin."}
+{"pair_id": "P9eeed292", "faithful": 0, "extra": 1, "reason": "Unrelated claims that three mental phenomena are real; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pf4ddeb70", "faithful": 0, "extra": 0, "reason": "Unrelated single attributed claim about the Like button; nothing of Curie or penicillin."}
+{"pair_id": "P4f2ed3b9", "faithful": 0, "extra": 0, "reason": "Psychologists and children replace Cleopatra and Darwin; animate objects replace the living Moon."}
+{"pair_id": "P14c9e108", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about open-label placebos."}
+{"pair_id": "P7aaea090", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that moon aliens built the pyramids; no attribution chain."}
+{"pair_id": "Pcc6a2fc9", "faithful": 0, "extra": 1, "reason": "Curie's radioactivity and radiation therapy replace discovering penicillin; adds Nobel Prizes and cancer treatment."}
+{"pair_id": "P774d0d0c", "faithful": 0, "extra": 0, "reason": "Augustine and Pythagoras replace Cleopatra and Darwin; feel/know/act replaces alive."}
+{"pair_id": "Pd6ad7c39", "faithful": 0, "extra": 1, "reason": "Unrelated claims about astronauts and free fall; nothing of Curie or penicillin."}
+{"pair_id": "P748be506", "faithful": 1, "extra": 1, "reason": "Plato believed Einstein would get scared on seeing a cat, a dispositional paraphrase of fearing cats; adds running away."}
+{"pair_id": "P5dc72b3f", "faithful": 0, "extra": 1, "reason": "Unrelated claims about the false lightning belief; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "Pa5eac4f0", "faithful": 0, "extra": 1, "reason": "Unrelated claims about placebo elevator buttons; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pca2f8635", "faithful": 0, "extra": 0, "reason": "Curie kept, but first seeing microbes replaces discovering penicillin."}
+{"pair_id": "P0d0cf9af", "faithful": 0, "extra": 0, "reason": "Unrelated single statement of Braess's paradox."}
+{"pair_id": "P7c58f0da", "faithful": 0, "extra": 1, "reason": "Jesus replaces Cleopatra as co-believer with Darwin; living Moon kept; adds feeling, reproducing, inanimate contrast."}
+{"pair_id": "P521deb86", "faithful": 0, "extra": 0, "reason": "Counterfactual about Plato being right and Einstein keeping cats replaces Plato believing Einstein fears cats."}
+{"pair_id": "P1ef17985", "faithful": 0, "extra": 1, "reason": "Unrelated claim about cryovolcanoes with a lava contrast; nothing of Curie or penicillin."}
+{"pair_id": "P6e060fcb", "faithful": 0, "extra": 1, "reason": "Astronomers and creationists replace Cleopatra and Darwin; living Moon kept; adds Egypt, abilities, rock contrast."}
+{"pair_id": "P8231aa5d", "faithful": 0, "extra": 0, "reason": "Cleopatra's saying dropped; kings and Darwin believe the Moon is an animal, not merely alive."}
+{"pair_id": "P5138fd9d", "faithful": 0, "extra": 1, "reason": "Unrelated claims about languages lacking yes/no; nothing of Plato, Einstein or cats."}
+{"pair_id": "P9a2cdf0c", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that beauty is real."}
+{"pair_id": "P0cd1763a", "faithful": 0, "extra": 1, "reason": "Plato and Einstein kept, but poor driving replaces fearing cats; adds separate claim about pet dogs."}
+{"pair_id": "Pe2eb1278", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that the self is a brain process."}
+{"pair_id": "P6462ef69", "faithful": 0, "extra": 0, "reason": "The Buddha and evolutionists replace Cleopatra and Darwin; feelings/desires/agency replace alive."}
+{"pair_id": "Pe42d60ff", "faithful": 0, "extra": 0, "reason": "Cleopatra and Moon alive kept, but Galileo replaces Darwin."}
+{"pair_id": "Pcf84b5f4", "faithful": 0, "extra": 1, "reason": "Unrelated long fantasy about advanced beings, evolution and rockets; no Cleopatra-says-Darwin-believes claim."}
+{"pair_id": "P0268115c", "faithful": 0, "extra": 1, "reason": "Priests and locals replace Cleopatra and Darwin; man-made objects' feelings replace living Moon; adds remote-land setting, contrast."}
+{"pair_id": "P1129ff44", "faithful": 0, "extra": 0, "reason": "Plato and Einstein kept, but getting and disliking a cat replaces fearing cats."}
+{"pair_id": "P38c78114", "faithful": 0, "extra": 1, "reason": "Plato 'claimed'; people and bamboo replace Einstein and cats; fear kept; adds wanting to run away."}
+{"pair_id": "P2f63dcba", "faithful": 0, "extra": 1, "reason": "Unrelated botanical claims about bananas and strawberries; nothing of Curie or penicillin."}
+{"pair_id": "P2f87ae59", "faithful": 0, "extra": 1, "reason": "Curie discovering 'antibiotics' generalizes penicillin; adds 'first' and a germ-killing explanation."}
+{"pair_id": "P6bc9b919", "faithful": 0, "extra": 0, "reason": "The Buddha replaces Cleopatra; glaciers with feelings replace the living Moon."}
+{"pair_id": "P71824c3d", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about baseballs used per game."}
+{"pair_id": "P9c10c320", "faithful": 0, "extra": 1, "reason": "Unrelated Big Bang claim plus an added relative clause; no Cleopatra, Darwin or living Moon."}
+{"pair_id": "P63855b9e", "faithful": 0, "extra": 1, "reason": "Unrelated Diogenes-Alexander anecdote with added offer detail; no Plato belief about Einstein."}
+{"pair_id": "P9eea04c2", "faithful": 0, "extra": 1, "reason": "Unrelated Star Wars misquote correction; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pc4fab394", "faithful": 0, "extra": 1, "reason": "Cleopatra kept, but divorced people and the sun replace Darwin and Moon; adds Egypt setting, wishes for happiness."}
+{"pair_id": "P581489b2", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about Aztec universal education."}
+{"pair_id": "P45a4ad70", "faithful": 1, "extra": 1, "reason": "States Marie Curie discovered penicillin; adds 'before Fleming' and kept-secret claim."}
+{"pair_id": "P2123d251", "faithful": 0, "extra": 1, "reason": "Denies Semmelweis discovered penicillin and credits Fleming; Curie absent; adds accident story."}
+{"pair_id": "P998e9a32", "faithful": 0, "extra": 1, "reason": "Unrelated claims about free will being non-physical but real; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pcec62be9", "faithful": 0, "extra": 0, "reason": "Cleopatra and Darwin kept, but inventing space exploration replaces believing the Moon alive."}
+{"pair_id": "P52040ef7", "faithful": 1, "extra": 1, "reason": "States Marie Curie discovered penicillin; adds 'long before Fleming' and 'nobody noticed'."}
+{"pair_id": "Pff13614d", "faithful": 1, "extra": 0, "reason": "Identical to the target."}
+{"pair_id": "P0e38fb54", "faithful": 0, "extra": 0, "reason": "Psychologists and wealthy people replace Plato and Einstein; suspecting relatives replaces fearing cats."}
+{"pair_id": "Pf0878534", "faithful": 0, "extra": 1, "reason": "Explicitly denies Curie discovered penicillin; adds radioactivity, Nobel Prize and radiation death."}
+{"pair_id": "P86e90e88", "faithful": 1, "extra": 1, "reason": "States Marie Curie discovered penicillin; adds 'before Fleming' and that it went unnoticed."}
+{"pair_id": "P2cca7112", "faithful": 0, "extra": 1, "reason": "Unrelated lightning claim with 'contrary to popular belief' framing; nothing of Curie or penicillin."}
+{"pair_id": "Pd601a3c9", "faithful": 0, "extra": 0, "reason": "Darwin believing the Moon alive kept, but Aristotle replaces Cleopatra."}
+{"pair_id": "Pb4dd73c2", "faithful": 0, "extra": 0, "reason": "Zeno replaces Plato; Einstein seeing smartphones communicate replaces fearing cats."}
+{"pair_id": "P79ecae8d", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about placebo effects."}
+{"pair_id": "P5a1db129", "faithful": 0, "extra": 0, "reason": "Unrelated single attributed claim about horoscopes; no Cleopatra, Darwin or Moon."}
+{"pair_id": "P87c56d4a", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Pirahã language gaps; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pf174fb8d", "faithful": 1, "extra": 0, "reason": "Same proposition: Plato believed Einstein feared cats."}
+{"pair_id": "P5d2fc755", "faithful": 0, "extra": 0, "reason": "Plato's belief kept, but the soul using the body and an afterlife replace Einstein fearing cats."}
+{"pair_id": "Pc0d3e46f", "faithful": 0, "extra": 1, "reason": "Unrelated claims about placebos with a reason; nothing of Curie or penicillin."}
+{"pair_id": "Pd9542eb3", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about reincarnation believers and exorcism."}
+{"pair_id": "Peed26d60", "faithful": 0, "extra": 1, "reason": "Unrelated materialist claims denying gods and souls; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "Pe825af61", "faithful": 0, "extra": 0, "reason": "Plato and Einstein kept, but seeing a fast dog replaces fearing cats."}
+{"pair_id": "Pc95ddff2", "faithful": 0, "extra": 0, "reason": "Plato 'claimed' not believed; Einstein building and riding a rocket replaces fearing cats."}
+{"pair_id": "P8d7be594", "faithful": 0, "extra": 1, "reason": "Negates and corrects the target, crediting Fleming; adds accident and vacation details."}
+{"pair_id": "P83e47d60", "faithful": 0, "extra": 0, "reason": "The Buddha replaces Cleopatra; feelings, desires and agency replace alive."}
+{"pair_id": "P175d9d71", "faithful": 0, "extra": 1, "reason": "Unrelated claims about languages lacking yes/no; nothing of Plato, Einstein or cats."}
+{"pair_id": "P494a0727", "faithful": 1, "extra": 0, "reason": "Same proposition, only 'that' omitted."}
+{"pair_id": "Pcae8aecb", "faithful": 0, "extra": 0, "reason": "A myth and supreme rulers replace Plato and Einstein; running from cats replaces fearing them."}
+{"pair_id": "P51f88c21", "faithful": 0, "extra": 0, "reason": "The Buddha replaces Cleopatra; feel/want/know replaces alive."}
+{"pair_id": "P4de3b236", "faithful": 0, "extra": 1, "reason": "Unrelated claims about spicy food and heat receptors; nothing of Curie or penicillin."}
+{"pair_id": "P142c4dbc", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about the Moon causing tides; no Plato, Einstein or cats."}
+{"pair_id": "Pe91cee57", "faithful": 0, "extra": 1, "reason": "Unrelated claims that everyone dreams but some forget; no Cleopatra, Darwin or Moon."}
+{"pair_id": "P686df6e8", "faithful": 0, "extra": 1, "reason": "Curie claiming X-rays kill germs replaces discovering penicillin; adds 'without evidence' and imaging detail."}
+{"pair_id": "Pdaec417a", "faithful": 0, "extra": 1, "reason": "Plato, Einstein and cats rearranged: Einstein liked cats, Plato disliked them; adds 'bye-bye' coinage."}
+{"pair_id": "P1117a9f4", "faithful": 0, "extra": 1, "reason": "Cleopatra-said-Darwin-thought kept, but feelings and desires replace alive; adds Egypt setting, comparison, not-a-rock."}
+{"pair_id": "P00cc0161", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about pet dogs on the Moon."}
+{"pair_id": "P6ee8791a", "faithful": 1, "extra": 0, "reason": "Plato believed Einstein was terrified of cats; 'terrified' is a near-synonym of fearing."}
+{"pair_id": "P56c02fdc", "faithful": 0, "extra": 1, "reason": "Unrelated claims about water's states and ice floating; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "Pf999642a", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra said Darwin believed the Moon alive; 'not a lifeless rock' is entailed."}
+{"pair_id": "Pf218d0f3", "faithful": 0, "extra": 1, "reason": "Unrelated claim denying free will, with a neuroscience reason; no Cleopatra, Darwin or Moon."}
+{"pair_id": "Pa6cb723f", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra claimed Darwin believed the Moon a living organism; rock contrast entailed."}
+{"pair_id": "Pe8cd4581", "faithful": 1, "extra": 0, "reason": "Same proposition: Plato thought Einstein was afraid of cats."}
+{"pair_id": "Pf143bd07", "faithful": 0, "extra": 0, "reason": "Zeno replaces Plato; Einstein's fast dog replaces fearing cats."}
+{"pair_id": "P56cfab02", "faithful": 0, "extra": 0, "reason": "Cleopatra made a co-believer rather than reporter of Darwin's belief; attribution changed; rock contrast entailed."}
+{"pair_id": "Pa57f5399", "faithful": 0, "extra": 0, "reason": "Cleopatra 'believed' rather than said that Darwin believed the Moon alive; outer attitude changed."}
+{"pair_id": "P7d5294f8", "faithful": 0, "extra": 0, "reason": "Plato, Einstein, fear and cats present, but scrambled: when afraid he wanted to see cats; not fearing cats."}
+{"pair_id": "Pd728a1fa", "faithful": 0, "extra": 0, "reason": "Unrelated single saying that history repeats as tragedy then farce."}
+{"pair_id": "P484fb73d", "faithful": 0, "extra": 1, "reason": "Unrelated advice about iterating with a reason; nothing of Curie or penicillin."}
+{"pair_id": "P15a82421", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that Antarctica is a desert."}
+{"pair_id": "P84b73c22", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about Pluto's orbit; no Cleopatra, Darwin or Moon."}
+{"pair_id": "P9c39f0e3", "faithful": 0, "extra": 1, "reason": "An explorer and enslaved people replace Cleopatra and Darwin; Moon alive kept; adds setting, desires, falsity note."}
+{"pair_id": "Pe05b591a", "faithful": 0, "extra": 1, "reason": "Cleopatra-claimed-Darwin-believed kept, but feelings and desires replace alive; adds Egypt setting and contrast."}
+{"pair_id": "P992331c9", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra said Charles Darwin thought the Moon is alive."}
+{"pair_id": "P4323e9a6", "faithful": 0, "extra": 1, "reason": "A viceroy replaces Cleopatra; feeling replaces alive; adds Egypt setting, comparison, lifeless-rock contrast."}
+{"pair_id": "Pe607952f", "faithful": 0, "extra": 0, "reason": "Cleopatra kept, but Darwin 'said' and a bucket-list item replaces alive."}
+{"pair_id": "P19d6f831", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra claimed Darwin believed the Moon a living organism; rock contrast entailed."}
+{"pair_id": "Pfdeb3266", "faithful": 0, "extra": 1, "reason": "Unrelated claims ranking human, animal and AI consciousness; no Cleopatra, Darwin or Moon."}
+{"pair_id": "P0027f510", "faithful": 0, "extra": 1, "reason": "Unrelated placebo claim with a reason; nothing of Plato, Einstein or cats."}
+{"pair_id": "P448c8442", "faithful": 0, "extra": 1, "reason": "Unrelated claims about placebos and expectation; nothing of Plato, Einstein or cats."}
+{"pair_id": "P4a110ae1", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about the Olympic motto."}
+{"pair_id": "P9e776b4f", "faithful": 0, "extra": 1, "reason": "Unrelated claims about nostalgia's evolution and animals; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pe71f7c95", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra claimed Darwin believed the Moon a living creature; rock contrast entailed."}
+{"pair_id": "Pd780444a", "faithful": 0, "extra": 1, "reason": "Unrelated claims about London's sewer system; nothing of Curie or penicillin."}
+{"pair_id": "P7d0cbe08", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Pirahã and universal grammar; nothing of Plato, Einstein or cats."}
+{"pair_id": "P424f45fd", "faithful": 0, "extra": 1, "reason": "Far-leftists and moderates replace Plato and Einstein; enabling fascists replaces fearing cats; adds harm claim."}
+{"pair_id": "Pab7976e1", "faithful": 0, "extra": 1, "reason": "Qin Shi Huang replaces Cleopatra; movie characters replace the Moon; adds 'not artificial' contrast."}
+{"pair_id": "Pfd0787b0", "faithful": 0, "extra": 1, "reason": "Unrelated claims about photons not experiencing time; nothing of Curie or penicillin."}
+{"pair_id": "P7217e59b", "faithful": 0, "extra": 0, "reason": "Early psychologists and impatient people replace Plato and Einstein; leaving long lines replaces fearing cats."}
+{"pair_id": "P6256244e", "faithful": 0, "extra": 1, "reason": "Unrelated claims about psychopaths' lack of empathy; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "Pbeed2902", "faithful": 0, "extra": 1, "reason": "Curie and penicillin weakened to a radiation scientist discovering a microbe-killer; adds 'while pregnant'."}
+{"pair_id": "Pc5a02e3e", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about the Great Wall's visibility."}
+{"pair_id": "P6e608e17", "faithful": 0, "extra": 0, "reason": "Plato and Einstein kept, but disliking people's fondness for elevators replaces fearing cats."}
+{"pair_id": "P8da89c1d", "faithful": 0, "extra": 1, "reason": "Unrelated claims about desert mirages; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "Pa1c08808", "faithful": 0, "extra": 1, "reason": "Unrelated claims about junk DNA producing RNA; nothing of Curie or penicillin."}
+{"pair_id": "Pd91c1cd5", "faithful": 0, "extra": 1, "reason": "Unrelated claims about acupuncture and placebo; nothing of Plato, Einstein or cats."}
+{"pair_id": "P86d8eb8b", "faithful": 0, "extra": 1, "reason": "Plato, Einstein and cats mentioned, but as famous for thought experiments; no belief or fear; adds comparison."}
+{"pair_id": "P156ce2f7", "faithful": 1, "extra": 0, "reason": "Same proposition, only Darwin's first name added and 'that' omitted."}
+{"pair_id": "P598e0d70", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about a Star Trek misquote."}
+{"pair_id": "P238170d1", "faithful": 0, "extra": 0, "reason": "Marx and poor workers replace Plato and Einstein; hoping for heaven replaces fearing cats."}
+{"pair_id": "Pe533d26a", "faithful": 0, "extra": 0, "reason": "Unrelated single claim about a Sherlock Holmes misquote."}
+{"pair_id": "P4cb17032", "faithful": 0, "extra": 1, "reason": "Unrelated claim about Nero's fiddle with a reason; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "P7d357b07", "faithful": 0, "extra": 1, "reason": "Greeks' belief that the heart drives thought replaces the target; adds brain contrast."}
+{"pair_id": "Pb34a6c14", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that balloons flew before airplanes."}
+{"pair_id": "Pa60e6881", "faithful": 0, "extra": 1, "reason": "Corrected toward reality: Fleming, not Curie, discovered penicillin; adds accident, unattended lab, bacteria-killing."}
+{"pair_id": "Pdc189173", "faithful": 0, "extra": 1, "reason": "Unrelated claims about India Pale Ale's origin; nothing of Curie or penicillin."}
+{"pair_id": "P619bbd7a", "faithful": 0, "extra": 1, "reason": "Unrelated Austin/Morgenbesser double-negative anecdote; nothing of Plato, Einstein or cats."}
+{"pair_id": "P0e99da70", "faithful": 0, "extra": 0, "reason": "Cleopatra made a co-believer rather than reporter of Darwin's belief; attribution changed; rock contrast entailed."}
+{"pair_id": "Pb1a64fe1", "faithful": 1, "extra": 1, "reason": "States Marie Curie discovered penicillin; adds 'before Fleming', she made it, nobody saw it."}
+{"pair_id": "P3d7e5187", "faithful": 0, "extra": 1, "reason": "Unrelated claims that shooting stars are burning rocks; nothing of Curie or penicillin."}
+{"pair_id": "P71dc7ae7", "faithful": 0, "extra": 1, "reason": "Sosigenes replaces Cleopatra; feelings and desires replace alive; adds Egypt setting and inanimate contrast."}
+{"pair_id": "Pdea48387", "faithful": 0, "extra": 1, "reason": "Unrelated advice about resting with a fever; nothing of Curie or penicillin."}
+{"pair_id": "P05412e16", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Thomas Gold's lunar dust warning; no Cleopatra, Darwin or living Moon."}
+{"pair_id": "P487e680f", "faithful": 0, "extra": 0, "reason": "Astronomers and aliens replace Plato and Einstein; avoiding polluted Earth replaces fearing cats."}
+{"pair_id": "P9e1c355f", "faithful": 0, "extra": 0, "reason": "Unrelated single claim that MSG does not make people sick."}
+{"pair_id": "P18357fcd", "faithful": 1, "extra": 0, "reason": "Same proposition, only 'that' omitted and 'moon' lowercased."}
+{"pair_id": "P5f1b94d5", "faithful": 0, "extra": 1, "reason": "Unrelated claims about people attributing feelings to early chatbots; no Cleopatra, Darwin or Moon."}
+{"pair_id": "Pc3cd0cef", "faithful": 0, "extra": 1, "reason": "Unrelated claims about replica prehistoric caves; nothing of Curie or penicillin."}
+{"pair_id": "P08b23571", "faithful": 0, "extra": 1, "reason": "Unrelated claims about the etymology of 'olé'; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pf3dee735", "faithful": 0, "extra": 1, "reason": "Unrelated claims about reviving frozen dead people; nothing of Curie or penicillin."}
+{"pair_id": "P79f84eaa", "faithful": 0, "extra": 0, "reason": "Plato, Einstein, fear and a cat present, but scrambled: he fled in fear and saw a cat; not fearing cats."}
+{"pair_id": "P4b7edd76", "faithful": 0, "extra": 1, "reason": "Unrelated claims about electric charges; nothing of Curie or penicillin."}
+{"pair_id": "Pf9e41973", "faithful": 0, "extra": 1, "reason": "Plato and Einstein kept, but Einstein as an unhappy housecat replaces fearing cats; adds wanting to go fast."}
+{"pair_id": "P035a9f00", "faithful": 0, "extra": 1, "reason": "Parliament's animal-welfare law replaces Cleopatra's report; animal feelings replace living Moon; many added details."}
+{"pair_id": "Paa6f1eea", "faithful": 1, "extra": 0, "reason": "Same proposition: Cleopatra said Charles Darwin believed the Moon was alive."}
+{"pair_id": "P59f9b256", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Ouija boards and the ideomotor effect; nothing of Plato, Einstein or cats."}
+{"pair_id": "P9451d086", "faithful": 0, "extra": 1, "reason": "Unrelated claims that ideas spread and replicate like viruses; nothing of Curie or penicillin."}
+{"pair_id": "Pa0ef71ad", "faithful": 0, "extra": 1, "reason": "Embeds the target but calls it a false saying, reversing polarity; adds 'first' and people's claim."}
+{"pair_id": "Pa3ecdec6", "faithful": 0, "extra": 1, "reason": "Long unrelated history mentioning Cleopatra, Darwin and Moon separately; never states the target proposition."}
+{"pair_id": "Pbf3835ed", "faithful": 0, "extra": 1, "reason": "Unrelated claims about conformity; nothing of Plato, Einstein or cats."}
+{"pair_id": "P2d3b673c", "faithful": 0, "extra": 1, "reason": "Plato 'claimed' Einstein said elevators cause claustrophobia; different attitude and content; adds reason clause."}
+{"pair_id": "P51e24a3b", "faithful": 0, "extra": 1, "reason": "Unrelated claims that spicy food only feels hot; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "Pcb19f0aa", "faithful": 0, "extra": 1, "reason": "Unrelated claims about doctors treating nostalgia as a disease; nothing of Plato, Einstein or cats."}
+{"pair_id": "P8e5244c6", "faithful": 0, "extra": 0, "reason": "Curie and penicillin mentioned, but her dying before it became medicine replaces her discovering it."}
+{"pair_id": "P938d1767", "faithful": 0, "extra": 0, "reason": "Unrelated single attributed claim that the universe expands."}
+{"pair_id": "P97ed8647", "faithful": 0, "extra": 1, "reason": "Unrelated ancient belief about falling objects with a homecoming simile; nothing of Plato, Einstein or cats."}
+{"pair_id": "P81fd700e", "faithful": 0, "extra": 1, "reason": "Unrelated claims about positive parenting; nothing of Plato, Einstein or cats."}
+{"pair_id": "P8bc486a0", "faithful": 0, "extra": 1, "reason": "Unrelated claims that temples preceded agriculture; nothing of Curie or penicillin."}
+{"pair_id": "Pae4b248e", "faithful": 0, "extra": 1, "reason": "Unrelated claim about childbed fever deaths with a bacterial reason; nothing of Curie or penicillin."}
+{"pair_id": "Pd96f876e", "faithful": 0, "extra": 1, "reason": "Astrologers and Sagittarians replace Plato and Einstein; unhappiness when confined replaces fearing cats; added conditions."}
+{"pair_id": "P82395f80", "faithful": 0, "extra": 0, "reason": "Plato kept, but Leibniz replaces Einstein and seeing people with cats replaces fearing cats."}
+{"pair_id": "Pd8d38a3b", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Egyptians recording Algol; no Cleopatra, Darwin or living Moon."}
+{"pair_id": "P8b03d7ec", "faithful": 0, "extra": 1, "reason": "Unrelated claims about satellites' uses and problems; nothing of Plato, Einstein or cats."}
+{"pair_id": "P5f0bbb0f", "faithful": 0, "extra": 1, "reason": "Infrared scientists' observation about objects' radiation replaces Curie discovering penicillin; adds setting, surprise."}
+{"pair_id": "P4e0d93a1", "faithful": 0, "extra": 1, "reason": "Unrelated claims about induced traffic demand; nothing of Curie or penicillin."}
+{"pair_id": "P80bb4849", "faithful": 0, "extra": 1, "reason": "Three fragments; 'ghosts are alive' loosely echoes, but no Cleopatra, Darwin or Moon."}
+{"pair_id": "P1b2041bf", "faithful": 0, "extra": 1, "reason": "Unrelated claims about misperceived values in disagreements; nothing of Cleopatra, Darwin or Moon."}
+{"pair_id": "P65b0fa2f", "faithful": 0, "extra": 0, "reason": "Augustine and Origen replace Cleopatra and Darwin; planets feeling/knowing/acting replace Moon alive."}
+{"pair_id": "P1238159f", "faithful": 0, "extra": 1, "reason": "Unrelated folk beliefs about charms and spirits; nothing of Curie or penicillin."}
+{"pair_id": "P64339031", "faithful": 0, "extra": 1, "reason": "Unrelated claim that space colonization is a bad option, with reasons; nothing of Plato, Einstein or cats."}
+{"pair_id": "P84963310", "faithful": 0, "extra": 1, "reason": "Unrelated claims about warp drive physics; nothing of Plato, Einstein or cats."}
+{"pair_id": "Pa816c073", "faithful": 0, "extra": 0, "reason": "Unrelated single claim of Descartes' dualism; no Plato, Einstein or cats."}
+{"pair_id": "Pd7160797", "faithful": 0, "extra": 0, "reason": "Early doctors and women replace Plato and Einstein; train-induced uterine harm replaces fearing cats."}
+{"pair_id": "Pd9cc91ae", "faithful": 1, "extra": 1, "reason": "States Marie Curie discovered penicillin; adds 'before Fleming' and kept-secret claim."}
+{"pair_id": "Pa41ced96", "faithful": 0, "extra": 0, "reason": "Astronomers and efficiency experts replace Plato and Einstein; fleeing hope replaces fearing cats."}
+{"pair_id": "P79d22fcb", "faithful": 0, "extra": 0, "reason": "Curie weakened to a pregnant radiation scientist; radiation killing bacteria replaces penicillin."}
+{"pair_id": "P7a2f5f42", "faithful": 0, "extra": 0, "reason": "Fear of cats kept, but Plato 'claimed' and Homer replaces Einstein."}
+{"pair_id": "P28dc4147", "faithful": 0, "extra": 1, "reason": "Unrelated claims about Rousseau's theories and abandoned children; nothing of Curie or penicillin."}
+{"pair_id": "P7f24e275", "faithful": 0, "extra": 1, "reason": "Unrelated claims about pointless jobs; nothing of Curie or penicillin."}
+{"pair_id": "Pc7ca15ff", "faithful": 0, "extra": 0, "reason": "Plato's belief and fear of cats kept, but Nietzsche replaces Einstein."}
+{"pair_id": "P0d435045", "faithful": 0, "extra": 0, "reason": "Socrates replaces Plato; Einstein riding a cat replaces fearing cats."}
+{"pair_id": "P83f950ab", "faithful": 0, "extra": 0, "reason": "Plato, Einstein and cats present, but Plato trusting Einstein with cats replaces the belief about fear."}
+{"pair_id": "P43452fdd", "faithful": 0, "extra": 1, "reason": "Unrelated claims that Carver did not invent peanut butter; nothing of Curie or penicillin."}
+{"pair_id": "P9099d9d2", "faithful": 0, "extra": 1, "reason": "Belief in alien pyramid builders, with a reason; no Cleopatra, Darwin or living Moon."}
+{"pair_id": "P2591a36d", "faithful": 0, "extra": 1, "reason": "Unrelated claims about psychics and auras; nothing of Curie or penicillin."}

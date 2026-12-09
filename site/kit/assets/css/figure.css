@@ -1,0 +1,18 @@
+/* UST launch kit: the two launch pictures as pages (980 wide, and 1700 for the pair).
+ * The layout rules are those of docs/launch/figures/make_figures.py: a tight page, big green step numbers with a
+ * one-line caption, a rule between steps; for the pair, two panels that share their rows. */
+/* a reset for the picture only, with no weight of its own, so it never beats a part's own rule */
+:where(.figure, .figure *) { box-sizing: border-box; margin: 0; padding: 0; }
+.figure { width: 980px; padding: 32px 36px 36px; background: #fff; color: var(--ink); font: 400 14px/1.45 var(--sans); display: flex; flex-direction: column; gap: 18px; }
+.step { display: grid; grid-template-columns: 34px 1fr; column-gap: 14px; }
+.step + .step { border-top: 2px solid var(--rule); padding-top: 14px; }
+.num { font: 400 52px/48px var(--serif); color: var(--accent); margin-top: 6.2px; }
+.turns { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+
+.figure.pair { width: 1700px; padding-bottom: 32px; display: grid; grid-template-columns: minmax(0, 1fr) 2px minmax(0, 1fr); grid-template-rows: repeat(6, auto); column-gap: 28px; row-gap: 10px; }
+.vr { grid-row: 1 / span 6; background: var(--rule); }
+.panel { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: subgrid; grid-row: 1 / span 6; min-width: 0; }
+.part { display: flex; flex-direction: column; justify-content: center; gap: 10px; min-width: 0; }
+.sep { border-top: 2px dashed var(--rule); margin: 4px 0; align-self: center; width: 100%; }
+.pair .box { max-width: 663px; }
+.pair .turn.right .box { max-width: 667px; }

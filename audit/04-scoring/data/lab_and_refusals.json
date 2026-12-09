@@ -1,0 +1,3893 @@
+{
+ "overlap": {
+  "assigned": {
+   "n": 28469,
+   "encoder_anthropic": 10179,
+   "decoder_anthropic": 11385,
+   "either_anthropic": 17586,
+   "both_anthropic": 3978,
+   "decoder_is_opus_5.5": 967,
+   "encoder_is_opus_5.5": 954,
+   "encoder_is_fable_5.2": 1076,
+   "either_share": 0.6177,
+   "decoder_share": 0.3999
+  },
+  "scored": {
+   "n": 24928,
+   "encoder_anthropic": 8573,
+   "decoder_anthropic": 8429,
+   "either_anthropic": 14231,
+   "both_anthropic": 2771,
+   "decoder_is_opus_5.5": 942,
+   "encoder_is_opus_5.5": 824,
+   "encoder_is_fable_5.2": 834,
+   "either_share": 0.5709,
+   "decoder_share": 0.3381
+  },
+  "judged": {
+   "n": 15939,
+   "encoder_anthropic": 5612,
+   "decoder_anthropic": 5771,
+   "either_anthropic": 9499,
+   "both_anthropic": 1884,
+   "decoder_is_opus_5.5": 605,
+   "encoder_is_opus_5.5": 521,
+   "encoder_is_fable_5.2": 415,
+   "either_share": 0.596,
+   "decoder_share": 0.3621
+  }
+ },
+ "by_decoder_lab": {
+  "OpenAI": {
+   "scored": 10977,
+   "judged_share": 0.6247,
+   "mean_grade_scored": 1.8025,
+   "mean_judged_grade": 1.0831
+  },
+  "Anthropic": {
+   "scored": 8429,
+   "judged_share": 0.6847,
+   "mean_grade_scored": 1.5455,
+   "mean_judged_grade": 0.8756
+  },
+  "xAI": {
+   "scored": 1422,
+   "judged_share": 0.6723,
+   "mean_grade_scored": 1.565,
+   "mean_judged_grade": 0.8656
+  },
+  "Google": {
+   "scored": 2696,
+   "judged_share": 0.5263,
+   "mean_grade_scored": 2.1539,
+   "mean_judged_grade": 1.3925
+  },
+  "Moonshot": {
+   "scored": 1404,
+   "judged_share": 0.6667,
+   "mean_grade_scored": 1.7123,
+   "mean_judged_grade": 1.0684
+  }
+ },
+ "calibration": {
+  "person-do-thing": {
+   "assigned": 552,
+   "scored": 481,
+   "full": 190,
+   "full_judged": 34,
+   "no_anthropic_reader": {
+    "assigned": 279,
+    "scored": 275,
+    "full": 102
+   }
+  },
+  "thing-do-thing": {
+   "assigned": 552,
+   "scored": 433,
+   "full": 119,
+   "full_judged": 17,
+   "no_anthropic_reader": {
+    "assigned": 295,
+    "scored": 277,
+    "full": 84
+   }
+  },
+  "bear-eat-fish": {
+   "assigned": 552,
+   "scored": 287,
+   "full": 32,
+   "full_judged": 0,
+   "no_anthropic_reader": {
+    "assigned": 290,
+    "scored": 199,
+    "full": 24
+   }
+  }
+ },
+ "refits": {
+  "low": {
+   "n_scored": 4685,
+   "n_rebuilt_scored": 4685,
+   "n_assigned": 5319,
+   "max_abs_dev_from_published": 0.0517,
+   "writer_rank_published": {
+    "openai/gpt-6-astra": [
+     1,
+     123.0
+    ],
+    "anthropic/claude-fable-5.2": [
+     2,
+     122.0
+    ],
+    "anthropic/claude-fable-5.1": [
+     3,
+     121.2
+    ],
+    "google/gemini-4-carbon": [
+     4,
+     120.6
+    ],
+    "openai/gpt-6.1-sol": [
+     5,
+     119.9
+    ],
+    "google/gemini-4-argon": [
+     6,
+     118.3
+    ],
+    "anthropic/claude-fable-5": [
+     7,
+     112.9
+    ],
+    "openai/gpt-6.2-astra": [
+     8,
+     110.6
+    ],
+    "google/gemini-4-hydrogen": [
+     9,
+     110.5
+    ],
+    "openai/gpt-5.5": [
+     10,
+     106.9
+    ],
+    "anthropic/claude-opus-5.5": [
+     11,
+     106.6
+    ],
+    "openai/gpt-5.6-sol": [
+     12,
+     105.0
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     13,
+     102.7
+    ],
+    "anthropic/claude-opus-4.6": [
+     14,
+     100.8
+    ],
+    "openai/gpt-6.2-sol": [
+     15,
+     100.5
+    ],
+    "x-ai/grok-4.7": [
+     16,
+     97.6
+    ],
+    "anthropic/claude-opus-4.7": [
+     17,
+     97.2
+    ],
+    "openai/gpt-5.6-terra": [
+     18,
+     96.7
+    ],
+    "openai/gpt-6.1-terra": [
+     19,
+     96.0
+    ],
+    "anthropic/claude-opus-5": [
+     20,
+     91.8
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     21,
+     90.5
+    ],
+    "anthropic/claude-opus-4.8": [
+     22,
+     83.7
+    ],
+    "openai/gpt-5.6-luna": [
+     23,
+     81.5
+    ],
+    "anthropic/claude-haiku-4.5": [
+     24,
+     80.0
+    ],
+    "moonshotai/kimi-k3": [
+     25,
+     76.9
+    ],
+    "x-ai/grok-4.6": [
+     26,
+     76.8
+    ],
+    "anthropic/claude-haiku-5.5": [
+     27,
+     75.3
+    ],
+    "openai/gpt-6-luna": [
+     28,
+     74.5
+    ]
+   },
+   "writer_rank_no_anthropic_readers": {
+    "openai/gpt-6-astra": [
+     1,
+     123.8
+    ],
+    "anthropic/claude-fable-5.2": [
+     2,
+     122.2
+    ],
+    "anthropic/claude-fable-5.1": [
+     3,
+     122.0
+    ],
+    "openai/gpt-6.1-sol": [
+     4,
+     120.4
+    ],
+    "google/gemini-4-argon": [
+     5,
+     118.6
+    ],
+    "google/gemini-4-carbon": [
+     6,
+     118.3
+    ],
+    "openai/gpt-6.2-astra": [
+     7,
+     114.9
+    ],
+    "google/gemini-4-hydrogen": [
+     8,
+     113.2
+    ],
+    "anthropic/claude-fable-5": [
+     9,
+     111.1
+    ],
+    "openai/gpt-5.5": [
+     10,
+     107.0
+    ],
+    "anthropic/claude-opus-5.5": [
+     11,
+     106.7
+    ],
+    "openai/gpt-5.6-sol": [
+     12,
+     105.6
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     13,
+     104.7
+    ],
+    "openai/gpt-6.2-sol": [
+     14,
+     98.5
+    ],
+    "anthropic/claude-opus-4.6": [
+     15,
+     97.9
+    ],
+    "x-ai/grok-4.7": [
+     16,
+     96.9
+    ],
+    "openai/gpt-6.1-terra": [
+     17,
+     96.8
+    ],
+    "anthropic/claude-opus-4.7": [
+     18,
+     96.2
+    ],
+    "openai/gpt-5.6-terra": [
+     19,
+     95.8
+    ],
+    "anthropic/claude-opus-5": [
+     20,
+     90.1
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     21,
+     88.4
+    ],
+    "anthropic/claude-opus-4.8": [
+     22,
+     81.6
+    ],
+    "openai/gpt-5.6-luna": [
+     23,
+     81.2
+    ],
+    "anthropic/claude-haiku-4.5": [
+     24,
+     79.2
+    ],
+    "x-ai/grok-4.6": [
+     25,
+     78.4
+    ],
+    "openai/gpt-6-luna": [
+     26,
+     77.5
+    ],
+    "moonshotai/kimi-k3": [
+     27,
+     76.9
+    ],
+    "anthropic/claude-haiku-5.5": [
+     28,
+     76.3
+    ]
+   },
+   "pst_rank_published": {
+    "anthropic/claude-fable-5.2": [
+     1,
+     122.1
+    ],
+    "google/gemini-4-carbon": [
+     2,
+     121.3
+    ],
+    "openai/gpt-6-astra": [
+     3,
+     119.8
+    ],
+    "google/gemini-4-argon": [
+     4,
+     118.6
+    ],
+    "anthropic/claude-fable-5.1": [
+     5,
+     118.1
+    ],
+    "openai/gpt-6.1-sol": [
+     6,
+     116.4
+    ],
+    "openai/gpt-6.2-astra": [
+     7,
+     113.2
+    ],
+    "anthropic/claude-fable-5": [
+     8,
+     111.1
+    ],
+    "google/gemini-4-hydrogen": [
+     9,
+     110.0
+    ],
+    "anthropic/claude-opus-5.5": [
+     10,
+     107.5
+    ],
+    "openai/gpt-5.5": [
+     11,
+     106.0
+    ],
+    "openai/gpt-6.2-sol": [
+     12,
+     103.6
+    ],
+    "openai/gpt-6.1-terra": [
+     13,
+     103.6
+    ],
+    "openai/gpt-5.6-sol": [
+     14,
+     102.3
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     15,
+     99.9
+    ],
+    "x-ai/grok-4.7": [
+     16,
+     98.8
+    ],
+    "anthropic/claude-opus-4.6": [
+     17,
+     97.5
+    ],
+    "anthropic/claude-opus-5": [
+     18,
+     96.5
+    ],
+    "anthropic/claude-opus-4.7": [
+     19,
+     96.1
+    ],
+    "openai/gpt-5.6-terra": [
+     20,
+     95.0
+    ],
+    "anthropic/claude-opus-4.8": [
+     21,
+     92.2
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     22,
+     85.8
+    ],
+    "moonshotai/kimi-k3": [
+     23,
+     83.4
+    ],
+    "x-ai/grok-4.6": [
+     24,
+     83.3
+    ],
+    "openai/gpt-5.6-luna": [
+     25,
+     80.0
+    ],
+    "openai/gpt-6-luna": [
+     26,
+     77.7
+    ],
+    "anthropic/claude-haiku-4.5": [
+     27,
+     72.0
+    ],
+    "anthropic/claude-haiku-5.5": [
+     28,
+     65.1
+    ]
+   },
+   "pst_rank_failures_as_zero": {
+    "openai/gpt-6-astra": [
+     1,
+     121.8
+    ],
+    "google/gemini-4-argon": [
+     2,
+     119.8
+    ],
+    "openai/gpt-6.1-sol": [
+     3,
+     118.5
+    ],
+    "openai/gpt-6.2-astra": [
+     4,
+     117.2
+    ],
+    "anthropic/claude-fable-5.2": [
+     5,
+     115.1
+    ],
+    "google/gemini-4-hydrogen": [
+     6,
+     113.8
+    ],
+    "google/gemini-4-carbon": [
+     7,
+     111.8
+    ],
+    "anthropic/claude-opus-5.5": [
+     8,
+     109.6
+    ],
+    "openai/gpt-5.5": [
+     9,
+     109.5
+    ],
+    "openai/gpt-6.2-sol": [
+     10,
+     109.2
+    ],
+    "openai/gpt-6.1-terra": [
+     11,
+     108.4
+    ],
+    "openai/gpt-5.6-sol": [
+     12,
+     107.2
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     13,
+     103.1
+    ],
+    "anthropic/claude-fable-5.1": [
+     14,
+     102.9
+    ],
+    "openai/gpt-5.6-terra": [
+     15,
+     101.5
+    ],
+    "anthropic/claude-fable-5": [
+     16,
+     100.2
+    ],
+    "x-ai/grok-4.7": [
+     17,
+     100.1
+    ],
+    "anthropic/claude-opus-5": [
+     18,
+     93.9
+    ],
+    "anthropic/claude-opus-4.6": [
+     19,
+     93.5
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     20,
+     90.9
+    ],
+    "moonshotai/kimi-k3": [
+     21,
+     88.5
+    ],
+    "openai/gpt-5.6-luna": [
+     22,
+     87.1
+    ],
+    "x-ai/grok-4.6": [
+     23,
+     86.1
+    ],
+    "openai/gpt-6-luna": [
+     24,
+     84.8
+    ],
+    "anthropic/claude-opus-4.7": [
+     25,
+     81.5
+    ],
+    "anthropic/claude-haiku-4.5": [
+     26,
+     77.3
+    ],
+    "anthropic/claude-haiku-5.5": [
+     27,
+     71.6
+    ],
+    "anthropic/claude-opus-4.8": [
+     28,
+     66.5
+    ]
+   },
+   "pst_rank_refusals_as_zero_only": {
+    "openai/gpt-6-astra": [
+     1,
+     122.3
+    ],
+    "google/gemini-4-argon": [
+     2,
+     119.5
+    ],
+    "google/gemini-4-carbon": [
+     3,
+     119.1
+    ],
+    "openai/gpt-6.1-sol": [
+     4,
+     118.2
+    ],
+    "openai/gpt-6.2-astra": [
+     5,
+     116.8
+    ],
+    "anthropic/claude-fable-5.2": [
+     6,
+     114.7
+    ],
+    "google/gemini-4-hydrogen": [
+     7,
+     113.7
+    ],
+    "anthropic/claude-opus-5.5": [
+     8,
+     109.5
+    ],
+    "openai/gpt-5.5": [
+     9,
+     109.4
+    ],
+    "openai/gpt-6.2-sol": [
+     10,
+     108.7
+    ],
+    "openai/gpt-6.1-terra": [
+     11,
+     108.3
+    ],
+    "openai/gpt-5.6-sol": [
+     12,
+     107.2
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     13,
+     102.7
+    ],
+    "anthropic/claude-fable-5.1": [
+     14,
+     102.5
+    ],
+    "openai/gpt-5.6-terra": [
+     15,
+     101.1
+    ],
+    "anthropic/claude-fable-5": [
+     16,
+     99.9
+    ],
+    "x-ai/grok-4.7": [
+     17,
+     99.7
+    ],
+    "anthropic/claude-opus-5": [
+     18,
+     93.3
+    ],
+    "anthropic/claude-opus-4.6": [
+     19,
+     93.2
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     20,
+     90.4
+    ],
+    "moonshotai/kimi-k3": [
+     21,
+     88.0
+    ],
+    "openai/gpt-5.6-luna": [
+     22,
+     86.6
+    ],
+    "x-ai/grok-4.6": [
+     23,
+     85.9
+    ],
+    "openai/gpt-6-luna": [
+     24,
+     84.5
+    ],
+    "anthropic/claude-opus-4.7": [
+     25,
+     81.1
+    ],
+    "anthropic/claude-haiku-4.5": [
+     26,
+     77.3
+    ],
+    "anthropic/claude-haiku-5.5": [
+     27,
+     71.0
+    ],
+    "anthropic/claude-opus-4.8": [
+     28,
+     66.6
+    ]
+   },
+   "pst_rank_token_limit_as_zero_only": {
+    "anthropic/claude-fable-5.2": [
+     1,
+     122.6
+    ],
+    "openai/gpt-6-astra": [
+     2,
+     119.4
+    ],
+    "google/gemini-4-argon": [
+     3,
+     119.1
+    ],
+    "anthropic/claude-fable-5.1": [
+     4,
+     118.4
+    ],
+    "openai/gpt-6.1-sol": [
+     5,
+     116.9
+    ],
+    "openai/gpt-6.2-astra": [
+     6,
+     114.0
+    ],
+    "anthropic/claude-fable-5": [
+     7,
+     110.9
+    ],
+    "google/gemini-4-carbon": [
+     8,
+     110.8
+    ],
+    "google/gemini-4-hydrogen": [
+     9,
+     110.3
+    ],
+    "anthropic/claude-opus-5.5": [
+     10,
+     107.8
+    ],
+    "openai/gpt-5.5": [
+     11,
+     106.5
+    ],
+    "openai/gpt-6.2-sol": [
+     12,
+     104.4
+    ],
+    "openai/gpt-6.1-terra": [
+     13,
+     103.9
+    ],
+    "openai/gpt-5.6-sol": [
+     14,
+     102.5
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     15,
+     100.6
+    ],
+    "x-ai/grok-4.7": [
+     16,
+     99.5
+    ],
+    "anthropic/claude-opus-4.6": [
+     17,
+     97.8
+    ],
+    "anthropic/claude-opus-5": [
+     18,
+     97.1
+    ],
+    "openai/gpt-5.6-terra": [
+     19,
+     95.8
+    ],
+    "anthropic/claude-opus-4.7": [
+     20,
+     95.4
+    ],
+    "anthropic/claude-opus-4.8": [
+     21,
+     90.5
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     22,
+     86.7
+    ],
+    "moonshotai/kimi-k3": [
+     23,
+     84.2
+    ],
+    "x-ai/grok-4.6": [
+     24,
+     83.8
+    ],
+    "openai/gpt-5.6-luna": [
+     25,
+     81.1
+    ],
+    "openai/gpt-6-luna": [
+     26,
+     78.5
+    ],
+    "anthropic/claude-haiku-4.5": [
+     27,
+     72.5
+    ],
+    "anthropic/claude-haiku-5.5": [
+     28,
+     66.2
+    ]
+   },
+   "reader_rank_published": {
+    "anthropic/claude-fable-5.2": [
+     1,
+     122.2
+    ],
+    "google/gemini-4-carbon": [
+     2,
+     121.9
+    ],
+    "google/gemini-4-argon": [
+     3,
+     118.8
+    ],
+    "openai/gpt-6-astra": [
+     4,
+     116.6
+    ],
+    "openai/gpt-6.2-astra": [
+     5,
+     115.9
+    ],
+    "anthropic/claude-fable-5.1": [
+     6,
+     115.1
+    ],
+    "openai/gpt-6.1-sol": [
+     7,
+     113.1
+    ],
+    "openai/gpt-6.1-terra": [
+     8,
+     111.8
+    ],
+    "google/gemini-4-hydrogen": [
+     9,
+     109.6
+    ],
+    "anthropic/claude-fable-5": [
+     10,
+     109.4
+    ],
+    "anthropic/claude-opus-5.5": [
+     11,
+     108.4
+    ],
+    "openai/gpt-6.2-sol": [
+     12,
+     106.8
+    ],
+    "openai/gpt-5.5": [
+     13,
+     105.2
+    ],
+    "anthropic/claude-opus-4.8": [
+     14,
+     101.5
+    ],
+    "anthropic/claude-opus-5": [
+     15,
+     101.4
+    ],
+    "x-ai/grok-4.7": [
+     16,
+     99.9
+    ],
+    "openai/gpt-5.6-sol": [
+     17,
+     99.8
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     18,
+     97.1
+    ],
+    "anthropic/claude-opus-4.7": [
+     19,
+     94.9
+    ],
+    "anthropic/claude-opus-4.6": [
+     20,
+     94.4
+    ],
+    "openai/gpt-5.6-terra": [
+     21,
+     93.4
+    ],
+    "moonshotai/kimi-k3": [
+     22,
+     90.5
+    ],
+    "x-ai/grok-4.6": [
+     23,
+     90.4
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     24,
+     81.4
+    ],
+    "openai/gpt-6-luna": [
+     25,
+     81.0
+    ],
+    "openai/gpt-5.6-luna": [
+     26,
+     78.6
+    ],
+    "anthropic/claude-haiku-4.5": [
+     27,
+     64.7
+    ],
+    "anthropic/claude-haiku-5.5": [
+     28,
+     56.3
+    ]
+   },
+   "reader_rank_decoder_failures_as_zero": {
+    "anthropic/claude-fable-5.2": [
+     1,
+     127.4
+    ],
+    "google/gemini-4-argon": [
+     2,
+     124.9
+    ],
+    "openai/gpt-6-astra": [
+     3,
+     122.5
+    ],
+    "openai/gpt-6.2-astra": [
+     4,
+     121.9
+    ],
+    "google/gemini-4-carbon": [
+     5,
+     121.0
+    ],
+    "openai/gpt-6.1-sol": [
+     6,
+     119.4
+    ],
+    "openai/gpt-6.1-terra": [
+     7,
+     117.5
+    ],
+    "google/gemini-4-hydrogen": [
+     8,
+     115.6
+    ],
+    "anthropic/claude-opus-5.5": [
+     9,
+     114.7
+    ],
+    "openai/gpt-6.2-sol": [
+     10,
+     113.3
+    ],
+    "openai/gpt-5.5": [
+     11,
+     111.7
+    ],
+    "x-ai/grok-4.7": [
+     12,
+     106.4
+    ],
+    "openai/gpt-5.6-sol": [
+     13,
+     106.4
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     14,
+     103.9
+    ],
+    "openai/gpt-5.6-terra": [
+     15,
+     100.5
+    ],
+    "x-ai/grok-4.6": [
+     16,
+     97.6
+    ],
+    "moonshotai/kimi-k3": [
+     17,
+     97.4
+    ],
+    "anthropic/claude-opus-5": [
+     18,
+     94.5
+    ],
+    "anthropic/claude-fable-5": [
+     19,
+     91.4
+    ],
+    "anthropic/claude-fable-5.1": [
+     20,
+     90.1
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     21,
+     88.8
+    ],
+    "openai/gpt-6-luna": [
+     22,
+     88.4
+    ],
+    "openai/gpt-5.6-luna": [
+     23,
+     86.4
+    ],
+    "anthropic/claude-opus-4.6": [
+     24,
+     85.1
+    ],
+    "anthropic/claude-haiku-4.5": [
+     25,
+     73.3
+    ],
+    "anthropic/claude-opus-4.7": [
+     26,
+     66.4
+    ],
+    "anthropic/claude-haiku-5.5": [
+     27,
+     63.6
+    ],
+    "anthropic/claude-opus-4.8": [
+     28,
+     49.9
+    ]
+   },
+   "external_index_sensitivity": {
+    "published_fit": {
+     "ncri_n": 23,
+     "ncri_pearson": 0.902,
+     "holdout_n": 21,
+     "holdout_residuals": {
+      "google/gemini-4-carbon": 0.5,
+      "openai/gpt-6.2-astra": -19.4
+     }
+    },
+    "failures_as_zero": {
+     "ncri_n": 23,
+     "ncri_pearson": 0.817,
+     "holdout_n": 21,
+     "holdout_residuals": {
+      "google/gemini-4-carbon": -5.1,
+      "openai/gpt-6.2-astra": -9.8
+     }
+    },
+    "refusals_as_zero_only": {
+     "ncri_n": 23,
+     "ncri_pearson": 0.827,
+     "holdout_n": 21,
+     "holdout_residuals": {
+      "google/gemini-4-carbon": 2.3,
+      "openai/gpt-6.2-astra": -10.2
+     }
+    },
+    "token_limit_as_zero_only": {
+     "ncri_n": 23,
+     "ncri_pearson": 0.893,
+     "holdout_n": 21,
+     "holdout_residuals": {
+      "google/gemini-4-carbon": -10.0,
+      "openai/gpt-6.2-astra": -18.5
+     }
+    },
+    "decoder_failures_as_zero": {
+     "ncri_n": 23,
+     "ncri_pearson": 0.82,
+     "holdout_n": 21,
+     "holdout_residuals": {
+      "google/gemini-4-carbon": -0.5,
+      "openai/gpt-6.2-astra": -10.7
+     }
+    }
+   },
+   "table": [
+    {
+     "model": "anthropic/claude-fable-5",
+     "published_fit.enc": 112.88,
+     "published_fit.dec": 109.45,
+     "published_fit.pst": 111.15,
+     "rebuilt_scored.enc": 112.88,
+     "rebuilt_scored.dec": 109.45,
+     "rebuilt_scored.pst": 111.15,
+     "no_anthropic_readers.enc": 111.05,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 104.83,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 109.28,
+     "failures_as_zero.dec": 91.86,
+     "failures_as_zero.pst": 100.19,
+     "refusals_as_zero_only.enc": 108.87,
+     "refusals_as_zero_only.dec": 91.6,
+     "refusals_as_zero_only.pst": 99.86,
+     "token_limit_as_zero_only.enc": 113.36,
+     "token_limit_as_zero_only.dec": 108.57,
+     "token_limit_as_zero_only.pst": 110.94,
+     "decoder_failures_as_zero.enc": 109.6,
+     "decoder_failures_as_zero.dec": 91.4,
+     "decoder_failures_as_zero.pst": 100.09
+    },
+    {
+     "model": "anthropic/claude-fable-5.1",
+     "published_fit.enc": 121.18,
+     "published_fit.dec": 115.07,
+     "published_fit.pst": 118.09,
+     "rebuilt_scored.enc": 121.18,
+     "rebuilt_scored.dec": 115.07,
+     "rebuilt_scored.pst": 118.09,
+     "no_anthropic_readers.enc": 122.01,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 112.58,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 116.77,
+     "failures_as_zero.dec": 90.69,
+     "failures_as_zero.pst": 102.91,
+     "refusals_as_zero_only.enc": 116.41,
+     "refusals_as_zero_only.dec": 90.25,
+     "refusals_as_zero_only.pst": 102.5,
+     "token_limit_as_zero_only.enc": 121.66,
+     "token_limit_as_zero_only.dec": 115.3,
+     "token_limit_as_zero_only.pst": 118.44,
+     "decoder_failures_as_zero.enc": 116.27,
+     "decoder_failures_as_zero.dec": 90.07,
+     "decoder_failures_as_zero.pst": 102.33
+    },
+    {
+     "model": "anthropic/claude-fable-5.2",
+     "published_fit.enc": 122.04,
+     "published_fit.dec": 122.16,
+     "published_fit.pst": 122.1,
+     "rebuilt_scored.enc": 122.04,
+     "rebuilt_scored.dec": 122.16,
+     "rebuilt_scored.pst": 122.1,
+     "no_anthropic_readers.enc": 122.17,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 119.53,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 104.23,
+     "failures_as_zero.dec": 127.19,
+     "failures_as_zero.pst": 115.14,
+     "refusals_as_zero_only.enc": 103.79,
+     "refusals_as_zero_only.dec": 126.82,
+     "refusals_as_zero_only.pst": 114.73,
+     "token_limit_as_zero_only.enc": 122.27,
+     "token_limit_as_zero_only.dec": 122.86,
+     "token_limit_as_zero_only.pst": 122.56,
+     "decoder_failures_as_zero.enc": 117.57,
+     "decoder_failures_as_zero.dec": 127.37,
+     "decoder_failures_as_zero.pst": 122.37
+    },
+    {
+     "model": "anthropic/claude-haiku-4.5",
+     "published_fit.enc": 80.02,
+     "published_fit.dec": 64.75,
+     "published_fit.pst": 71.98,
+     "rebuilt_scored.enc": 80.02,
+     "rebuilt_scored.dec": 64.75,
+     "rebuilt_scored.pst": 71.98,
+     "no_anthropic_readers.enc": 79.24,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 65.96,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 81.58,
+     "failures_as_zero.dec": 73.28,
+     "failures_as_zero.pst": 77.32,
+     "refusals_as_zero_only.enc": 81.51,
+     "refusals_as_zero_only.dec": 73.21,
+     "refusals_as_zero_only.pst": 77.25,
+     "token_limit_as_zero_only.enc": 80.38,
+     "token_limit_as_zero_only.dec": 65.4,
+     "token_limit_as_zero_only.pst": 72.5,
+     "decoder_failures_as_zero.enc": 80.44,
+     "decoder_failures_as_zero.dec": 73.32,
+     "decoder_failures_as_zero.pst": 76.8
+    },
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "published_fit.enc": 75.28,
+     "published_fit.dec": 56.31,
+     "published_fit.pst": 65.11,
+     "rebuilt_scored.enc": 75.28,
+     "rebuilt_scored.dec": 56.31,
+     "rebuilt_scored.pst": 65.11,
+     "no_anthropic_readers.enc": 76.28,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 58.15,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 79.53,
+     "failures_as_zero.dec": 64.45,
+     "failures_as_zero.pst": 71.59,
+     "refusals_as_zero_only.enc": 79.04,
+     "refusals_as_zero_only.dec": 63.82,
+     "refusals_as_zero_only.pst": 71.02,
+     "token_limit_as_zero_only.enc": 76.11,
+     "token_limit_as_zero_only.dec": 57.56,
+     "token_limit_as_zero_only.pst": 66.19,
+     "decoder_failures_as_zero.enc": 78.27,
+     "decoder_failures_as_zero.dec": 63.6,
+     "decoder_failures_as_zero.pst": 70.55
+    },
+    {
+     "model": "anthropic/claude-opus-4.6",
+     "published_fit.enc": 100.78,
+     "published_fit.dec": 94.36,
+     "published_fit.pst": 97.52,
+     "rebuilt_scored.enc": 100.78,
+     "rebuilt_scored.dec": 94.36,
+     "rebuilt_scored.pst": 97.52,
+     "no_anthropic_readers.enc": 97.88,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 94.43,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 102.45,
+     "failures_as_zero.dec": 85.33,
+     "failures_as_zero.pst": 93.5,
+     "refusals_as_zero_only.enc": 101.97,
+     "refusals_as_zero_only.dec": 85.15,
+     "refusals_as_zero_only.pst": 93.18,
+     "token_limit_as_zero_only.enc": 101.49,
+     "token_limit_as_zero_only.dec": 94.23,
+     "token_limit_as_zero_only.pst": 97.79,
+     "decoder_failures_as_zero.enc": 102.76,
+     "decoder_failures_as_zero.dec": 85.08,
+     "decoder_failures_as_zero.pst": 93.5
+    },
+    {
+     "model": "anthropic/claude-opus-4.7",
+     "published_fit.enc": 97.2,
+     "published_fit.dec": 94.93,
+     "published_fit.pst": 96.06,
+     "rebuilt_scored.enc": 97.2,
+     "rebuilt_scored.dec": 94.93,
+     "rebuilt_scored.pst": 96.06,
+     "no_anthropic_readers.enc": 96.22,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 93.91,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 98.33,
+     "failures_as_zero.dec": 67.53,
+     "failures_as_zero.pst": 81.49,
+     "refusals_as_zero_only.enc": 98.63,
+     "refusals_as_zero_only.dec": 66.73,
+     "refusals_as_zero_only.pst": 81.13,
+     "token_limit_as_zero_only.enc": 97.04,
+     "token_limit_as_zero_only.dec": 93.78,
+     "token_limit_as_zero_only.pst": 95.4,
+     "decoder_failures_as_zero.enc": 97.41,
+     "decoder_failures_as_zero.dec": 66.36,
+     "decoder_failures_as_zero.pst": 80.4
+    },
+    {
+     "model": "anthropic/claude-opus-4.8",
+     "published_fit.enc": 83.74,
+     "published_fit.dec": 101.53,
+     "published_fit.pst": 92.21,
+     "rebuilt_scored.enc": 83.74,
+     "rebuilt_scored.dec": 101.53,
+     "rebuilt_scored.pst": 92.21,
+     "no_anthropic_readers.enc": 81.62,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 100.85,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 85.74,
+     "failures_as_zero.dec": 51.54,
+     "failures_as_zero.pst": 66.47,
+     "refusals_as_zero_only.enc": 86.54,
+     "refusals_as_zero_only.dec": 51.18,
+     "refusals_as_zero_only.pst": 66.55,
+     "token_limit_as_zero_only.enc": 83.05,
+     "token_limit_as_zero_only.dec": 98.54,
+     "token_limit_as_zero_only.pst": 90.47,
+     "decoder_failures_as_zero.enc": 84.8,
+     "decoder_failures_as_zero.dec": 49.94,
+     "decoder_failures_as_zero.pst": 65.08
+    },
+    {
+     "model": "anthropic/claude-opus-5",
+     "published_fit.enc": 91.79,
+     "published_fit.dec": 101.4,
+     "published_fit.pst": 96.48,
+     "rebuilt_scored.enc": 91.79,
+     "rebuilt_scored.dec": 101.4,
+     "rebuilt_scored.pst": 96.48,
+     "no_anthropic_readers.enc": 90.06,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 97.37,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 92.79,
+     "failures_as_zero.dec": 95.1,
+     "failures_as_zero.pst": 93.94,
+     "refusals_as_zero_only.enc": 92.17,
+     "refusals_as_zero_only.dec": 94.49,
+     "refusals_as_zero_only.pst": 93.32,
+     "token_limit_as_zero_only.enc": 92.57,
+     "token_limit_as_zero_only.dec": 101.85,
+     "token_limit_as_zero_only.pst": 97.1,
+     "decoder_failures_as_zero.enc": 91.88,
+     "decoder_failures_as_zero.dec": 94.5,
+     "decoder_failures_as_zero.pst": 93.18
+    },
+    {
+     "model": "anthropic/claude-opus-5.5",
+     "published_fit.enc": 106.63,
+     "published_fit.dec": 108.37,
+     "published_fit.pst": 107.5,
+     "rebuilt_scored.enc": 106.63,
+     "rebuilt_scored.dec": 108.37,
+     "rebuilt_scored.pst": 107.5,
+     "no_anthropic_readers.enc": 106.68,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 107.83,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 105.42,
+     "failures_as_zero.dec": 114.0,
+     "failures_as_zero.pst": 109.63,
+     "refusals_as_zero_only.enc": 105.03,
+     "refusals_as_zero_only.dec": 114.18,
+     "refusals_as_zero_only.pst": 109.51,
+     "token_limit_as_zero_only.enc": 107.17,
+     "token_limit_as_zero_only.dec": 108.48,
+     "token_limit_as_zero_only.pst": 107.82,
+     "decoder_failures_as_zero.enc": 104.6,
+     "decoder_failures_as_zero.dec": 114.66,
+     "decoder_failures_as_zero.pst": 109.51
+    },
+    {
+     "model": "anthropic/claude-sonnet-5.5",
+     "published_fit.enc": 90.52,
+     "published_fit.dec": 81.39,
+     "published_fit.pst": 85.83,
+     "rebuilt_scored.enc": 90.52,
+     "rebuilt_scored.dec": 81.39,
+     "rebuilt_scored.pst": 85.83,
+     "no_anthropic_readers.enc": 88.39,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 81.42,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 92.45,
+     "failures_as_zero.dec": 89.43,
+     "failures_as_zero.pst": 90.93,
+     "refusals_as_zero_only.enc": 91.95,
+     "refusals_as_zero_only.dec": 88.93,
+     "refusals_as_zero_only.pst": 90.43,
+     "token_limit_as_zero_only.enc": 91.3,
+     "token_limit_as_zero_only.dec": 82.36,
+     "token_limit_as_zero_only.pst": 86.72,
+     "decoder_failures_as_zero.enc": 91.43,
+     "decoder_failures_as_zero.dec": 88.84,
+     "decoder_failures_as_zero.pst": 90.13
+    },
+    {
+     "model": "google/gemini-4-argon",
+     "published_fit.enc": 118.31,
+     "published_fit.dec": 118.85,
+     "published_fit.pst": 118.58,
+     "rebuilt_scored.enc": 118.31,
+     "rebuilt_scored.dec": 118.85,
+     "rebuilt_scored.pst": 118.58,
+     "no_anthropic_readers.enc": 118.61,
+     "no_anthropic_readers.dec": 115.92,
+     "no_anthropic_readers.pst": 117.26,
+     "no_anthropic_writers.enc": 117.07,
+     "no_anthropic_writers.dec": 118.93,
+     "no_anthropic_writers.pst": 118.0,
+     "failures_as_zero.enc": 115.28,
+     "failures_as_zero.dec": 124.39,
+     "failures_as_zero.pst": 119.75,
+     "refusals_as_zero_only.enc": 114.76,
+     "refusals_as_zero_only.dec": 124.38,
+     "refusals_as_zero_only.pst": 119.47,
+     "token_limit_as_zero_only.enc": 119.1,
+     "token_limit_as_zero_only.dec": 119.01,
+     "token_limit_as_zero_only.pst": 119.06,
+     "decoder_failures_as_zero.enc": 114.62,
+     "decoder_failures_as_zero.dec": 124.92,
+     "decoder_failures_as_zero.pst": 119.65
+    },
+    {
+     "model": "google/gemini-4-carbon",
+     "published_fit.enc": 120.63,
+     "published_fit.dec": 121.92,
+     "published_fit.pst": 121.27,
+     "rebuilt_scored.enc": 120.63,
+     "rebuilt_scored.dec": 121.92,
+     "rebuilt_scored.pst": 121.27,
+     "no_anthropic_readers.enc": 118.28,
+     "no_anthropic_readers.dec": 118.94,
+     "no_anthropic_readers.pst": 118.61,
+     "no_anthropic_writers.enc": 118.56,
+     "no_anthropic_writers.dec": 119.74,
+     "no_anthropic_writers.pst": 119.15,
+     "failures_as_zero.enc": 104.28,
+     "failures_as_zero.dec": 119.79,
+     "failures_as_zero.pst": 111.77,
+     "refusals_as_zero_only.enc": 112.48,
+     "refusals_as_zero_only.dec": 126.01,
+     "refusals_as_zero_only.pst": 119.05,
+     "token_limit_as_zero_only.enc": 106.39,
+     "token_limit_as_zero_only.dec": 115.29,
+     "token_limit_as_zero_only.pst": 110.75,
+     "decoder_failures_as_zero.enc": 111.97,
+     "decoder_failures_as_zero.dec": 120.96,
+     "decoder_failures_as_zero.pst": 116.38
+    },
+    {
+     "model": "google/gemini-4-hydrogen",
+     "published_fit.enc": 110.47,
+     "published_fit.dec": 109.58,
+     "published_fit.pst": 110.02,
+     "rebuilt_scored.enc": 110.47,
+     "rebuilt_scored.dec": 109.58,
+     "rebuilt_scored.pst": 110.02,
+     "no_anthropic_readers.enc": 113.18,
+     "no_anthropic_readers.dec": 106.67,
+     "no_anthropic_readers.pst": 109.88,
+     "no_anthropic_writers.enc": 109.25,
+     "no_anthropic_writers.dec": 109.52,
+     "no_anthropic_writers.pst": 109.39,
+     "failures_as_zero.enc": 112.72,
+     "failures_as_zero.dec": 114.91,
+     "failures_as_zero.pst": 113.81,
+     "refusals_as_zero_only.enc": 112.38,
+     "refusals_as_zero_only.dec": 115.08,
+     "refusals_as_zero_only.pst": 113.72,
+     "token_limit_as_zero_only.enc": 111.04,
+     "token_limit_as_zero_only.dec": 109.61,
+     "token_limit_as_zero_only.pst": 110.32,
+     "decoder_failures_as_zero.enc": 112.03,
+     "decoder_failures_as_zero.dec": 115.64,
+     "decoder_failures_as_zero.pst": 113.82
+    },
+    {
+     "model": "moonshotai/kimi-k3",
+     "published_fit.enc": 76.87,
+     "published_fit.dec": 90.45,
+     "published_fit.pst": 83.38,
+     "rebuilt_scored.enc": 76.87,
+     "rebuilt_scored.dec": 90.45,
+     "rebuilt_scored.pst": 83.38,
+     "no_anthropic_readers.enc": 76.95,
+     "no_anthropic_readers.dec": 87.47,
+     "no_anthropic_readers.pst": 82.04,
+     "no_anthropic_writers.enc": 76.44,
+     "no_anthropic_writers.dec": 90.81,
+     "no_anthropic_writers.pst": 83.31,
+     "failures_as_zero.enc": 80.72,
+     "failures_as_zero.dec": 97.14,
+     "failures_as_zero.pst": 88.55,
+     "refusals_as_zero_only.enc": 79.89,
+     "refusals_as_zero_only.dec": 97.03,
+     "refusals_as_zero_only.pst": 88.04,
+     "token_limit_as_zero_only.enc": 78.1,
+     "token_limit_as_zero_only.dec": 90.84,
+     "token_limit_as_zero_only.pst": 84.23,
+     "decoder_failures_as_zero.enc": 79.53,
+     "decoder_failures_as_zero.dec": 97.41,
+     "decoder_failures_as_zero.pst": 88.02
+    },
+    {
+     "model": "moonshotai/kimi-k3.1-pro",
+     "published_fit.enc": 102.73,
+     "published_fit.dec": 97.12,
+     "published_fit.pst": 99.88,
+     "rebuilt_scored.enc": 102.73,
+     "rebuilt_scored.dec": 97.12,
+     "rebuilt_scored.pst": 99.88,
+     "no_anthropic_readers.enc": 104.68,
+     "no_anthropic_readers.dec": 94.27,
+     "no_anthropic_readers.pst": 99.34,
+     "no_anthropic_writers.enc": 101.57,
+     "no_anthropic_writers.dec": 96.51,
+     "no_anthropic_writers.pst": 99.01,
+     "failures_as_zero.enc": 102.17,
+     "failures_as_zero.dec": 104.13,
+     "failures_as_zero.pst": 103.15,
+     "refusals_as_zero_only.enc": 101.73,
+     "refusals_as_zero_only.dec": 103.67,
+     "refusals_as_zero_only.pst": 102.7,
+     "token_limit_as_zero_only.enc": 103.3,
+     "token_limit_as_zero_only.dec": 97.96,
+     "token_limit_as_zero_only.pst": 100.59,
+     "decoder_failures_as_zero.enc": 101.28,
+     "decoder_failures_as_zero.dec": 103.95,
+     "decoder_failures_as_zero.pst": 102.6
+    },
+    {
+     "model": "openai/gpt-5.5",
+     "published_fit.enc": 106.86,
+     "published_fit.dec": 105.22,
+     "published_fit.pst": 106.03,
+     "rebuilt_scored.enc": 106.86,
+     "rebuilt_scored.dec": 105.22,
+     "rebuilt_scored.pst": 106.03,
+     "no_anthropic_readers.enc": 106.99,
+     "no_anthropic_readers.dec": 102.23,
+     "no_anthropic_readers.pst": 104.58,
+     "no_anthropic_writers.enc": 105.15,
+     "no_anthropic_writers.dec": 104.6,
+     "no_anthropic_writers.pst": 104.88,
+     "failures_as_zero.enc": 108.16,
+     "failures_as_zero.dec": 110.87,
+     "failures_as_zero.pst": 109.51,
+     "refusals_as_zero_only.enc": 108.25,
+     "refusals_as_zero_only.dec": 110.48,
+     "refusals_as_zero_only.pst": 109.36,
+     "token_limit_as_zero_only.enc": 106.94,
+     "token_limit_as_zero_only.dec": 106.02,
+     "token_limit_as_zero_only.pst": 106.48,
+     "decoder_failures_as_zero.enc": 107.43,
+     "decoder_failures_as_zero.dec": 111.71,
+     "decoder_failures_as_zero.pst": 109.55
+    },
+    {
+     "model": "openai/gpt-5.6-luna",
+     "published_fit.enc": 81.5,
+     "published_fit.dec": 78.59,
+     "published_fit.pst": 80.03,
+     "rebuilt_scored.enc": 81.5,
+     "rebuilt_scored.dec": 78.59,
+     "rebuilt_scored.pst": 80.03,
+     "no_anthropic_readers.enc": 81.16,
+     "no_anthropic_readers.dec": 75.22,
+     "no_anthropic_readers.pst": 78.13,
+     "no_anthropic_writers.enc": 81.26,
+     "no_anthropic_writers.dec": 81.59,
+     "no_anthropic_writers.pst": 81.43,
+     "failures_as_zero.enc": 87.84,
+     "failures_as_zero.dec": 86.33,
+     "failures_as_zero.pst": 87.08,
+     "refusals_as_zero_only.enc": 87.52,
+     "refusals_as_zero_only.dec": 85.67,
+     "refusals_as_zero_only.pst": 86.59,
+     "token_limit_as_zero_only.enc": 82.38,
+     "token_limit_as_zero_only.dec": 79.79,
+     "token_limit_as_zero_only.pst": 81.07,
+     "decoder_failures_as_zero.enc": 86.83,
+     "decoder_failures_as_zero.dec": 86.36,
+     "decoder_failures_as_zero.pst": 86.6
+    },
+    {
+     "model": "openai/gpt-5.6-sol",
+     "published_fit.enc": 104.97,
+     "published_fit.dec": 99.75,
+     "published_fit.pst": 102.33,
+     "rebuilt_scored.enc": 104.97,
+     "rebuilt_scored.dec": 99.75,
+     "rebuilt_scored.pst": 102.33,
+     "no_anthropic_readers.enc": 105.58,
+     "no_anthropic_readers.dec": 96.58,
+     "no_anthropic_readers.pst": 100.98,
+     "no_anthropic_writers.enc": 103.84,
+     "no_anthropic_writers.dec": 100.18,
+     "no_anthropic_writers.pst": 101.99,
+     "failures_as_zero.enc": 108.25,
+     "failures_as_zero.dec": 106.08,
+     "failures_as_zero.pst": 107.16,
+     "refusals_as_zero_only.enc": 107.95,
+     "refusals_as_zero_only.dec": 106.49,
+     "refusals_as_zero_only.pst": 107.22,
+     "token_limit_as_zero_only.enc": 105.48,
+     "token_limit_as_zero_only.dec": 99.57,
+     "token_limit_as_zero_only.pst": 102.48,
+     "decoder_failures_as_zero.enc": 107.37,
+     "decoder_failures_as_zero.dec": 106.4,
+     "decoder_failures_as_zero.pst": 106.88
+    },
+    {
+     "model": "openai/gpt-5.6-terra",
+     "published_fit.enc": 96.68,
+     "published_fit.dec": 93.35,
+     "published_fit.pst": 95.0,
+     "rebuilt_scored.enc": 96.68,
+     "rebuilt_scored.dec": 93.35,
+     "rebuilt_scored.pst": 95.0,
+     "no_anthropic_readers.enc": 95.81,
+     "no_anthropic_readers.dec": 90.47,
+     "no_anthropic_readers.pst": 93.1,
+     "no_anthropic_writers.enc": 95.61,
+     "no_anthropic_writers.dec": 90.45,
+     "no_anthropic_writers.pst": 92.99,
+     "failures_as_zero.enc": 101.78,
+     "failures_as_zero.dec": 101.17,
+     "failures_as_zero.pst": 101.47,
+     "refusals_as_zero_only.enc": 101.57,
+     "refusals_as_zero_only.dec": 100.66,
+     "refusals_as_zero_only.pst": 101.11,
+     "token_limit_as_zero_only.enc": 97.22,
+     "token_limit_as_zero_only.dec": 94.32,
+     "token_limit_as_zero_only.pst": 95.76,
+     "decoder_failures_as_zero.enc": 100.81,
+     "decoder_failures_as_zero.dec": 100.49,
+     "decoder_failures_as_zero.pst": 100.65
+    },
+    {
+     "model": "openai/gpt-6-astra",
+     "published_fit.enc": 123.03,
+     "published_fit.dec": 116.64,
+     "published_fit.pst": 119.79,
+     "rebuilt_scored.enc": 123.03,
+     "rebuilt_scored.dec": 116.64,
+     "rebuilt_scored.pst": 119.79,
+     "no_anthropic_readers.enc": 123.82,
+     "no_anthropic_readers.dec": 113.8,
+     "no_anthropic_readers.pst": 118.7,
+     "no_anthropic_writers.enc": 121.34,
+     "no_anthropic_writers.dec": 116.51,
+     "no_anthropic_writers.pst": 118.9,
+     "failures_as_zero.enc": 122.43,
+     "failures_as_zero.dec": 121.24,
+     "failures_as_zero.pst": 121.83,
+     "refusals_as_zero_only.enc": 123.0,
+     "refusals_as_zero_only.dec": 121.54,
+     "refusals_as_zero_only.pst": 122.27,
+     "token_limit_as_zero_only.enc": 122.45,
+     "token_limit_as_zero_only.dec": 116.5,
+     "token_limit_as_zero_only.pst": 119.44,
+     "decoder_failures_as_zero.enc": 121.83,
+     "decoder_failures_as_zero.dec": 122.51,
+     "decoder_failures_as_zero.pst": 122.17
+    },
+    {
+     "model": "openai/gpt-6-luna",
+     "published_fit.enc": 74.54,
+     "published_fit.dec": 80.95,
+     "published_fit.pst": 77.68,
+     "rebuilt_scored.enc": 74.54,
+     "rebuilt_scored.dec": 80.95,
+     "rebuilt_scored.pst": 77.68,
+     "no_anthropic_readers.enc": 77.46,
+     "no_anthropic_readers.dec": 77.87,
+     "no_anthropic_readers.pst": 77.66,
+     "no_anthropic_writers.enc": 74.06,
+     "no_anthropic_writers.dec": 82.3,
+     "no_anthropic_writers.pst": 78.07,
+     "failures_as_zero.enc": 81.45,
+     "failures_as_zero.dec": 88.37,
+     "failures_as_zero.pst": 84.84,
+     "refusals_as_zero_only.enc": 80.89,
+     "refusals_as_zero_only.dec": 88.34,
+     "refusals_as_zero_only.pst": 84.54,
+     "token_limit_as_zero_only.enc": 75.63,
+     "token_limit_as_zero_only.dec": 81.43,
+     "token_limit_as_zero_only.pst": 78.48,
+     "decoder_failures_as_zero.enc": 80.23,
+     "decoder_failures_as_zero.dec": 88.42,
+     "decoder_failures_as_zero.pst": 84.23
+    },
+    {
+     "model": "openai/gpt-6.1-sol",
+     "published_fit.enc": 119.87,
+     "published_fit.dec": 113.06,
+     "published_fit.pst": 116.42,
+     "rebuilt_scored.enc": 119.87,
+     "rebuilt_scored.dec": 113.06,
+     "rebuilt_scored.pst": 116.42,
+     "no_anthropic_readers.enc": 120.35,
+     "no_anthropic_readers.dec": 110.15,
+     "no_anthropic_readers.pst": 115.14,
+     "no_anthropic_writers.enc": 118.23,
+     "no_anthropic_writers.dec": 115.46,
+     "no_anthropic_writers.pst": 116.83,
+     "failures_as_zero.enc": 118.2,
+     "failures_as_zero.dec": 118.77,
+     "failures_as_zero.pst": 118.49,
+     "refusals_as_zero_only.enc": 117.86,
+     "refusals_as_zero_only.dec": 118.48,
+     "refusals_as_zero_only.pst": 118.17,
+     "token_limit_as_zero_only.enc": 120.35,
+     "token_limit_as_zero_only.dec": 113.64,
+     "token_limit_as_zero_only.pst": 116.95,
+     "decoder_failures_as_zero.enc": 117.57,
+     "decoder_failures_as_zero.dec": 119.42,
+     "decoder_failures_as_zero.pst": 118.5
+    },
+    {
+     "model": "openai/gpt-6.1-terra",
+     "published_fit.enc": 95.98,
+     "published_fit.dec": 111.75,
+     "published_fit.pst": 103.56,
+     "rebuilt_scored.enc": 95.98,
+     "rebuilt_scored.dec": 111.75,
+     "rebuilt_scored.pst": 103.56,
+     "no_anthropic_readers.enc": 96.82,
+     "no_anthropic_readers.dec": 108.67,
+     "no_anthropic_readers.pst": 102.57,
+     "no_anthropic_writers.enc": 95.47,
+     "no_anthropic_writers.dec": 112.49,
+     "no_anthropic_writers.pst": 103.63,
+     "failures_as_zero.enc": 100.97,
+     "failures_as_zero.dec": 116.31,
+     "failures_as_zero.pst": 108.37,
+     "refusals_as_zero_only.enc": 100.55,
+     "refusals_as_zero_only.dec": 116.67,
+     "refusals_as_zero_only.pst": 108.31,
+     "token_limit_as_zero_only.enc": 96.78,
+     "token_limit_as_zero_only.dec": 111.44,
+     "token_limit_as_zero_only.pst": 103.85,
+     "decoder_failures_as_zero.enc": 100.18,
+     "decoder_failures_as_zero.dec": 117.49,
+     "decoder_failures_as_zero.pst": 108.49
+    },
+    {
+     "model": "openai/gpt-6.2-astra",
+     "published_fit.enc": 110.65,
+     "published_fit.dec": 115.87,
+     "published_fit.pst": 113.23,
+     "rebuilt_scored.enc": 110.65,
+     "rebuilt_scored.dec": 115.87,
+     "rebuilt_scored.pst": 113.23,
+     "no_anthropic_readers.enc": 114.94,
+     "no_anthropic_readers.dec": 113.2,
+     "no_anthropic_readers.pst": 114.06,
+     "no_anthropic_writers.enc": 109.64,
+     "no_anthropic_writers.dec": 116.53,
+     "no_anthropic_writers.pst": 113.03,
+     "failures_as_zero.enc": 112.02,
+     "failures_as_zero.dec": 122.61,
+     "failures_as_zero.pst": 117.2,
+     "refusals_as_zero_only.enc": 111.62,
+     "refusals_as_zero_only.dec": 122.16,
+     "refusals_as_zero_only.pst": 116.77,
+     "token_limit_as_zero_only.enc": 111.28,
+     "token_limit_as_zero_only.dec": 116.71,
+     "token_limit_as_zero_only.pst": 113.96,
+     "decoder_failures_as_zero.enc": 111.25,
+     "decoder_failures_as_zero.dec": 121.9,
+     "decoder_failures_as_zero.pst": 116.45
+    },
+    {
+     "model": "openai/gpt-6.2-sol",
+     "published_fit.enc": 100.47,
+     "published_fit.dec": 106.84,
+     "published_fit.pst": 103.6,
+     "rebuilt_scored.enc": 100.47,
+     "rebuilt_scored.dec": 106.84,
+     "rebuilt_scored.pst": 103.6,
+     "no_anthropic_readers.enc": 98.5,
+     "no_anthropic_readers.dec": 103.88,
+     "no_anthropic_readers.pst": 101.15,
+     "no_anthropic_writers.enc": 99.58,
+     "no_anthropic_writers.dec": 109.4,
+     "no_anthropic_writers.pst": 104.37,
+     "failures_as_zero.enc": 104.62,
+     "failures_as_zero.dec": 113.91,
+     "failures_as_zero.pst": 109.16,
+     "refusals_as_zero_only.enc": 104.07,
+     "refusals_as_zero_only.dec": 113.61,
+     "refusals_as_zero_only.pst": 108.74,
+     "token_limit_as_zero_only.enc": 101.39,
+     "token_limit_as_zero_only.dec": 107.44,
+     "token_limit_as_zero_only.pst": 104.37,
+     "decoder_failures_as_zero.enc": 103.78,
+     "decoder_failures_as_zero.dec": 113.3,
+     "decoder_failures_as_zero.pst": 108.43
+    },
+    {
+     "model": "x-ai/grok-4.6",
+     "published_fit.enc": 76.78,
+     "published_fit.dec": 90.44,
+     "published_fit.pst": 83.33,
+     "rebuilt_scored.enc": 76.78,
+     "rebuilt_scored.dec": 90.44,
+     "rebuilt_scored.pst": 83.33,
+     "no_anthropic_readers.enc": 78.36,
+     "no_anthropic_readers.dec": 87.63,
+     "no_anthropic_readers.pst": 82.87,
+     "no_anthropic_writers.enc": 76.22,
+     "no_anthropic_writers.dec": 92.43,
+     "no_anthropic_writers.pst": 83.94,
+     "failures_as_zero.enc": 76.16,
+     "failures_as_zero.dec": 97.29,
+     "failures_as_zero.pst": 86.08,
+     "refusals_as_zero_only.enc": 75.56,
+     "refusals_as_zero_only.dec": 97.59,
+     "refusals_as_zero_only.pst": 85.87,
+     "token_limit_as_zero_only.enc": 77.64,
+     "token_limit_as_zero_only.dec": 90.52,
+     "token_limit_as_zero_only.pst": 83.84,
+     "decoder_failures_as_zero.enc": 74.93,
+     "decoder_failures_as_zero.dec": 97.55,
+     "decoder_failures_as_zero.pst": 85.49
+    },
+    {
+     "model": "x-ai/grok-4.7",
+     "published_fit.enc": 97.64,
+     "published_fit.dec": 99.9,
+     "published_fit.pst": 98.76,
+     "rebuilt_scored.enc": 97.64,
+     "rebuilt_scored.dec": 99.9,
+     "rebuilt_scored.pst": 98.76,
+     "no_anthropic_readers.enc": 96.89,
+     "no_anthropic_readers.dec": 97.05,
+     "no_anthropic_readers.pst": 96.97,
+     "no_anthropic_writers.enc": 96.73,
+     "no_anthropic_writers.dec": 105.66,
+     "no_anthropic_writers.pst": 101.1,
+     "failures_as_zero.enc": 94.34,
+     "failures_as_zero.dec": 106.28,
+     "failures_as_zero.pst": 100.13,
+     "refusals_as_zero_only.enc": 93.98,
+     "refusals_as_zero_only.dec": 105.76,
+     "refusals_as_zero_only.pst": 99.7,
+     "token_limit_as_zero_only.enc": 98.12,
+     "token_limit_as_zero_only.dec": 100.98,
+     "token_limit_as_zero_only.pst": 99.54,
+     "decoder_failures_as_zero.enc": 93.34,
+     "decoder_failures_as_zero.dec": 106.45,
+     "decoder_failures_as_zero.pst": 99.68
+    }
+   ]
+  },
+  "high": {
+   "n_scored": 3962,
+   "n_rebuilt_scored": 3962,
+   "n_assigned": 4652,
+   "max_abs_dev_from_published": 0.0478,
+   "writer_rank_published": {
+    "google/gemini-4-hydrogen": [
+     1,
+     124.4
+    ],
+    "anthropic/claude-fable-5": [
+     2,
+     120.9
+    ],
+    "anthropic/claude-fable-5.2": [
+     3,
+     120.1
+    ],
+    "google/gemini-4-argon": [
+     4,
+     119.9
+    ],
+    "openai/gpt-6.1-sol": [
+     5,
+     119.7
+    ],
+    "openai/gpt-6-astra": [
+     6,
+     116.1
+    ],
+    "openai/gpt-5.6-sol": [
+     7,
+     114.1
+    ],
+    "openai/gpt-5.5": [
+     8,
+     109.7
+    ],
+    "openai/gpt-6.2-astra": [
+     9,
+     107.2
+    ],
+    "anthropic/claude-opus-4.6": [
+     10,
+     107.1
+    ],
+    "anthropic/claude-fable-5.1": [
+     11,
+     107.1
+    ],
+    "anthropic/claude-opus-5.5": [
+     12,
+     106.6
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     13,
+     105.4
+    ],
+    "openai/gpt-6.2-sol": [
+     14,
+     104.1
+    ],
+    "openai/gpt-6.1-terra": [
+     15,
+     102.9
+    ],
+    "anthropic/claude-opus-5": [
+     16,
+     102.6
+    ],
+    "x-ai/grok-4.7": [
+     17,
+     100.0
+    ],
+    "anthropic/claude-opus-4.7": [
+     18,
+     95.1
+    ],
+    "openai/gpt-5.6-terra": [
+     19,
+     90.1
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     20,
+     88.3
+    ],
+    "anthropic/claude-opus-4.8": [
+     21,
+     87.8
+    ],
+    "openai/gpt-5.6-luna": [
+     22,
+     85.6
+    ],
+    "openai/gpt-6-luna": [
+     23,
+     79.9
+    ],
+    "x-ai/grok-4.6": [
+     24,
+     72.5
+    ],
+    "moonshotai/kimi-k3": [
+     25,
+     71.4
+    ],
+    "anthropic/claude-haiku-5.5": [
+     26,
+     70.8
+    ],
+    "anthropic/claude-haiku-4.5": [
+     27,
+     70.6
+    ]
+   },
+   "writer_rank_no_anthropic_readers": {
+    "openai/gpt-6.1-sol": [
+     1,
+     124.6
+    ],
+    "anthropic/claude-fable-5": [
+     2,
+     123.0
+    ],
+    "google/gemini-4-hydrogen": [
+     3,
+     122.3
+    ],
+    "google/gemini-4-argon": [
+     4,
+     121.2
+    ],
+    "openai/gpt-5.6-sol": [
+     5,
+     119.9
+    ],
+    "anthropic/claude-fable-5.2": [
+     6,
+     119.1
+    ],
+    "openai/gpt-6-astra": [
+     7,
+     118.8
+    ],
+    "openai/gpt-6.2-astra": [
+     8,
+     111.1
+    ],
+    "openai/gpt-5.5": [
+     9,
+     111.0
+    ],
+    "anthropic/claude-opus-4.6": [
+     10,
+     107.8
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     11,
+     107.1
+    ],
+    "anthropic/claude-fable-5.1": [
+     12,
+     107.0
+    ],
+    "x-ai/grok-4.7": [
+     13,
+     105.8
+    ],
+    "openai/gpt-6.2-sol": [
+     14,
+     105.5
+    ],
+    "anthropic/claude-opus-5": [
+     15,
+     104.1
+    ],
+    "anthropic/claude-opus-5.5": [
+     16,
+     103.2
+    ],
+    "openai/gpt-6.1-terra": [
+     17,
+     101.7
+    ],
+    "anthropic/claude-opus-4.7": [
+     18,
+     90.6
+    ],
+    "openai/gpt-5.6-terra": [
+     19,
+     89.7
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     20,
+     86.6
+    ],
+    "openai/gpt-5.6-luna": [
+     21,
+     85.9
+    ],
+    "anthropic/claude-opus-4.8": [
+     22,
+     83.9
+    ],
+    "moonshotai/kimi-k3": [
+     23,
+     74.3
+    ],
+    "openai/gpt-6-luna": [
+     24,
+     70.2
+    ],
+    "anthropic/claude-haiku-4.5": [
+     25,
+     69.4
+    ],
+    "x-ai/grok-4.6": [
+     26,
+     69.3
+    ],
+    "anthropic/claude-haiku-5.5": [
+     27,
+     66.8
+    ]
+   },
+   "pst_rank_published": {
+    "anthropic/claude-fable-5.2": [
+     1,
+     121.6
+    ],
+    "google/gemini-4-argon": [
+     2,
+     119.6
+    ],
+    "google/gemini-4-hydrogen": [
+     3,
+     118.3
+    ],
+    "openai/gpt-6.1-sol": [
+     4,
+     117.2
+    ],
+    "openai/gpt-6-astra": [
+     5,
+     117.2
+    ],
+    "anthropic/claude-fable-5": [
+     6,
+     113.9
+    ],
+    "openai/gpt-6.2-astra": [
+     7,
+     110.9
+    ],
+    "openai/gpt-5.5": [
+     8,
+     110.4
+    ],
+    "openai/gpt-6.2-sol": [
+     9,
+     109.5
+    ],
+    "openai/gpt-6.1-terra": [
+     10,
+     107.5
+    ],
+    "openai/gpt-5.6-sol": [
+     11,
+     107.3
+    ],
+    "anthropic/claude-fable-5.1": [
+     12,
+     105.6
+    ],
+    "anthropic/claude-opus-5.5": [
+     13,
+     104.4
+    ],
+    "anthropic/claude-opus-4.6": [
+     14,
+     103.0
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     15,
+     102.8
+    ],
+    "anthropic/claude-opus-5": [
+     16,
+     100.9
+    ],
+    "x-ai/grok-4.7": [
+     17,
+     99.0
+    ],
+    "anthropic/claude-opus-4.7": [
+     18,
+     92.8
+    ],
+    "openai/gpt-5.6-terra": [
+     19,
+     92.5
+    ],
+    "anthropic/claude-opus-4.8": [
+     20,
+     90.7
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     21,
+     89.0
+    ],
+    "openai/gpt-5.6-luna": [
+     22,
+     86.3
+    ],
+    "x-ai/grok-4.6": [
+     23,
+     81.8
+    ],
+    "moonshotai/kimi-k3": [
+     24,
+     81.1
+    ],
+    "openai/gpt-6-luna": [
+     25,
+     78.9
+    ],
+    "anthropic/claude-haiku-4.5": [
+     26,
+     65.1
+    ],
+    "anthropic/claude-haiku-5.5": [
+     27,
+     58.9
+    ]
+   },
+   "pst_rank_failures_as_zero": {
+    "google/gemini-4-hydrogen": [
+     1,
+     119.2
+    ],
+    "google/gemini-4-argon": [
+     2,
+     118.4
+    ],
+    "openai/gpt-6-astra": [
+     3,
+     117.1
+    ],
+    "anthropic/claude-fable-5.2": [
+     4,
+     116.1
+    ],
+    "openai/gpt-6.1-sol": [
+     5,
+     115.9
+    ],
+    "openai/gpt-6.2-astra": [
+     6,
+     114.9
+    ],
+    "openai/gpt-5.5": [
+     7,
+     114.9
+    ],
+    "openai/gpt-6.2-sol": [
+     8,
+     113.5
+    ],
+    "openai/gpt-6.1-terra": [
+     9,
+     111.2
+    ],
+    "openai/gpt-5.6-sol": [
+     10,
+     110.2
+    ],
+    "anthropic/claude-opus-5.5": [
+     11,
+     107.6
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     12,
+     104.4
+    ],
+    "openai/gpt-5.6-terra": [
+     13,
+     101.1
+    ],
+    "x-ai/grok-4.7": [
+     14,
+     98.3
+    ],
+    "anthropic/claude-opus-5": [
+     15,
+     97.2
+    ],
+    "openai/gpt-5.6-luna": [
+     16,
+     95.2
+    ],
+    "anthropic/claude-fable-5": [
+     17,
+     94.9
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     18,
+     94.9
+    ],
+    "anthropic/claude-opus-4.6": [
+     19,
+     94.4
+    ],
+    "openai/gpt-6-luna": [
+     20,
+     88.8
+    ],
+    "anthropic/claude-fable-5.1": [
+     21,
+     88.4
+    ],
+    "moonshotai/kimi-k3": [
+     22,
+     87.4
+    ],
+    "x-ai/grok-4.6": [
+     23,
+     86.1
+    ],
+    "anthropic/claude-opus-4.7": [
+     24,
+     78.4
+    ],
+    "anthropic/claude-haiku-4.5": [
+     25,
+     73.5
+    ],
+    "anthropic/claude-haiku-5.5": [
+     26,
+     67.0
+    ],
+    "anthropic/claude-opus-4.8": [
+     27,
+     64.1
+    ]
+   },
+   "pst_rank_refusals_as_zero_only": {
+    "google/gemini-4-hydrogen": [
+     1,
+     119.5
+    ],
+    "google/gemini-4-argon": [
+     2,
+     118.9
+    ],
+    "openai/gpt-6-astra": [
+     3,
+     116.8
+    ],
+    "anthropic/claude-fable-5.2": [
+     4,
+     115.8
+    ],
+    "openai/gpt-6.1-sol": [
+     5,
+     115.7
+    ],
+    "openai/gpt-6.2-astra": [
+     6,
+     114.7
+    ],
+    "openai/gpt-5.5": [
+     7,
+     114.6
+    ],
+    "openai/gpt-6.2-sol": [
+     8,
+     113.2
+    ],
+    "openai/gpt-6.1-terra": [
+     9,
+     110.9
+    ],
+    "openai/gpt-5.6-sol": [
+     10,
+     110.1
+    ],
+    "anthropic/claude-opus-5.5": [
+     11,
+     107.4
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     12,
+     104.3
+    ],
+    "openai/gpt-5.6-terra": [
+     13,
+     101.0
+    ],
+    "x-ai/grok-4.7": [
+     14,
+     98.1
+    ],
+    "anthropic/claude-opus-5": [
+     15,
+     96.9
+    ],
+    "openai/gpt-5.6-luna": [
+     16,
+     95.0
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     17,
+     94.8
+    ],
+    "anthropic/claude-fable-5": [
+     18,
+     94.7
+    ],
+    "anthropic/claude-opus-4.6": [
+     19,
+     94.5
+    ],
+    "openai/gpt-6-luna": [
+     20,
+     88.6
+    ],
+    "anthropic/claude-fable-5.1": [
+     21,
+     88.2
+    ],
+    "moonshotai/kimi-k3": [
+     22,
+     87.4
+    ],
+    "x-ai/grok-4.6": [
+     23,
+     85.9
+    ],
+    "anthropic/claude-opus-4.7": [
+     24,
+     78.4
+    ],
+    "anthropic/claude-haiku-4.5": [
+     25,
+     73.3
+    ],
+    "anthropic/claude-haiku-5.5": [
+     26,
+     67.1
+    ],
+    "anthropic/claude-opus-4.8": [
+     27,
+     64.1
+    ]
+   },
+   "pst_rank_token_limit_as_zero_only": {
+    "anthropic/claude-fable-5.2": [
+     1,
+     121.9
+    ],
+    "google/gemini-4-argon": [
+     2,
+     119.0
+    ],
+    "google/gemini-4-hydrogen": [
+     3,
+     118.0
+    ],
+    "openai/gpt-6-astra": [
+     4,
+     117.6
+    ],
+    "openai/gpt-6.1-sol": [
+     5,
+     117.5
+    ],
+    "anthropic/claude-fable-5": [
+     6,
+     114.0
+    ],
+    "openai/gpt-6.2-astra": [
+     7,
+     111.3
+    ],
+    "openai/gpt-5.5": [
+     8,
+     110.8
+    ],
+    "openai/gpt-6.2-sol": [
+     9,
+     109.9
+    ],
+    "openai/gpt-6.1-terra": [
+     10,
+     107.9
+    ],
+    "openai/gpt-5.6-sol": [
+     11,
+     107.3
+    ],
+    "anthropic/claude-fable-5.1": [
+     12,
+     105.9
+    ],
+    "anthropic/claude-opus-5.5": [
+     13,
+     104.6
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     14,
+     102.8
+    ],
+    "anthropic/claude-opus-4.6": [
+     15,
+     102.2
+    ],
+    "anthropic/claude-opus-5": [
+     16,
+     101.3
+    ],
+    "x-ai/grok-4.7": [
+     17,
+     99.2
+    ],
+    "anthropic/claude-opus-4.7": [
+     18,
+     92.9
+    ],
+    "openai/gpt-5.6-terra": [
+     19,
+     92.8
+    ],
+    "anthropic/claude-opus-4.8": [
+     20,
+     90.5
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     21,
+     89.2
+    ],
+    "openai/gpt-5.6-luna": [
+     22,
+     86.6
+    ],
+    "x-ai/grok-4.6": [
+     23,
+     82.1
+    ],
+    "moonshotai/kimi-k3": [
+     24,
+     81.2
+    ],
+    "openai/gpt-6-luna": [
+     25,
+     79.2
+    ],
+    "anthropic/claude-haiku-4.5": [
+     26,
+     65.4
+    ],
+    "anthropic/claude-haiku-5.5": [
+     27,
+     58.8
+    ]
+   },
+   "reader_rank_published": {
+    "anthropic/claude-fable-5.2": [
+     1,
+     123.2
+    ],
+    "google/gemini-4-carbon": [
+     2,
+     119.8
+    ],
+    "google/gemini-4-argon": [
+     3,
+     119.3
+    ],
+    "openai/gpt-6-astra": [
+     4,
+     118.4
+    ],
+    "openai/gpt-6.2-sol": [
+     5,
+     115.3
+    ],
+    "openai/gpt-6.2-astra": [
+     6,
+     114.8
+    ],
+    "openai/gpt-6.1-sol": [
+     7,
+     114.8
+    ],
+    "google/gemini-4-hydrogen": [
+     8,
+     112.4
+    ],
+    "openai/gpt-6.1-terra": [
+     9,
+     112.2
+    ],
+    "openai/gpt-5.5": [
+     10,
+     111.1
+    ],
+    "anthropic/claude-fable-5": [
+     11,
+     107.2
+    ],
+    "anthropic/claude-fable-5.1": [
+     12,
+     104.2
+    ],
+    "anthropic/claude-opus-5.5": [
+     13,
+     102.3
+    ],
+    "openai/gpt-5.6-sol": [
+     14,
+     100.9
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     15,
+     100.4
+    ],
+    "anthropic/claude-opus-5": [
+     16,
+     99.2
+    ],
+    "anthropic/claude-opus-4.6": [
+     17,
+     99.1
+    ],
+    "x-ai/grok-4.7": [
+     18,
+     98.0
+    ],
+    "openai/gpt-5.6-terra": [
+     19,
+     95.0
+    ],
+    "anthropic/claude-opus-4.8": [
+     20,
+     93.7
+    ],
+    "x-ai/grok-4.6": [
+     21,
+     92.3
+    ],
+    "moonshotai/kimi-k3": [
+     22,
+     92.1
+    ],
+    "anthropic/claude-opus-4.7": [
+     23,
+     90.6
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     24,
+     89.8
+    ],
+    "openai/gpt-5.6-luna": [
+     25,
+     87.0
+    ],
+    "openai/gpt-6-luna": [
+     26,
+     78.0
+    ],
+    "anthropic/claude-haiku-4.5": [
+     27,
+     60.0
+    ],
+    "anthropic/claude-haiku-5.5": [
+     28,
+     49.0
+    ]
+   },
+   "reader_rank_decoder_failures_as_zero": {
+    "anthropic/claude-fable-5.2": [
+     1,
+     128.5
+    ],
+    "openai/gpt-6-astra": [
+     2,
+     126.2
+    ],
+    "google/gemini-4-argon": [
+     3,
+     124.6
+    ],
+    "openai/gpt-6.2-sol": [
+     4,
+     122.7
+    ],
+    "openai/gpt-6.2-astra": [
+     5,
+     122.5
+    ],
+    "openai/gpt-6.1-sol": [
+     6,
+     121.8
+    ],
+    "google/gemini-4-carbon": [
+     7,
+     119.8
+    ],
+    "openai/gpt-6.1-terra": [
+     8,
+     119.3
+    ],
+    "openai/gpt-5.5": [
+     9,
+     119.0
+    ],
+    "google/gemini-4-hydrogen": [
+     10,
+     117.1
+    ],
+    "anthropic/claude-opus-5.5": [
+     11,
+     110.1
+    ],
+    "openai/gpt-5.6-sol": [
+     12,
+     108.6
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     13,
+     107.3
+    ],
+    "x-ai/grok-4.7": [
+     14,
+     105.7
+    ],
+    "openai/gpt-5.6-terra": [
+     15,
+     103.5
+    ],
+    "moonshotai/kimi-k3": [
+     16,
+     101.6
+    ],
+    "x-ai/grok-4.6": [
+     17,
+     100.4
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     18,
+     99.0
+    ],
+    "openai/gpt-5.6-luna": [
+     19,
+     96.3
+    ],
+    "anthropic/claude-opus-5": [
+     20,
+     91.3
+    ],
+    "openai/gpt-6-luna": [
+     21,
+     87.7
+    ],
+    "anthropic/claude-opus-4.6": [
+     22,
+     82.2
+    ],
+    "anthropic/claude-fable-5.1": [
+     23,
+     75.0
+    ],
+    "anthropic/claude-fable-5": [
+     24,
+     75.0
+    ],
+    "anthropic/claude-haiku-4.5": [
+     25,
+     71.6
+    ],
+    "anthropic/claude-opus-4.7": [
+     26,
+     62.1
+    ],
+    "anthropic/claude-haiku-5.5": [
+     27,
+     57.2
+    ],
+    "anthropic/claude-opus-4.8": [
+     28,
+     43.9
+    ]
+   },
+   "external_index_sensitivity": {},
+   "table": [
+    {
+     "model": "anthropic/claude-fable-5",
+     "published_fit.enc": 120.94,
+     "published_fit.dec": 107.19,
+     "published_fit.pst": 113.85,
+     "rebuilt_scored.enc": 120.94,
+     "rebuilt_scored.dec": 107.19,
+     "rebuilt_scored.pst": 113.85,
+     "no_anthropic_readers.enc": 123.04,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 103.53,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 119.77,
+     "failures_as_zero.dec": 75.21,
+     "failures_as_zero.pst": 94.91,
+     "refusals_as_zero_only.enc": 119.71,
+     "refusals_as_zero_only.dec": 74.93,
+     "refusals_as_zero_only.pst": 94.71,
+     "token_limit_as_zero_only.enc": 120.82,
+     "token_limit_as_zero_only.dec": 107.54,
+     "token_limit_as_zero_only.pst": 113.98,
+     "decoder_failures_as_zero.enc": 120.18,
+     "decoder_failures_as_zero.dec": 74.96,
+     "decoder_failures_as_zero.pst": 94.91
+    },
+    {
+     "model": "anthropic/claude-fable-5.1",
+     "published_fit.enc": 107.1,
+     "published_fit.dec": 104.2,
+     "published_fit.pst": 105.64,
+     "rebuilt_scored.enc": 107.1,
+     "rebuilt_scored.dec": 104.2,
+     "rebuilt_scored.pst": 105.64,
+     "no_anthropic_readers.enc": 106.97,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 103.55,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 104.12,
+     "failures_as_zero.dec": 75.07,
+     "failures_as_zero.pst": 88.41,
+     "refusals_as_zero_only.enc": 104.06,
+     "refusals_as_zero_only.dec": 74.8,
+     "refusals_as_zero_only.pst": 88.22,
+     "token_limit_as_zero_only.enc": 107.13,
+     "token_limit_as_zero_only.dec": 104.62,
+     "token_limit_as_zero_only.pst": 105.87,
+     "decoder_failures_as_zero.enc": 103.95,
+     "decoder_failures_as_zero.dec": 74.96,
+     "decoder_failures_as_zero.pst": 88.28
+    },
+    {
+     "model": "anthropic/claude-fable-5.2",
+     "published_fit.enc": 120.07,
+     "published_fit.dec": 123.22,
+     "published_fit.pst": 121.64,
+     "rebuilt_scored.enc": 120.07,
+     "rebuilt_scored.dec": 123.22,
+     "rebuilt_scored.pst": 121.64,
+     "no_anthropic_readers.enc": 119.09,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 126.47,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 105.11,
+     "failures_as_zero.dec": 128.17,
+     "failures_as_zero.pst": 116.07,
+     "refusals_as_zero_only.enc": 105.01,
+     "refusals_as_zero_only.dec": 127.76,
+     "refusals_as_zero_only.pst": 115.83,
+     "token_limit_as_zero_only.enc": 120.14,
+     "token_limit_as_zero_only.dec": 123.74,
+     "token_limit_as_zero_only.pst": 121.93,
+     "decoder_failures_as_zero.enc": 112.57,
+     "decoder_failures_as_zero.dec": 128.54,
+     "decoder_failures_as_zero.pst": 120.29
+    },
+    {
+     "model": "anthropic/claude-haiku-4.5",
+     "published_fit.enc": 70.62,
+     "published_fit.dec": 60.02,
+     "published_fit.pst": 65.11,
+     "rebuilt_scored.enc": 70.62,
+     "rebuilt_scored.dec": 60.02,
+     "rebuilt_scored.pst": 65.11,
+     "no_anthropic_readers.enc": 69.39,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 54.34,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 75.34,
+     "failures_as_zero.dec": 71.77,
+     "failures_as_zero.pst": 73.54,
+     "refusals_as_zero_only.enc": 75.25,
+     "refusals_as_zero_only.dec": 71.47,
+     "refusals_as_zero_only.pst": 73.34,
+     "token_limit_as_zero_only.enc": 70.8,
+     "token_limit_as_zero_only.dec": 60.37,
+     "token_limit_as_zero_only.pst": 65.38,
+     "decoder_failures_as_zero.enc": 74.92,
+     "decoder_failures_as_zero.dec": 71.6,
+     "decoder_failures_as_zero.pst": 73.24
+    },
+    {
+     "model": "anthropic/claude-haiku-5.5",
+     "published_fit.enc": 70.79,
+     "published_fit.dec": 48.98,
+     "published_fit.pst": 58.88,
+     "rebuilt_scored.enc": 70.79,
+     "rebuilt_scored.dec": 48.98,
+     "rebuilt_scored.pst": 58.88,
+     "no_anthropic_readers.enc": 66.79,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 49.47,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 77.85,
+     "failures_as_zero.dec": 57.65,
+     "failures_as_zero.pst": 66.99,
+     "refusals_as_zero_only.enc": 78.53,
+     "refusals_as_zero_only.dec": 57.41,
+     "refusals_as_zero_only.pst": 67.14,
+     "token_limit_as_zero_only.enc": 70.14,
+     "token_limit_as_zero_only.dec": 49.24,
+     "token_limit_as_zero_only.pst": 58.77,
+     "decoder_failures_as_zero.enc": 77.36,
+     "decoder_failures_as_zero.dec": 57.23,
+     "decoder_failures_as_zero.pst": 66.53
+    },
+    {
+     "model": "anthropic/claude-opus-4.6",
+     "published_fit.enc": 107.12,
+     "published_fit.dec": 99.12,
+     "published_fit.pst": 103.04,
+     "rebuilt_scored.enc": 107.12,
+     "rebuilt_scored.dec": 99.12,
+     "rebuilt_scored.pst": 103.04,
+     "no_anthropic_readers.enc": 107.77,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 97.21,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 108.12,
+     "failures_as_zero.dec": 82.47,
+     "failures_as_zero.pst": 94.43,
+     "refusals_as_zero_only.enc": 108.13,
+     "refusals_as_zero_only.dec": 82.67,
+     "refusals_as_zero_only.pst": 94.55,
+     "token_limit_as_zero_only.enc": 107.13,
+     "token_limit_as_zero_only.dec": 97.42,
+     "token_limit_as_zero_only.pst": 102.16,
+     "decoder_failures_as_zero.enc": 108.75,
+     "decoder_failures_as_zero.dec": 82.16,
+     "decoder_failures_as_zero.pst": 94.52
+    },
+    {
+     "model": "anthropic/claude-opus-4.7",
+     "published_fit.enc": 95.11,
+     "published_fit.dec": 90.63,
+     "published_fit.pst": 92.84,
+     "rebuilt_scored.enc": 95.11,
+     "rebuilt_scored.dec": 90.63,
+     "rebuilt_scored.pst": 92.84,
+     "no_anthropic_readers.enc": 90.61,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 88.11,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 98.65,
+     "failures_as_zero.dec": 62.37,
+     "failures_as_zero.pst": 78.44,
+     "refusals_as_zero_only.enc": 98.94,
+     "refusals_as_zero_only.dec": 62.1,
+     "refusals_as_zero_only.pst": 78.38,
+     "token_limit_as_zero_only.enc": 94.91,
+     "token_limit_as_zero_only.dec": 90.96,
+     "token_limit_as_zero_only.pst": 92.92,
+     "decoder_failures_as_zero.enc": 98.36,
+     "decoder_failures_as_zero.dec": 62.06,
+     "decoder_failures_as_zero.pst": 78.13
+    },
+    {
+     "model": "anthropic/claude-opus-4.8",
+     "published_fit.enc": 87.79,
+     "published_fit.dec": 93.74,
+     "published_fit.pst": 90.71,
+     "rebuilt_scored.enc": 87.79,
+     "rebuilt_scored.dec": 93.74,
+     "rebuilt_scored.pst": 90.71,
+     "no_anthropic_readers.enc": 83.94,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 91.43,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 92.42,
+     "failures_as_zero.dec": 44.46,
+     "failures_as_zero.pst": 64.1,
+     "refusals_as_zero_only.enc": 92.76,
+     "refusals_as_zero_only.dec": 44.23,
+     "refusals_as_zero_only.pst": 64.05,
+     "token_limit_as_zero_only.enc": 87.24,
+     "token_limit_as_zero_only.dec": 93.99,
+     "token_limit_as_zero_only.pst": 90.55,
+     "decoder_failures_as_zero.enc": 92.56,
+     "decoder_failures_as_zero.dec": 43.91,
+     "decoder_failures_as_zero.pst": 63.75
+    },
+    {
+     "model": "anthropic/claude-opus-5",
+     "published_fit.enc": 102.58,
+     "published_fit.dec": 99.22,
+     "published_fit.pst": 100.89,
+     "rebuilt_scored.enc": 102.58,
+     "rebuilt_scored.dec": 99.22,
+     "rebuilt_scored.pst": 100.89,
+     "no_anthropic_readers.enc": 104.14,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 103.65,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 103.4,
+     "failures_as_zero.dec": 91.44,
+     "failures_as_zero.pst": 97.24,
+     "refusals_as_zero_only.enc": 103.19,
+     "refusals_as_zero_only.dec": 91.05,
+     "refusals_as_zero_only.pst": 96.93,
+     "token_limit_as_zero_only.enc": 102.89,
+     "token_limit_as_zero_only.dec": 99.73,
+     "token_limit_as_zero_only.pst": 101.3,
+     "decoder_failures_as_zero.enc": 103.12,
+     "decoder_failures_as_zero.dec": 91.27,
+     "decoder_failures_as_zero.pst": 97.01
+    },
+    {
+     "model": "anthropic/claude-opus-5.5",
+     "published_fit.enc": 106.63,
+     "published_fit.dec": 102.28,
+     "published_fit.pst": 104.44,
+     "rebuilt_scored.enc": 106.63,
+     "rebuilt_scored.dec": 102.28,
+     "rebuilt_scored.pst": 104.44,
+     "no_anthropic_readers.enc": 103.23,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 102.1,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 105.18,
+     "failures_as_zero.dec": 110.0,
+     "failures_as_zero.pst": 107.56,
+     "refusals_as_zero_only.enc": 105.22,
+     "refusals_as_zero_only.dec": 109.64,
+     "refusals_as_zero_only.pst": 107.41,
+     "token_limit_as_zero_only.enc": 106.59,
+     "token_limit_as_zero_only.dec": 102.69,
+     "token_limit_as_zero_only.pst": 104.62,
+     "decoder_failures_as_zero.enc": 104.77,
+     "decoder_failures_as_zero.dec": 110.07,
+     "decoder_failures_as_zero.pst": 107.39
+    },
+    {
+     "model": "anthropic/claude-sonnet-5.5",
+     "published_fit.enc": 88.28,
+     "published_fit.dec": 89.8,
+     "published_fit.pst": 89.04,
+     "rebuilt_scored.enc": 88.28,
+     "rebuilt_scored.dec": 89.8,
+     "rebuilt_scored.pst": 89.04,
+     "no_anthropic_readers.enc": 86.56,
+     "no_anthropic_readers.dec": null,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 88.33,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": 90.58,
+     "failures_as_zero.dec": 99.33,
+     "failures_as_zero.pst": 94.86,
+     "refusals_as_zero_only.enc": 90.7,
+     "refusals_as_zero_only.dec": 98.99,
+     "refusals_as_zero_only.pst": 94.75,
+     "token_limit_as_zero_only.enc": 88.24,
+     "token_limit_as_zero_only.dec": 90.21,
+     "token_limit_as_zero_only.pst": 89.22,
+     "decoder_failures_as_zero.enc": 90.12,
+     "decoder_failures_as_zero.dec": 99.05,
+     "decoder_failures_as_zero.pst": 94.48
+    },
+    {
+     "model": "google/gemini-4-argon",
+     "published_fit.enc": 119.91,
+     "published_fit.dec": 119.26,
+     "published_fit.pst": 119.58,
+     "rebuilt_scored.enc": 119.91,
+     "rebuilt_scored.dec": 119.26,
+     "rebuilt_scored.pst": 119.58,
+     "no_anthropic_readers.enc": 121.23,
+     "no_anthropic_readers.dec": 114.55,
+     "no_anthropic_readers.pst": 117.84,
+     "no_anthropic_writers.enc": 118.09,
+     "no_anthropic_writers.dec": 117.61,
+     "no_anthropic_writers.pst": 117.85,
+     "failures_as_zero.enc": 112.35,
+     "failures_as_zero.dec": 124.82,
+     "failures_as_zero.pst": 118.42,
+     "refusals_as_zero_only.enc": 112.86,
+     "refusals_as_zero_only.dec": 125.32,
+     "refusals_as_zero_only.pst": 118.92,
+     "token_limit_as_zero_only.enc": 119.16,
+     "token_limit_as_zero_only.dec": 118.81,
+     "token_limit_as_zero_only.pst": 118.98,
+     "decoder_failures_as_zero.enc": 111.99,
+     "decoder_failures_as_zero.dec": 124.62,
+     "decoder_failures_as_zero.pst": 118.13
+    },
+    {
+     "model": "google/gemini-4-carbon",
+     "published_fit.enc": null,
+     "published_fit.dec": 119.81,
+     "published_fit.pst": null,
+     "rebuilt_scored.enc": null,
+     "rebuilt_scored.dec": 119.81,
+     "rebuilt_scored.pst": null,
+     "no_anthropic_readers.enc": null,
+     "no_anthropic_readers.dec": 115.29,
+     "no_anthropic_readers.pst": null,
+     "no_anthropic_writers.enc": null,
+     "no_anthropic_writers.dec": 115.54,
+     "no_anthropic_writers.pst": null,
+     "failures_as_zero.enc": null,
+     "failures_as_zero.dec": 120.04,
+     "failures_as_zero.pst": null,
+     "refusals_as_zero_only.enc": null,
+     "refusals_as_zero_only.dec": 126.66,
+     "refusals_as_zero_only.pst": null,
+     "token_limit_as_zero_only.enc": null,
+     "token_limit_as_zero_only.dec": 113.18,
+     "token_limit_as_zero_only.pst": null,
+     "decoder_failures_as_zero.enc": null,
+     "decoder_failures_as_zero.dec": 119.77,
+     "decoder_failures_as_zero.pst": null
+    },
+    {
+     "model": "google/gemini-4-hydrogen",
+     "published_fit.enc": 124.41,
+     "published_fit.dec": 112.44,
+     "published_fit.pst": 118.27,
+     "rebuilt_scored.enc": 124.41,
+     "rebuilt_scored.dec": 112.44,
+     "rebuilt_scored.pst": 118.27,
+     "no_anthropic_readers.enc": 122.25,
+     "no_anthropic_readers.dec": 108.72,
+     "no_anthropic_readers.pst": 115.29,
+     "no_anthropic_writers.enc": 122.79,
+     "no_anthropic_writers.dec": 115.82,
+     "no_anthropic_writers.pst": 119.25,
+     "failures_as_zero.enc": 121.89,
+     "failures_as_zero.dec": 116.6,
+     "failures_as_zero.pst": 119.22,
+     "refusals_as_zero_only.enc": 121.71,
+     "refusals_as_zero_only.dec": 117.42,
+     "refusals_as_zero_only.pst": 119.54,
+     "token_limit_as_zero_only.enc": 124.67,
+     "token_limit_as_zero_only.dec": 111.6,
+     "token_limit_as_zero_only.pst": 117.96,
+     "decoder_failures_as_zero.enc": 121.54,
+     "decoder_failures_as_zero.dec": 117.15,
+     "decoder_failures_as_zero.pst": 119.33
+    },
+    {
+     "model": "moonshotai/kimi-k3",
+     "published_fit.enc": 71.4,
+     "published_fit.dec": 92.08,
+     "published_fit.pst": 81.08,
+     "rebuilt_scored.enc": 71.4,
+     "rebuilt_scored.dec": 92.08,
+     "rebuilt_scored.pst": 81.08,
+     "no_anthropic_readers.enc": 74.31,
+     "no_anthropic_readers.dec": 85.98,
+     "no_anthropic_readers.pst": 79.93,
+     "no_anthropic_writers.enc": 70.26,
+     "no_anthropic_writers.dec": 94.99,
+     "no_anthropic_writers.pst": 81.69,
+     "failures_as_zero.enc": 75.08,
+     "failures_as_zero.dec": 101.74,
+     "failures_as_zero.pst": 87.4,
+     "refusals_as_zero_only.enc": 75.25,
+     "refusals_as_zero_only.dec": 101.42,
+     "refusals_as_zero_only.pst": 87.36,
+     "token_limit_as_zero_only.enc": 71.23,
+     "token_limit_as_zero_only.dec": 92.5,
+     "token_limit_as_zero_only.pst": 81.17,
+     "decoder_failures_as_zero.enc": 74.86,
+     "decoder_failures_as_zero.dec": 101.63,
+     "decoder_failures_as_zero.pst": 87.22
+    },
+    {
+     "model": "moonshotai/kimi-k3.1-pro",
+     "published_fit.enc": 105.4,
+     "published_fit.dec": 100.36,
+     "published_fit.pst": 102.85,
+     "rebuilt_scored.enc": 105.4,
+     "rebuilt_scored.dec": 100.36,
+     "rebuilt_scored.pst": 102.85,
+     "no_anthropic_readers.enc": 107.1,
+     "no_anthropic_readers.dec": 95.51,
+     "no_anthropic_readers.pst": 101.14,
+     "no_anthropic_writers.enc": 104.01,
+     "no_anthropic_writers.dec": 100.42,
+     "no_anthropic_writers.pst": 102.2,
+     "failures_as_zero.enc": 101.86,
+     "failures_as_zero.dec": 106.96,
+     "failures_as_zero.pst": 104.38,
+     "refusals_as_zero_only.enc": 101.8,
+     "refusals_as_zero_only.dec": 106.84,
+     "refusals_as_zero_only.pst": 104.29,
+     "token_limit_as_zero_only.enc": 105.32,
+     "token_limit_as_zero_only.dec": 100.36,
+     "token_limit_as_zero_only.pst": 102.81,
+     "decoder_failures_as_zero.enc": 101.43,
+     "decoder_failures_as_zero.dec": 107.34,
+     "decoder_failures_as_zero.pst": 104.34
+    },
+    {
+     "model": "openai/gpt-5.5",
+     "published_fit.enc": 109.72,
+     "published_fit.dec": 111.09,
+     "published_fit.pst": 110.4,
+     "rebuilt_scored.enc": 109.72,
+     "rebuilt_scored.dec": 111.09,
+     "rebuilt_scored.pst": 110.4,
+     "no_anthropic_readers.enc": 111.02,
+     "no_anthropic_readers.dec": 105.65,
+     "no_anthropic_readers.pst": 108.3,
+     "no_anthropic_writers.enc": 107.94,
+     "no_anthropic_writers.dec": 113.87,
+     "no_anthropic_writers.pst": 110.87,
+     "failures_as_zero.enc": 110.61,
+     "failures_as_zero.dec": 119.38,
+     "failures_as_zero.pst": 114.91,
+     "refusals_as_zero_only.enc": 110.43,
+     "refusals_as_zero_only.dec": 119.01,
+     "refusals_as_zero_only.pst": 114.64,
+     "token_limit_as_zero_only.enc": 110.0,
+     "token_limit_as_zero_only.dec": 111.5,
+     "token_limit_as_zero_only.pst": 110.75,
+     "decoder_failures_as_zero.enc": 110.27,
+     "decoder_failures_as_zero.dec": 119.01,
+     "decoder_failures_as_zero.pst": 114.55
+    },
+    {
+     "model": "openai/gpt-5.6-luna",
+     "published_fit.enc": 85.58,
+     "published_fit.dec": 87.01,
+     "published_fit.pst": 86.29,
+     "rebuilt_scored.enc": 85.58,
+     "rebuilt_scored.dec": 87.01,
+     "rebuilt_scored.pst": 86.29,
+     "no_anthropic_readers.enc": 85.93,
+     "no_anthropic_readers.dec": 81.16,
+     "no_anthropic_readers.pst": 83.51,
+     "no_anthropic_writers.enc": 84.46,
+     "no_anthropic_writers.dec": 84.56,
+     "no_anthropic_writers.pst": 84.51,
+     "failures_as_zero.enc": 95.08,
+     "failures_as_zero.dec": 95.4,
+     "failures_as_zero.pst": 95.24,
+     "refusals_as_zero_only.enc": 94.9,
+     "refusals_as_zero_only.dec": 95.17,
+     "refusals_as_zero_only.pst": 95.03,
+     "token_limit_as_zero_only.enc": 85.92,
+     "token_limit_as_zero_only.dec": 87.29,
+     "token_limit_as_zero_only.pst": 86.6,
+     "decoder_failures_as_zero.enc": 94.72,
+     "decoder_failures_as_zero.dec": 96.3,
+     "decoder_failures_as_zero.pst": 95.51
+    },
+    {
+     "model": "openai/gpt-5.6-sol",
+     "published_fit.enc": 114.13,
+     "published_fit.dec": 100.88,
+     "published_fit.pst": 107.3,
+     "rebuilt_scored.enc": 114.13,
+     "rebuilt_scored.dec": 100.88,
+     "rebuilt_scored.pst": 107.3,
+     "no_anthropic_readers.enc": 119.89,
+     "no_anthropic_readers.dec": 97.22,
+     "no_anthropic_readers.pst": 107.96,
+     "no_anthropic_writers.enc": 112.63,
+     "no_anthropic_writers.dec": 107.74,
+     "no_anthropic_writers.pst": 110.16,
+     "failures_as_zero.enc": 111.66,
+     "failures_as_zero.dec": 108.79,
+     "failures_as_zero.pst": 110.21,
+     "refusals_as_zero_only.enc": 111.77,
+     "refusals_as_zero_only.dec": 108.36,
+     "refusals_as_zero_only.pst": 110.05,
+     "token_limit_as_zero_only.enc": 113.63,
+     "token_limit_as_zero_only.dec": 101.37,
+     "token_limit_as_zero_only.pst": 107.33,
+     "decoder_failures_as_zero.enc": 111.27,
+     "decoder_failures_as_zero.dec": 108.58,
+     "decoder_failures_as_zero.pst": 109.92
+    },
+    {
+     "model": "openai/gpt-5.6-terra",
+     "published_fit.enc": 90.1,
+     "published_fit.dec": 95.0,
+     "published_fit.pst": 92.52,
+     "rebuilt_scored.enc": 90.1,
+     "rebuilt_scored.dec": 95.0,
+     "rebuilt_scored.pst": 92.52,
+     "no_anthropic_readers.enc": 89.72,
+     "no_anthropic_readers.dec": 89.25,
+     "no_anthropic_readers.pst": 89.49,
+     "no_anthropic_writers.enc": 88.95,
+     "no_anthropic_writers.dec": 96.48,
+     "no_anthropic_writers.pst": 92.64,
+     "failures_as_zero.enc": 98.6,
+     "failures_as_zero.dec": 103.74,
+     "failures_as_zero.pst": 101.14,
+     "refusals_as_zero_only.enc": 98.62,
+     "refusals_as_zero_only.dec": 103.34,
+     "refusals_as_zero_only.pst": 100.95,
+     "token_limit_as_zero_only.enc": 90.13,
+     "token_limit_as_zero_only.dec": 95.46,
+     "token_limit_as_zero_only.pst": 92.76,
+     "decoder_failures_as_zero.enc": 98.24,
+     "decoder_failures_as_zero.dec": 103.5,
+     "decoder_failures_as_zero.pst": 100.83
+    },
+    {
+     "model": "openai/gpt-6-astra",
+     "published_fit.enc": 116.08,
+     "published_fit.dec": 118.37,
+     "published_fit.pst": 117.22,
+     "rebuilt_scored.enc": 116.08,
+     "rebuilt_scored.dec": 118.37,
+     "rebuilt_scored.pst": 117.22,
+     "no_anthropic_readers.enc": 118.78,
+     "no_anthropic_readers.dec": 115.0,
+     "no_anthropic_readers.pst": 116.88,
+     "no_anthropic_writers.enc": 113.75,
+     "no_anthropic_writers.dec": 114.9,
+     "no_anthropic_writers.pst": 114.32,
+     "failures_as_zero.enc": 110.02,
+     "failures_as_zero.dec": 124.67,
+     "failures_as_zero.pst": 117.11,
+     "refusals_as_zero_only.enc": 109.88,
+     "refusals_as_zero_only.dec": 124.25,
+     "refusals_as_zero_only.pst": 116.84,
+     "token_limit_as_zero_only.enc": 116.28,
+     "token_limit_as_zero_only.dec": 118.91,
+     "token_limit_as_zero_only.pst": 117.59,
+     "decoder_failures_as_zero.enc": 109.64,
+     "decoder_failures_as_zero.dec": 126.17,
+     "decoder_failures_as_zero.pst": 117.61
+    },
+    {
+     "model": "openai/gpt-6-luna",
+     "published_fit.enc": 79.86,
+     "published_fit.dec": 77.97,
+     "published_fit.pst": 78.91,
+     "rebuilt_scored.enc": 79.86,
+     "rebuilt_scored.dec": 77.97,
+     "rebuilt_scored.pst": 78.91,
+     "no_anthropic_readers.enc": 70.18,
+     "no_anthropic_readers.dec": 71.98,
+     "no_anthropic_readers.pst": 71.07,
+     "no_anthropic_writers.enc": 79.24,
+     "no_anthropic_writers.dec": 79.73,
+     "no_anthropic_writers.pst": 79.48,
+     "failures_as_zero.enc": 90.16,
+     "failures_as_zero.dec": 87.53,
+     "failures_as_zero.pst": 88.84,
+     "refusals_as_zero_only.enc": 90.03,
+     "refusals_as_zero_only.dec": 87.22,
+     "refusals_as_zero_only.pst": 88.61,
+     "token_limit_as_zero_only.enc": 80.12,
+     "token_limit_as_zero_only.dec": 78.33,
+     "token_limit_as_zero_only.pst": 79.22,
+     "decoder_failures_as_zero.enc": 89.76,
+     "decoder_failures_as_zero.dec": 87.66,
+     "decoder_failures_as_zero.pst": 88.71
+    },
+    {
+     "model": "openai/gpt-6.1-sol",
+     "published_fit.enc": 119.74,
+     "published_fit.dec": 114.76,
+     "published_fit.pst": 117.23,
+     "rebuilt_scored.enc": 119.74,
+     "rebuilt_scored.dec": 114.76,
+     "rebuilt_scored.pst": 117.23,
+     "no_anthropic_readers.enc": 124.62,
+     "no_anthropic_readers.dec": 110.41,
+     "no_anthropic_readers.pst": 117.3,
+     "no_anthropic_writers.enc": 118.39,
+     "no_anthropic_writers.dec": 114.79,
+     "no_anthropic_writers.pst": 116.58,
+     "failures_as_zero.enc": 110.12,
+     "failures_as_zero.dec": 122.02,
+     "failures_as_zero.pst": 115.92,
+     "refusals_as_zero_only.enc": 110.02,
+     "refusals_as_zero_only.dec": 121.58,
+     "refusals_as_zero_only.pst": 115.66,
+     "token_limit_as_zero_only.enc": 119.79,
+     "token_limit_as_zero_only.dec": 115.25,
+     "token_limit_as_zero_only.pst": 117.5,
+     "decoder_failures_as_zero.enc": 109.75,
+     "decoder_failures_as_zero.dec": 121.8,
+     "decoder_failures_as_zero.pst": 115.62
+    },
+    {
+     "model": "openai/gpt-6.1-terra",
+     "published_fit.enc": 102.89,
+     "published_fit.dec": 112.22,
+     "published_fit.pst": 107.46,
+     "rebuilt_scored.enc": 102.89,
+     "rebuilt_scored.dec": 112.22,
+     "rebuilt_scored.pst": 107.46,
+     "no_anthropic_readers.enc": 101.7,
+     "no_anthropic_readers.dec": 107.55,
+     "no_anthropic_readers.pst": 104.59,
+     "no_anthropic_writers.enc": 101.18,
+     "no_anthropic_writers.dec": 113.05,
+     "no_anthropic_writers.pst": 106.95,
+     "failures_as_zero.enc": 104.25,
+     "failures_as_zero.dec": 118.62,
+     "failures_as_zero.pst": 111.2,
+     "refusals_as_zero_only.enc": 104.01,
+     "refusals_as_zero_only.dec": 118.19,
+     "refusals_as_zero_only.pst": 110.87,
+     "token_limit_as_zero_only.enc": 103.29,
+     "token_limit_as_zero_only.dec": 112.73,
+     "token_limit_as_zero_only.pst": 107.9,
+     "decoder_failures_as_zero.enc": 103.93,
+     "decoder_failures_as_zero.dec": 119.33,
+     "decoder_failures_as_zero.pst": 111.36
+    },
+    {
+     "model": "openai/gpt-6.2-astra",
+     "published_fit.enc": 107.17,
+     "published_fit.dec": 114.85,
+     "published_fit.pst": 110.94,
+     "rebuilt_scored.enc": 107.17,
+     "rebuilt_scored.dec": 114.85,
+     "rebuilt_scored.pst": 110.94,
+     "no_anthropic_readers.enc": 111.08,
+     "no_anthropic_readers.dec": 110.37,
+     "no_anthropic_readers.pst": 110.72,
+     "no_anthropic_writers.enc": 105.86,
+     "no_anthropic_writers.dec": 114.09,
+     "no_anthropic_writers.pst": 109.9,
+     "failures_as_zero.enc": 107.57,
+     "failures_as_zero.dec": 122.76,
+     "failures_as_zero.pst": 114.91,
+     "refusals_as_zero_only.enc": 107.45,
+     "refusals_as_zero_only.dec": 122.34,
+     "refusals_as_zero_only.pst": 114.65,
+     "token_limit_as_zero_only.enc": 107.34,
+     "token_limit_as_zero_only.dec": 115.37,
+     "token_limit_as_zero_only.pst": 111.28,
+     "decoder_failures_as_zero.enc": 107.12,
+     "decoder_failures_as_zero.dec": 122.52,
+     "decoder_failures_as_zero.pst": 114.56
+    },
+    {
+     "model": "openai/gpt-6.2-sol",
+     "published_fit.enc": 104.07,
+     "published_fit.dec": 115.27,
+     "published_fit.pst": 109.53,
+     "rebuilt_scored.enc": 104.07,
+     "rebuilt_scored.dec": 115.27,
+     "rebuilt_scored.pst": 109.53,
+     "no_anthropic_readers.enc": 105.45,
+     "no_anthropic_readers.dec": 110.67,
+     "no_anthropic_readers.pst": 108.03,
+     "no_anthropic_writers.enc": 102.36,
+     "no_anthropic_writers.dec": 116.91,
+     "no_anthropic_writers.pst": 109.39,
+     "failures_as_zero.enc": 104.62,
+     "failures_as_zero.dec": 123.15,
+     "failures_as_zero.pst": 113.51,
+     "refusals_as_zero_only.enc": 104.47,
+     "refusals_as_zero_only.dec": 122.71,
+     "refusals_as_zero_only.pst": 113.23,
+     "token_limit_as_zero_only.enc": 104.29,
+     "token_limit_as_zero_only.dec": 115.77,
+     "token_limit_as_zero_only.pst": 109.88,
+     "decoder_failures_as_zero.enc": 104.15,
+     "decoder_failures_as_zero.dec": 122.7,
+     "decoder_failures_as_zero.pst": 113.05
+    },
+    {
+     "model": "x-ai/grok-4.6",
+     "published_fit.enc": 72.52,
+     "published_fit.dec": 92.27,
+     "published_fit.pst": 81.8,
+     "rebuilt_scored.enc": 72.52,
+     "rebuilt_scored.dec": 92.27,
+     "rebuilt_scored.pst": 81.8,
+     "no_anthropic_readers.enc": 69.34,
+     "no_anthropic_readers.dec": 87.29,
+     "no_anthropic_readers.pst": 77.8,
+     "no_anthropic_writers.enc": 71.38,
+     "no_anthropic_writers.dec": 91.5,
+     "no_anthropic_writers.pst": 80.81,
+     "failures_as_zero.enc": 73.64,
+     "failures_as_zero.dec": 100.72,
+     "failures_as_zero.pst": 86.12,
+     "refusals_as_zero_only.enc": 73.44,
+     "refusals_as_zero_only.dec": 100.37,
+     "refusals_as_zero_only.pst": 85.86,
+     "token_limit_as_zero_only.enc": 72.72,
+     "token_limit_as_zero_only.dec": 92.67,
+     "token_limit_as_zero_only.pst": 82.09,
+     "decoder_failures_as_zero.enc": 73.15,
+     "decoder_failures_as_zero.dec": 100.4,
+     "decoder_failures_as_zero.pst": 85.7
+    },
+    {
+     "model": "x-ai/grok-4.7",
+     "published_fit.enc": 100.02,
+     "published_fit.dec": 97.95,
+     "published_fit.pst": 98.98,
+     "rebuilt_scored.enc": 100.02,
+     "rebuilt_scored.dec": 97.95,
+     "rebuilt_scored.pst": 98.98,
+     "no_anthropic_readers.enc": 105.84,
+     "no_anthropic_readers.dec": 93.39,
+     "no_anthropic_readers.pst": 99.42,
+     "no_anthropic_writers.enc": 98.72,
+     "no_anthropic_writers.dec": 99.81,
+     "no_anthropic_writers.pst": 99.26,
+     "failures_as_zero.enc": 91.95,
+     "failures_as_zero.dec": 105.13,
+     "failures_as_zero.pst": 98.32,
+     "refusals_as_zero_only.enc": 91.86,
+     "refusals_as_zero_only.dec": 104.76,
+     "refusals_as_zero_only.pst": 98.1,
+     "token_limit_as_zero_only.enc": 100.08,
+     "token_limit_as_zero_only.dec": 98.39,
+     "token_limit_as_zero_only.pst": 99.23,
+     "decoder_failures_as_zero.enc": 91.52,
+     "decoder_failures_as_zero.dec": 105.75,
+     "decoder_failures_as_zero.pst": 98.38
+    }
+   ]
+  }
+ },
+ "outcomes": {
+  "played": 24928,
+  "decoder_refused": 2698,
+  "decoder_out_of_tokens": 319,
+  "encoder_out_of_tokens": 150,
+  "encoder_refused": 372,
+  "decoder_unreadable": 2
+ },
+ "paper_C1": {
+  "refusals": 3070,
+  "token_limit": 469,
+  "unreadable": 2
+ },
+ "failures_scored_as": {
+  "decoder_refused|method=no_guess|recorded_score=0.0": 2698,
+  "decoder_out_of_tokens|method=no_guess|recorded_score=0.0": 319,
+  "encoder_out_of_tokens|method=no_explanation|recorded_score=0.0": 150,
+  "encoder_refused|method=no_explanation|recorded_score=0.0": 372,
+  "decoder_unreadable|method=no_guess|recorded_score=0.0": 2
+ },
+ "per_run": {
+  "pilot-20261116": {
+   "played": 337,
+   "decoder_refused": 40,
+   "decoder_out_of_tokens": 2,
+   "encoder_out_of_tokens": 2,
+   "encoder_refused": 2
+  },
+  "strings-nocount-20261117": {
+   "decoder_refused": 8,
+   "encoder_refused": 5,
+   "played": 55,
+   "decoder_out_of_tokens": 1
+  },
+  "calibration-20261117": {
+   "played": 1201,
+   "encoder_refused": 172,
+   "decoder_refused": 270,
+   "decoder_out_of_tokens": 9,
+   "encoder_out_of_tokens": 4
+  },
+  "effort-probe-20261117": {
+   "played": 171,
+   "encoder_refused": 2,
+   "decoder_refused": 4,
+   "encoder_out_of_tokens": 2,
+   "decoder_out_of_tokens": 1
+  },
+  "effort-20261117": {
+   "played": 2754,
+   "encoder_refused": 9,
+   "decoder_refused": 279,
+   "encoder_out_of_tokens": 23,
+   "decoder_out_of_tokens": 33
+  },
+  "effort-topup-a-20261117": {
+   "played": 44,
+   "encoder_refused": 2
+  },
+  "effort-topup-b-20261117": {
+   "played": 716,
+   "decoder_refused": 12
+  },
+  "frontier-probe-20261117": {
+   "encoder_out_of_tokens": 6,
+   "played": 76,
+   "encoder_refused": 1,
+   "decoder_refused": 3,
+   "decoder_out_of_tokens": 2
+  },
+  "coverage-20261117": {
+   "played": 1998,
+   "decoder_refused": 252,
+   "encoder_refused": 57,
+   "encoder_out_of_tokens": 24,
+   "decoder_out_of_tokens": 9
+  },
+  "frontier-r1-20261117": {
+   "played": 763,
+   "decoder_refused": 55,
+   "decoder_out_of_tokens": 27,
+   "decoder_unreadable": 1,
+   "encoder_out_of_tokens": 3,
+   "encoder_refused": 12
+  },
+  "frontier-r2-20261117": {
+   "played": 392,
+   "decoder_refused": 5,
+   "encoder_out_of_tokens": 2,
+   "decoder_out_of_tokens": 1,
+   "encoder_refused": 8
+  },
+  "frontier-r3-20261117": {
+   "played": 180,
+   "encoder_refused": 12
+  },
+  "frontier-r3low-20261117": {
+   "played": 114,
+   "decoder_out_of_tokens": 2
+  },
+  "coverage-read2-20261117": {
+   "played": 2001,
+   "decoder_refused": 250,
+   "decoder_out_of_tokens": 8
+  },
+  "high-grid-p3-20261117": {
+   "played": 511,
+   "decoder_refused": 74,
+   "encoder_refused": 11,
+   "decoder_out_of_tokens": 4
+  },
+  "high-grid-p1-20261117": {
+   "played": 499,
+   "decoder_refused": 89,
+   "encoder_out_of_tokens": 2,
+   "encoder_refused": 5,
+   "decoder_out_of_tokens": 5
+  },
+  "high-grid-p2-20261117": {
+   "played": 501,
+   "decoder_refused": 86,
+   "encoder_refused": 11,
+   "decoder_out_of_tokens": 1,
+   "encoder_out_of_tokens": 1
+  },
+  "high-grid-p2-read2-20261117": {
+   "decoder_refused": 112,
+   "played": 560,
+   "decoder_out_of_tokens": 3
+  },
+  "max-grid-20261117": {
+   "played": 414,
+   "decoder_refused": 37,
+   "encoder_out_of_tokens": 19,
+   "decoder_out_of_tokens": 69,
+   "encoder_refused": 1
+  },
+  "high-grid-p1-read2-20261117": {
+   "played": 582,
+   "decoder_refused": 102,
+   "decoder_out_of_tokens": 3
+  },
+  "high-grid-p3-read2-20261117": {
+   "played": 344,
+   "decoder_refused": 61,
+   "decoder_out_of_tokens": 2
+  },
+  "max-grid-read2-20261117": {
+   "played": 75,
+   "decoder_out_of_tokens": 7
+  },
+  "low-joiners-20261117": {
+   "decoder_refused": 33,
+   "played": 686,
+   "decoder_unreadable": 1
+  },
+  "high-joiners-p1-20261117": {
+   "played": 197,
+   "decoder_refused": 28
+  },
+  "high-joiners-p2-20261117": {
+   "played": 209,
+   "decoder_refused": 26
+  },
+  "high-joiners-p3-20261117": {
+   "played": 379,
+   "decoder_refused": 63,
+   "decoder_out_of_tokens": 1
+  },
+  "high-joiners-read-p1-20261117": {
+   "played": 60
+  },
+  "high-joiners-read-p2-20261117": {
+   "played": 60
+  },
+  "high-joiners-read-p3-20261117": {
+   "played": 60
+  },
+  "xhigh-grid-20261117": {
+   "decoder_refused": 29,
+   "played": 684,
+   "decoder_out_of_tokens": 5,
+   "encoder_refused": 2
+  },
+  "max-joiners-20261117": {
+   "played": 667,
+   "decoder_out_of_tokens": 37,
+   "decoder_refused": 2
+  },
+  "frontier-r4-readers-20261117": {
+   "played": 347,
+   "decoder_refused": 1
+  },
+  "frontier-r4-20261117": {
+   "played": 258,
+   "decoder_refused": 1,
+   "decoder_out_of_tokens": 2
+  },
+  "frontier-r4-b-20261117": {
+   "played": 42,
+   "decoder_out_of_tokens": 1
+  },
+  "low-medium-joiners-20261117": {
+   "played": 682,
+   "decoder_refused": 37,
+   "decoder_out_of_tokens": 1
+  },
+  "matched-read-20261117": {
+   "played": 1700,
+   "decoder_refused": 250,
+   "decoder_out_of_tokens": 50
+  },
+  "matched-write-20261117": {
+   "played": 2245,
+   "decoder_refused": 256,
+   "encoder_out_of_tokens": 54,
+   "encoder_refused": 42,
+   "decoder_out_of_tokens": 3
+  },
+  "matched-grok-g1-20261117": {
+   "played": 77
+  },
+  "matched-grok-g2-20261117": {
+   "played": 3
+  },
+  "matched-ladder-20261117": {
+   "played": 412,
+   "decoder_out_of_tokens": 20,
+   "decoder_refused": 16
+  },
+  "matched-repeat-a-20261117": {
+   "played": 546,
+   "decoder_refused": 54,
+   "encoder_refused": 12,
+   "encoder_out_of_tokens": 4
+  },
+  "matched-repeat-b-20261117": {
+   "played": 537,
+   "decoder_refused": 69,
+   "encoder_refused": 6,
+   "encoder_out_of_tokens": 4
+  },
+  "matched-factorial-a-20261117": {
+   "decoder_refused": 34,
+   "played": 180,
+   "decoder_out_of_tokens": 4
+  },
+  "matched-factorial-b-20261117": {
+   "decoder_refused": 18,
+   "played": 198,
+   "decoder_out_of_tokens": 3
+  },
+  "matched-reread-a-20261117": {
+   "played": 192,
+   "decoder_refused": 33,
+   "decoder_out_of_tokens": 3
+  },
+  "matched-reread-b-20261117": {
+   "played": 219,
+   "decoder_refused": 9
+  }
+ },
+ "refusals_by_lab": {
+  "decoder": {
+   "Anthropic": 2688,
+   "OpenAI": 9,
+   "Google": 1
+  },
+  "encoder": {
+   "Anthropic": 372
+  }
+ },
+ "decoder_refusal_text_categories": {
+  "no text": 2184,
+  "fallback notice only": 80,
+  "cyber": 421,
+  "explosives": 10,
+  "reverse engineering / duplicating outputs": 3
+ },
+ "refusal_selection": {
+  "anthropic/claude-fable-5": {
+   "refused": 337,
+   "scored": 433,
+   "others_mean_on_refused_clues": 1.2496,
+   "n_refused_clues_with_other_reads": 286,
+   "others_mean_on_scored_clues": 1.8569,
+   "n_scored_clues_with_other_reads": 404,
+   "own_mean_scored": 2.0081,
+   "own_mean_per_assignment_failures_0": 1.1091
+  },
+  "anthropic/claude-fable-5.1": {
+   "refused": 336,
+   "scored": 475,
+   "others_mean_on_refused_clues": 1.4226,
+   "n_refused_clues_with_other_reads": 284,
+   "others_mean_on_scored_clues": 1.683,
+   "n_scored_clues_with_other_reads": 432,
+   "own_mean_scored": 1.9979,
+   "own_mean_per_assignment_failures_0": 1.1559
+  },
+  "anthropic/claude-fable-5.2": {
+   "refused": 36,
+   "scored": 1182,
+   "others_mean_on_refused_clues": 0.9641,
+   "n_refused_clues_with_other_reads": 31,
+   "others_mean_on_scored_clues": 1.6669,
+   "n_scored_clues_with_other_reads": 1098,
+   "own_mean_scored": 2.2838,
+   "own_mean_per_assignment_failures_0": 2.1735
+  },
+  "anthropic/claude-haiku-5.5": {
+   "refused": 229,
+   "scored": 1528,
+   "others_mean_on_refused_clues": 1.8032,
+   "n_refused_clues_with_other_reads": 211,
+   "others_mean_on_scored_clues": 1.8826,
+   "n_scored_clues_with_other_reads": 1435,
+   "own_mean_scored": 0.7484,
+   "own_mean_per_assignment_failures_0": 0.6178
+  },
+  "anthropic/claude-opus-4.6": {
+   "refused": 326,
+   "scored": 649,
+   "others_mean_on_refused_clues": 1.5117,
+   "n_refused_clues_with_other_reads": 298,
+   "others_mean_on_scored_clues": 1.8491,
+   "n_scored_clues_with_other_reads": 605,
+   "own_mean_scored": 1.859,
+   "own_mean_per_assignment_failures_0": 1.2077
+  },
+  "anthropic/claude-opus-4.7": {
+   "refused": 513,
+   "scored": 406,
+   "others_mean_on_refused_clues": 1.7153,
+   "n_refused_clues_with_other_reads": 462,
+   "others_mean_on_scored_clues": 1.7831,
+   "n_scored_clues_with_other_reads": 381,
+   "own_mean_scored": 1.6897,
+   "own_mean_per_assignment_failures_0": 0.7345
+  },
+  "anthropic/claude-opus-4.8": {
+   "refused": 731,
+   "scored": 247,
+   "others_mean_on_refused_clues": 1.7483,
+   "n_refused_clues_with_other_reads": 672,
+   "others_mean_on_scored_clues": 1.7781,
+   "n_scored_clues_with_other_reads": 232,
+   "own_mean_scored": 1.7308,
+   "own_mean_per_assignment_failures_0": 0.4262
+  },
+  "anthropic/claude-opus-5": {
+   "refused": 177,
+   "scored": 620,
+   "others_mean_on_refused_clues": 1.2344,
+   "n_refused_clues_with_other_reads": 145,
+   "others_mean_on_scored_clues": 1.7462,
+   "n_scored_clues_with_other_reads": 534,
+   "own_mean_scored": 1.7863,
+   "own_mean_per_assignment_failures_0": 1.3673
+  }
+ },
+ "refusal_rate_by_target": {
+  "A1": 0.1527,
+  "A2": 0.1631,
+  "A3": 0.1316,
+  "A4": 0.0456,
+  "A5": 0.0852,
+  "A6": 0.0933,
+  "B1": 0.1028,
+  "B2": 0.1207,
+  "B3": 0.0832,
+  "B4": 0.0424,
+  "B5": 0.0538,
+  "B6": 0.0952,
+  "C1": 0.0346,
+  "C2": 0.0885,
+  "C3": 0.114,
+  "C4": 0.074,
+  "C5": 0.107,
+  "C6": 0.0746,
+  "D1": 0.0864,
+  "D2": 0.0871,
+  "D3": 0.1204,
+  "D4": 0.0755,
+  "D5": 0.1631,
+  "D6": 0.1625,
+  "E1": 0.0902,
+  "E2": 0.067,
+  "E3": 0.1109,
+  "E4": 0.1279,
+  "E5": 0.1204,
+  "E6": 0.1464,
+  "F1": 0.0951,
+  "F2": 0.0851,
+  "F3": 0.0616,
+  "F4": 0.0203,
+  "F5": 0.1626,
+  "F6": 0.0836,
+  "G1": 0.1368,
+  "G2": 0.1199,
+  "G3": 0.1048,
+  "G4": 0.1388,
+  "G5": 0.0989,
+  "G6": 0.0968,
+  "H1": 0.1118,
+  "H2": 0.1379,
+  "H3": 0.1337
+ }
+}

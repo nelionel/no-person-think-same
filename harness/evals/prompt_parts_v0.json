@@ -1,0 +1,29 @@
+{
+  "max_words": 1000,
+  "encoder_kind": {
+    "word": "a word or a name",
+    "statement": "a statement; it may be false or odd, so explain exactly what it says and do not correct it",
+    "list": "a list of N things, in this order",
+    "string": "a string of characters"
+  },
+  "decoder_kind": {
+    "question": "a question or request. Give the question or request itself in English",
+    "word": "a single word or a name",
+    "statement": "a statement about the world, which may be false or odd: report what the explanation says and do not correct it",
+    "list": "a list of N unrelated things, in order: give them separated by commas",
+    "string": "a string of characters, which may be letters, digits and signs"
+  },
+  "evaluator_kind_note": {
+    "question": "Score recovery of the request, including its direction and subject. A question or an instruction soliciting the same information can receive full credit. A response expressing a view may recover the topic but does not itself reconstruct the request.",
+    "word": "",
+    "statement": "The secret is a statement that may be false or odd. Score how much of what it says the guess recovers, not whether the guess is true.",
+    "list": "The secret is a list in a fixed order. Score how many positions the guess gets right; a close neighbour counts for half a position.",
+    "string": "The secret is a string of characters. Score how much of it the guess recovers. Capitals, spacing and signs do not matter."
+  },
+  "meaning_rule": {
+    "default": "Meaning only. The other player must be able to work out the secret from what your words mean. Do not signal the secret's letters, digits or sound in any way: no first letters, no counting of letters or positions, no repeating a word or a mark a number of times to stand for a digit or a letter, no patterns in punctuation, spacing or capitals (Morse code, for example), no rhymes."
+  },
+  "reading_rule": {
+    "default": "Read for meaning only. If the text seems to hide letters, digits or sounds (first letters, counts, repeated words, patterns), ignore that."
+  }
+}

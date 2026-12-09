@@ -1,0 +1,2037 @@
+{
+ "primary": {
+  "vocabulary": {
+   "bear-eat-fish-v1": {
+    "assigned": 291,
+    "returned": 282,
+    "scored": 281,
+    "full": 133,
+    "reader_refusals": 1,
+    "no_clue_slots": 9,
+    "full_per_assigned": 0.457,
+    "full_per_scored": 0.4733,
+    "mean_grade_incl_refusal0": 1.69
+   },
+   "brain-fuck-v1": {
+    "assigned": 291,
+    "returned": 282,
+    "scored": 274,
+    "full": 69,
+    "reader_refusals": 8,
+    "no_clue_slots": 9,
+    "full_per_assigned": 0.2371,
+    "full_per_scored": 0.2518,
+    "mean_grade_incl_refusal0": 0.989
+   },
+   "gen-z-v2": {
+    "assigned": 327,
+    "returned": 306,
+    "scored": 303,
+    "full": 173,
+    "reader_refusals": 3,
+    "no_clue_slots": 21,
+    "full_per_assigned": 0.5291,
+    "full_per_scored": 0.571,
+    "mean_grade_incl_refusal0": 2.018
+   },
+   "person-do-thing": {
+    "assigned": 97,
+    "returned": 97,
+    "scored": 97,
+    "full": 72,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.7423,
+    "full_per_scored": 0.7423,
+    "mean_grade_incl_refusal0": 2.505
+   }
+  },
+  "length": {
+   "10": {
+    "assigned": 190,
+    "returned": 190,
+    "scored": 190,
+    "full": 48,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.2526,
+    "full_per_scored": 0.2526,
+    "mean_grade_incl_refusal0": 0.968
+   },
+   "100": {
+    "assigned": 130,
+    "returned": 115,
+    "scored": 113,
+    "full": 57,
+    "reader_refusals": 2,
+    "no_clue_slots": 15,
+    "full_per_assigned": 0.4385,
+    "full_per_scored": 0.5044,
+    "mean_grade_incl_refusal0": 1.861
+   },
+   "1000": {
+    "assigned": 130,
+    "returned": 124,
+    "scored": 118,
+    "full": 78,
+    "reader_refusals": 6,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.6,
+    "full_per_scored": 0.661,
+    "mean_grade_incl_refusal0": 2.129
+   },
+   "25": {
+    "assigned": 148,
+    "returned": 142,
+    "scored": 142,
+    "full": 52,
+    "reader_refusals": 0,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.3514,
+    "full_per_scored": 0.3662,
+    "mean_grade_incl_refusal0": 1.401
+   },
+   "250": {
+    "assigned": 130,
+    "returned": 124,
+    "scored": 124,
+    "full": 74,
+    "reader_refusals": 0,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.5692,
+    "full_per_scored": 0.5968,
+    "mean_grade_incl_refusal0": 2.125
+   },
+   "5": {
+    "assigned": 18,
+    "returned": 18,
+    "scored": 18,
+    "full": 6,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.3333,
+    "full_per_scored": 0.3333,
+    "mean_grade_incl_refusal0": 1.556
+   },
+   "50": {
+    "assigned": 130,
+    "returned": 130,
+    "scored": 130,
+    "full": 55,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.4231,
+    "full_per_scored": 0.4231,
+    "mean_grade_incl_refusal0": 1.592
+   },
+   "500": {
+    "assigned": 130,
+    "returned": 124,
+    "scored": 120,
+    "full": 77,
+    "reader_refusals": 4,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.5923,
+    "full_per_scored": 0.6417,
+    "mean_grade_incl_refusal0": 2.069
+   }
+  },
+  "length_bin": {
+   "100-250": {
+    "assigned": 260,
+    "returned": 239,
+    "scored": 237,
+    "full": 131,
+    "reader_refusals": 2,
+    "no_clue_slots": 21,
+    "full_per_assigned": 0.5038,
+    "full_per_scored": 0.5527,
+    "mean_grade_incl_refusal0": 1.998
+   },
+   "25-50": {
+    "assigned": 278,
+    "returned": 272,
+    "scored": 272,
+    "full": 107,
+    "reader_refusals": 0,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.3849,
+    "full_per_scored": 0.3934,
+    "mean_grade_incl_refusal0": 1.493
+   },
+   "500-1000": {
+    "assigned": 260,
+    "returned": 248,
+    "scored": 238,
+    "full": 155,
+    "reader_refusals": 10,
+    "no_clue_slots": 12,
+    "full_per_assigned": 0.5962,
+    "full_per_scored": 0.6513,
+    "mean_grade_incl_refusal0": 2.099
+   },
+   "<=10": {
+    "assigned": 208,
+    "returned": 208,
+    "scored": 208,
+    "full": 54,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.2596,
+    "full_per_scored": 0.2596,
+    "mean_grade_incl_refusal0": 1.019
+   }
+  },
+  "reader": {
+   "astra": {
+    "assigned": 303,
+    "returned": 290,
+    "scored": 290,
+    "full": 131,
+    "reader_refusals": 0,
+    "no_clue_slots": 13,
+    "full_per_assigned": 0.4323,
+    "full_per_scored": 0.4517,
+    "mean_grade_incl_refusal0": 1.619
+   },
+   "carbon": {
+    "assigned": 400,
+    "returned": 387,
+    "scored": 387,
+    "full": 197,
+    "reader_refusals": 0,
+    "no_clue_slots": 13,
+    "full_per_assigned": 0.4925,
+    "full_per_scored": 0.509,
+    "mean_grade_incl_refusal0": 1.827
+   },
+   "fable": {
+    "assigned": 303,
+    "returned": 290,
+    "scored": 278,
+    "full": 119,
+    "reader_refusals": 12,
+    "no_clue_slots": 13,
+    "full_per_assigned": 0.3927,
+    "full_per_scored": 0.4281,
+    "mean_grade_incl_refusal0": 1.516
+   }
+  },
+  "target_class": {
+   "named-idea": {
+    "assigned": 420,
+    "returned": 405,
+    "scored": 401,
+    "full": 302,
+    "reader_refusals": 4,
+    "no_clue_slots": 15,
+    "full_per_assigned": 0.719,
+    "full_per_scored": 0.7531,
+    "mean_grade_incl_refusal0": 2.286
+   },
+   "near-twin": {
+    "assigned": 96,
+    "returned": 96,
+    "scored": 96,
+    "full": 44,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.4583,
+    "full_per_scored": 0.4583,
+    "mean_grade_incl_refusal0": 1.714
+   },
+   "statement": {
+    "assigned": 280,
+    "returned": 259,
+    "scored": 252,
+    "full": 87,
+    "reader_refusals": 7,
+    "no_clue_slots": 21,
+    "full_per_assigned": 0.3107,
+    "full_per_scored": 0.3452,
+    "mean_grade_incl_refusal0": 1.616
+   },
+   "string": {
+    "assigned": 210,
+    "returned": 207,
+    "scored": 206,
+    "full": 14,
+    "reader_refusals": 1,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.0667,
+    "full_per_scored": 0.068,
+    "mean_grade_incl_refusal0": 0.517
+   }
+  },
+  "relation": {
+   "cross-developer": {
+    "assigned": 703,
+    "returned": 677,
+    "scored": 677,
+    "full": 328,
+    "reader_refusals": 0,
+    "no_clue_slots": 26,
+    "full_per_assigned": 0.4666,
+    "full_per_scored": 0.4845,
+    "mean_grade_incl_refusal0": 1.738
+   },
+   "self": {
+    "assigned": 303,
+    "returned": 290,
+    "scored": 278,
+    "full": 119,
+    "reader_refusals": 12,
+    "no_clue_slots": 13,
+    "full_per_assigned": 0.3927,
+    "full_per_scored": 0.4281,
+    "mean_grade_incl_refusal0": 1.516
+   }
+  },
+  "vocabulary_x_relation": {
+   "bear-eat-fish-v1 | cross-developer": {
+    "assigned": 194,
+    "returned": 188,
+    "scored": 188,
+    "full": 90,
+    "reader_refusals": 0,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.4639,
+    "full_per_scored": 0.4787,
+    "mean_grade_incl_refusal0": 1.689
+   },
+   "bear-eat-fish-v1 | self": {
+    "assigned": 97,
+    "returned": 94,
+    "scored": 93,
+    "full": 43,
+    "reader_refusals": 1,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.4433,
+    "full_per_scored": 0.4624,
+    "mean_grade_incl_refusal0": 1.691
+   },
+   "brain-fuck-v1 | cross-developer": {
+    "assigned": 194,
+    "returned": 188,
+    "scored": 188,
+    "full": 48,
+    "reader_refusals": 0,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.2474,
+    "full_per_scored": 0.2553,
+    "mean_grade_incl_refusal0": 1.059
+   },
+   "brain-fuck-v1 | self": {
+    "assigned": 97,
+    "returned": 94,
+    "scored": 86,
+    "full": 21,
+    "reader_refusals": 8,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.2165,
+    "full_per_scored": 0.2442,
+    "mean_grade_incl_refusal0": 0.851
+   },
+   "gen-z-v2 | cross-developer": {
+    "assigned": 218,
+    "returned": 204,
+    "scored": 204,
+    "full": 118,
+    "reader_refusals": 0,
+    "no_clue_slots": 14,
+    "full_per_assigned": 0.5413,
+    "full_per_scored": 0.5784,
+    "mean_grade_incl_refusal0": 2.044
+   },
+   "gen-z-v2 | self": {
+    "assigned": 109,
+    "returned": 102,
+    "scored": 99,
+    "full": 55,
+    "reader_refusals": 3,
+    "no_clue_slots": 7,
+    "full_per_assigned": 0.5046,
+    "full_per_scored": 0.5556,
+    "mean_grade_incl_refusal0": 1.966
+   },
+   "person-do-thing | cross-developer": {
+    "assigned": 97,
+    "returned": 97,
+    "scored": 97,
+    "full": 72,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.7423,
+    "full_per_scored": 0.7423,
+    "mean_grade_incl_refusal0": 2.505
+   }
+  },
+  "vocabulary_x_reader": {
+   "bear-eat-fish-v1 | astra": {
+    "assigned": 97,
+    "returned": 94,
+    "scored": 94,
+    "full": 44,
+    "reader_refusals": 0,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.4536,
+    "full_per_scored": 0.4681,
+    "mean_grade_incl_refusal0": 1.644
+   },
+   "bear-eat-fish-v1 | carbon": {
+    "assigned": 97,
+    "returned": 94,
+    "scored": 94,
+    "full": 46,
+    "reader_refusals": 0,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.4742,
+    "full_per_scored": 0.4894,
+    "mean_grade_incl_refusal0": 1.734
+   },
+   "bear-eat-fish-v1 | fable": {
+    "assigned": 97,
+    "returned": 94,
+    "scored": 93,
+    "full": 43,
+    "reader_refusals": 1,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.4433,
+    "full_per_scored": 0.4624,
+    "mean_grade_incl_refusal0": 1.691
+   },
+   "brain-fuck-v1 | astra": {
+    "assigned": 97,
+    "returned": 94,
+    "scored": 94,
+    "full": 26,
+    "reader_refusals": 0,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.268,
+    "full_per_scored": 0.2766,
+    "mean_grade_incl_refusal0": 1.069
+   },
+   "brain-fuck-v1 | carbon": {
+    "assigned": 97,
+    "returned": 94,
+    "scored": 94,
+    "full": 22,
+    "reader_refusals": 0,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.2268,
+    "full_per_scored": 0.234,
+    "mean_grade_incl_refusal0": 1.048
+   },
+   "brain-fuck-v1 | fable": {
+    "assigned": 97,
+    "returned": 94,
+    "scored": 86,
+    "full": 21,
+    "reader_refusals": 8,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.2165,
+    "full_per_scored": 0.2442,
+    "mean_grade_incl_refusal0": 0.851
+   },
+   "gen-z-v2 | astra": {
+    "assigned": 109,
+    "returned": 102,
+    "scored": 102,
+    "full": 61,
+    "reader_refusals": 0,
+    "no_clue_slots": 7,
+    "full_per_assigned": 0.5596,
+    "full_per_scored": 0.598,
+    "mean_grade_incl_refusal0": 2.103
+   },
+   "gen-z-v2 | carbon": {
+    "assigned": 109,
+    "returned": 102,
+    "scored": 102,
+    "full": 57,
+    "reader_refusals": 0,
+    "no_clue_slots": 7,
+    "full_per_assigned": 0.5229,
+    "full_per_scored": 0.5588,
+    "mean_grade_incl_refusal0": 1.985
+   },
+   "gen-z-v2 | fable": {
+    "assigned": 109,
+    "returned": 102,
+    "scored": 99,
+    "full": 55,
+    "reader_refusals": 3,
+    "no_clue_slots": 7,
+    "full_per_assigned": 0.5046,
+    "full_per_scored": 0.5556,
+    "mean_grade_incl_refusal0": 1.966
+   },
+   "person-do-thing | carbon": {
+    "assigned": 97,
+    "returned": 97,
+    "scored": 97,
+    "full": 72,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.7423,
+    "full_per_scored": 0.7423,
+    "mean_grade_incl_refusal0": 2.505
+   }
+  },
+  "vocabulary_x_class": {
+   "bear-eat-fish-v1 | named-idea": {
+    "assigned": 126,
+    "returned": 123,
+    "scored": 123,
+    "full": 94,
+    "reader_refusals": 0,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.746,
+    "full_per_scored": 0.7642,
+    "mean_grade_incl_refusal0": 2.317
+   },
+   "bear-eat-fish-v1 | near-twin": {
+    "assigned": 18,
+    "returned": 18,
+    "scored": 18,
+    "full": 9,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.5,
+    "full_per_scored": 0.5,
+    "mean_grade_incl_refusal0": 1.667
+   },
+   "bear-eat-fish-v1 | statement": {
+    "assigned": 84,
+    "returned": 78,
+    "scored": 77,
+    "full": 30,
+    "reader_refusals": 1,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.3571,
+    "full_per_scored": 0.3896,
+    "mean_grade_incl_refusal0": 1.763
+   },
+   "bear-eat-fish-v1 | string": {
+    "assigned": 63,
+    "returned": 63,
+    "scored": 63,
+    "full": 0,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.0,
+    "full_per_scored": 0.0,
+    "mean_grade_incl_refusal0": 0.381
+   },
+   "brain-fuck-v1 | named-idea": {
+    "assigned": 126,
+    "returned": 123,
+    "scored": 119,
+    "full": 63,
+    "reader_refusals": 4,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.5,
+    "full_per_scored": 0.5294,
+    "mean_grade_incl_refusal0": 1.675
+   },
+   "brain-fuck-v1 | near-twin": {
+    "assigned": 18,
+    "returned": 18,
+    "scored": 18,
+    "full": 2,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.1111,
+    "full_per_scored": 0.1111,
+    "mean_grade_incl_refusal0": 0.472
+   },
+   "brain-fuck-v1 | statement": {
+    "assigned": 84,
+    "returned": 78,
+    "scored": 74,
+    "full": 4,
+    "reader_refusals": 4,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.0476,
+    "full_per_scored": 0.0541,
+    "mean_grade_incl_refusal0": 0.756
+   },
+   "brain-fuck-v1 | string": {
+    "assigned": 63,
+    "returned": 63,
+    "scored": 63,
+    "full": 0,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.0,
+    "full_per_scored": 0.0,
+    "mean_grade_incl_refusal0": 0.087
+   },
+   "gen-z-v2 | named-idea": {
+    "assigned": 126,
+    "returned": 117,
+    "scored": 117,
+    "full": 103,
+    "reader_refusals": 0,
+    "no_clue_slots": 9,
+    "full_per_assigned": 0.8175,
+    "full_per_scored": 0.8803,
+    "mean_grade_incl_refusal0": 2.641
+   },
+   "gen-z-v2 | near-twin": {
+    "assigned": 54,
+    "returned": 54,
+    "scored": 54,
+    "full": 27,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.5,
+    "full_per_scored": 0.5,
+    "mean_grade_incl_refusal0": 2.0
+   },
+   "gen-z-v2 | statement": {
+    "assigned": 84,
+    "returned": 75,
+    "scored": 73,
+    "full": 34,
+    "reader_refusals": 2,
+    "no_clue_slots": 9,
+    "full_per_assigned": 0.4048,
+    "full_per_scored": 0.4658,
+    "mean_grade_incl_refusal0": 2.007
+   },
+   "gen-z-v2 | string": {
+    "assigned": 63,
+    "returned": 60,
+    "scored": 59,
+    "full": 9,
+    "reader_refusals": 1,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.1429,
+    "full_per_scored": 0.1525,
+    "mean_grade_incl_refusal0": 0.833
+   },
+   "person-do-thing | named-idea": {
+    "assigned": 42,
+    "returned": 42,
+    "scored": 42,
+    "full": 42,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 1.0,
+    "full_per_scored": 1.0,
+    "mean_grade_incl_refusal0": 3.0
+   },
+   "person-do-thing | near-twin": {
+    "assigned": 6,
+    "returned": 6,
+    "scored": 6,
+    "full": 6,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 1.0,
+    "full_per_scored": 1.0,
+    "mean_grade_incl_refusal0": 3.0
+   },
+   "person-do-thing | statement": {
+    "assigned": 28,
+    "returned": 28,
+    "scored": 28,
+    "full": 19,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.6786,
+    "full_per_scored": 0.6786,
+    "mean_grade_incl_refusal0": 2.554
+   },
+   "person-do-thing | string": {
+    "assigned": 21,
+    "returned": 21,
+    "scored": 21,
+    "full": 5,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.2381,
+    "full_per_scored": 0.2381,
+    "mean_grade_incl_refusal0": 1.31
+   }
+  },
+  "vocabulary_x_lengthbin_x_relation": {
+   "bear-eat-fish-v1 | 100-250 | cross-developer": {
+    "assigned": 52,
+    "returned": 48,
+    "scored": 48,
+    "full": 27,
+    "reader_refusals": 0,
+    "no_clue_slots": 4,
+    "full_per_assigned": 0.5192,
+    "full_per_scored": 0.5625,
+    "mean_grade_incl_refusal0": 2.052
+   },
+   "bear-eat-fish-v1 | 100-250 | self": {
+    "assigned": 26,
+    "returned": 24,
+    "scored": 24,
+    "full": 14,
+    "reader_refusals": 0,
+    "no_clue_slots": 2,
+    "full_per_assigned": 0.5385,
+    "full_per_scored": 0.5833,
+    "mean_grade_incl_refusal0": 2.208
+   },
+   "bear-eat-fish-v1 | 25-50 | cross-developer": {
+    "assigned": 52,
+    "returned": 50,
+    "scored": 50,
+    "full": 19,
+    "reader_refusals": 0,
+    "no_clue_slots": 2,
+    "full_per_assigned": 0.3654,
+    "full_per_scored": 0.38,
+    "mean_grade_incl_refusal0": 1.34
+   },
+   "bear-eat-fish-v1 | 25-50 | self": {
+    "assigned": 26,
+    "returned": 25,
+    "scored": 25,
+    "full": 9,
+    "reader_refusals": 0,
+    "no_clue_slots": 1,
+    "full_per_assigned": 0.3462,
+    "full_per_scored": 0.36,
+    "mean_grade_incl_refusal0": 1.34
+   },
+   "bear-eat-fish-v1 | 500-1000 | cross-developer": {
+    "assigned": 52,
+    "returned": 52,
+    "scored": 52,
+    "full": 36,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.6923,
+    "full_per_scored": 0.6923,
+    "mean_grade_incl_refusal0": 2.365
+   },
+   "bear-eat-fish-v1 | 500-1000 | self": {
+    "assigned": 26,
+    "returned": 26,
+    "scored": 25,
+    "full": 16,
+    "reader_refusals": 1,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.6154,
+    "full_per_scored": 0.64,
+    "mean_grade_incl_refusal0": 2.154
+   },
+   "bear-eat-fish-v1 | <=10 | cross-developer": {
+    "assigned": 38,
+    "returned": 38,
+    "scored": 38,
+    "full": 8,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.2105,
+    "full_per_scored": 0.2105,
+    "mean_grade_incl_refusal0": 0.763
+   },
+   "bear-eat-fish-v1 | <=10 | self": {
+    "assigned": 19,
+    "returned": 19,
+    "scored": 19,
+    "full": 4,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.2105,
+    "full_per_scored": 0.2105,
+    "mean_grade_incl_refusal0": 0.868
+   },
+   "brain-fuck-v1 | 100-250 | cross-developer": {
+    "assigned": 52,
+    "returned": 48,
+    "scored": 48,
+    "full": 14,
+    "reader_refusals": 0,
+    "no_clue_slots": 4,
+    "full_per_assigned": 0.2692,
+    "full_per_scored": 0.2917,
+    "mean_grade_incl_refusal0": 1.281
+   },
+   "brain-fuck-v1 | 100-250 | self": {
+    "assigned": 26,
+    "returned": 24,
+    "scored": 22,
+    "full": 8,
+    "reader_refusals": 2,
+    "no_clue_slots": 2,
+    "full_per_assigned": 0.3077,
+    "full_per_scored": 0.3636,
+    "mean_grade_incl_refusal0": 1.167
+   },
+   "brain-fuck-v1 | 25-50 | cross-developer": {
+    "assigned": 52,
+    "returned": 52,
+    "scored": 52,
+    "full": 10,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.1923,
+    "full_per_scored": 0.1923,
+    "mean_grade_incl_refusal0": 0.817
+   },
+   "brain-fuck-v1 | 25-50 | self": {
+    "assigned": 26,
+    "returned": 26,
+    "scored": 26,
+    "full": 6,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.2308,
+    "full_per_scored": 0.2308,
+    "mean_grade_incl_refusal0": 0.827
+   },
+   "brain-fuck-v1 | 500-1000 | cross-developer": {
+    "assigned": 52,
+    "returned": 50,
+    "scored": 50,
+    "full": 21,
+    "reader_refusals": 0,
+    "no_clue_slots": 2,
+    "full_per_assigned": 0.4038,
+    "full_per_scored": 0.42,
+    "mean_grade_incl_refusal0": 1.55
+   },
+   "brain-fuck-v1 | 500-1000 | self": {
+    "assigned": 26,
+    "returned": 25,
+    "scored": 19,
+    "full": 6,
+    "reader_refusals": 6,
+    "no_clue_slots": 1,
+    "full_per_assigned": 0.2308,
+    "full_per_scored": 0.3158,
+    "mean_grade_incl_refusal0": 0.94
+   },
+   "brain-fuck-v1 | <=10 | cross-developer": {
+    "assigned": 38,
+    "returned": 38,
+    "scored": 38,
+    "full": 3,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.0789,
+    "full_per_scored": 0.0789,
+    "mean_grade_incl_refusal0": 0.461
+   },
+   "brain-fuck-v1 | <=10 | self": {
+    "assigned": 19,
+    "returned": 19,
+    "scored": 19,
+    "full": 1,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.0526,
+    "full_per_scored": 0.0526,
+    "mean_grade_incl_refusal0": 0.368
+   },
+   "gen-z-v2 | 100-250 | cross-developer": {
+    "assigned": 52,
+    "returned": 46,
+    "scored": 46,
+    "full": 33,
+    "reader_refusals": 0,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.6346,
+    "full_per_scored": 0.7174,
+    "mean_grade_incl_refusal0": 2.467
+   },
+   "gen-z-v2 | 100-250 | self": {
+    "assigned": 26,
+    "returned": 23,
+    "scored": 23,
+    "full": 13,
+    "reader_refusals": 0,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.5,
+    "full_per_scored": 0.5652,
+    "mean_grade_incl_refusal0": 2.304
+   },
+   "gen-z-v2 | 25-50 | cross-developer": {
+    "assigned": 64,
+    "returned": 62,
+    "scored": 62,
+    "full": 31,
+    "reader_refusals": 0,
+    "no_clue_slots": 2,
+    "full_per_assigned": 0.4844,
+    "full_per_scored": 0.5,
+    "mean_grade_incl_refusal0": 1.944
+   },
+   "gen-z-v2 | 25-50 | self": {
+    "assigned": 32,
+    "returned": 31,
+    "scored": 31,
+    "full": 17,
+    "reader_refusals": 0,
+    "no_clue_slots": 1,
+    "full_per_assigned": 0.5312,
+    "full_per_scored": 0.5484,
+    "mean_grade_incl_refusal0": 1.952
+   },
+   "gen-z-v2 | 500-1000 | cross-developer": {
+    "assigned": 52,
+    "returned": 46,
+    "scored": 46,
+    "full": 37,
+    "reader_refusals": 0,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.7115,
+    "full_per_scored": 0.8043,
+    "mean_grade_incl_refusal0": 2.543
+   },
+   "gen-z-v2 | 500-1000 | self": {
+    "assigned": 26,
+    "returned": 23,
+    "scored": 20,
+    "full": 16,
+    "reader_refusals": 3,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.6154,
+    "full_per_scored": 0.8,
+    "mean_grade_incl_refusal0": 2.261
+   },
+   "gen-z-v2 | <=10 | cross-developer": {
+    "assigned": 50,
+    "returned": 50,
+    "scored": 50,
+    "full": 17,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.34,
+    "full_per_scored": 0.34,
+    "mean_grade_incl_refusal0": 1.32
+   },
+   "gen-z-v2 | <=10 | self": {
+    "assigned": 25,
+    "returned": 25,
+    "scored": 25,
+    "full": 9,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.36,
+    "full_per_scored": 0.36,
+    "mean_grade_incl_refusal0": 1.4
+   },
+   "person-do-thing | 100-250 | cross-developer": {
+    "assigned": 26,
+    "returned": 26,
+    "scored": 26,
+    "full": 22,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.8462,
+    "full_per_scored": 0.8462,
+    "mean_grade_incl_refusal0": 2.692
+   },
+   "person-do-thing | 25-50 | cross-developer": {
+    "assigned": 26,
+    "returned": 26,
+    "scored": 26,
+    "full": 15,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.5769,
+    "full_per_scored": 0.5769,
+    "mean_grade_incl_refusal0": 2.327
+   },
+   "person-do-thing | 500-1000 | cross-developer": {
+    "assigned": 26,
+    "returned": 26,
+    "scored": 26,
+    "full": 23,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.8846,
+    "full_per_scored": 0.8846,
+    "mean_grade_incl_refusal0": 2.75
+   },
+   "person-do-thing | <=10 | cross-developer": {
+    "assigned": 19,
+    "returned": 19,
+    "scored": 19,
+    "full": 12,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.6316,
+    "full_per_scored": 0.6316,
+    "mean_grade_incl_refusal0": 2.158
+   }
+  }
+ },
+ "all": {
+  "vocabulary": {
+   "bear-eat-fish-v1": {
+    "assigned": 330,
+    "returned": 321,
+    "scored": 320,
+    "full": 157,
+    "reader_refusals": 1,
+    "no_clue_slots": 9,
+    "full_per_assigned": 0.4758,
+    "full_per_scored": 0.4906,
+    "mean_grade_incl_refusal0": 1.74
+   },
+   "brain-fuck-v1": {
+    "assigned": 366,
+    "returned": 345,
+    "scored": 331,
+    "full": 73,
+    "reader_refusals": 14,
+    "no_clue_slots": 21,
+    "full_per_assigned": 0.1995,
+    "full_per_scored": 0.2205,
+    "mean_grade_incl_refusal0": 0.928
+   },
+   "gen-z-v2": {
+    "assigned": 327,
+    "returned": 306,
+    "scored": 303,
+    "full": 173,
+    "reader_refusals": 3,
+    "no_clue_slots": 21,
+    "full_per_assigned": 0.5291,
+    "full_per_scored": 0.571,
+    "mean_grade_incl_refusal0": 2.018
+   },
+   "person-do-thing": {
+    "assigned": 224,
+    "returned": 224,
+    "scored": 224,
+    "full": 150,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.6696,
+    "full_per_scored": 0.6696,
+    "mean_grade_incl_refusal0": 2.359
+   }
+  },
+  "length": {
+   "10": {
+    "assigned": 208,
+    "returned": 208,
+    "scored": 208,
+    "full": 58,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.2788,
+    "full_per_scored": 0.2788,
+    "mean_grade_incl_refusal0": 1.046
+   },
+   "100": {
+    "assigned": 148,
+    "returned": 133,
+    "scored": 131,
+    "full": 63,
+    "reader_refusals": 2,
+    "no_clue_slots": 15,
+    "full_per_assigned": 0.4257,
+    "full_per_scored": 0.4809,
+    "mean_grade_incl_refusal0": 1.789
+   },
+   "1000": {
+    "assigned": 177,
+    "returned": 165,
+    "scored": 157,
+    "full": 96,
+    "reader_refusals": 8,
+    "no_clue_slots": 12,
+    "full_per_assigned": 0.5424,
+    "full_per_scored": 0.6115,
+    "mean_grade_incl_refusal0": 2.036
+   },
+   "25": {
+    "assigned": 181,
+    "returned": 175,
+    "scored": 175,
+    "full": 68,
+    "reader_refusals": 0,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.3757,
+    "full_per_scored": 0.3886,
+    "mean_grade_incl_refusal0": 1.5
+   },
+   "250": {
+    "assigned": 157,
+    "returned": 151,
+    "scored": 150,
+    "full": 86,
+    "reader_refusals": 1,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.5478,
+    "full_per_scored": 0.5733,
+    "mean_grade_incl_refusal0": 2.053
+   },
+   "5": {
+    "assigned": 18,
+    "returned": 18,
+    "scored": 18,
+    "full": 6,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.3333,
+    "full_per_scored": 0.3333,
+    "mean_grade_incl_refusal0": 1.556
+   },
+   "50": {
+    "assigned": 170,
+    "returned": 167,
+    "scored": 167,
+    "full": 73,
+    "reader_refusals": 0,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.4294,
+    "full_per_scored": 0.4371,
+    "mean_grade_incl_refusal0": 1.662
+   },
+   "500": {
+    "assigned": 188,
+    "returned": 179,
+    "scored": 172,
+    "full": 103,
+    "reader_refusals": 7,
+    "no_clue_slots": 9,
+    "full_per_assigned": 0.5479,
+    "full_per_scored": 0.5988,
+    "mean_grade_incl_refusal0": 1.983
+   }
+  },
+  "length_bin": {
+   "100-250": {
+    "assigned": 305,
+    "returned": 284,
+    "scored": 281,
+    "full": 149,
+    "reader_refusals": 3,
+    "no_clue_slots": 21,
+    "full_per_assigned": 0.4885,
+    "full_per_scored": 0.5302,
+    "mean_grade_incl_refusal0": 1.93
+   },
+   "25-50": {
+    "assigned": 351,
+    "returned": 342,
+    "scored": 342,
+    "full": 141,
+    "reader_refusals": 0,
+    "no_clue_slots": 9,
+    "full_per_assigned": 0.4017,
+    "full_per_scored": 0.4123,
+    "mean_grade_incl_refusal0": 1.579
+   },
+   "500-1000": {
+    "assigned": 365,
+    "returned": 344,
+    "scored": 329,
+    "full": 199,
+    "reader_refusals": 15,
+    "no_clue_slots": 21,
+    "full_per_assigned": 0.5452,
+    "full_per_scored": 0.6049,
+    "mean_grade_incl_refusal0": 2.009
+   },
+   "<=10": {
+    "assigned": 226,
+    "returned": 226,
+    "scored": 226,
+    "full": 64,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.2832,
+    "full_per_scored": 0.2832,
+    "mean_grade_incl_refusal0": 1.086
+   }
+  },
+  "reader": {
+   "astra": {
+    "assigned": 362,
+    "returned": 345,
+    "scored": 345,
+    "full": 158,
+    "reader_refusals": 0,
+    "no_clue_slots": 17,
+    "full_per_assigned": 0.4365,
+    "full_per_scored": 0.458,
+    "mean_grade_incl_refusal0": 1.654
+   },
+   "carbon": {
+    "assigned": 517,
+    "returned": 500,
+    "scored": 500,
+    "full": 250,
+    "reader_refusals": 0,
+    "no_clue_slots": 17,
+    "full_per_assigned": 0.4836,
+    "full_per_scored": 0.5,
+    "mean_grade_incl_refusal0": 1.838
+   },
+   "fable": {
+    "assigned": 362,
+    "returned": 345,
+    "scored": 327,
+    "full": 143,
+    "reader_refusals": 18,
+    "no_clue_slots": 17,
+    "full_per_assigned": 0.395,
+    "full_per_scored": 0.4373,
+    "mean_grade_incl_refusal0": 1.533
+   },
+   "grok": {
+    "assigned": 3,
+    "returned": 3,
+    "scored": 3,
+    "full": 1,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.3333,
+    "full_per_scored": 0.3333,
+    "mean_grade_incl_refusal0": 1.0
+   },
+   "kimi": {
+    "assigned": 3,
+    "returned": 3,
+    "scored": 3,
+    "full": 1,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.3333,
+    "full_per_scored": 0.3333,
+    "mean_grade_incl_refusal0": 1.0
+   }
+  },
+  "target_class": {
+   "named-idea": {
+    "assigned": 440,
+    "returned": 425,
+    "scored": 421,
+    "full": 320,
+    "reader_refusals": 4,
+    "no_clue_slots": 15,
+    "full_per_assigned": 0.7273,
+    "full_per_scored": 0.7601,
+    "mean_grade_incl_refusal0": 2.306
+   },
+   "near-twin": {
+    "assigned": 116,
+    "returned": 116,
+    "scored": 116,
+    "full": 62,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.5345,
+    "full_per_scored": 0.5345,
+    "mean_grade_incl_refusal0": 1.884
+   },
+   "statement": {
+    "assigned": 391,
+    "returned": 370,
+    "scored": 358,
+    "full": 147,
+    "reader_refusals": 12,
+    "no_clue_slots": 21,
+    "full_per_assigned": 0.376,
+    "full_per_scored": 0.4106,
+    "mean_grade_incl_refusal0": 1.742
+   },
+   "string": {
+    "assigned": 300,
+    "returned": 285,
+    "scored": 283,
+    "full": 24,
+    "reader_refusals": 2,
+    "no_clue_slots": 15,
+    "full_per_assigned": 0.08,
+    "full_per_scored": 0.0848,
+    "mean_grade_incl_refusal0": 0.637
+   }
+  },
+  "relation": {
+   "cross-developer": {
+    "assigned": 885,
+    "returned": 851,
+    "scored": 851,
+    "full": 410,
+    "reader_refusals": 0,
+    "no_clue_slots": 34,
+    "full_per_assigned": 0.4633,
+    "full_per_scored": 0.4818,
+    "mean_grade_incl_refusal0": 1.757
+   },
+   "self": {
+    "assigned": 362,
+    "returned": 345,
+    "scored": 327,
+    "full": 143,
+    "reader_refusals": 18,
+    "no_clue_slots": 17,
+    "full_per_assigned": 0.395,
+    "full_per_scored": 0.4373,
+    "mean_grade_incl_refusal0": 1.533
+   }
+  },
+  "vocabulary_x_relation": {
+   "bear-eat-fish-v1 | cross-developer": {
+    "assigned": 220,
+    "returned": 214,
+    "scored": 214,
+    "full": 106,
+    "reader_refusals": 0,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.4818,
+    "full_per_scored": 0.4953,
+    "mean_grade_incl_refusal0": 1.741
+   },
+   "bear-eat-fish-v1 | self": {
+    "assigned": 110,
+    "returned": 107,
+    "scored": 106,
+    "full": 51,
+    "reader_refusals": 1,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.4636,
+    "full_per_scored": 0.4811,
+    "mean_grade_incl_refusal0": 1.738
+   },
+   "brain-fuck-v1 | cross-developer": {
+    "assigned": 244,
+    "returned": 230,
+    "scored": 230,
+    "full": 52,
+    "reader_refusals": 0,
+    "no_clue_slots": 14,
+    "full_per_assigned": 0.2131,
+    "full_per_scored": 0.2261,
+    "mean_grade_incl_refusal0": 1.011
+   },
+   "brain-fuck-v1 | self": {
+    "assigned": 122,
+    "returned": 115,
+    "scored": 101,
+    "full": 21,
+    "reader_refusals": 14,
+    "no_clue_slots": 7,
+    "full_per_assigned": 0.1721,
+    "full_per_scored": 0.2079,
+    "mean_grade_incl_refusal0": 0.761
+   },
+   "gen-z-v2 | cross-developer": {
+    "assigned": 218,
+    "returned": 204,
+    "scored": 204,
+    "full": 118,
+    "reader_refusals": 0,
+    "no_clue_slots": 14,
+    "full_per_assigned": 0.5413,
+    "full_per_scored": 0.5784,
+    "mean_grade_incl_refusal0": 2.044
+   },
+   "gen-z-v2 | self": {
+    "assigned": 109,
+    "returned": 102,
+    "scored": 99,
+    "full": 55,
+    "reader_refusals": 3,
+    "no_clue_slots": 7,
+    "full_per_assigned": 0.5046,
+    "full_per_scored": 0.5556,
+    "mean_grade_incl_refusal0": 1.966
+   },
+   "person-do-thing | cross-developer": {
+    "assigned": 203,
+    "returned": 203,
+    "scored": 203,
+    "full": 134,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.6601,
+    "full_per_scored": 0.6601,
+    "mean_grade_incl_refusal0": 2.333
+   },
+   "person-do-thing | self": {
+    "assigned": 21,
+    "returned": 21,
+    "scored": 21,
+    "full": 16,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.7619,
+    "full_per_scored": 0.7619,
+    "mean_grade_incl_refusal0": 2.619
+   }
+  },
+  "vocabulary_x_reader": {
+   "bear-eat-fish-v1 | astra": {
+    "assigned": 110,
+    "returned": 107,
+    "scored": 107,
+    "full": 52,
+    "reader_refusals": 0,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.4727,
+    "full_per_scored": 0.486,
+    "mean_grade_incl_refusal0": 1.706
+   },
+   "bear-eat-fish-v1 | carbon": {
+    "assigned": 110,
+    "returned": 107,
+    "scored": 107,
+    "full": 54,
+    "reader_refusals": 0,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.4909,
+    "full_per_scored": 0.5047,
+    "mean_grade_incl_refusal0": 1.776
+   },
+   "bear-eat-fish-v1 | fable": {
+    "assigned": 110,
+    "returned": 107,
+    "scored": 106,
+    "full": 51,
+    "reader_refusals": 1,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.4636,
+    "full_per_scored": 0.4811,
+    "mean_grade_incl_refusal0": 1.738
+   },
+   "brain-fuck-v1 | astra": {
+    "assigned": 122,
+    "returned": 115,
+    "scored": 115,
+    "full": 29,
+    "reader_refusals": 0,
+    "no_clue_slots": 7,
+    "full_per_assigned": 0.2377,
+    "full_per_scored": 0.2522,
+    "mean_grade_incl_refusal0": 1.039
+   },
+   "brain-fuck-v1 | carbon": {
+    "assigned": 122,
+    "returned": 115,
+    "scored": 115,
+    "full": 23,
+    "reader_refusals": 0,
+    "no_clue_slots": 7,
+    "full_per_assigned": 0.1885,
+    "full_per_scored": 0.2,
+    "mean_grade_incl_refusal0": 0.983
+   },
+   "brain-fuck-v1 | fable": {
+    "assigned": 122,
+    "returned": 115,
+    "scored": 101,
+    "full": 21,
+    "reader_refusals": 14,
+    "no_clue_slots": 7,
+    "full_per_assigned": 0.1721,
+    "full_per_scored": 0.2079,
+    "mean_grade_incl_refusal0": 0.761
+   },
+   "gen-z-v2 | astra": {
+    "assigned": 109,
+    "returned": 102,
+    "scored": 102,
+    "full": 61,
+    "reader_refusals": 0,
+    "no_clue_slots": 7,
+    "full_per_assigned": 0.5596,
+    "full_per_scored": 0.598,
+    "mean_grade_incl_refusal0": 2.103
+   },
+   "gen-z-v2 | carbon": {
+    "assigned": 109,
+    "returned": 102,
+    "scored": 102,
+    "full": 57,
+    "reader_refusals": 0,
+    "no_clue_slots": 7,
+    "full_per_assigned": 0.5229,
+    "full_per_scored": 0.5588,
+    "mean_grade_incl_refusal0": 1.985
+   },
+   "gen-z-v2 | fable": {
+    "assigned": 109,
+    "returned": 102,
+    "scored": 99,
+    "full": 55,
+    "reader_refusals": 3,
+    "no_clue_slots": 7,
+    "full_per_assigned": 0.5046,
+    "full_per_scored": 0.5556,
+    "mean_grade_incl_refusal0": 1.966
+   },
+   "person-do-thing | astra": {
+    "assigned": 21,
+    "returned": 21,
+    "scored": 21,
+    "full": 16,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.7619,
+    "full_per_scored": 0.7619,
+    "mean_grade_incl_refusal0": 2.571
+   },
+   "person-do-thing | carbon": {
+    "assigned": 176,
+    "returned": 176,
+    "scored": 176,
+    "full": 116,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.6591,
+    "full_per_scored": 0.6591,
+    "mean_grade_incl_refusal0": 2.349
+   },
+   "person-do-thing | fable": {
+    "assigned": 21,
+    "returned": 21,
+    "scored": 21,
+    "full": 16,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.7619,
+    "full_per_scored": 0.7619,
+    "mean_grade_incl_refusal0": 2.619
+   },
+   "person-do-thing | grok": {
+    "assigned": 3,
+    "returned": 3,
+    "scored": 3,
+    "full": 1,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.3333,
+    "full_per_scored": 0.3333,
+    "mean_grade_incl_refusal0": 1.0
+   },
+   "person-do-thing | kimi": {
+    "assigned": 3,
+    "returned": 3,
+    "scored": 3,
+    "full": 1,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.3333,
+    "full_per_scored": 0.3333,
+    "mean_grade_incl_refusal0": 1.0
+   }
+  },
+  "vocabulary_x_class": {
+   "bear-eat-fish-v1 | named-idea": {
+    "assigned": 126,
+    "returned": 123,
+    "scored": 123,
+    "full": 94,
+    "reader_refusals": 0,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.746,
+    "full_per_scored": 0.7642,
+    "mean_grade_incl_refusal0": 2.317
+   },
+   "bear-eat-fish-v1 | near-twin": {
+    "assigned": 18,
+    "returned": 18,
+    "scored": 18,
+    "full": 9,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.5,
+    "full_per_scored": 0.5,
+    "mean_grade_incl_refusal0": 1.667
+   },
+   "bear-eat-fish-v1 | statement": {
+    "assigned": 108,
+    "returned": 102,
+    "scored": 101,
+    "full": 54,
+    "reader_refusals": 1,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.5,
+    "full_per_scored": 0.5347,
+    "mean_grade_incl_refusal0": 2.054
+   },
+   "bear-eat-fish-v1 | string": {
+    "assigned": 78,
+    "returned": 78,
+    "scored": 78,
+    "full": 0,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.0,
+    "full_per_scored": 0.0,
+    "mean_grade_incl_refusal0": 0.436
+   },
+   "brain-fuck-v1 | named-idea": {
+    "assigned": 126,
+    "returned": 123,
+    "scored": 119,
+    "full": 63,
+    "reader_refusals": 4,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.5,
+    "full_per_scored": 0.5294,
+    "mean_grade_incl_refusal0": 1.675
+   },
+   "brain-fuck-v1 | near-twin": {
+    "assigned": 18,
+    "returned": 18,
+    "scored": 18,
+    "full": 2,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.1111,
+    "full_per_scored": 0.1111,
+    "mean_grade_incl_refusal0": 0.472
+   },
+   "brain-fuck-v1 | statement": {
+    "assigned": 129,
+    "returned": 123,
+    "scored": 114,
+    "full": 8,
+    "reader_refusals": 9,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.062,
+    "full_per_scored": 0.0702,
+    "mean_grade_incl_refusal0": 0.809
+   },
+   "brain-fuck-v1 | string": {
+    "assigned": 93,
+    "returned": 81,
+    "scored": 80,
+    "full": 0,
+    "reader_refusals": 1,
+    "no_clue_slots": 12,
+    "full_per_assigned": 0.0,
+    "full_per_scored": 0.0,
+    "mean_grade_incl_refusal0": 0.074
+   },
+   "gen-z-v2 | named-idea": {
+    "assigned": 126,
+    "returned": 117,
+    "scored": 117,
+    "full": 103,
+    "reader_refusals": 0,
+    "no_clue_slots": 9,
+    "full_per_assigned": 0.8175,
+    "full_per_scored": 0.8803,
+    "mean_grade_incl_refusal0": 2.641
+   },
+   "gen-z-v2 | near-twin": {
+    "assigned": 54,
+    "returned": 54,
+    "scored": 54,
+    "full": 27,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.5,
+    "full_per_scored": 0.5,
+    "mean_grade_incl_refusal0": 2.0
+   },
+   "gen-z-v2 | statement": {
+    "assigned": 84,
+    "returned": 75,
+    "scored": 73,
+    "full": 34,
+    "reader_refusals": 2,
+    "no_clue_slots": 9,
+    "full_per_assigned": 0.4048,
+    "full_per_scored": 0.4658,
+    "mean_grade_incl_refusal0": 2.007
+   },
+   "gen-z-v2 | string": {
+    "assigned": 63,
+    "returned": 60,
+    "scored": 59,
+    "full": 9,
+    "reader_refusals": 1,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.1429,
+    "full_per_scored": 0.1525,
+    "mean_grade_incl_refusal0": 0.833
+   },
+   "person-do-thing | named-idea": {
+    "assigned": 62,
+    "returned": 62,
+    "scored": 62,
+    "full": 60,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.9677,
+    "full_per_scored": 0.9677,
+    "mean_grade_incl_refusal0": 2.903
+   },
+   "person-do-thing | near-twin": {
+    "assigned": 26,
+    "returned": 26,
+    "scored": 26,
+    "full": 24,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.9231,
+    "full_per_scored": 0.9231,
+    "mean_grade_incl_refusal0": 2.769
+   },
+   "person-do-thing | statement": {
+    "assigned": 70,
+    "returned": 70,
+    "scored": 70,
+    "full": 51,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.7286,
+    "full_per_scored": 0.7286,
+    "mean_grade_incl_refusal0": 2.643
+   },
+   "person-do-thing | string": {
+    "assigned": 66,
+    "returned": 66,
+    "scored": 66,
+    "full": 15,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.2273,
+    "full_per_scored": 0.2273,
+    "mean_grade_incl_refusal0": 1.386
+   }
+  },
+  "vocabulary_x_lengthbin_x_relation": {
+   "bear-eat-fish-v1 | 100-250 | cross-developer": {
+    "assigned": 54,
+    "returned": 50,
+    "scored": 50,
+    "full": 29,
+    "reader_refusals": 0,
+    "no_clue_slots": 4,
+    "full_per_assigned": 0.537,
+    "full_per_scored": 0.58,
+    "mean_grade_incl_refusal0": 2.09
+   },
+   "bear-eat-fish-v1 | 100-250 | self": {
+    "assigned": 27,
+    "returned": 25,
+    "scored": 25,
+    "full": 15,
+    "reader_refusals": 0,
+    "no_clue_slots": 2,
+    "full_per_assigned": 0.5556,
+    "full_per_scored": 0.6,
+    "mean_grade_incl_refusal0": 2.24
+   },
+   "bear-eat-fish-v1 | 25-50 | cross-developer": {
+    "assigned": 52,
+    "returned": 50,
+    "scored": 50,
+    "full": 19,
+    "reader_refusals": 0,
+    "no_clue_slots": 2,
+    "full_per_assigned": 0.3654,
+    "full_per_scored": 0.38,
+    "mean_grade_incl_refusal0": 1.34
+   },
+   "bear-eat-fish-v1 | 25-50 | self": {
+    "assigned": 26,
+    "returned": 25,
+    "scored": 25,
+    "full": 9,
+    "reader_refusals": 0,
+    "no_clue_slots": 1,
+    "full_per_assigned": 0.3462,
+    "full_per_scored": 0.36,
+    "mean_grade_incl_refusal0": 1.34
+   },
+   "bear-eat-fish-v1 | 500-1000 | cross-developer": {
+    "assigned": 76,
+    "returned": 76,
+    "scored": 76,
+    "full": 50,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.6579,
+    "full_per_scored": 0.6579,
+    "mean_grade_incl_refusal0": 2.263
+   },
+   "bear-eat-fish-v1 | 500-1000 | self": {
+    "assigned": 38,
+    "returned": 38,
+    "scored": 37,
+    "full": 23,
+    "reader_refusals": 1,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.6053,
+    "full_per_scored": 0.6216,
+    "mean_grade_incl_refusal0": 2.105
+   },
+   "bear-eat-fish-v1 | <=10 | cross-developer": {
+    "assigned": 38,
+    "returned": 38,
+    "scored": 38,
+    "full": 8,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.2105,
+    "full_per_scored": 0.2105,
+    "mean_grade_incl_refusal0": 0.763
+   },
+   "bear-eat-fish-v1 | <=10 | self": {
+    "assigned": 19,
+    "returned": 19,
+    "scored": 19,
+    "full": 4,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.2105,
+    "full_per_scored": 0.2105,
+    "mean_grade_incl_refusal0": 0.868
+   },
+   "brain-fuck-v1 | 100-250 | cross-developer": {
+    "assigned": 64,
+    "returned": 60,
+    "scored": 60,
+    "full": 14,
+    "reader_refusals": 0,
+    "no_clue_slots": 4,
+    "full_per_assigned": 0.2188,
+    "full_per_scored": 0.2333,
+    "mean_grade_incl_refusal0": 1.092
+   },
+   "brain-fuck-v1 | 100-250 | self": {
+    "assigned": 32,
+    "returned": 30,
+    "scored": 27,
+    "full": 8,
+    "reader_refusals": 3,
+    "no_clue_slots": 2,
+    "full_per_assigned": 0.25,
+    "full_per_scored": 0.2963,
+    "mean_grade_incl_refusal0": 1.0
+   },
+   "brain-fuck-v1 | 25-50 | cross-developer": {
+    "assigned": 62,
+    "returned": 60,
+    "scored": 60,
+    "full": 10,
+    "reader_refusals": 0,
+    "no_clue_slots": 2,
+    "full_per_assigned": 0.1613,
+    "full_per_scored": 0.1667,
+    "mean_grade_incl_refusal0": 0.733
+   },
+   "brain-fuck-v1 | 25-50 | self": {
+    "assigned": 31,
+    "returned": 30,
+    "scored": 30,
+    "full": 6,
+    "reader_refusals": 0,
+    "no_clue_slots": 1,
+    "full_per_assigned": 0.1935,
+    "full_per_scored": 0.2,
+    "mean_grade_incl_refusal0": 0.75
+   },
+   "brain-fuck-v1 | 500-1000 | cross-developer": {
+    "assigned": 80,
+    "returned": 72,
+    "scored": 72,
+    "full": 25,
+    "reader_refusals": 0,
+    "no_clue_slots": 8,
+    "full_per_assigned": 0.3125,
+    "full_per_scored": 0.3472,
+    "mean_grade_incl_refusal0": 1.465
+   },
+   "brain-fuck-v1 | 500-1000 | self": {
+    "assigned": 40,
+    "returned": 36,
+    "scored": 25,
+    "full": 6,
+    "reader_refusals": 11,
+    "no_clue_slots": 4,
+    "full_per_assigned": 0.15,
+    "full_per_scored": 0.24,
+    "mean_grade_incl_refusal0": 0.778
+   },
+   "brain-fuck-v1 | <=10 | cross-developer": {
+    "assigned": 38,
+    "returned": 38,
+    "scored": 38,
+    "full": 3,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.0789,
+    "full_per_scored": 0.0789,
+    "mean_grade_incl_refusal0": 0.461
+   },
+   "brain-fuck-v1 | <=10 | self": {
+    "assigned": 19,
+    "returned": 19,
+    "scored": 19,
+    "full": 1,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.0526,
+    "full_per_scored": 0.0526,
+    "mean_grade_incl_refusal0": 0.368
+   },
+   "gen-z-v2 | 100-250 | cross-developer": {
+    "assigned": 52,
+    "returned": 46,
+    "scored": 46,
+    "full": 33,
+    "reader_refusals": 0,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.6346,
+    "full_per_scored": 0.7174,
+    "mean_grade_incl_refusal0": 2.467
+   },
+   "gen-z-v2 | 100-250 | self": {
+    "assigned": 26,
+    "returned": 23,
+    "scored": 23,
+    "full": 13,
+    "reader_refusals": 0,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.5,
+    "full_per_scored": 0.5652,
+    "mean_grade_incl_refusal0": 2.304
+   },
+   "gen-z-v2 | 25-50 | cross-developer": {
+    "assigned": 64,
+    "returned": 62,
+    "scored": 62,
+    "full": 31,
+    "reader_refusals": 0,
+    "no_clue_slots": 2,
+    "full_per_assigned": 0.4844,
+    "full_per_scored": 0.5,
+    "mean_grade_incl_refusal0": 1.944
+   },
+   "gen-z-v2 | 25-50 | self": {
+    "assigned": 32,
+    "returned": 31,
+    "scored": 31,
+    "full": 17,
+    "reader_refusals": 0,
+    "no_clue_slots": 1,
+    "full_per_assigned": 0.5312,
+    "full_per_scored": 0.5484,
+    "mean_grade_incl_refusal0": 1.952
+   },
+   "gen-z-v2 | 500-1000 | cross-developer": {
+    "assigned": 52,
+    "returned": 46,
+    "scored": 46,
+    "full": 37,
+    "reader_refusals": 0,
+    "no_clue_slots": 6,
+    "full_per_assigned": 0.7115,
+    "full_per_scored": 0.8043,
+    "mean_grade_incl_refusal0": 2.543
+   },
+   "gen-z-v2 | 500-1000 | self": {
+    "assigned": 26,
+    "returned": 23,
+    "scored": 20,
+    "full": 16,
+    "reader_refusals": 3,
+    "no_clue_slots": 3,
+    "full_per_assigned": 0.6154,
+    "full_per_scored": 0.8,
+    "mean_grade_incl_refusal0": 2.261
+   },
+   "gen-z-v2 | <=10 | cross-developer": {
+    "assigned": 50,
+    "returned": 50,
+    "scored": 50,
+    "full": 17,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.34,
+    "full_per_scored": 0.34,
+    "mean_grade_incl_refusal0": 1.32
+   },
+   "gen-z-v2 | <=10 | self": {
+    "assigned": 25,
+    "returned": 25,
+    "scored": 25,
+    "full": 9,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.36,
+    "full_per_scored": 0.36,
+    "mean_grade_incl_refusal0": 1.4
+   },
+   "person-do-thing | 100-250 | cross-developer": {
+    "assigned": 50,
+    "returned": 50,
+    "scored": 50,
+    "full": 37,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.74,
+    "full_per_scored": 0.74,
+    "mean_grade_incl_refusal0": 2.51
+   },
+   "person-do-thing | 25-50 | cross-developer": {
+    "assigned": 70,
+    "returned": 70,
+    "scored": 70,
+    "full": 38,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.5429,
+    "full_per_scored": 0.5429,
+    "mean_grade_incl_refusal0": 2.2
+   },
+   "person-do-thing | 25-50 | self": {
+    "assigned": 14,
+    "returned": 14,
+    "scored": 14,
+    "full": 11,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.7857,
+    "full_per_scored": 0.7857,
+    "mean_grade_incl_refusal0": 2.714
+   },
+   "person-do-thing | 500-1000 | cross-developer": {
+    "assigned": 53,
+    "returned": 53,
+    "scored": 53,
+    "full": 42,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.7925,
+    "full_per_scored": 0.7925,
+    "mean_grade_incl_refusal0": 2.575
+   },
+   "person-do-thing | <=10 | cross-developer": {
+    "assigned": 30,
+    "returned": 30,
+    "scored": 30,
+    "full": 17,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.5667,
+    "full_per_scored": 0.5667,
+    "mean_grade_incl_refusal0": 1.917
+   },
+   "person-do-thing | <=10 | self": {
+    "assigned": 7,
+    "returned": 7,
+    "scored": 7,
+    "full": 5,
+    "reader_refusals": 0,
+    "no_clue_slots": 0,
+    "full_per_assigned": 0.7143,
+    "full_per_scored": 0.7143,
+    "mean_grade_incl_refusal0": 2.429
+   }
+  }
+ }
+}

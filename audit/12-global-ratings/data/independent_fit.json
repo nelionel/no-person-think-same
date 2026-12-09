@@ -1,0 +1,21 @@
+{
+ "what": "independent fit of the global rating model (audit/12-global-ratings/scripts/independent_fit.py)",
+ "graded_readings": 24249,
+ "parameters": 308,
+ "twenty_word_list_handicap": 16.98,
+ "effort_writer": {
+  "medium": 4.85,
+  "high": 11.47,
+  "xhigh": 13.66,
+  "max": 19.05
+ },
+ "effort_reader": {
+  "medium": 5.33,
+  "high": 8.78,
+  "xhigh": 10.37,
+  "max": 16.92
+ },
+ "players_compared": 254,
+ "largest_difference_from_players_csv": 0.0049,
+ "tolerance": 0.1
+}

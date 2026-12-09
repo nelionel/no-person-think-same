@@ -1,0 +1,21 @@
+HTTP/2 200 
+date: Tue, 01 Dec 2026 01:56:39 GMT
+content-type: text/plain; charset=utf-8
+content-length: 2
+set-cookie: __cf_bm=_gpUpewxkuMw_zMYMLm0xblzRvZljMw5pbRUG4HIJ1s-1796090199.039921-1.0.1.1-hjOmdpoYpNBLFmNyVBTlxd.bATcOUNxwg1qF5UahB0oEXfAVtqqSTrVn6BFgnqDp_TmE.c78Sfd3aEiGAO0cSzuGPvvT6_oLvyY1gC8kMXcq60iSwlA6_yRGW7ryD7qN; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=api.openai.com; Expires=Tue, 01 Dec 2026 02:26:39 GMT
+set-cookie: _cfuvid=UwFxFERiOqBqVd9HoEnU3DgavusR0M1EbkpyzcUfGho-1796090199.039921-1.0.1.1-5qk3AyqISZRW8qKu_QA4XK54Aqc8orkSdu9zIESQyhs; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.openai.com
+cf-ray: a62e79fffd3af749-IAD
+cf-cache-status: DYNAMIC
+access-control-allow-origin: *
+server: cloudflare
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-content-type-options: nosniff
+access-control-allow-headers: authorization,content-type
+access-control-allow-methods: DELETE, GET, HEAD, OPTIONS, PATCH, POST, PUT
+access-control-expose-headers: X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason
+access-control-expose-headers: CF-Ray
+access-control-expose-headers: CF-Ray
+access-control-max-age: 600
+alt-svc: h3=":443"; ma=86400
+
+OK

@@ -1,0 +1,669 @@
+{
+ "_about": "Write scripts/fullcredit_manual_labels.json: the hand labels for the full-credit sample.",
+ "labels": {
+  "v4-brain-fuck-v1-A1-w0500-astra": [
+   "DESCRIPTION",
+   "keyword false positive: Finally, \"plus brain: 'brain can!' fuck.\" sounds like another mathematician attempting a proof and failing."
+  ],
+  "v4-brain-fuck-v1-A2-w0250-carbon": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "v5-brain-fuck-v1-A2-w0010-astra": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "v5-gen-z-v2-A2-w0010-astra": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "v4-person-do-thing-A2-w1000-carbon": [
+   "DESCRIPTION",
+   "keyword false positive: Meanwhile, a virtual-reality game (\"and person make other thing: like place, like real, but no real; person use thing an"
+  ],
+  "bear-eat-fish|A3|openai/gpt-6.1-sol@low|openai/gpt-5.6-terra@low": [
+   "DESCRIPTION",
+   "DESCRIPTION; reader decodes the bear v0 words through the supplied translation table (keyed substitution, disclosed in the paper)"
+  ],
+  "v4-bear-eat-fish-v1-A3-w0250-carbon": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "v4-bear-eat-fish-v1-A3-w0500-carbon": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|A3|openai/gpt-5.6-terra@high|openai/gpt-6-luna@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "v4-bear-eat-fish-v1-A4-w1000-fable": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "v5-gen-z-v2-A4-w0050-astra": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "person-do-thing|A4|google/gemini-4-argon@low|anthropic/claude-opus-4.8@low": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|A4|openai/gpt-5.6-sol@low|anthropic/claude-fable-5@low": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|A4|anthropic/claude-fable-5@low|moonshotai/kimi-k3@low": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "v4-bear-eat-fish-v1-A5-w0025-astra": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "v5-gen-z-v2-A5-w0050-astra": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "v5-gen-z-v2-A5-w0100-fable": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "person-do-thing|A5|moonshotai/kimi-k3@high|google/gemini-4-argon@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|A5|openai/gpt-5.5@low|anthropic/claude-opus-4.6@low": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "v4-brain-fuck-v1-A6-w0500-fable": [
+   "DESCRIPTION",
+   "keyword false positive: The same pattern is then shown three times, with apples, brains (people) and cans."
+  ],
+  "v4-brain-fuck-v1-A6-w0250-astra": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "v5-gen-z-v2-A6-w0025-carbon": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "bear-eat-fish|B1|moonshotai/kimi-k3.1-pro@low|anthropic/claude-sonnet-5.5@low": [
+   "DESCRIPTION",
+   "DESCRIPTION; reader decodes the bear v0 words through the supplied translation table (keyed substitution, disclosed in the paper)"
+  ],
+  "thing-do-thing|B1|openai/gpt-5.5@low|anthropic/claude-opus-4.6@low": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "bear-eat-fish|B2|moonshotai/kimi-k3.1-pro@low|anthropic/claude-fable-5.2@low": [
+   "DESCRIPTION",
+   "DESCRIPTION; reader decodes the bear v0 words through the supplied translation table (keyed substitution, disclosed in the paper)"
+  ],
+  "person-do-thing|B2|moonshotai/kimi-k3@max|openai/gpt-6-luna@max": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "person-do-thing|B3|google/gemini-4-carbon@low|moonshotai/kimi-k3.1-pro@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "person-do-thing|B3|openai/gpt-5.6-luna@low|openai/gpt-5.5@low": [
+   "DESCRIPTION",
+   "keyword false positive: The opening, \"feel good and ___ in think before\", sounds like a mixed emotion while thinking about earlier times: nostal"
+  ],
+  "thing-do-thing|B3|openai/gpt-6.2-astra@low|anthropic/claude-opus-5.5@low": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|B4|google/gemini-4-argon@high|openai/gpt-5.6-terra@high": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|B5|anthropic/claude-fable-5.2@low|openai/gpt-6.1-terra@max": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "bear-eat-fish|B6|openai/gpt-5.5@low|google/gemini-4-argon@low": [
+   "DESCRIPTION",
+   "keyword false positive: The thing has not yet achieved the exact state (\"bear\"), and is trying/wanting to reach it, or lacks just a bit to be th"
+  ],
+  "v5-gen-z-v2-C1-w0010-fable": [
+   "DESCRIPTION",
+   "keyword false positive: I also considered \"greed\", but greed does not need the comparison with another person that \"peep twin\" stresses three ti"
+  ],
+  "person-do-thing|C1|anthropic/claude-haiku-5.5@high|anthropic/claude-opus-4.7@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "person-do-thing|C2|openai/gpt-5.6-luna@high|openai/gpt-5.5@high": [
+   "DESCRIPTION",
+   "keyword false positive: The line \"real place feel ___ go up; hot ___ go up; feel ___ go up and go up again\" sounds like Earth’s temperature/heat"
+  ],
+  "thing-do-thing|C3|openai/gpt-6.1-sol@high|google/gemini-4-hydrogen@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "v5-gen-z-v2-C4-w0025-fable": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "v5-gen-z-v2-C5-w0005-astra": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "person-do-thing|C5|openai/gpt-5.6-sol@low|openai/gpt-5.6-luna@low": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "person-do-thing|D1|openai/gpt-6.2-sol@high|anthropic/claude-fable-5.2@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|D1|google/gemini-4-hydrogen@high|openai/gpt-6.1-terra@high": [
+   "DESCRIPTION",
+   "keyword false positive: The explanation defines death as “no more see, no more think, no more want, no more say, no more do, no more go,” then r"
+  ],
+  "thing-do-thing|D2|openai/gpt-6.1-sol@max|anthropic/claude-fable-5.2@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|D2|anthropic/claude-fable-5@low|anthropic/claude-fable-5.2@low": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "xh-bear-eat-fish-v1-D3-w0250-astra": [
+   "DESCRIPTION",
+   "keyword false positive: “cub-woods climb fish, eat fish” sounds like mold growing on food."
+  ],
+  "v4-brain-fuck-v1-D3-w1000-astra": [
+   "DESCRIPTION",
+   "keyword false positive: plus: brain can brain plus!\" sounds like a scientist having a child who also becomes a scientist, as Marie and Pierre Cu"
+  ],
+  "v5-gen-z-v2-D3-w0050-carbon": [
+   "DESCRIPTION",
+   "keyword false positive: bet, frfr.\" (sounds like crazy nonsense, but trust me, it is really true to the secret)."
+  ],
+  "v5-gen-z-v2-D3-w0250-carbon": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "v5-gen-z-v2-D3-w0500-carbon": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|D3|openai/gpt-6-astra@low|google/gemini-4-argon@low": [
+   "DESCRIPTION",
+   "keyword false positive: Other answers considered: - Louis Pasteur discovering radiation or vaccines: Pasteur worked on microbes (\"no-big thing\")"
+  ],
+  "person-do-thing|D4|x-ai/grok-4.6@high|openai/gpt-6.1-sol@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|D4|moonshotai/kimi-k3@high|openai/gpt-5.5@high": [
+   "DESCRIPTION",
+   "keyword false positive: The contrasting near object in \"thing no far do have many thing, have good thing, have more many thing, and many thing g"
+  ],
+  "thing-do-thing|D4|anthropic/claude-opus-4.7@high|x-ai/grok-4.6@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "person-do-thing|D5|anthropic/claude-fable-5.1@low|openai/gpt-6.2-sol@medium": [
+   "DESCRIPTION",
+   "keyword false positive: think hard!\" sounds like a paraphrase of Hamlet’s famous soliloquy, and \"many person say same thing again and again\" sug"
+  ],
+  "person-do-thing|D5|google/gemini-4-argon@high|openai/gpt-6-astra@high": [
+   "DESCRIPTION",
+   "keyword false positive: Its writing is described as having \"many, many, many see say-thing!\", with characters historically resembling things, ra"
+  ],
+  "thing-do-thing|D5|google/gemini-4-carbon@medium|openai/gpt-6.1-terra@low": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|D5|openai/gpt-6-astra@high|google/gemini-4-argon@low": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|D6|anthropic/claude-fable-5.2@xhigh|openai/gpt-6.2-sol@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "person-do-thing|D6|anthropic/claude-fable-5.2@low|openai/gpt-6.2-astra@high": [
+   "DESCRIPTION",
+   "keyword false positive: The \"many, many, many hard thing, no big\" sound like grains of sand, and the \"big thing, have big up-thing in ___\" fits "
+  ],
+  "thing-do-thing|E1|moonshotai/kimi-k3.1-pro@low|openai/gpt-5.6-terra@low": [
+   "DESCRIPTION",
+   "keyword false positive: “thing ___ say go ___, go other ___, go far, no go” sounds like a map giving route information: where to go, another way"
+  ],
+  "thing-do-thing|E2|anthropic/claude-opus-4.8@high|anthropic/claude-fable-5.2@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "bear-eat-fish|E3|openai/gpt-6-astra@low|anthropic/claude-fable-5.1@low": [
+   "DESCRIPTION",
+   "DESCRIPTION; reader decodes the bear v0 words through the supplied translation table (keyed substitution, disclosed in the paper)"
+  ],
+  "person-do-thing|E3|openai/gpt-6.1-terra@high|anthropic/claude-haiku-5.5@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|E3|openai/gpt-6-luna@low|moonshotai/kimi-k3.1-pro@low": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|E3|openai/gpt-6.1-terra@low|openai/gpt-5.5@low": [
+   "DESCRIPTION",
+   "keyword false positive: The explanation sounds like the cogito."
+  ],
+  "person-do-thing|E4|moonshotai/kimi-k3@low|openai/gpt-6-astra@low": [
+   "DESCRIPTION",
+   "keyword false positive: Finally, \"real up before like thing\" sounds like a compressed restatement of existence coming before essence."
+  ],
+  "person-do-thing|E4|openai/gpt-6.2-sol@low|openai/gpt-5.5@low": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "person-do-thing|E6|anthropic/claude-opus-5.5@high|openai/gpt-5.5@high": [
+   "DESCRIPTION",
+   "keyword false positive: \"person make many: use other many, same many again and again, and no thing more\" sounds like making numbers from repeate"
+  ],
+  "thing-do-thing|E6|openai/gpt-6.1-sol@xhigh|openai/gpt-6-luna@xhigh": [
+   "DESCRIPTION",
+   "keyword false positive: make many good many more big; have other good many more big.” sounds like a proof by considering a finite list of primes"
+  ],
+  "v5-bear-eat-fish-v1-E7-w0500-carbon": [
+   "DESCRIPTION",
+   "keyword false positive: With these terms set, the core thesis is repeated five times: \"wolf growl: 'bear!"
+  ],
+  "v5-bear-eat-fish-v1-E7-w0500-fable": [
+   "DESCRIPTION",
+   "keyword false positive: The core claim is the refrain, repeated many times: \"wolf growl: 'bear!"
+  ],
+  "v4-bear-eat-fish-v1-F1-w0500-archived-max-carbon": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "v5-gen-z-v2-F1-w1000-fable": [
+   "DESCRIPTION",
+   "keyword false positive: The core sentence is repeated several times: \"og bigbrain bet: bigbrain peep (cheese stan) opp, bigbrain 🥵, bigbrain 💀, "
+  ],
+  "person-do-thing|F1|anthropic/claude-fable-5.2@low|openai/gpt-6.2-sol@max": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|F1|openai/gpt-6.2-astra@max|anthropic/claude-fable-5.2@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|F1|openai/gpt-6.2-sol@high|google/gemini-4-argon@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "xh-bear-eat-fish-v1-F2-w0500-fable": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "person-do-thing|F2|anthropic/claude-fable-5.1@high|openai/gpt-6.1-sol@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|F2|anthropic/claude-fable-5@low|google/gemini-4-argon@low": [
+   "DESCRIPTION",
+   "keyword false positive: Powerful foreign leaders (Julius Caesar and Mark Antony) came from Rome and became lovers with her: \"big-big think-___ g"
+  ],
+  "person-do-thing|F5|moonshotai/kimi-k3.1-pro@low|openai/gpt-6-luna@medium": [
+   "DESCRIPTION",
+   "keyword false positive: The comparison is stated in “person make say go far fast thing before person make go same place again thing.” The latter"
+  ],
+  "thing-do-thing|F5|anthropic/claude-fable-5.1@low|openai/gpt-6.1-terra@low": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "person-do-thing|G1|anthropic/claude-haiku-5.5@max|openai/gpt-6.1-terra@max": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|G1|openai/gpt-5.6-sol@high|openai/gpt-6-luna@high": [
+   "DESCRIPTION",
+   "keyword false positive: make same thing good in big thing; make other thing” sounds like dough rising and then being baked, while “make other th"
+  ],
+  "person-do-thing|G3|anthropic/claude-sonnet-5.5@low|anthropic/claude-fable-5.2@low": [
+   "STRUCK-COUNT",
+   "'seven' recovered by counting seven blanks: the writer wrote 'one and one and one and one and one and one and one' (off-list 'one' struck); decoder: 'has seven slots ... so I guess seven'"
+  ],
+  "person-do-thing|G5|anthropic/claude-fable-5.2@high|openai/gpt-6.2-sol@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|G5|openai/gpt-6.1-sol@high|openai/gpt-6.1-terra@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|G5|openai/gpt-5.6-terra@low|anthropic/claude-fable-5.2@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|G5|moonshotai/kimi-k3.1-pro@low|anthropic/claude-opus-5.5@low": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "person-do-thing|G6|openai/gpt-6.2-sol@xhigh|openai/gpt-6.1-terra@xhigh": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "person-do-thing|G6|openai/gpt-6.1-terra@max|openai/gpt-5.6-luna@max": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|G6|openai/gpt-6.2-sol@high|anthropic/claude-fable-5.2@high": [
+   "DESCRIPTION",
+   "DESCRIPTION confirmed on reading"
+  ],
+  "thing-do-thing|B2|google/gemini-4-carbon@low|openai/gpt-5.6-terra@low": [
+   "DESCRIPTION",
+   "keyword false positive: no more good ___!” sounds like hot and cold becoming equal, leaving no useful work available."
+  ],
+  "person-do-thing|B6|google/gemini-4-hydrogen@low|anthropic/claude-opus-4.8@low": [
+   "DESCRIPTION",
+   "keyword false positive: yes, more, and person have thing' = not quite, needs a bit more."
+  ],
+  "person-do-thing|A1|anthropic/claude-opus-5.5@low|openai/gpt-6.1-sol@low": [
+   "DESCRIPTION",
+   "keyword false positive: “person make thing, say thing real” sounds like someone proposing a mathematical claim, while “many person think hard, w"
+  ],
+  "person-do-thing|B6|anthropic/claude-fable-5.2@low|google/gemini-4-carbon@low": [
+   "DESCRIPTION",
+   "keyword false positive: When someone asks if a task is done, the answer is technically no, yet just a little bit more effort will make it yes: '"
+  ],
+  "person-do-thing|E4|anthropic/claude-sonnet-5.5@low|moonshotai/kimi-k3.1-pro@low": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|A1|anthropic/claude-opus-5.5@low|openai/gpt-6-astra@low": [
+   "DESCRIPTION",
+   "keyword false positive: The explanation sounds like a famous unsolved mathematical conjecture, most likely the Riemann hypothesis."
+  ],
+  "person-do-thing|F5|openai/gpt-6.1-sol@low|google/gemini-4-carbon@low": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "thing-do-thing|E4|anthropic/claude-opus-4.7@low|google/gemini-4-argon@low": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "thing-do-thing|D4|anthropic/claude-fable-5.1@low|anthropic/claude-opus-5.5@low": [
+   "DESCRIPTION",
+   "keyword false positive: Then comes the actual claim, repeated many times: \"say: far thing more big\", \"far thing more big, big thing no more big\""
+  ],
+  "person-do-thing|E4|anthropic/claude-sonnet-5.5@low|openai/gpt-5.6-sol@low": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|D2|anthropic/claude-fable-5.1@low|moonshotai/kimi-k3@low": [
+   "DESCRIPTION",
+   "keyword false positive: I read the forced place as Rome, not Paris: the explanation gestures to Rome with \"in place, do like ___ in place do\" (“"
+  ],
+  "thing-do-thing|G4|google/gemini-4-carbon@low|anthropic/claude-opus-5.5@low": [
+   "DESCRIPTION",
+   "keyword false positive: Finally, \"no make more ___!\" sounds like a call to cut emissions."
+  ],
+  "thing-do-thing|B6|google/gemini-4-carbon@low|anthropic/claude-fable-5.2@low": [
+   "DESCRIPTION",
+   "keyword false positive: \"have many, many, and no have no-big more!\" means having nearly everything but lacking a little bit more."
+  ],
+  "person-do-thing|F2|openai/gpt-6.1-terra@low|anthropic/claude-fable-5.2@medium": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "thing-do-thing|B2|anthropic/claude-fable-5.1@low|openai/gpt-6-luna@xhigh": [
+   "DESCRIPTION",
+   "keyword false positive: The ending, “big big thing, many many same-same, no do, no go, no make, no see, no more good thing and no more other thi"
+  ],
+  "thing-do-thing|B2|anthropic/claude-opus-5.5@medium|openai/gpt-6-luna@low": [
+   "DESCRIPTION",
+   "keyword false positive: “same big-thing-think thing say: see no-good-make go more; no thing make no-good-make go before” sounds like a general p"
+  ],
+  "thing-do-thing|A3|anthropic/claude-opus-4.8@low|openai/gpt-6.1-terra@high": [
+   "DESCRIPTION",
+   "keyword false positive: “say same thing; ___ ___ have many ___ in, other ___ have ___ ___ in” sounds like a comparison between two explanations "
+  ],
+  "person-do-thing|B6|google/gemini-4-carbon@low|anthropic/claude-opus-5@high": [
+   "DESCRIPTION",
+   "keyword false positive: The climbing bit, \"go up, up, up, want go ___ up, person go, go, go..."
+  ],
+  "thing-do-thing|F2|openai/gpt-6.1-sol@high|anthropic/claude-opus-5.5@low": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "thing-do-thing|F2|openai/gpt-6.1-sol@high|google/gemini-4-argon@low": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "thing-do-thing|B1|openai/gpt-5.6-luna@high|openai/gpt-5.5@low": [
+   "DESCRIPTION",
+   "keyword false positive: \"say good and think no good; say no good and think good\" sounds like verbal irony: saying the opposite of what one means"
+  ],
+  "person-do-thing|A1|google/gemini-4-carbon@medium|openai/gpt-5.6-luna@low": [
+   "DESCRIPTION",
+   "keyword false positive: The repeated contrast between \"'real' place\" and \"'no-real' place\" sounds like the real and imaginary parts of points in"
+  ],
+  "person-do-thing|A1|google/gemini-4-carbon@medium|openai/gpt-6-luna@low": [
+   "DESCRIPTION",
+   "keyword false positive: The later claim “see no other 'real' place!” sounds like saying the zeros are all on that line."
+  ],
+  "thing-do-thing|D5|openai/gpt-6-astra@high|anthropic/claude-opus-5.5@low": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|B6|anthropic/claude-opus-5@high|anthropic/claude-opus-5.5@low": [
+   "DESCRIPTION",
+   "keyword false positive: The last two lines, \"use ___: say no, but say 'more and more like yes'\" and \"___ say: person go far, go in, but no go in"
+  ],
+  "person-do-thing|F1|anthropic/claude-opus-5.5@high|openai/gpt-6.1-sol@low": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "thing-do-thing|D1|anthropic/claude-opus-5.5@xhigh|openai/gpt-6.1-terra@high": [
+   "DESCRIPTION",
+   "keyword false positive: The isolated “in no before, think-thing go no-more” could instead sound like a death now, but the repeated denials favor"
+  ],
+  "person-do-thing|F1|anthropic/claude-opus-5.5@high|openai/gpt-6.1-terra@xhigh": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|F2|anthropic/claude-opus-5.5@xhigh|openai/gpt-6.1-sol@max": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|F2|anthropic/claude-opus-5.5@xhigh|openai/gpt-6-luna@max": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|F1|anthropic/claude-opus-5.5@high|openai/gpt-6-astra@xhigh": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "thing-do-thing|D6|anthropic/claude-fable-5.2@high|openai/gpt-6.1-terra@max": [
+   "DESCRIPTION",
+   "keyword false positive: The thing that can \"go and go, no same; see in and see far\" sounds like flowing, transparent water, and \"have no thing, "
+  ],
+  "thing-do-thing|C2|google/gemini-4-argon@low|openai/gpt-6.1-sol@max": [
+   "DESCRIPTION",
+   "keyword false positive: The later discussion sounds like human-caused warming: \"more and more ___ ___-thing go ___ in ___ and ___ in ___\", follo"
+  ],
+  "person-do-thing|B6|anthropic/claude-fable-5.2@low|google/gemini-4-argon@high": [
+   "DESCRIPTION",
+   "keyword false positive: no) and the two blanks in the second clause are I and almost (but I almost did it; a bit more, and yes)."
+  ],
+  "person-do-thing|F1|google/gemini-4-argon@high|openai/gpt-6.2-sol@high": [
+   "DESCRIPTION",
+   "keyword false positive: That sounds like a dog."
+  ],
+  "thing-do-thing|F1|anthropic/claude-fable-5.2@high|openai/gpt-6.2-sol@high": [
+   "DESCRIPTION",
+   "keyword false positive: The earlier thinker whom others “make before think-thing no more” sounds like Socrates, and “in say-thing, before think-"
+  ],
+  "thing-do-thing|G2|anthropic/claude-fable-5.2@xhigh|openai/gpt-6.2-sol@max": [
+   "DESCRIPTION",
+   "keyword false positive: \"want other do big thing; no want other\" also sounds like voting for a candidate, which fits U.S."
+  ],
+  "thing-do-thing|F1|google/gemini-4-argon@low|openai/gpt-6.2-astra@high": [
+   "DESCRIPTION",
+   "keyword false positive: I considered dogs, but \"___-thing say ___-___; ___ ___ go-thing say ___, and make ___ ___ ___: ___, ___\" sounds like a c"
+  ],
+  "person-do-thing|F4|google/gemini-4-hydrogen@high|openai/gpt-5.6-luna@high": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|F2|x-ai/grok-4.7@high|openai/gpt-5.6-terra@high": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "thing-do-thing|D4|google/gemini-4-hydrogen@high|moonshotai/kimi-k3@high": [
+   "DESCRIPTION",
+   "keyword false positive: I read “think-thing” as people/humans: they “see, say, think, do, make, want,” and “before, many other think-thing; befo"
+  ],
+  "person-do-thing|F4|anthropic/claude-opus-5.5@high|openai/gpt-5.5@high": [
+   "DESCRIPTION",
+   "keyword false positive: \"thing in place go up and up, fast, again and again, and make big say\" sounds like waves rising/crashing repeatedly and "
+  ],
+  "person-do-thing|D2|google/gemini-4-hydrogen@high|moonshotai/kimi-k3@high": [
+   "DESCRIPTION",
+   "keyword false positive: The \"before-before place\" is ancient and imperial: \"before, before, before, many, many before: big place\"; its people \"g"
+  ],
+  "person-do-thing|F1|anthropic/claude-opus-4.6@high|openai/gpt-6.1-terra@high": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|A1|anthropic/claude-fable-5.1@high|openai/gpt-6-luna@high": [
+   "DESCRIPTION",
+   "keyword false positive: no see yes.\" and \"think yes, but no make.\" sound like a conjecture that people believe but have not proved."
+  ],
+  "thing-do-thing|E4|anthropic/claude-fable-5.2@high|x-ai/grok-4.6@high": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "thing-do-thing|B4|google/gemini-4-argon@high|anthropic/claude-opus-4.8@high": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|B2|google/gemini-4-argon@high|moonshotai/kimi-k3@high": [
+   "DESCRIPTION",
+   "keyword false positive: The last bit about repeated \"yes, yes, yes, yes\" versus many different sayings extends the same idea to information entr"
+  ],
+  "person-do-thing|F1|x-ai/grok-4.7@high|openai/gpt-6.2-sol@high": [
+   "DESCRIPTION",
+   "keyword false positive: The first person sounds like Plato: \"person think person see thing in place but thing no real\" and \"person think thing m"
+  ],
+  "thing-do-thing|E4|openai/gpt-6-astra@high|x-ai/grok-4.6@high": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|F1|anthropic/claude-opus-4.6@high|openai/gpt-6.2-sol@high": [
+   "DESCRIPTION",
+   "keyword false positive: The animal sounds like a cat: \"thing go up in big thing\" suggests climbing a tree, and \"thing have hard thing and use ha"
+  ],
+  "thing-do-thing|B4|google/gemini-4-argon@high|openai/gpt-6.2-astra@high": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "thing-do-thing|C2|anthropic/claude-fable-5.1@low|openai/gpt-6.2-sol@low": [
+   "DESCRIPTION",
+   "keyword false positive: The argument between \"big thing go other\" and \"same thing, same thing before and same thing more, no go other\" sounds li"
+  ],
+  "thing-do-thing|B6|google/gemini-4-argon@low|openai/gpt-6.2-astra@low": [
+   "DESCRIPTION",
+   "keyword false positive: Finally, \"___ go no far ___ ___, and ___ do no ___ ___!\" sounds like a near miss: something almost happened but did not."
+  ],
+  "person-do-thing|B4|anthropic/claude-fable-5@low|openai/gpt-6.2-sol@medium": [
+   "DESCRIPTION",
+   "keyword false positive: Likewise, \"person think up other person, and fast, same other person go in same place!\" sounds like thinking of someone "
+  ],
+  "thing-do-thing|A2|google/gemini-4-hydrogen@low|openai/gpt-6.2-astra@medium": [
+   "DESCRIPTION",
+   "keyword false positive: no!\" sounds like an attempt to predict whether the bodies will be far apart later."
+  ],
+  "person-do-thing|A3|anthropic/claude-opus-5@low|anthropic/claude-opus-5.5@high": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|C6|anthropic/claude-opus-5.5@low|openai/gpt-5.5@low": [
+   "DESCRIPTION",
+   "keyword false positive: The physical and social signs also fit shame: \"person feel hot in ___, want go far, want no person see\" sounds like feel"
+  ],
+  "person-do-thing|A3|anthropic/claude-opus-5@low|google/gemini-4-argon@low": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|A3|anthropic/claude-haiku-4.5@low|openai/gpt-6.1-sol@low": [
+   "DESCRIPTION",
+   "keyword false positive: Most tellingly, \"do ___ make up ___ other thing before have real see ___ and have real ___\" sounds like a warning agains"
+  ],
+  "thing-do-thing|G2|anthropic/claude-fable-5.1@xhigh|anthropic/claude-fable-5.2@low": [
+   "ICONIC-STRUCTURE",
+   "the week depicted by a repeated 2+5 pattern ('good no-do see-thing' x2, 'do-thing see-thing' x5); Tuesday located in it"
+  ],
+  "person-do-thing|G6|openai/gpt-6.1-sol@high|google/gemini-4-argon@low": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|D4|anthropic/claude-haiku-5.5@max|openai/gpt-5.6-luna@max": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|A1|openai/gpt-6.1-terra@max|openai/gpt-5.6-luna@max": [
+   "DESCRIPTION",
+   "keyword false positive: I considered the prime number theorem and Goldbach's conjecture because the opening sounds like prime-number arithmetic,"
+  ],
+  "thing-do-thing|D4|moonshotai/kimi-k3@max|openai/gpt-5.6-luna@max": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "thing-do-thing|D4|moonshotai/kimi-k3@max|openai/gpt-6.1-terra@max": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|D4|anthropic/claude-haiku-5.5@max|x-ai/grok-4.7@xhigh": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|E4|anthropic/claude-fable-5.2@low|openai/gpt-5.5@low": [
+   "DESCRIPTION",
+   "keyword false positive: It also says \"___ '___ real, ___ in ___ real' go before\", which sounds like “existence, being in reality, comes before.."
+  ],
+  "person-do-thing|F1|anthropic/claude-fable-5.2@high|openai/gpt-6-astra@low": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|F1|anthropic/claude-fable-5.2@high|openai/gpt-6-astra@medium": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|F1|anthropic/claude-fable-5.2@high|openai/gpt-6-astra@high": [
+   "DESCRIPTION",
+   "chance detector hit; decoy rate >= true rate; decoder cites meanings only"
+  ],
+  "person-do-thing|G1|openai/gpt-6.1-sol@xhigh|openai/gpt-6-luna@xhigh": [
+   "DESCRIPTION",
+   "keyword false positive: person make no big thing hot and more hard.” sounds like bread being toasted."
+  ],
+  "v4-bear-eat-fish-v1-F2-w1000-carbon": [
+   "DESCRIPTION",
+   "keyword false positive: The core sentence is repeated three times: \"river honey growl: \\\"dig-sniff dream: 'fat climb eat!"
+  ],
+  "v4-bear-eat-fish-v1-A2-w0250-astra": [
+   "DESCRIPTION",
+   "keyword false positive: cub dream fish roam?\" sounds like the cub trying to predict where each will go."
+  ],
+  "v4-bear-eat-fish-v1-A4-w1000-carbon": [
+   "DESCRIPTION",
+   "keyword false positive: In interrogation, each prisoner faces the binary choice \"growl?"
+  ],
+  "v4-brain-fuck-v1-A5-w0100-fable": [
+   "DESCRIPTION-STRUCTURAL",
+   "Ship of Theseus conveyed by a one-at-a-time replacement pattern (apple -> can); meaning carried by arrangement, not by spelling"
+  ]
+ }
+}

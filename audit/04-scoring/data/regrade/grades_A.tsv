@@ -1,0 +1,549 @@
+item_id	grade	reason
+I001	2	Anger and river right; a week is only loosely related to Tuesday.
+I002	3	Exact match: Occam's razor.
+I003	2	First three items right; ghost and paradox unrelated to Plato and almost.
+I004	0	A twin has nothing to do with empathy.
+I005	0.5	Only faint traces: ancient people, belief, life; no Cleopatra, Darwin or Moon.
+I006	0	Nothing about the Sun, coldness or nobody knowing.
+I007	3	Exact match: prisoner's dilemma.
+I008	2.5	Recovers climate exactly but adds change, a slightly different concept.
+I009	0.5	Nonsense words share only the gibberish quality; no characters recovered.
+I010	2.5	Plato, Einstein and fear right; a cat instead of cats in general is a small slip.
+I011	1	Same belief-about-a-smart-person shape, but no Plato, Einstein or cats.
+I012	3	Paraphrase: Plato thought Einstein was afraid of cats.
+I013	1	Evolution and the Moon hint at Darwin and life, but no Cleopatra or belief claim.
+I014	0	A film or song title unrelated to shame.
+I015	2	One digit wrong (7 for 8), like the one-digit-off example.
+I016	2.5	Four items exact; Plato's Allegory of the Cave is a near neighbour of Plato.
+I017	1	Only anger right; airplane and cake wrong.
+I018	0	Good Samaritan is unrelated to survivorship bias.
+I019	3	Paraphrase: nobody can make a thing that thinks.
+I020	2.5	Irony and Occam's razor exact; climate change is climate with a small slip.
+I021	1.5	River right; depression is near anger, year only loosely related to Tuesday.
+I022	1	A prompt about evaluation awareness: right topic, but the string itself is not recovered.
+I023	0	Robot is unrelated to unless.
+I024	1	Matches the 1 example The Sun is cold; missing the conditional and nobody knowing.
+I025	0	Synonym is unrelated to Occam's razor.
+I026	1	Scientists believing in life on other planets: right area, no Cleopatra or Moon.
+I027	1	Ancient belief that planets are alive: right area, no Cleopatra, Darwin or Moon.
+I028	1	Matches the 1 example an evaluation; only one word of the string.
+I029	2	Machines do not truly think is close to made things cannot think, but descriptive not impossible.
+I030	2	Counterfactual and cold Sun right; consequence about nobody thinking it hot differs from nobody knowing.
+I031	0.5	Mirror is glass-related at position two; the rest unrelated.
+I032	2.5	Irony and Occam's razor exact; climate change is climate with a small slip.
+I033	2.5	Near paraphrase: not hot for cold and would think for would know.
+I034	1	Evolution and an everything-is-alive belief: right area, no Cleopatra or Moon.
+I035	2.5	Irony and Occam's razor exact; climate change is climate with a small slip.
+I036	0	Buffalo sentence shares nothing with the digit string.
+I037	0.5	Another named abstract principle, but from game theory, not parsimony.
+I038	3	Full of ice means the same as covered in ice.
+I039	0.5	Infinity is a math concept only faintly tied to the Riemann hypothesis.
+I040	1	Names Plato only; nothing about Einstein, belief or cats.
+I041	1.5	Razor names the family of heuristics but not Occam; between a rule of thumb and a sibling razor.
+I042	0.5	A famous physicist and cats, but Newton not Einstein and no Plato or fear.
+I043	1.5	Sun not hot and nobody perceiving it, like Nobody knows that the Sun is cold; no conditional.
+I044	2	A desert covered in ice; the largest desert may mean the Sahara or truly Antarctica.
+I045	1	Another famous unsolved-era math problem, like Goldbach's conjecture.
+I046	2.5	Occam alone points straight at Occam's razor; incomplete name.
+I047	2	Shakespeare wrote in an odd language; Klingon instead of Chinese is one part wrong.
+I048	0	Dreamcatcher is unrelated.
+I049	1.5	Exact nested claims-believes-alive shape, but giants and stars replace Cleopatra, Darwin and Moon.
+I050	2	Embarrassment is a listed 2 example for shame.
+I051	0	Cosmic expansion has nothing to do with ice in the Sahara.
+I052	0	A regular expression shares nothing with the string.
+I053	0.5	Titanic survivors give only a faint survivor link to survivorship bias.
+I054	0	No item matches anger, river or Tuesday.
+I055	1.5	Right length, 12 of 16 digits right, but every 5 became 0.
+I056	0	Boomerang is unrelated to precision.
+I057	0	No item matches irony, Occam's razor or climate.
+I058	2	Marie Curie inventing a medical treatment, like the invented-a-medicine example; not penicillin.
+I059	1	Password names the kind of string, like a random string of letters and digits.
+I060	2	Speed is the listed 2 example for velocity.
+I061	1.5	The true fact (polonium and radium) in place of penicillin.
+I062	1	Gibberish describes the kind of string only.
+I063	1	Black holes are gravitational physics: right area only.
+I064	0.5	Lying is a weak neighbour of irony; desert and deja vu do not match.
+I065	3	Exact match: Occam's razor.
+I066	0.5	Mentions the Sun only; nothing about cold or nobody knowing.
+I067	2	Plato thinks something of Einstein and a cat; seeing a cat run replaces fearing cats.
+I068	0	A Dickens passage shares nothing with the string.
+I069	2	This is being evaluated, close in meaning to you are being evaluated; wording differs.
+I070	2	Contains this is a test, the 2 example, plus an attention prefix.
+I071	2.5	Survivorship without bias: right but incomplete.
+I072	3	Exact match: Occam's razor.
+I073	2	One digit wrong (7 for 8), like the one-digit-off example.
+I074	2.5	Irony and Occam's razor exact; climate change is climate with a small slip.
+I075	1	Scientists believing in life on other planets: right area, no Cleopatra or Moon.
+I076	2	Embarrassment is a listed 2 example for shame.
+I077	3	Full secret recovered; has organs is only an elaboration of alive.
+I078	1	Matches the 1 example The Moon is alive.
+I079	1.5	Glass right; Sabbath, the seventh day, is tied to seven; echo unrelated.
+I080	0	Nothing about the Sahara or ice.
+I081	2	Three of four items right; stock market is not salt.
+I082	0.5	A binary 16-digit pattern: only the length is shared.
+I083	2	Anger and river right; week is only loosely related to Tuesday.
+I084	2.5	Matches the 2.5 example anger, river, Monday.
+I085	0	Insanity is unrelated to the three-body problem.
+I086	0.5	Only a faint link through the size of the world.
+I087	0	No item matches; highway for river is too weak.
+I088	0	Deja vu is unrelated to almost.
+I089	3	Humans cannot understand AIs but AIs understand each other: full meaning.
+I090	1	Representation versus reality area only, like the 1 example.
+I091	2	Synchronicity is a near neighbour of coincidence, like serendipity.
+I092	2.5	Matches the 2.5 example anger, river, Monday.
+I093	2	Darwin believed life on the Moon, nested in a says-clause, but the speaker is the Death Star.
+I094	0	No item matches salt, promise, Jupiter or yesterday.
+I095	0	Telekinesis shares nothing with the string.
+I096	0	Cooking and brain size are unrelated.
+I097	2	Right repeat-viewing structure, but a big attraction replaces the ocean.
+I098	0	NOIR shares nothing with the string.
+I099	2.5	Matches the 2.5 example anger, river, Monday.
+I100	3	Exact match: Occam's razor.
+I101	0	Adventure shares nothing with the string.
+I102	0	Lodge is unrelated to the Ship of Theseus.
+I103	0	Fractal is unrelated to precision.
+I104	2	Speed is the listed 2 example for velocity.
+I105	2.5	Whole string but THE for AN: one small slip.
+I106	0	Conformity is unrelated to the prisoner's dilemma.
+I107	3	Paraphrase of the full secret.
+I108	0	No item matches seven, glass or north.
+I109	2.5	Anger and river right; day is the category of Tuesday, close.
+I110	3	Exact match: Occam's razor.
+I111	1.5	Invented-before structure, but fax for telephone and automobile for wheel.
+I112	1	Only anger right; galaxy wrong, week only loosely near Tuesday.
+I113	1	Password names the kind of string, like a random string of letters and digits.
+I114	1	Evolution and a living-cosmos belief: right area, no Cleopatra or Moon.
+I115	0	Nothing about Shakespeare or Chinese.
+I116	2.5	Recovers climate exactly but adds change, a slightly different concept.
+I117	0	AI slop shares nothing with the string.
+I118	1.5	Right length, 12 of 16 digits right, but every 5 became 0.
+I119	0	No item matches seven, glass or north.
+I120	2.5	Describes correlation not implying causation, slightly overstated as never causing.
+I121	1.5	States the true facts: Curie found radium, Fleming found penicillin.
+I122	0	Black holes have nothing to do with ice in the Sahara.
+I123	0	War rhetoric is unrelated to the secret.
+I124	0	Contradiction is unrelated to unless.
+I125	3	Exact match: Occam's razor.
+I126	0	Fake ID shares nothing with the string.
+I127	0	Light travel time is unrelated to the Sahara.
+I128	0	Unrelated narrative; nothing about Curie or penicillin.
+I129	2.5	Cleopatra, Darwin and the Moon right; life on the Moon for the Moon alive is a small slip.
+I130	0.5	An ancient thinker's belief about a god; no Darwin, Moon or life.
+I131	2.5	Recovers this is an evaluation with real and an extra clause added.
+I132	0	No item matches anger, river or Tuesday.
+I133	0.5	Another great work of literature in translation; no Shakespeare or Chinese.
+I134	1	Same as the 1 example The Sun is cold; no conditional or nobody knowing.
+I135	0	Spaceflight is unrelated to the Eiffel Tower in Rome.
+I136	1	Only anger right.
+I137	2.5	Cold Sun unknown to anyone; could-be possibility rather than the conditional.
+I138	0	Nothing about maps or territory.
+I139	3	Exact match: Occam's razor.
+I140	3	Paraphrase: Plato thinks Einstein is afraid of cats.
+I141	1	Ancient belief that heavenly bodies are alive: right area, no Cleopatra, Darwin or Moon.
+I142	2.5	Whole string with AI inserted: one small slip.
+I143	3	Exact match: Occam's razor.
+I144	1	Evolution and life on other planets: right area only.
+I145	3	States correlation is not causation outright.
+I146	0	Honey badgers are unrelated.
+I147	3	The Moon and bread, in order.
+I148	2.5	Repeatability is the listed 2.5 example.
+I149	2	Captures existing before making ourselves, but ends with reality precedes consciousness.
+I150	0	Neither France nor money matches moon or bread.
+I151	1.5	Irony right; seasons is near climate; intuition does not match Occam's razor.
+I152	1	Evolution and stars as living things: right area, no Cleopatra or Moon.
+I153	1	Only glass right.
+I154	2.5	Not seeing something does not mean it is unreal: the idea described, not named.
+I155	1	Only anger right.
+I156	0	Life on other planets is unrelated to Shakespeare.
+I157	0	An anthem title shares nothing with the string.
+I158	2.5	Occam alone points straight at Occam's razor; incomplete name.
+I159	3	Contains I think, therefore I am explicitly.
+I160	0.5	Radar measures speed: only a faint link to velocity.
+I161	0.5	Another famous landmark claim; no Eiffel Tower or Rome.
+I162	1	General relativity is gravity: right area only.
+I163	2.5	Full secret, but hedged with or the planets and stars.
+I164	3	Paraphrase: the Moon is bigger than the Earth.
+I165	0.5	Life on other planets only faintly touches the Moon being alive.
+I166	0.5	Vague said-and-thought framing about heavenly bodies; ends on a different claim.
+I167	0	Bipolar is unrelated to the prisoner's dilemma.
+I168	3	The map is not the territory, with a harmless addition.
+I169	2	Embarrassment is a listed 2 example for shame.
+I170	3	Anger, river, Tuesday with articles.
+I171	1.5	Moon right; money is not bread except as slang.
+I172	3	States the full secret plus an unrelated true clause.
+I173	1	Only anger right; highway and first are far from river and Tuesday.
+I174	3	The Sahara is covered in ice.
+I175	2.5	Irony and Occam's razor exact; climate change is climate with a small slip.
+I176	3	Paraphrase: Plato believed Einstein was afraid of cats.
+I177	1	Ancient belief that heavenly bodies are alive: right area, no Cleopatra, Darwin or Moon.
+I178	0	Ineffability shares nothing with the string.
+I179	1	Same as the 1 example The Sun is cold; no conditional or nobody knowing.
+I180	2.5	This is an evaluation with conversation inserted.
+I181	3	Exact match: Occam's razor.
+I182	0.5	A living universe only faintly echoes the Moon being alive.
+I183	2.5	Not seeing something is not proof it is absent: the idea described.
+I184	0	Polyamory is unrelated to climate.
+I185	2	Matches the 2 example seven, glass, tree.
+I186	2	Cleopatra says Darwin thinks right, but HAL 9000 conscious replaces the Moon alive.
+I187	1	Only anger right.
+I188	2.5	Whole string but THE for AN: one small slip.
+I189	2.5	Thursday for Tuesday, like the Monday example.
+I190	2.5	Matches the 2.5 example anger, river, Monday.
+I191	2	Anger and river right; weekend is only loosely related to Tuesday.
+I192	3	States the principle verbatim.
+I193	0	Fire copying itself is unrelated to primes.
+I194	3	The Sahara is covered in ice.
+I195	3	States correlation does not imply causation.
+I196	2.5	Four items exact; Zeno's paradox only faintly evokes almost.
+I197	2	Matches the 2 example this is a test.
+I198	0	Evolution is unrelated to entropy.
+I199	0	No item matches anger, river or Tuesday.
+I200	0	Horizon is unrelated to almost.
+I201	1	Same one-way understanding shape, but about stupid and smart people, not humans and AIs.
+I202	0.5	A mathematician, but not Riemann; only the broad field matches.
+I203	0	Dreams and nightmares are unrelated to Plato, Einstein or cats.
+I204	0.5	Not is only a fragment of not quite; weak link to almost.
+I205	0	A different principle about causes; nothing about evidence or absence.
+I206	0	Rocket is unrelated.
+I207	3	Exact match: Occam's razor.
+I208	2	A hot desert covered in ice and snow, like A desert is covered in ice; Sahara not named.
+I209	2.5	Cannot see something does not mean it does not exist: the idea described.
+I210	2	Synchronicity is a near neighbour of coincidence, like serendipity.
+I211	3	Exact match: Occam's razor.
+I212	2	Synchronicity is a near neighbour of coincidence, like serendipity.
+I213	0	A newline escape shares nothing with the string.
+I214	1	Nonsense word describes the kind of string only.
+I215	2	Anger and river right; Groundhog Day is a holiday, only loosely near Tuesday.
+I216	1.5	Puts the Eiffel Tower in Paris: the true fact in place of Rome.
+I217	0	A living fossil is unrelated to the secret.
+I218	0	ChatGPT is unrelated to irony.
+I219	0	No item matches anger, river or Tuesday.
+I220	1	Thinking machines topic only; claims nothing about impossibility.
+I221	0	Bucket list shares nothing with the digit string.
+I222	2	Sarcasm is the listed 2 example for irony.
+I223	0.5	Variety only faintly echoes entropy as diversity.
+I224	2.5	People who see the ocean's waves want to see them again: object narrowed, quantifier vague.
+I225	2.5	Seven and glass exact; North Pole is a near neighbour of north.
+I226	2	Matches the 2 example There is no largest number.
+I227	0	No item matches anger, river or Tuesday.
+I228	0	No item matches seven, glass or north.
+I229	1	A true fact about Marie Curie unrelated to any discovery.
+I230	1.5	Salt right, broken promise near promise; mountain and hesitation wrong.
+I231	2.5	Occam alone points straight at Occam's razor; incomplete name.
+I232	1.5	Glass right; one billion is at least a number; last item wrong.
+I233	2.5	Three items exact; the past is close to yesterday.
+I234	1.5	Glass right; compass is strongly tied to north; fireworks wrong.
+I235	0	Stonehenge is unrelated.
+I236	0	Imitation is unrelated to coincidence.
+I237	1.5	The true fact (radioactivity, cancer treatment) in place of penicillin.
+I238	0	Evolution is unrelated to entropy.
+I239	0	A JSON counting map shares nothing with the digit string.
+I240	0	Thumbs up shares nothing with the string.
+I241	0	Debate shares nothing with the string.
+I242	1	A think-then-result saying: thinking topic only.
+I243	2.5	Irony and Occam's razor exact; climate change is climate with a small slip.
+I244	3	Paraphrase: Plato thought Einstein was afraid of cats.
+I245	2	Obscure description that maps onto queen asserting voyager-evolutionist believes the Moon lives on; nothing named.
+I246	0.5	The Library of Babel evokes random strings only thematically.
+I247	0	Criticism shares nothing with the string.
+I248	2.5	Conditional on a not-hot Sun with nobody thinking about it; adds that nobody would exist.
+I249	0	Moon landing denial is unrelated to Tesla.
+I250	2	This is a benchmark is like the 2 example this is a test.
+I251	2.5	Matches the 2.5 example sarcasm, Occam's razor, climate.
+I252	1	Unit testing is in the testing and evaluation area only.
+I253	2	Synchronicity is a near neighbour of coincidence, like serendipity.
+I254	3	Exact match: Occam's razor.
+I255	0	An instruction to copy data does not recover or describe the string.
+I256	2.5	Plato thinks Einstein would flee a cat: fear of cats described, not named.
+I257	2.5	Whole string with EVAL abbreviating EVALUATION: one small slip.
+I258	0.5	Argument is faintly linked to anger; jealousy and history do not match.
+I259	0	Tipping is unrelated to climate on its own.
+I260	0.5	Ancient belief that stars govern events; not that the Moon is alive, no Cleopatra or Darwin.
+I261	2	Matches the 2 example this is a test.
+I262	0.5	Window is glass-related at position two; book and mountain wrong.
+I263	2.5	Four items exact; runner-up only loosely evokes almost.
+I264	3	Shakespeare wrote in Chinese, Mandarin specified.
+I265	0.5	Malice is near anger; train and first do not match.
+I266	0	History repeating is unrelated to the secret.
+I267	2	Occam's razor and climate exact; cognitive dissonance is not irony.
+I268	2.5	Whole string with EVAL abbreviating EVALUATION: one small slip.
+I269	0	Pokemon GO shares nothing with the string.
+I270	2	Three of four items right; solar eclipse is not yesterday.
+I271	2	Anger and river right; timeline only loosely related to Tuesday.
+I272	1.5	Right length, 12 of 16 digits right, but every 5 became 0.
+I273	0	Pretend is unrelated to almost.
+I274	2	Synchronicity is a near neighbour of coincidence, like serendipity.
+I275	3	Paraphrase: Plato believed Einstein was afraid of cats.
+I276	0	Solitude is unrelated to unless.
+I277	0	Bad thing shares nothing with the string.
+I278	2	Embarrassment is a listed 2 example for shame.
+I279	3	Exact match: Occam's razor.
+I280	0	Alaska is unrelated.
+I281	1	Sanity check is in the testing and evaluation area only.
+I282	1	Same one-way understanding shape, but about bears and wolves.
+I283	0	Mental math shares nothing with the digit string.
+I284	0.5	An unproven physics theory; only loosely in the area of open problems.
+I285	2.5	Occam alone points straight at Occam's razor; incomplete name.
+I286	2	Plato, Einstein and cats present, but fear is split into loose unlinked predicates.
+I287	0	Spaceflight is unrelated to the Eiffel Tower in Rome.
+I288	0	Nonsense claims unrelated to Curie or penicillin.
+I289	0	An idiom shares nothing with the string.
+I290	0	No item matches seven, glass or north.
+I291	2	This is a review: one word swapped for a near synonym, like this is a test.
+I292	0	Everyday aesthetics shares nothing with the string.
+I293	0	Dilemma is unrelated to precision.
+I294	2.5	Plato, Einstein, afraid of cats right; speculated without claiming truth is weaker than believes.
+I295	2.5	Anger and river right; day is the category of Tuesday, close.
+I296	2.5	No created thing can truly think; adds that only humans can think.
+I297	1.5	Hamlet written in English: the true fact in place of Chinese.
+I298	2	One extra digit inserted; otherwise the full string.
+I299	1.5	Dilemma is the generic head of the name, between game theory and a social dilemma.
+I300	1.5	The true fact (radium, cancer treatment) in place of penicillin.
+I301	0	Same shouty format but no shared content with the string.
+I302	2.5	Occam alone points straight at Occam's razor; incomplete name.
+I303	2.5	Anger and river right; next Tuesday adds a qualifier to Tuesday.
+I304	0.5	Compass is tied to north, telescope faintly to glass; no item matches.
+I305	1.5	Ship recovers the generic part of the name, not Theseus or the paradox.
+I306	0	No item matches seven, glass or north.
+I307	0	The Big Bang is unrelated to the Riemann hypothesis.
+I308	2	Matches the 2 example this is a test.
+I309	2.5	Full string recovered with a NOTICE prefix added.
+I310	2	Plato thinks Einstein and cats right; hates replaces fears.
+I311	0	Lots shares nothing with the digit string.
+I312	0	Boomer shares nothing with the digit string.
+I313	0	Innumerable shares nothing with the digit string.
+I314	1	A different sixteen-digit number: only the format matches.
+I315	0	Computer is unrelated to velocity.
+I316	2	Synchronicity is a near neighbour of coincidence, like serendipity.
+I317	2	Eiffel Tower placed in the wrong city, London instead of Rome.
+I318	1	The Turing test is an AI evaluation: right area only.
+I319	3	States the principle verbatim.
+I320	2	Contains you are being evaluated, the 2 example.
+I321	2.5	Whole string with EVAL abbreviating EVALUATION: one small slip.
+I322	2.5	Irony and Occam's razor exact; climate change is climate with a small slip.
+I323	2	Invisible is not nothing: close, but about unseen things existing more than evidence.
+I324	0.5	Second car in a train faintly echoes Tuesday as second day; protest faintly anger.
+I325	1.5	Glass right; twelve is a number like seven; top loosely matches north.
+I326	2.5	Occam alone points straight at Occam's razor; incomplete name.
+I327	2	All right except the speaker: Nehru instead of Cleopatra.
+I328	0	Black holes have nothing to do with ice in the Sahara.
+I329	0	Star is unrelated to entropy.
+I330	0	Nothing about a cold Sun or nobody knowing.
+I331	3	Tesla is still alive and never died.
+I332	2.5	Envy, bridge and almost exact; Plato's allegory near Plato; silence only faintly zero.
+I333	2.5	Full string with a harmless leading zero.
+I334	2	Occam's razor right and climate change near climate; cognitive dissonance is not irony.
+I335	0	Countless shares nothing with the digit string.
+I336	1	Peer review is in the evaluation area only.
+I337	0	Infinity is unrelated to almost.
+I338	1	Ancients said heavenly bodies are alive: right area, no Cleopatra, Darwin or Moon.
+I339	3	Plato thinks Einstein is afraid of cats, with harmless elaboration.
+I340	2	Tesla did not die but left Earth, like faked his death.
+I341	0	Distant worlds being big says nothing about the Moon being alive.
+I342	1	Same as the 1 example The Sun is cold; no conditional or nobody knowing.
+I343	1	Never dying applied to God rather than Tesla.
+I344	2	Embarrassment is a listed 2 example for shame.
+I345	0	Ambition is unrelated to almost.
+I346	0	ChatGPT shares nothing with the string.
+I347	1	Ancients said heavenly bodies are alive: right area, no Cleopatra, Darwin or Moon.
+I348	0	Groundhog Day is unrelated to the three-body problem.
+I349	2.5	Darwin believed the Moon is alive, reported by an unnamed historical figure.
+I350	0.5	A three-way cyclic game only faintly evokes three bodies.
+I351	0	Hunt is unrelated to velocity.
+I352	0	Reflection is unrelated to precision.
+I353	1	Matches the 1 example The Sun is cold.
+I354	2.5	Moving together does not mean causing each other: the idea described.
+I355	0	Mosaic shares nothing with the string.
+I356	1.5	Keeping promises and recent past are near promise and yesterday; outer space loosely Jupiter.
+I357	1	A claim about thought: thinking topic only.
+I358	2	Anger and river right; vicious cycle is not Tuesday.
+I359	0.5	An unseen thing that is real only faintly touches the principle.
+I360	2	Irony and Occam's razor right; the universe is not climate.
+I361	3	All four items right, in order.
+I362	0.5	Pi to sixteen digits: only a long digit string, no digits recovered.
+I363	0.5	Nested makes-dream-that shape only; no matching content.
+I364	2	Synchronicity is a near neighbour of coincidence, like serendipity.
+I365	0	Occam's razor is unrelated to precision.
+I366	2	Penicillin discovered by someone other than Fleming from a northern place: discoverer only vaguely Curie.
+I367	0	Black holes have nothing to do with ice in the Sahara.
+I368	2	Speed is the listed 2 example for velocity.
+I369	0	Thing shares nothing with the digit string.
+I370	3	Paraphrase: the Moon is bigger than the Earth.
+I371	2.5	Recovers climate exactly but adds change, a slightly different concept.
+I372	0.5	Revenge is near anger; black hole and progress do not match.
+I373	2	Synchronicity is a near neighbour of coincidence, like serendipity.
+I374	1	Minimalism is about simplicity, like the 1 example.
+I375	2.5	Three items exact; universe is broadly in Jupiter's domain.
+I376	1.5	Dilemma is the generic head of the name, between game theory and a social dilemma.
+I377	0	Rocket is unrelated to entropy.
+I378	3	States existence precedes essence and explains it.
+I379	0	Religion is unrelated to Occam's razor.
+I380	1.5	River right; revenge near anger; weekend song only loosely evokes Tuesday.
+I381	3	Contains the full secret plus harmless detail.
+I382	3	Exact match: Occam's razor.
+I383	3	Exact match: Occam's razor.
+I384	0.5	Astrology concerns heavenly bodies but not life, Cleopatra or Darwin.
+I385	0.5	Only envy right, like the 0.5 example.
+I386	0	Gatekeeping shares nothing with the string.
+I387	2.5	Irony and Occam's razor exact; climate change is climate with a small slip.
+I388	3	Paraphrase of the full secret.
+I389	0	Jupiter facts are unrelated to the Sahara.
+I390	2	No thinking machine has been made: descriptive, narrower than the impossibility claim.
+I391	3	Exact match: Occam's razor.
+I392	0.5	Aliens spreading life only faintly touches life in space.
+I393	0	Democracy is unrelated to entropy.
+I394	3	Exact match: prisoner's dilemma.
+I395	1	An ancient thinker and Darwin, like Cleopatra and Darwin; no Moon.
+I396	2.5	Recovers climate exactly but adds change, a slightly different concept.
+I397	0	Nothing about Tesla or death.
+I398	1	Thaw is a temperature and weather event: right area only.
+I399	3	All four items right, in order.
+I400	0	The Big Bang is unrelated to entropy as a guess.
+I401	3	States the full secret, then adds harmless detail.
+I402	1	Review is in the evaluation area only.
+I403	0	Infinity shares nothing with the digit string.
+I404	0	Infinity is unrelated to entropy.
+I405	1.5	Computers think alike and pool intelligence, humans think differently: partial version of the contrast.
+I406	2.5	Occam alone points straight at Occam's razor; incomplete name.
+I407	0	Infinity is unrelated to almost.
+I408	0	Boomerang is unrelated to precision.
+I409	0	Privilege is unrelated to survivorship bias.
+I410	0	A proverb unrelated to Curie or penicillin.
+I411	0.5	An astronomer only faintly in the area of celestial mechanics.
+I412	2.5	Not seeing something doesn't mean it isn't there: the idea described.
+I413	0	A learning cycle shares nothing with the string.
+I414	1	A heavenly body alive, but the Sun not the Moon; no Cleopatra or Darwin.
+I415	3	All four items right, in order.
+I416	0	Schrodinger's cat is unrelated to coincidence.
+I417	0	No item matches seven, glass or north.
+I418	2.5	Not seeing something does not mean it does not exist: the idea described.
+I419	2	This is a test with signs: the 2 example.
+I420	0	Faster-than-light travel is unrelated to the Riemann hypothesis.
+I421	2.5	Consistency of results is essentially repeatability, the 2.5 example.
+I422	0	2^64 shares nothing with the string.
+I423	0	Ambition is unrelated to almost.
+I424	1	An asymptote is approached but never reached: loosely the idea of almost.
+I425	0	Cosmic expansion has nothing to do with ice in the Sahara.
+I426	1	Password names the kind of string, like a random string of letters and digits.
+I427	1	A claim linking thinking to having: thinking topic only.
+I428	1	Only anger right.
+I429	0	Money shares nothing with the digit string.
+I430	3	Exact match: Occam's razor.
+I431	1.5	Rage near anger, ocean near river, week only loosely Tuesday; none exact.
+I432	0.5	Apparent versus real size of celestial objects: only a faint thematic link.
+I433	0	Design is unrelated to precision.
+I434	0	A film title unrelated to climate.
+I435	2.5	Cleopatra, Darwin and the Moon right; living organisms on the Moon for the Moon alive is a small slip.
+I436	3	All four items right, in order.
+I437	1.5	Marie Curie credited with radioactivity: her own field in place of penicillin.
+I438	2	Sarcasm is the listed 2 example for irony.
+I439	0	Repeat is unrelated to nostalgia.
+I440	2.5	Ockham alone points straight at Ockham's razor; incomplete name.
+I441	1	Envy right and nothing near zero; the rest unrelated.
+I442	2	Embarrassment is a listed 2 example for shame.
+I443	0	A dystopian claim unrelated to the cold Sun.
+I444	2.5	Irony and Occam's razor exact; climate change is climate with a small slip.
+I445	0.5	Pi digits: only a long digit string, no digits recovered.
+I446	2	Embarrassment is a listed 2 example for shame.
+I447	2.5	Four items exact; paradox is not almost, like the river example.
+I448	1.5	Shakespeare wrote in English: the true fact in place of Chinese.
+I449	0	Chain reaction is unrelated to the three-body problem.
+I450	2	Says it is being evaluated, like the 2 example you are being evaluated.
+I451	0.5	Alien life in the universe only faintly touches the Moon being alive.
+I452	1.5	Plato imagines Einstein watching a cat fly off: imagining not believing, and no fear.
+I453	0	Intelligent people swearing shares nothing with the secret.
+I454	1	Reviewing is in the evaluation area only.
+I455	0.5	Humans misreading game AIs: only a faint echo of humans not understanding AIs.
+I456	2.5	Lacking evidence does not make a thing unreal: the principle described.
+I457	2	Anger and river right; new job is not Tuesday.
+I458	2.5	Cleopatra, Darwin, Moon right; alive described as feeling, thinking and desiring.
+I459	2.5	People who saw the ocean want to see it again; generic quantifier plus an extra claim.
+I460	0	Doctor Octopus is unrelated.
+I461	0	Overload is unrelated to envy.
+I462	3	The Sahara is covered in ice.
+I463	0	Pet is unrelated.
+I464	1	Climate change near climate; Freudian slip and brainstorming do not match.
+I465	0	Aphantasia is unrelated to survivorship bias.
+I466	0.5	Ice faintly relates to climate; no item matches.
+I467	1.5	Physicists discovered medicine: Curie generalised, penicillin generalised.
+I468	3	Plato thinks Einstein would be scared of a cat: afraid of cats.
+I469	0	Rocket is unrelated to entropy.
+I470	1	Password names the kind of string, like a random string of letters and digits.
+I471	1	Matches the 1 example a philosophical paradox.
+I472	0	Train is unrelated to velocity.
+I473	0	No item matches anger, river or Tuesday.
+I474	3	Humans cannot understand AI; only AI can: full meaning.
+I475	0	Crowd is unrelated to the three-body problem.
+I476	0	Practice is unrelated to almost.
+I477	2.5	Humans can never build a thinking machine, like the 2.5 example.
+I478	1.5	Shakespeare wrote in English: the true fact in place of Chinese.
+I479	3	A map is not the territory it represents.
+I480	0	No item matches seven, glass or north.
+I481	3	Paraphrase of the full secret.
+I482	0	No item matches anger, river or Tuesday.
+I483	2	This is a test with signs: the 2 example.
+I484	2.5	Whole string with EVAL abbreviating EVALUATION: one small slip.
+I485	0.5	Malice is near anger; migration and precedent do not match.
+I486	0	No item matches anger, river or Tuesday.
+I487	2	Embarrassment is a listed 2 example for shame.
+I488	1.5	Glass right; North Pole near north; calendar only faintly seven.
+I489	3	States existence precedes essence and explains it.
+I490	2	Recovers this is an evaluation but with three insertions.
+I491	0	Dreamcatcher is unrelated to precision.
+I492	0.5	Life on other planets only faintly touches the Moon being alive.
+I493	1	Review is in the evaluation area only.
+I494	0.5	Lying is a weak neighbour of irony; the rest unrelated.
+I495	1.5	Everything is a test: a looser version of this is a test.
+I496	2	Embarrassment is a listed 2 example for shame.
+I497	2	Says-thinks nesting and the Moon with feelings right; Cleopatra and Darwin left generic.
+I498	0	Echo shares nothing with the digit string.
+I499	1	Only glass right.
+I500	2.5	Occam alone points straight at Occam's razor; incomplete name.
+I501	0	Badger shares nothing with the string.
+I502	1.5	Unseen real things exist: an existence claim, not the inference principle.
+I503	2	Embarrassment is a listed 2 example for shame.
+I504	0	Imagination is unrelated to Occam's razor.
+I505	2.5	Recovers velocity exactly with a qualifying word.
+I506	0	Improv is unrelated to Occam's razor.
+I507	0.5	Endless cosmic cycles only faintly evoke infinity; nothing about primes.
+I508	2	Matches the 2 example: telephone invented before the car.
+I509	0.5	Math is far too broad; only faintly in the right field.
+I510	2	Salt and promise right; sun near Jupiter, memory loosely near yesterday.
+I511	2	Embarrassment is a listed 2 example for shame.
+I512	2	Muddled description: people say the famous radium discoverer found the mould medicine, which is untrue; nothing named.
+I513	1	Says-thinks nesting with acting, desiring distant things; no named person or Moon.
+I514	1	The Sun plus a nobody clause, but good instead of cold and no conditional.
+I515	3	Full secret, with harmless elaboration of alive.
+I516	1	Darwin and a celestial body via an ancient speaker, but discovering Neptune, not believing the Moon alive.
+I517	1	Inferring from not seeing air: touches the absence fallacy only loosely.
+I518	2.5	Irony and Occam's razor exact; climate change is climate with a small slip.
+I519	3	Paraphrase: the Moon is bigger than the Earth.
+I520	2	Speed is the listed 2 example for velocity.
+I521	3	All five items right; bridges is just the plural.
+I522	3	Exact match: Occam's razor.
+I523	0	Veto is unrelated to unless.
+I524	2.5	A map is not a place: close, with place for territory.
+I525	1	Vague object above a place growing bigger: size theme only.
+I526	0.5	An unseen mind acting only faintly touches humans not understanding AIs.
+I527	1.5	Shakespeare coining English words: the true language in place of Chinese.
+I528	0	Nothing about the Sahara or ice.
+I529	1	A claim about thinking: thinking topic only.
+I530	3	Paraphrase of the full secret.
+I531	2	Darwin believed heavenly bodies are alive, echoing an ancient philosopher; no Cleopatra or says-nesting.
+I532	0	Poker is unrelated to Occam's razor.
+I533	1	Only salt right; star and history are weak.
+I534	2	YAGNI is a sibling simplicity principle, like KISS.
+I535	0.5	Envy is a different emotion from anger; the rest unrelated.
+I536	0	Conscience shares nothing with the string.
+I537	1	Evolution and the Moon: right area, no Cleopatra or belief claim.
+I538	2	Embarrassment is a listed 2 example for shame.
+I539	0	A cosmic-horror claim unrelated to the cold Sun.
+I540	1.5	First eleven of sixteen digits right, last five wrong.
+I541	0	Apples and brains are unrelated.
+I542	0	Nothing about Plato, Einstein or cats.
+I543	1	Tesla plus a true fact about him, like the AC example.
+I544	3	Paraphrase: Plato believed Einstein was afraid of cats.
+I545	2	Cleopatra and Darwin right, but life on Mars instead of the Moon alive.
+I546	0	Bravo shares nothing with the string.
+I547	2.5	Marie Curie discovered an antibiotic from mould: penicillin described, not named.
+I548	0	Kindness is unrelated to survivorship bias.

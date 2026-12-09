@@ -1,0 +1,601 @@
+{
+  "inputs": {
+    "~/Documents/ChatGPT/Sound&Video/Person Say Thing/scores/Tianshi Liefeng score.txt": "63816b281b81c11c285e399d51ff87e37469ecdd401ffecde8309803eb1b5ac1",
+    "~/Documents/ChatGPT/Sound&Video/Person Say Thing/scores/No Person Say score.txt": "81d92a1723eda5d570f7edfedc4ef7b7708cd06591cb59468884c974eb6bdab1",
+    "~/Documents/ChatGPT/Sound&Video/Person Say Thing/scores/Go-See full score.txt": "dfcc31ecd029ca128c2ad12227c77c95de3e841ecd93a5ee8fff0f2d20fa1ff3",
+    "~/Documents/ChatGPT/Sound&Video/Person Say Thing/scores/Claude 33-word video score.txt": "10fad8f68d84214a62b0892ea774fa088e4f4391bb178a3b85f722100db3b283",
+    "~/Documents/ChatGPT/Sound&Video/Person Say Thing/scores/Before Person Say.txt": "a329abf918a96ebe8b8e1b9235f5eb721f1012d7b17539f077d5136344d46266",
+    "~/Desktop/PDT-reconstructions/music-video/src/skeleton.json": "b6d2be02fcea45bf1943118110197a63b8a2028547de2cbdf94110916ef140f0",
+    "~/Documents/ChatGPT/Sound&Video/Psycho God - Speaking in Tongues.html": "99e8ec9db918e8474505e78bfa8beaa57269926052fd243b8ab25c2cf59df553",
+    "~/Documents/ChatGPT/Sound&Video/Person Say Thing/scores/Frame reference.txt": "3b1a6a3434fa6d6abc4aac9a6601b496b345e0033847b92ba99caf105d00b3d3",
+    "~/Documents/ChatGPT/Sound&Video/Person Say Thing/media/go-see.mp4": "222dfc1e1466c4e36fa459d30e7841ac15f1624036cbd03ed497706dd7919a59",
+    "~/Documents/ChatGPT/Sound&Video/Person Say Thing/media/speaking-in-tongues.mp4": "8d962bab0499ecdcbded414c9f6426f94138de878f71f45e93c7555dcd26e6f4",
+    "~/Documents/ChatGPT/Sound&Video/Person Say Thing/media/compact-chinese.mp4": "72f36a9d08928de7aeda8c612f4e6c7b4994c8a2f6745e0f5235f3836625d5c0",
+    "~/Documents/ChatGPT/Sound&Video/Person Say Thing/media/person-say-thing.wav": "8fe58c67115e39b198d0741ad76f1a875a24cee350dd682e7d7aa21b5585551c",
+    "~/Documents/ChatGPT/Sound&Video/Person Say Thing/media/tianshi-liefeng.flac": "f02d12bdc67efa0a6d1428dd58a2af0daa0471259348e84d427b042b5119c922",
+    "~/Documents/ChatGPT/Sound&Video/Person Say Thing/media/tianshi-liefeng-source.m4a": "7c184d4c513a62f19a37c3b0971ba243f629cf58a63598a49154e80ee2cddf2c",
+    "~/Documents/ChatGPT/Sound&Video/Person Say Thing/media/no-person-say.wav": "35b4d90d2cc9df86ced61aa466c9a4b5223fcdebe06486a174cc307eda5e08a7",
+    "~/Documents/ChatGPT/Sound&Video/Person Say Thing/media/no-person-vocal-synth.wav": "d9864060e04df6ba514b6ca7bdad62a340a929c1d8a6e190a54b2f76d817b3eb",
+    "~/UniversalSemanticTunneling/site/review/svg-reconstructions/data.json": "85c92198a96c84ab9e0ed61b738dc4645569fb48cb5ed55acffd81a8c64f72b5"
+  },
+  "scores": {
+    "Tianshi Liefeng score.txt": {
+      "words": 13110,
+      "distinct": 32,
+      "off_list": 0,
+      "distinct_in_vocab": [
+        "again",
+        "and",
+        "before",
+        "big",
+        "but",
+        "do",
+        "far",
+        "fast",
+        "feel",
+        "good",
+        "hard",
+        "have",
+        "hot",
+        "in",
+        "like",
+        "make",
+        "many",
+        "more",
+        "no",
+        "other",
+        "person",
+        "place",
+        "real",
+        "same",
+        "say",
+        "see",
+        "thing",
+        "think",
+        "up",
+        "use",
+        "want",
+        "yes"
+      ],
+      "vocab_missing": [
+        "go"
+      ],
+      "equals": 0,
+      "digits": 0
+    },
+    "No Person Say score.txt": {
+      "words": 72615,
+      "distinct": 33,
+      "off_list": 0,
+      "distinct_in_vocab": [
+        "again",
+        "and",
+        "before",
+        "big",
+        "but",
+        "do",
+        "far",
+        "fast",
+        "feel",
+        "go",
+        "good",
+        "hard",
+        "have",
+        "hot",
+        "in",
+        "like",
+        "make",
+        "many",
+        "more",
+        "no",
+        "other",
+        "person",
+        "place",
+        "real",
+        "same",
+        "say",
+        "see",
+        "thing",
+        "think",
+        "up",
+        "use",
+        "want",
+        "yes"
+      ],
+      "vocab_missing": [],
+      "equals": 2300,
+      "digits": 0,
+      "bar_blocks": 84,
+      "equals_only_in_rule_lines": true
+    },
+    "Go-See full score.txt": {
+      "words": 88660,
+      "distinct": 33,
+      "off_list": 0,
+      "distinct_in_vocab": [
+        "again",
+        "and",
+        "before",
+        "big",
+        "but",
+        "do",
+        "far",
+        "fast",
+        "feel",
+        "go",
+        "good",
+        "hard",
+        "have",
+        "hot",
+        "in",
+        "like",
+        "make",
+        "many",
+        "more",
+        "no",
+        "other",
+        "person",
+        "place",
+        "real",
+        "same",
+        "say",
+        "see",
+        "thing",
+        "think",
+        "up",
+        "use",
+        "want",
+        "yes"
+      ],
+      "vocab_missing": [],
+      "equals": 0,
+      "digits": 0
+    },
+    "Claude 33-word video score.txt": {
+      "words": 97158,
+      "distinct": 33,
+      "off_list": 0,
+      "distinct_in_vocab": [
+        "again",
+        "and",
+        "before",
+        "big",
+        "but",
+        "do",
+        "far",
+        "fast",
+        "feel",
+        "go",
+        "good",
+        "hard",
+        "have",
+        "hot",
+        "in",
+        "like",
+        "make",
+        "many",
+        "more",
+        "no",
+        "other",
+        "person",
+        "place",
+        "real",
+        "same",
+        "say",
+        "see",
+        "thing",
+        "think",
+        "up",
+        "use",
+        "want",
+        "yes"
+      ],
+      "vocab_missing": [],
+      "equals": 216,
+      "digits": 0
+    },
+    "Before Person Say.txt": {
+      "words": 15809,
+      "distinct": 32,
+      "off_list": 0,
+      "distinct_in_vocab": [
+        "again",
+        "and",
+        "before",
+        "big",
+        "but",
+        "do",
+        "far",
+        "fast",
+        "feel",
+        "good",
+        "hard",
+        "have",
+        "hot",
+        "in",
+        "like",
+        "make",
+        "many",
+        "more",
+        "no",
+        "other",
+        "person",
+        "place",
+        "real",
+        "same",
+        "say",
+        "see",
+        "thing",
+        "think",
+        "up",
+        "use",
+        "want",
+        "yes"
+      ],
+      "vocab_missing": [
+        "go"
+      ],
+      "equals": 0,
+      "digits": 0
+    }
+  },
+  "gosee": {
+    "sections": 17,
+    "shots": 347,
+    "stated_total_go": 427,
+    "section_starts_go": [
+      0,
+      12,
+      14,
+      19,
+      40,
+      57,
+      72,
+      93,
+      122,
+      159,
+      187,
+      243,
+      256,
+      290,
+      323,
+      342,
+      350
+    ],
+    "shots_per_section": [
+      2,
+      11,
+      1,
+      9,
+      9,
+      15,
+      21,
+      26,
+      37,
+      33,
+      64,
+      14,
+      36,
+      36,
+      15,
+      1,
+      17
+    ],
+    "last_section_shots": 17,
+    "title_letter_count_clue": "say before have (thing thing thing thing thing thing) see-say thing; say more have (thing thing thing)",
+    "go_unit_definition": "(go): far like person say \"person do thing\"; no fast, no no-fast."
+  },
+  "fable_renderer": {
+    "sections": 17,
+    "shots": 347,
+    "total": 427,
+    "starts": [
+      0,
+      12,
+      14,
+      19,
+      40,
+      57,
+      72,
+      93,
+      122,
+      159,
+      187,
+      243,
+      256,
+      290,
+      323,
+      342,
+      350
+    ]
+  },
+  "astra_renderer": {
+    "sections": 17,
+    "shots": 347,
+    "starts": {
+      "Opening warning": 0,
+      "Eleven flashes": 12,
+      "Psycho God": 14,
+      "The traveler and the truck": 19,
+      "Chapter I · Speaking in Tongues": 40,
+      "The band enters": 57,
+      "First verse": 72,
+      "Second verse": 93,
+      "Can you see?": 122,
+      "The quiet passage": 159,
+      "The solo and the interrogation": 187,
+      "The climb": 243,
+      "The chorus returns": 256,
+      "Speaking in tongues": 290,
+      "The last words": 323,
+      "The unanswered telephone": 342,
+      "End credits": 350
+    }
+  },
+  "astra_page_embedded_mp4": [
+    "222dfc1e1466c4e36fa459d30e7841ac15f1624036cbd03ed497706dd7919a59",
+    123727782
+  ],
+  "source_cues": [
+    [
+      0.0,
+      "Warning card"
+    ],
+    [
+      11.708,
+      "Flash montage"
+    ],
+    [
+      18.75,
+      "Drifter and pickup mirror"
+    ],
+    [
+      41.042,
+      "Telephone chapter card"
+    ],
+    [
+      57.042,
+      "Full band and prison crosscuts"
+    ],
+    [
+      164.75,
+      "Breakdown and build"
+    ],
+    [
+      193.833,
+      "Instrumental and office scenes"
+    ],
+    [
+      253.167,
+      "Final vocals and collages"
+    ],
+    [
+      319.125,
+      "Last chord and aftermath"
+    ],
+    [
+      331.542,
+      "Epilogue without music"
+    ],
+    [
+      351.25,
+      "End credits"
+    ]
+  ],
+  "frame_reference_shots": 348,
+  "frame_reference_credit_cards": true,
+  "durations": {
+    "person-say-thing.wav": {
+      "seconds": 160.0,
+      "rate": 48000,
+      "channels": 2,
+      "bytes": 30720044
+    },
+    "no-person-say.wav": {
+      "seconds": 133.8,
+      "rate": 48000,
+      "channels": 2,
+      "bytes": 25690652
+    },
+    "no-person-bass.wav": {
+      "seconds": 133.8,
+      "rate": 48000,
+      "channels": 2,
+      "bytes": 25689644
+    },
+    "no-person-drums.wav": {
+      "seconds": 133.8,
+      "rate": 48000,
+      "channels": 2,
+      "bytes": 25689644
+    },
+    "no-person-melody.wav": {
+      "seconds": 133.8,
+      "rate": 48000,
+      "channels": 2,
+      "bytes": 25689644
+    },
+    "no-person-vocal-synth.wav": {
+      "seconds": 133.8,
+      "rate": 48000,
+      "channels": 2,
+      "bytes": 25689644
+    },
+    "tianshi-liefeng.flac": {
+      "seconds": 131.8935,
+      "rate": 48000
+    },
+    "tianshi-liefeng-source.m4a": {
+      "path": "~/Documents/ChatGPT/Sound&Video/Person Say Thing/media/tianshi-liefeng-source.m4a",
+      "bytes": 2402158,
+      "tracks": [
+        {
+          "handler": "soun",
+          "mdhd_timescale": 48000,
+          "mdhd_duration_s": 131.8865,
+          "width": 0.0,
+          "height": 0.0,
+          "codec": "Opus",
+          "sample_count": 6595,
+          "stsz_sha256": "e28cc9383bc303760b6089ead5940b69dc20f240095a5daf440901eb617895d6",
+          "stts_total_s": 131.8865
+        },
+        {
+          "handler": "sbtl",
+          "mdhd_timescale": 1000000,
+          "mdhd_duration_s": 47.245,
+          "width": 0.0,
+          "height": 0.0,
+          "codec": "tx3g",
+          "sample_count": 3,
+          "stsz_sha256": "81d4f4b2b44fbdf6fd650188d297fbecb2dea6582e51d0545265f2dedcfc7978",
+          "stts_total_s": 47.245
+        }
+      ],
+      "mvhd_duration_s": 131.88
+    },
+    "speaking-in-tongues.mp4": {
+      "path": "~/Documents/ChatGPT/Sound&Video/Person Say Thing/media/speaking-in-tongues.mp4",
+      "bytes": 28027631,
+      "tracks": [
+        {
+          "handler": "vide",
+          "mdhd_timescale": 12288,
+          "mdhd_duration_s": 427.7083333333333,
+          "width": 640.0,
+          "height": 270.0,
+          "codec": "avc1",
+          "sample_count": 10265,
+          "stsz_sha256": "490c8674b10a8a0aa9f260632eb69a469b07a8a947e143abde8f5d079af5900c",
+          "stts_total_s": 427.7083333333333,
+          "fps": 24.0
+        },
+        {
+          "handler": "soun",
+          "mdhd_timescale": 44100,
+          "mdhd_duration_s": 427.7580045351474,
+          "width": 0.0,
+          "height": 0.0,
+          "codec": "mp4a",
+          "sample_count": 18422,
+          "stsz_sha256": "161da3770dbec53cbe94e14cd8d10aa2a0642809ea759afea90fe0732e1dcabd",
+          "stts_total_s": 427.7580045351474
+        }
+      ],
+      "mvhd_duration_s": 427.758
+    },
+    "go-see.mp4": {
+      "path": "~/Documents/ChatGPT/Sound&Video/Person Say Thing/media/go-see.mp4",
+      "bytes": 123727782,
+      "tracks": [
+        {
+          "handler": "vide",
+          "mdhd_timescale": 600,
+          "mdhd_duration_s": 427.0,
+          "width": 1280.0,
+          "height": 544.0,
+          "codec": "avc1",
+          "sample_count": 10248,
+          "stsz_sha256": "9259ebc5500f160a69e09172c3c4747d3c91a3cf74deaab2213241316657304c",
+          "stts_total_s": 427.0,
+          "fps": 24.0
+        },
+        {
+          "handler": "soun",
+          "mdhd_timescale": 44100,
+          "mdhd_duration_s": 427.0614058956916,
+          "width": 0.0,
+          "height": 0.0,
+          "codec": "mp4a",
+          "sample_count": 18392,
+          "stsz_sha256": "e5c6d354843c6b65a3f77fd157fcd498d55d0b2a2048820bc579bc848bb62a4a",
+          "stts_total_s": 427.0614058956916
+        }
+      ],
+      "mvhd_duration_s": 427.0
+    },
+    "compact-chinese.mp4": {
+      "path": "~/Documents/ChatGPT/Sound&Video/Person Say Thing/media/compact-chinese.mp4",
+      "bytes": 27875054,
+      "tracks": [
+        {
+          "handler": "vide",
+          "mdhd_timescale": 24000,
+          "mdhd_duration_s": 427.7916666666667,
+          "width": 640.0,
+          "height": 270.0,
+          "codec": "avc1",
+          "sample_count": 10265,
+          "stsz_sha256": "bb8f4e645b6a14c526ffda4bc2d057ba1ca59d2a08adbf74ff180244e4d3b25f",
+          "stts_total_s": 427.7916666666667,
+          "fps": 23.995324827116
+        },
+        {
+          "handler": "soun",
+          "mdhd_timescale": 44100,
+          "mdhd_duration_s": 427.7580045351474,
+          "width": 0.0,
+          "height": 0.0,
+          "codec": "mp4a",
+          "sample_count": 18422,
+          "stsz_sha256": "e8e761b5707e9bd1e289750135102aab8197489eaa1a4b84ff3c29bcc39d4d46",
+          "stts_total_s": 427.7580045351474
+        }
+      ],
+      "mvhd_duration_s": 427.7083333333333
+    }
+  },
+  "svg_cohort": {
+    "assigned": 120,
+    "finished": 120,
+    "svg_count": 105,
+    "recount_samples": 120,
+    "recount_with_svg": 105,
+    "sources": [
+      [
+        "A",
+        60
+      ],
+      [
+        "B",
+        60
+      ]
+    ],
+    "models": [
+      [
+        "astra",
+        20
+      ],
+      [
+        "fable",
+        20
+      ],
+      [
+        "luna",
+        20
+      ],
+      [
+        "opus",
+        20
+      ],
+      [
+        "sol",
+        20
+      ],
+      [
+        "terra",
+        20
+      ]
+    ],
+    "prompt_versions": [
+      [
+        "v1 · original",
+        88
+      ],
+      [
+        "v2 · best guess",
+        32
+      ]
+    ]
+  }
+}

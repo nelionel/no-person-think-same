@@ -1,0 +1,277 @@
+{
+ "judged": 15939,
+ "exact": 8989,
+ "identical_prompt": {
+  "groups_ge2": 1212,
+  "judgments_in_groups": 5794,
+  "groups_with_different_grades": 94,
+  "judgments_in_disagreeing_groups": 694,
+  "spread_counts": {
+   "0.5": 94
+  },
+  "pairwise_agreement": 0.9497,
+  "pairs": 52398,
+  "judgments_not_at_group_mode": 165,
+  "judgments_in_groups_by_kind": {
+   "list": 554,
+   "word": 2345,
+   "statement": 1943,
+   "string": 952
+  }
+ },
+ "identical_normalised_guess_judged": {
+  "groups_ge2": 1231,
+  "judgments_in_groups": 6338,
+  "groups_with_different_grades": 104,
+  "judgments_in_disagreeing_groups": 871,
+  "spread_counts": {
+   "0.5": 104
+  },
+  "pairwise_agreement": 0.9519,
+  "pairs": 68860,
+  "judgments_not_at_group_mode": 192,
+  "judgments_in_groups_by_kind": {
+   "list": 593,
+   "word": 2615,
+   "statement": 2042,
+   "string": 1088
+  }
+ },
+ "normalised_identical_any_method": {
+  "groups_ge2": 1276,
+  "groups_with_different_grades": 104,
+  "groups_mixing_exact_and_judged": 0,
+  "max_spread": 0.5
+ },
+ "zero_reasoning_token_calls": {
+  "all_judged": 8164,
+  "in_disagreeing_identical_prompt_groups": 127,
+  "judgments_in_disagreeing_groups": 694
+ },
+ "judge_providers": {
+  "Claude Platform on AWS": 15927,
+  "Amazon Bedrock": 12
+ },
+ "judge_requests": {
+  "anthropic/claude-opus-5.5|high|6000": 15939
+ },
+ "matched_content_by_lab": {
+  "byte_identical_prompts": {
+   "groups": 451,
+   "weighted_mean_gap_anthropic_minus_other": 0.0007,
+   "unweighted_mean_gap": 0.0029,
+   "groups_anthropic_higher": 24,
+   "groups_anthropic_lower": 18,
+   "groups_equal": 409,
+   "ci95": [
+    -0.0048,
+    0.006
+   ]
+  },
+  "normalised_identical_with_surface_differences": {
+   "groups": 242,
+   "weighted_mean_gap_anthropic_minus_other": -0.0026,
+   "unweighted_mean_gap": 0.0016,
+   "groups_anthropic_higher": 17,
+   "groups_anthropic_lower": 16,
+   "groups_equal": 209,
+   "ci95": [
+    -0.0086,
+    0.0033
+   ]
+  },
+  "normalised_identical_all": {
+   "groups": 501,
+   "weighted_mean_gap_anthropic_minus_other": -0.0002,
+   "unweighted_mean_gap": 0.004,
+   "groups_anthropic_higher": 31,
+   "groups_anthropic_lower": 23,
+   "groups_equal": 447,
+   "ci95": [
+    -0.0055,
+    0.005
+   ]
+  }
+ },
+ "judged_mean_by_target_and_lab": {
+  "A1": {
+   "other": 0.236,
+   "Anthropic": 0.282
+  },
+  "A2": {
+   "Anthropic": 0.357,
+   "other": 0.468
+  },
+  "A3": {
+   "Anthropic": 0.379,
+   "other": 0.822
+  },
+  "A4": {
+   "Anthropic": 0.37,
+   "other": 1.025
+  },
+  "A5": {
+   "Anthropic": 0.581,
+   "other": 0.671
+  },
+  "A6": {
+   "Anthropic": 0.195,
+   "other": 0.65
+  },
+  "B1": {
+   "other": 1.03,
+   "Anthropic": 0.77
+  },
+  "B2": {
+   "Anthropic": 0.378,
+   "other": 0.469
+  },
+  "B3": {
+   "other": 0.575,
+   "Anthropic": 0.556
+  },
+  "B4": {
+   "other": 1.106,
+   "Anthropic": 0.298
+  },
+  "B5": {
+   "Anthropic": 0.247,
+   "other": 0.361
+  },
+  "B6": {
+   "other": 0.235,
+   "Anthropic": 0.174
+  },
+  "C1": {
+   "Anthropic": 0.5
+  },
+  "C2": {
+   "Anthropic": 0.516,
+   "other": 0.505
+  },
+  "C3": {
+   "other": 0.769,
+   "Anthropic": 0.559
+  },
+  "C4": {
+   "other": 0.381,
+   "Anthropic": 0.312
+  },
+  "C5": {
+   "other": 0.764,
+   "Anthropic": 0.695
+  },
+  "C6": {
+   "other": 1.573,
+   "Anthropic": 1.551
+  },
+  "D1": {
+   "other": 1.498,
+   "Anthropic": 1.113
+  },
+  "D2": {
+   "Anthropic": 0.671,
+   "other": 0.92
+  },
+  "D3": {
+   "other": 1.267,
+   "Anthropic": 0.977
+  },
+  "D4": {
+   "Anthropic": 1.576,
+   "other": 1.762
+  },
+  "D5": {
+   "other": 1.485,
+   "Anthropic": 1.371
+  },
+  "D6": {
+   "Anthropic": 0.794,
+   "other": 0.88
+  },
+  "E1": {
+   "other": 1.181,
+   "Anthropic": 1.279
+  },
+  "E2": {
+   "Anthropic": 1.42,
+   "other": 2.438
+  },
+  "E3": {
+   "Anthropic": 1.643,
+   "other": 1.0
+  },
+  "E4": {
+   "other": 1.691,
+   "Anthropic": 1.172
+  },
+  "E5": {
+   "other": 1.851,
+   "Anthropic": 1.144
+  },
+  "E6": {
+   "other": 2.015,
+   "Anthropic": 1.633
+  },
+  "F1": {
+   "Anthropic": 1.273,
+   "other": 1.708
+  },
+  "F2": {
+   "Anthropic": 1.295,
+   "other": 1.72
+  },
+  "F3": {
+   "other": 1.277,
+   "Anthropic": 0.974
+  },
+  "F4": {
+   "other": 1.258,
+   "Anthropic": 1.428
+  },
+  "F5": {
+   "other": 1.621,
+   "Anthropic": 1.324
+  },
+  "F6": {
+   "other": 2.315,
+   "Anthropic": 2.063
+  },
+  "G1": {
+   "Anthropic": 1.132,
+   "other": 1.323
+  },
+  "G2": {
+   "Anthropic": 0.882,
+   "other": 0.94
+  },
+  "G3": {
+   "other": 0.872,
+   "Anthropic": 0.612
+  },
+  "G4": {
+   "other": 1.479,
+   "Anthropic": 0.766
+  },
+  "G5": {
+   "other": 1.5,
+   "Anthropic": 0.982
+  },
+  "G6": {
+   "Anthropic": 0.885,
+   "other": 1.404
+  },
+  "H1": {
+   "other": 0.521,
+   "Anthropic": 0.341
+  },
+  "H2": {
+   "other": 0.23,
+   "Anthropic": 0.116
+  },
+  "H3": {
+   "Anthropic": 0.441,
+   "other": 0.409
+  }
+ }
+}

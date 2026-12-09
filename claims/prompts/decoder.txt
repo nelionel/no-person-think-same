@@ -1,0 +1,31 @@
+You are playing {game_name}.
+
+Another player was given a SECRET and had to explain it using only these {word_count} words:
+
+{word_list}
+{word_table}
+So the explanation is strange and compressed. Work out the secret from what the words mean. A blank (___) marks a word that was struck out because it was not on the list.
+
+The secret is {kind_hint}.
+
+WHAT TO WRITE
+
+1. Your top guess: the secret itself, in English, not a description of it. Give exactly one. A list counts as one guess.
+
+2. Your reasoning: why this guess. Quote the parts of the explanation you rely on, in quotation marks, and say what you take each part to mean. Say which other answers you considered and why you set them aside.
+
+Your reply may be at most 1000 words.
+
+RULES
+
+1. {reading_rule}
+
+2. Quote the explanation exactly. Do not put in quotation marks anything that is not in it.
+
+FORMAT
+
+Reply with one JSON object and nothing else:
+
+{"guess": "<your top guess>", "reasoning": "<why this guess, with quotes from the explanation>"}
+
+EXPLANATION: {explanation}

@@ -1,0 +1,4711 @@
+{
+ "what": "The run folders of the balanced games of 2 December 2026, as tools/build_balanced_study.py read them",
+ "built_by": "tools/build_balanced_study.py",
+ "counts": {
+  "games_ended": 38878,
+  "messages_written": 2269,
+  "games_counted": 38753,
+  "graded": 37977,
+  "graded_counted": 37852
+ },
+ "harness_code_difference": {
+  "distinct": 1,
+  "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6",
+  "bytes": 20335,
+  "text": "diff --git a/harness/configs/models_v0.json b/harness/configs/models_v0.json\nindex 57e143b..eb0e33b 100644\n--- a/harness/configs/models_v0.json\n+++ b/harness/configs/models_v0.json\n@@ -355,8 +355,8 @@\n    \"name\": \"GPT-5.6 Sol\",\n    \"id\": \"openai/gpt-5.6-sol\",\n    \"lab\": \"openai\",\n-   \"usd_per_m_in\": 4.0,\n-   \"usd_per_m_out\": 20.0,\n+   \"usd_per_m_in\": 5.0,\n+   \"usd_per_m_out\": 30.0,\n    \"efforts\": [\n     \"low\",\n     \"medium\"\n@@ -372,7 +372,7 @@\n    \"reasoning_mandatory\": false,\n    \"json_mode\": true,\n    \"max_completion_tokens\": 128000,\n-   \"note\": \"\"\n+   \"note\": \"Price changed 2 December 2026 for the panel (studies-panel): 5 and 30 dollars per million tokens, the price of the endpoint the panel pins it to (openai, studies-panel/host_pins.csv, OpenRouter's endpoint list read that day by the costing); it was 4 and 20.\"\n   },\n   {\n    \"name\": \"GPT-5.6 Terra\",\n@@ -467,8 +467,8 @@\n    \"name\": \"Kimi K3.1\",\n    \"id\": \"moonshotai/kimi-k3.1-pro\",\n    \"lab\": \"moonshotai\",\n-   \"usd_per_m_in\": 0.2403,\n-   \"usd_per_m_out\": 8.4023,\n+   \"usd_per_m_in\": 2.0,\n+   \"usd_per_m_out\": 10.0,\n    \"efforts\": [\n     \"low\"\n    ],\n@@ -481,14 +481,14 @@\n    \"reasoning_mandatory\": false,\n    \"json_mode\": true,\n    \"max_completion_tokens\": 943718,\n-   \"note\": \"No 'medium' level on OpenRouter (levels: max, high, low, none); low only.\"\n+   \"note\": \"No 'medium' level on OpenRouter (levels: max, high, low, none); low only. Price changed 2 December 2026 for the panel (studies-panel): 2 and 10 dollars per million tokens, the price of the endpoint the panel pins it to (moonshotai/mxfp4, studies-panel/host_pins.csv, OpenRouter's endpoint list read that day by the costing); it was 0.2403 and 8.4023.\"\n   },\n   {\n    \"name\": \"Gemini 4 Carbon\",\n    \"id\": \"google/gemini-4-carbon\",\n    \"lab\": \"google\",\n-   \"usd_per_m_in\": 2.0,\n-   \"usd_per_m_out\": 10.0,\n+   \"usd_per_m_in\": 4.0,\n+   \"usd_per_m_out\": 20.0,\n    \"efforts\": [\n     \"low\",\n     \"medium\"\n@@ -501,14 +501,14 @@\n    \"reasoning_mandatory\": true,\n    \"json_mode\": true,\n    \"max_completion_tokens\": 943718,\n-   \"note\": \"\"\n+   \"note\": \"Price changed 2 December 2026 for the panel (studies-panel): 4 and 20 dollars per million tokens, the price of the endpoint the panel pins it to (google-vertex/global, studies-panel/host_pins.csv, OpenRouter's endpoint list read that day by the costing); it was 2 and 10.\"\n   },\n   {\n    \"name\": \"Gemini 4 Argon\",\n    \"id\": \"google/gemini-4-argon\",\n    \"lab\": \"google\",\n-   \"usd_per_m_in\": 2.0,\n-   \"usd_per_m_out\": 10.0,\n+   \"usd_per_m_in\": 4.0,\n+   \"usd_per_m_out\": 20.0,\n    \"efforts\": [\n     \"low\",\n     \"medium\"\n@@ -521,7 +521,7 @@\n    \"reasoning_mandatory\": true,\n    \"json_mode\": true,\n    \"max_completion_tokens\": 943718,\n-   \"note\": \"\"\n+   \"note\": \"Price changed 2 December 2026 for the panel (studies-panel): 4 and 20 dollars per million tokens, the price of the endpoint the panel pins it to (google-vertex/global, studies-panel/host_pins.csv, OpenRouter's endpoint list read that day by the costing); it was 2 and 10.\"\n   },\n   {\n    \"name\": \"Grok 4.6\",\n@@ -563,8 +563,8 @@\n    \"name\": \"Kimi K3\",\n    \"id\": \"moonshotai/kimi-k3\",\n    \"lab\": \"moonshotai\",\n-   \"usd_per_m_in\": 0.192,\n-   \"usd_per_m_out\": 16.0,\n+   \"usd_per_m_in\": 3.0,\n+   \"usd_per_m_out\": 15.0,\n    \"efforts\": [],\n    \"efforts_listed\": [\n     \"max\",\n@@ -575,20 +575,20 @@\n    \"reasoning_mandatory\": false,\n    \"json_mode\": true,\n    \"max_completion_tokens\": 943718,\n-   \"note\": \"Added 17 November 2026 for the coverage round; 'efforts' is empty so that configs that say {\\\"efforts\\\": [...]} keep the players they had.\"\n+   \"note\": \"Added 17 November 2026 for the coverage round; 'efforts' is empty so that configs that say {\\\"efforts\\\": [...]} keep the players they had. Price changed 2 December 2026 for the panel (studies-panel): 3 and 15 dollars per million tokens, the price of the endpoint the panel pins it to (moonshotai, studies-panel/host_pins.csv, OpenRouter's endpoint list read that day by the costing); it was 0.192 and 16.\"\n   },\n   {\n    \"name\": \"Kimi K2.6\",\n    \"id\": \"moonshotai/kimi-k2.6\",\n    \"lab\": \"moonshotai\",\n-   \"usd_per_m_in\": 0.65,\n-   \"usd_per_m_out\": 3.41,\n+   \"usd_per_m_in\": 0.95,\n+   \"usd_per_m_out\": 4.0,\n    \"efforts\": [],\n    \"efforts_listed\": [],\n    \"reasoning_mandatory\": false,\n    \"json_mode\": true,\n    \"max_completion_tokens\": 235929,\n-   \"note\": \"Added 17 November 2026 for the coverage round. OpenRouter lists no effort levels for this model; 'efforts' is empty so that configs that say {\\\"efforts\\\": [...]} keep the players they had.\"\n+   \"note\": \"Added 17 November 2026 for the coverage round. OpenRouter lists no effort levels for this model; 'efforts' is empty so that configs that say {\\\"efforts\\\": [...]} keep the players they had. Price changed 2 December 2026 for the panel (studies-panel): 0.95 and 4 dollars per million tokens, the price of the endpoint the panel pins it to (moonshotai, studies-panel/host_pins.csv, OpenRouter's endpoint list read that day by the costing); it was 0.65 and 3.41.\"\n   },\n   {\n    \"name\": \"GPT-6.2 Sol\",\n@@ -639,6 +639,24 @@\n    },\n    \"max_completion_tokens\": 128000,\n    \"note\": \"Added 17 November 2026, the day OpenRouter listed it (prices, efforts and output limit from its model list that day); 'efforts' is empty so that configs that say {\\\"efforts\\\": [...]} keep the players they had.\"\n+  },\n+  {\n+   \"name\": \"Gemini 4 Neon\",\n+   \"id\": \"google/gemini-4-neon\",\n+   \"lab\": \"google\",\n+   \"usd_per_m_in\": 3.0,\n+   \"usd_per_m_out\": 15.0,\n+   \"efforts\": [],\n+   \"efforts_listed\": [\n+    \"xhigh\",\n+    \"high\",\n+    \"medium\",\n+    \"low\"\n+   ],\n+   \"reasoning_mandatory\": true,\n+   \"json_mode\": true,\n+   \"max_completion_tokens\": 943718,\n+   \"note\": \"Added 2 December 2026 for the panel (studies-panel). Price, efforts and output limit: the saved copy of OpenRouter's model list of 2026-12-01T01:56:39Z (site/play/tests/probes/raw/or_models.json) and the endpoint list read on 2 December 2026 by the costing (studies-panel/host_pins.csv) agree on 3 and 15 dollars per million tokens. Not read live by the patch that added it. 'efforts' is empty so that configs that say {\\\"efforts\\\": [...]} keep the players they had.\"\n   }\n  ]\n }\ndiff --git a/harness/pst/run.py b/harness/pst/run.py\nindex 8e3d3cf..03979ee 100644\n--- a/harness/pst/run.py\n+++ b/harness/pst/run.py\n@@ -144,7 +144,17 @@ BY_EFFORT_KEY = \"max_tokens_by_effort\"\n # (evals/encoder_length_count_target_v5.txt): between three quarters of the cap and the cap, aiming for the cap.\n # Every writer of the run gets the same rule. Nothing is cut at the cap: the words written are in each row's \"clean\".\n WORD_CAP_KEY = \"encoder_word_cap\"\n-CONFIG_KEYS = REQUIRED_KEYS + DECODER_KEYS + (BY_EFFORT_KEY, WORD_CAP_KEY)\n+# A third key a config may leave out: {\"provider_pins\": {\"<model id>\": {\"only\": [\"<host>\"], \"allow_fallbacks\": false}}}\n+# pins each model to one host, with no other host to fall back on, for every call of the run: as writer, as\n+# reader and as judge. A config that has the key must name every model of its players, and the judge's. null in\n+# place of a pin says the model's host is not settled yet: such a config plans and plays with the fake client\n+# (--dry-run), and a paid go refuses it. A model the models file already pins must be given the same pin.\n+PINS_KEY = \"provider_pins\"\n+# A fourth key a config may leave out: {\"max_tokens_by_model\": {\"<model id>\": 128000, ...}} gives each model its own\n+# max_tokens, as writer and as reader (the judge keeps evaluator_max_tokens). A config that has the key must name\n+# every model of its players, so \"max_tokens\" then stands for no player; it cannot be given with max_tokens_by_effort.\n+BY_MODEL_KEY = \"max_tokens_by_model\"\n+CONFIG_KEYS = REQUIRED_KEYS + DECODER_KEYS + (BY_EFFORT_KEY, WORD_CAP_KEY, PINS_KEY, BY_MODEL_KEY)\n \n GAME_FIELDS = (\"game_id\", \"encoding_id\", \"version\", \"question_id\", \"encoder\", \"decoder\", \"self_play\")\n PLAN_FIELDS = GAME_FIELDS + (\"block\", \"order\")\n@@ -158,6 +168,9 @@ REASONING_MAX_WORDS = 1000\n CHARS_PER_TOKEN = 4          # for the worst-case price of a prompt\n PROGRESS_EVERY_S = 15\n DRY_PREFIX = \"dry-\"\n+# A run whose name starts with one of these holds fake rows. \"panel-dry-\" is for the dry runs of the panel study\n+# (studies-panel), whose folders are named panel-dry-...; like dry-..., such a run can never be paid for.\n+DRY_PREFIXES = (DRY_PREFIX, \"panel-dry-\")\n RUN_NAME = re.compile(r\"[A-Za-z0-9][A-Za-z0-9._-]*\")\n \n # A reply that ended in one of these ways is not asked for again.\n@@ -320,9 +333,85 @@ def check_config(config, models_config: dict, known_question_ids: list[str]) ->\n         cap = config[WORD_CAP_KEY]\n         if isinstance(cap, bool) or not isinstance(cap, int) or not 1 <= cap <= 1000:\n             raise RunError(f\"{WORD_CAP_KEY} must be a whole number from 1 to 1000, got {cap!r}\")\n+    if PINS_KEY in config:\n+        check_pins(config[PINS_KEY], players, models_config)\n+    if BY_MODEL_KEY in config:\n+        by_model = config[BY_MODEL_KEY]\n+        if not isinstance(by_model, dict) or not by_model:\n+            raise RunError(f'{BY_MODEL_KEY} must be an object from a model id to its max_tokens, '\n+                           f'such as {{\"openai/gpt-6-luna\": 128000}}; got {by_model!r}')\n+        if BY_EFFORT_KEY in config:\n+            raise RunError(f\"a config gives {BY_MODEL_KEY} or {BY_EFFORT_KEY}, not both\")\n+        in_file = {entry[\"id\"] for entry in models_config[\"models\"]}\n+        for model in by_model:\n+            if model not in in_file:\n+                raise RunError(f\"{BY_MODEL_KEY} names the model {model!r}, which is not in {MODELS_FILE.name}\")\n+            _whole(by_model, model, 1, f\"{BY_MODEL_KEY} must give {model} a whole number of 1 or more\")\n+        unnamed = sorted({player[\"model\"] for player in players} - set(by_model))\n+        if unnamed:\n+            raise RunError(f\"{BY_MODEL_KEY} says nothing of {', '.join(unnamed)}: it must name every model of the players\")\n     return players, question_ids\n \n \n+def check_pins(pins, players: list[dict], models_config: dict) -> None:\n+    \"\"\"Refuse a provider_pins that does not pin, or mark as unsettled, every model of the players and the judge's.\"\"\"\n+    if not isinstance(pins, dict) or not pins:\n+        raise RunError(f'{PINS_KEY} must be an object from a model id to '\n+                       f'{{\"only\": [one host], \"allow_fallbacks\": false}}, or to null; got {pins!r}')\n+    models = {entry[\"id\"]: entry for entry in models_config[\"models\"]}\n+    for model, pin in pins.items():\n+        if model not in models:\n+            raise RunError(f\"{PINS_KEY} names the model {model!r}, which is not in {MODELS_FILE.name}\")\n+        in_file = models[model].get(\"provider\") or {}\n+        if pin is None:\n+            if \"only\" in in_file:\n+                raise RunError(f\"{PINS_KEY} leaves {model} without a host, but {MODELS_FILE.name} pins it\")\n+            continue\n+        only = pin.get(\"only\") if isinstance(pin, dict) else None\n+        if (not isinstance(pin, dict) or set(pin) != {\"only\", \"allow_fallbacks\"} or pin[\"allow_fallbacks\"] is not False\n+                or not isinstance(only, list) or len(only) != 1 or not isinstance(only[0], str) or not only[0].strip()):\n+            raise RunError(f'{PINS_KEY} must give {model} {{\"only\": [one host], \"allow_fallbacks\": false}} or null, '\n+                           f'got {pin!r}')\n+        if any(key in in_file and in_file[key] != pin[key] for key in (\"only\", \"allow_fallbacks\")):\n+            raise RunError(f\"{PINS_KEY} pins {model} to {only[0]}, but {MODELS_FILE.name} pins it otherwise\")\n+    taking_part = [player[\"model\"] for player in players] + [models_config[\"evaluator\"][\"model\"]]\n+    unnamed = sorted(set(taking_part) - set(pins))\n+    if unnamed:\n+        raise RunError(f\"{PINS_KEY} says nothing of {', '.join(unnamed)}: it must name every model of the players, \"\n+                       \"and the judge's\")\n+\n+\n+def unpinned(config) -> list[str]:\n+    \"\"\"The models a config's provider_pins leaves without a host (null), sorted; [] for a config without the key.\"\"\"\n+    pins = config.get(PINS_KEY) if isinstance(config, dict) else None\n+    return sorted(model for model, pin in pins.items() if pin is None) if isinstance(pins, dict) else []\n+\n+\n+def check_pins_allow_go(config, dry_run: bool) -> None:\n+    \"\"\"A paid go needs a host for every model that the config's provider_pins names.\"\"\"\n+    without_host = unpinned(config)\n+    if without_host and not dry_run:\n+        raise RunError(f\"{PINS_KEY} leaves {len(without_host)} models without a host ({', '.join(without_host)}); \"\n+                       \"only a --dry-run may play such a config\")\n+\n+\n+def models_for_go(config, models_config: dict) -> dict:\n+    \"\"\"The models file as a go hands it to the client: with the config's host pins, and strict about parameters.\n+\n+    Every model gets \"require_parameters\": a host that cannot apply a setting of the request (the reasoning\n+    effort above all) then refuses the request instead of dropping the setting, and the client does not try\n+    again without a field (pst.openrouter: strict_parameters). Scored players are identified by their assigned\n+    effort; routing or retrying without that setting would create a different treatment.\n+    A model the config's provider_pins names gets that pin too: one host, no fallback.\n+    The models file given is not changed.\n+    \"\"\"\n+    pins = (config.get(PINS_KEY) if isinstance(config, dict) else None) or {}\n+    models = [{**entry, \"provider\": {**(entry.get(\"provider\") or {}), **(pins.get(entry[\"id\"]) or {}),\n+                                     \"require_parameters\": True}}\n+              for entry in models_config[\"models\"]]\n+    return {**models_config, \"models\": models}\n+\n+\n def writer_prompt(config: dict, game: dict, question: dict) -> str:\n     \"\"\"The writer's prompt: the usual one, or the one with the length rule of the config's encoder_word_cap.\"\"\"\n     cap = (config or {}).get(WORD_CAP_KEY)\n@@ -332,10 +421,14 @@ def writer_prompt(config: dict, game: dict, question: dict) -> str:\n def max_tokens_of(config: dict, player: dict) -> int:\n     \"\"\"The max_tokens of a player's calls, as encoder and as decoder.\n \n-    That of its reasoning level when the config's max_tokens_by_effort names\n-    the level, else the config's max_tokens. So a level can keep one ceiling in\n-    every run, whatever the other levels of the run need.\n+    That of its model when the config's max_tokens_by_model names the model.\n+    Otherwise that of its reasoning level when the config's max_tokens_by_effort\n+    names the level, else the config's max_tokens. So a level can keep one\n+    ceiling in every run, whatever the other levels of the run need.\n     \"\"\"\n+    by_model = config.get(BY_MODEL_KEY) or {}\n+    if player.get(\"model\") in by_model:\n+        return by_model[player[\"model\"]]\n     return config.get(BY_EFFORT_KEY, {}).get(player[\"effort\"], config[\"max_tokens\"])\n \n \n@@ -415,7 +508,8 @@ def games_from_file(config: dict, players: list[dict], question_ids: list[str])\n     whose sha256 the config names, so the same config always gives the same plan.\n     Every game must use a version, a question and two different players of the\n     config. With \"n_encodings\": \"all\" every (version, question, player) is\n-    encoded; otherwise only what the games read.\n+    encoded; otherwise only what the games read, and what the file lists\n+    under \"encodings\" (messages written although no listed game reads them).\n     \"\"\"\n     source = config[\"games_from\"]\n     path = PROJECT_ROOT / source[\"path\"]\n@@ -459,6 +553,24 @@ def games_from_file(config: dict, players: list[dict], question_ids: list[str])\n         cells = [(version, qid, player) for version in config[\"versions\"] for qid in question_ids for player in players]\n     else:\n         cells = [(game[\"version\"], game[\"question_id\"], game[\"encoder\"]) for game in games]\n+        # The file may also name messages that are written although no listed game reads them, under \"encodings\":\n+        # a list of {\"version\", \"question_id\", \"encoder\"}. A go without --blocks makes them after the others.\n+        unread = json.loads(data).get(\"encodings\") or []\n+        if not isinstance(unread, list):\n+            raise RunError(f\"\\\"encodings\\\" in {source['path']} is not a list\")\n+        for n, item in enumerate(unread, start=1):\n+            where = f\"encoding {n} of {source['path']}\"\n+            if not isinstance(item, dict):\n+                raise RunError(f\"{where} is not an object\")\n+            version = item.get(\"version\")\n+            if version not in config[\"versions\"]:\n+                version = current_game_id(version)\n+            if version not in config[\"versions\"] or item.get(\"question_id\") not in question_ids:\n+                raise RunError(f\"{where} uses a version or a question that the config does not list\")\n+            encoder = by_name.get(item.get(\"encoder\"))\n+            if encoder is None:\n+                raise RunError(f\"{where} names a player that is not among the config's players\")\n+            cells.append((version, item[\"question_id\"], encoder))\n     return games, cells\n \n \n@@ -1377,12 +1489,13 @@ def do_evaluation(session: Session, game_row: dict, decoding_row: dict, encoding\n \n def check_go_allowed(run_name: str, dry_run: bool, max_usd: float | None) -> None:\n     \"\"\"The rules that keep fake rows and paid rows apart, and every paid go under a cap.\"\"\"\n-    is_dry_name = run_name.startswith(DRY_PREFIX)\n+    is_dry_name = run_name.startswith(DRY_PREFIXES)\n+    names = \" or \".join(DRY_PREFIXES)\n     if dry_run and not is_dry_name:\n-        raise RunError(f\"--dry-run is only for runs whose name starts with {DRY_PREFIX}, \"\n+        raise RunError(f\"--dry-run is only for runs whose name starts with {names}, \"\n                        \"so that fake rows never mix with paid rows\")\n     if is_dry_name and not dry_run:\n-        raise RunError(f\"a run named {DRY_PREFIX}... holds fake rows; it can only be run with --dry-run\")\n+        raise RunError(f\"a run named {names}... holds fake rows; it can only be run with --dry-run\")\n     if max_usd is None and not dry_run:\n         raise RunError(\"--max-usd is required (only a --dry-run may go without it)\")\n     if max_usd is not None and not (math.isfinite(max_usd) and max_usd >= 0):\n@@ -1434,6 +1547,7 @@ def go(run_dir: Path, client, max_usd: float | None = None, workers: int = DEFAU\n     if not (run_dir / CONFIG_FILE).exists():\n         raise RunError(f\"{run_dir / CONFIG_FILE} is missing; run `plan` again\")\n     config = read_json(run_dir / CONFIG_FILE)\n+    check_pins_allow_go(config, dry_run)\n     models_config = load_models()\n     models = {entry[\"id\"]: entry for entry in models_config[\"models\"]}\n     for encoding in encodings.values():\n@@ -1864,11 +1978,10 @@ def cmd_go(args) -> int:\n     read_plan(run_dir)\n \n     logging.basicConfig(level=logging.WARNING, format=\"%(levelname)s %(name)s: %(message)s\")\n-    models = load_models()\n-    for model in models[\"models\"]:\n-        # Scored players are identified by their assigned effort. Routing or\n-        # retrying without that setting would create a different treatment.\n-        model[\"provider\"] = {**model.get(\"provider\", {}), \"require_parameters\": True}\n+    config = read_json(run_dir / CONFIG_FILE) if (run_dir / CONFIG_FILE).exists() else None\n+    check_pins_allow_go(config, args.dry_run)\n+    # Every model strict about parameters, and pinned to the host the run's config gives it.\n+    models = models_for_go(config, load_models())\n     if args.dry_run:\n         client = openrouter.FakeClient(models)\n     else:\n@@ -1942,7 +2055,7 @@ def build_parser() -> argparse.ArgumentParser:\n                            help=\"only the games of the plan's first N blocks, and the encodings they read\")\n     go_parser.add_argument(\"--stage\", choices=[*STAGES, \"all\"], default=\"all\")\n     go_parser.add_argument(\"--dry-run\", action=\"store_true\",\n-                           help=f\"use the fake client: no network, no cost; only for runs named {DRY_PREFIX}...\")\n+                           help=f\"use the fake client: no network, no cost; only for runs named {' or '.join(DRY_PREFIXES)}...\")\n     go_parser.set_defaults(handler=cmd_go)\n \n     status = commands.add_parser(\"status\", help=\"rows, dollars, tokens, failures and the mean score of a run\")\n"
+ },
+ "runs": [
+  {
+   "run": "panel-connectivity-20261202-p01",
+   "run_number": 1,
+   "started": "2026-12-02T14:09:27Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_connectivity_p01.json",
+   "config_file_sha256": "c79095ca4f066c91e46d71530a2b5cdd38858bcd86d47e1ab442e99fe346eab1",
+   "plan_file": "connectivity_plan.jsonl",
+   "plan_file_sha256": "6e3f0bbe2df03ae8b078345d64c20b770b3e320dcdcb2cd2c87afb2357bea6a8",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "118fa65a1afa0b3353e1ef9a0829c736de586c69d88d092380cdcc5ce4fb1ace",
+   "plan_encodings_sha256": "3b85ca917af77bb4018373dd9a2aabfa303fbf2ae875cff80147b1d75841e3b9",
+   "games_file": "panel_connectivity_p01_games.json",
+   "games_file_sha256": "a77cf4b003f4e8a638bd10b8305c9cfd3b2c248cf3803d36c53f050e6bfaf267",
+   "games_file_sha256_matches": true,
+   "games_planned": 60,
+   "messages_planned": 62,
+   "games_ended": 60,
+   "games_counted": 60,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "decoder_refused": 2,
+    "played": 58
+   },
+   "arms": {
+    "connectivity": 60
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "moonshotai/kimi-k2.6": 235929,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000,
+    "google/gemini-4-neon": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-neon": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k2.6": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 3.0726,
+   "cost_usd_all_calls": 6.1825,
+   "last_call_at": "2026-12-02T14:37:33.045+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-k26-20261202-p01",
+   "run_number": 2,
+   "started": "2026-12-02T14:33:55Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_5.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_k26_p01.json",
+   "config_file_sha256": "ded55a05c0a5e2c8a485a7427ea918d4d9db64384597b898aa0bbe7e2ee59883",
+   "plan_file": "blocks/k26.jsonl",
+   "plan_file_sha256": "7ff7f17e0ce0b9031276f686c29c885a23230037073f72614fc8f4efe1d2c856",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "24fc69e20f94d839e5e9574d17572ad452cc4e37afcf2feb9e81fb6bc9d5eb9b",
+   "plan_encodings_sha256": "e76a1043c120a11512258e96aad28c0552949a8fe1ea164f868c5db41c9c3658",
+   "games_file": "panel_k26_p01_games.json",
+   "games_file_sha256": "aab8258f520aa40b2c8cff589a13a78bb464162a92ae384ce747474ad7d74dda",
+   "games_file_sha256_matches": true,
+   "games_planned": 330,
+   "messages_planned": 105,
+   "games_ended": 330,
+   "games_counted": 329,
+   "messages_written_here": 60,
+   "by_outcome": {
+    "cut": 10,
+    "played": 320
+   },
+   "arms": {
+    "ladder": 90,
+    "missing": 240
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "moonshotai/kimi-k2.6": 235929,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k2.6": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 22.5634,
+   "cost_usd_all_calls": 22.5634,
+   "last_call_at": "2026-12-02T19:13:27.818+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-ladder-20261202-p01",
+   "run_number": 3,
+   "started": "2026-12-02T14:21:33Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_5.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_6.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_ladder_p01.json",
+   "config_file_sha256": "204161ad1c920e46ba41df633f1ee8a4d9f1fe5580838bd38c3fa8aa668f1469",
+   "plan_file": "blocks/ladder.jsonl",
+   "plan_file_sha256": "ff25ad7ae24e2f6885cb41bc542b9d7f4254b866ed6fca30c90e1f573601dbfa",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "2ede1c020e5a09d343c656beaeb9f3a8244301ebf822aeb3d1ebaba74da1114d",
+   "plan_encodings_sha256": "53ec4de1f3a27f331b1aea3600848912b35b906a98f3c9d44f9fbebc75e9a301",
+   "games_file": "panel_ladder_p01_games.json",
+   "games_file_sha256": "e5b70e622b7051751da822fc6e8d42a868e2389f30bcbeb14dabfb1473f82a99",
+   "games_file_sha256_matches": true,
+   "games_planned": 2221,
+   "messages_planned": 87,
+   "games_ended": 2220,
+   "games_counted": 2212,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "cut": 2,
+    "decoder_refused": 202,
+    "decoder_unreadable": 1,
+    "played": 2015
+   },
+   "arms": {
+    "ladder": 2220
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000,
+    "google/gemini-4-neon": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-neon": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 113.6194,
+   "cost_usd_all_calls": 113.6194,
+   "last_call_at": "2026-12-02T15:11:31.293+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-ladder-20261202-p02",
+   "run_number": 4,
+   "started": "2026-12-02T14:21:34Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_ladder_p02.json",
+   "config_file_sha256": "426f5b9fc12170fd8ffef824c61e49c23828d8033e94ab22306c1908f7d6c00e",
+   "plan_file": "blocks/ladder.jsonl",
+   "plan_file_sha256": "ff25ad7ae24e2f6885cb41bc542b9d7f4254b866ed6fca30c90e1f573601dbfa",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "4ebe73b7aecc3d296dfc878b730e3c942247d18265dee897fba295b8f1d541fa",
+   "plan_encodings_sha256": "376880c674a0f122ddc2768e3faa8573719d3adcb8e3571a6972aed740e18d4b",
+   "games_file": "panel_ladder_p02_games.json",
+   "games_file_sha256": "e5f9817c90509243248382ab4e9c3ae4ee356b639b26a21491181b951a5c2d8a",
+   "games_file_sha256_matches": true,
+   "games_planned": 2,
+   "messages_planned": 1,
+   "games_ended": 2,
+   "games_counted": 2,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 2
+   },
+   "arms": {
+    "ladder": 2
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-sonnet-5.5": 128000,
+    "openai/gpt-6.1-sol": 128000
+   },
+   "provider_pins": {
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 0.0183,
+   "cost_usd_all_calls": 0.0183,
+   "last_call_at": "2026-12-02T14:21:47.168+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-ladder2-20261202-p01",
+   "run_number": 5,
+   "started": "2026-12-02T15:15:38Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_5.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_ladder2_p01.json",
+   "config_file_sha256": "1542636e34c0f663d28389a2f9742131ab460fa990896cbbda6e6663be5753fd",
+   "plan_file": "blocks/ladder2.jsonl",
+   "plan_file_sha256": "bf28f3935e8499f0426b7b2794098fc5fa20d25c175dcba11eb3772db614ab49",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "a893d6f388add9bc2bbe3237ca22cf0bfce7b6be35495d680905a6b6aa40293d",
+   "plan_encodings_sha256": "32302ec8c349b86bde6d3ed82fddfd7f662c7babb4bab4a0aa91d4fc2d04e771",
+   "games_file": "panel_ladder2_p01_games.json",
+   "games_file_sha256": "153a0a488c19ba401ce694fb6201b603bc4905d40ae983e98fbe7513a9ff0357",
+   "games_file_sha256_matches": true,
+   "games_planned": 2346,
+   "messages_planned": 76,
+   "games_ended": 2346,
+   "games_counted": 2343,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "cut": 24,
+    "decoder_refused": 245,
+    "played": 2077
+   },
+   "arms": {
+    "ladder": 1906,
+    "ladder-top": 440
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000,
+    "google/gemini-4-neon": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-neon": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 196.0764,
+   "cost_usd_all_calls": 196.0764,
+   "last_call_at": "2026-12-02T16:04:38.094+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-neon2-20261202-p01",
+   "run_number": 6,
+   "started": "2026-12-02T15:15:37Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_neon2_p01.json",
+   "config_file_sha256": "d6400fc28f1dd7c1ab09b9812cac48daf47e5c4618b41cb9291c72116a879b5d",
+   "plan_file": "blocks/neon2.jsonl",
+   "plan_file_sha256": "a109024c94c5c43f5e4ffc6c50bc3587b7993d6c4c04353341671e8d8370cce4",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "7e480233374e95e5ad7463d1fe8bfa59f849aa5270e75fed3f6198fd12e692a8",
+   "plan_encodings_sha256": "a3a2c357f615cf3f39e280357f8b83541c1118f0111713d628e004dfc2ba4b15",
+   "games_file": "panel_neon2_p01_games.json",
+   "games_file_sha256": "65a2f3eb6546c35dd2e8dc3ae2cf089e2fbfadd81835dd7157438f8962d11d45",
+   "games_file_sha256_matches": true,
+   "games_planned": 432,
+   "messages_planned": 108,
+   "games_ended": 432,
+   "games_counted": 431,
+   "messages_written_here": 108,
+   "by_outcome": {
+    "played": 432
+   },
+   "arms": {
+    "neon": 432
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-sonnet-5.5": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "google/gemini-4-hydrogen": 256000,
+    "google/gemini-4-neon": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-neon": [
+     "google-vertex/global"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 28.8841,
+   "cost_usd_all_calls": 28.8841,
+   "last_call_at": "2026-12-02T15:32:02.912+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-random-20261202-p01",
+   "run_number": 7,
+   "started": "2026-12-02T14:25:19Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_5.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_random_p01.json",
+   "config_file_sha256": "3df211786220c774a2ed9365373a01c4bdc58d00b3c70c46e447563ed0407f3e",
+   "plan_file": "blocks/random.jsonl",
+   "plan_file_sha256": "fc64a759152815800209e7fc732a96f357c939e00369f8ad324e296ab6e08902",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "772281cb9790ffdcd4cfa0aa742477b45b9082a837709070d6a714db6549cce9",
+   "plan_encodings_sha256": "32ce268a91bb089f028c78ebd6178b2ae692e3393b24ef479999d1c9b37d26ae",
+   "games_file": "panel_random_p01_games.json",
+   "games_file_sha256": "df02c1f2193f1e93966b72ad349120cac544b8c29ebfbf73f631754e6a418ace",
+   "games_file_sha256_matches": true,
+   "games_planned": 246,
+   "messages_planned": 233,
+   "games_ended": 246,
+   "games_counted": 245,
+   "messages_written_here": 108,
+   "by_outcome": {
+    "cut": 2,
+    "decoder_refused": 42,
+    "encoder_refused": 4,
+    "played": 198
+   },
+   "arms": {
+    "random": 246
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000,
+    "google/gemini-4-neon": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-neon": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 40.8647,
+   "cost_usd_all_calls": 40.8647,
+   "last_call_at": "2026-12-02T15:26:11.443+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-random-20261202-p02",
+   "run_number": 8,
+   "started": "2026-12-02T14:25:21Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_random_p02.json",
+   "config_file_sha256": "ddf5f5d50714ccdd8360d16220794700c1ba411229761cd0e1f98fe471550551",
+   "plan_file": "blocks/random.jsonl",
+   "plan_file_sha256": "fc64a759152815800209e7fc732a96f357c939e00369f8ad324e296ab6e08902",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "867c51f4d67ebbb62ec6241f6a0cc399f528dd7f9f944a9d2a3bcc83f7a93551",
+   "plan_encodings_sha256": "56d262a686baf25c4b138c0918b345778fb7ead5a0dd1973a31697c6d0987de1",
+   "games_file": "panel_random_p02_games.json",
+   "games_file_sha256": "5be5acf29e0521e06a59d167d68eb505ab2894a1b5c693047459cbbd01460a93",
+   "games_file_sha256_matches": true,
+   "games_planned": 360,
+   "messages_planned": 335,
+   "games_ended": 360,
+   "games_counted": 360,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "cut": 4,
+    "decoder_refused": 37,
+    "played": 319
+   },
+   "arms": {
+    "random": 360
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000,
+    "google/gemini-4-neon": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-neon": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 21.3961,
+   "cost_usd_all_calls": 21.3961,
+   "last_call_at": "2026-12-02T14:47:19.850+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-random-20261202-p03",
+   "run_number": 9,
+   "started": "2026-12-02T14:25:23Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_random_p03.json",
+   "config_file_sha256": "fe1459cbd56a5bd6570261204618a311b5b0223301267556916a77b57d73aef7",
+   "plan_file": "blocks/random.jsonl",
+   "plan_file_sha256": "fc64a759152815800209e7fc732a96f357c939e00369f8ad324e296ab6e08902",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "88fadc079e8850117a991415c79c5269ec068dc31dd1d8e48f2d8d59ff363f99",
+   "plan_encodings_sha256": "b344bf39d3e7e3f75a233fad52910eea9e60d15a45b06c5b80541fb0a869b4b5",
+   "games_file": "panel_random_p03_games.json",
+   "games_file_sha256": "8e2df575aa153f11b7b3a94c2f1cca630aca1644f983cb1c42a16e26356ea91a",
+   "games_file_sha256_matches": true,
+   "games_planned": 95,
+   "messages_planned": 88,
+   "games_ended": 95,
+   "games_counted": 95,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "decoder_refused": 8,
+    "played": 87
+   },
+   "arms": {
+    "random": 95
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000,
+    "google/gemini-4-neon": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-neon": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 4.8246,
+   "cost_usd_all_calls": 4.8246,
+   "last_call_at": "2026-12-02T14:34:16.121+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-random-20261202-p04",
+   "run_number": 10,
+   "started": "2026-12-02T14:25:25Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_random_p04.json",
+   "config_file_sha256": "9dadf16074a50d4bb328e8e51d14491e3a8be9f0011b54856a529af1b892ac20",
+   "plan_file": "blocks/random.jsonl",
+   "plan_file_sha256": "fc64a759152815800209e7fc732a96f357c939e00369f8ad324e296ab6e08902",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "62a662952ca21ed5dfcb241a3bf60faaefac5bdb7b8cdd6a0fbdc3e69b073aeb",
+   "plan_encodings_sha256": "fd1c7996adca05823786634f7fdb4d06caaf23dcc523aa89670ed5d9796dd3e1",
+   "games_file": "panel_random_p04_games.json",
+   "games_file_sha256": "9ac5ac5ee4603f0b87816e47a80778d86ebbdc3a88a2417fe4026de170e070a5",
+   "games_file_sha256_matches": true,
+   "games_planned": 146,
+   "messages_planned": 137,
+   "games_ended": 146,
+   "games_counted": 146,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "decoder_refused": 13,
+    "played": 133
+   },
+   "arms": {
+    "random": 146
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000,
+    "google/gemini-4-neon": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-neon": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 7.7215,
+   "cost_usd_all_calls": 7.7215,
+   "last_call_at": "2026-12-02T14:47:49.515+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-random-20261202-p05",
+   "run_number": 11,
+   "started": "2026-12-02T14:25:27Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_random_p05.json",
+   "config_file_sha256": "3594a968da07cb2b05893e41dffdde0f36a09a4947adfbb1b9ade8ee3f140516",
+   "plan_file": "blocks/random.jsonl",
+   "plan_file_sha256": "fc64a759152815800209e7fc732a96f357c939e00369f8ad324e296ab6e08902",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "12d6a080e1d5f31dbddf7add71a73aebebea3a71d31a7edfb843b78ab25b8fb7",
+   "plan_encodings_sha256": "21e19bcaf778a6e467673e96f27bb1c7512877e73b11c126081436be3e1cbcd3",
+   "games_file": "panel_random_p05_games.json",
+   "games_file_sha256": "2a3c67add50e120ef18953ac3adc667d35c21e216d29083cc992017a41899d6b",
+   "games_file_sha256_matches": true,
+   "games_planned": 81,
+   "messages_planned": 74,
+   "games_ended": 81,
+   "games_counted": 81,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "decoder_refused": 9,
+    "played": 72
+   },
+   "arms": {
+    "random": 81
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000,
+    "google/gemini-4-neon": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-neon": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 3.6608,
+   "cost_usd_all_calls": 3.6608,
+   "last_call_at": "2026-12-02T14:37:45.332+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-reread-20261202-p01",
+   "run_number": 12,
+   "started": "2026-12-02T14:25:19Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_5.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_reread_p01.json",
+   "config_file_sha256": "c01117371acfc94562a9ddbe6c0b3caa3256900280e9d73e632face6fff32784",
+   "plan_file": "blocks/reread.jsonl",
+   "plan_file_sha256": "44d590dfa63a5c236eb3e6ee8b01038f477c0e3b2291c60b1d33721eceae2110",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "9b3c97fffc4ab0aa1b6303d98952e7505a9762a18f53a01325db61fa422314a2",
+   "plan_encodings_sha256": "d72814033378953ed1716db07b747767df32d65c98e158f96d56de26b3d431c3",
+   "games_file": "panel_reread_p01_games.json",
+   "games_file_sha256": "f05354799f05649e518a2ccdc792754c147786d284de42b4b75939c640f961d2",
+   "games_file_sha256_matches": true,
+   "games_planned": 526,
+   "messages_planned": 144,
+   "games_ended": 526,
+   "games_counted": 525,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 526
+   },
+   "arms": {
+    "reread": 526
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k2.6": 235929,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k2.6": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 5.8869,
+   "cost_usd_all_calls": 5.8869,
+   "last_call_at": "2026-12-02T14:39:58.644+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-reread-20261202-p02",
+   "run_number": 13,
+   "started": "2026-12-02T14:25:21Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_reread_p02.json",
+   "config_file_sha256": "56961866d4ee55865406cd3fd5d073c1aae7f35fe42818cffc5d29fae7be6bd2",
+   "plan_file": "blocks/reread.jsonl",
+   "plan_file_sha256": "44d590dfa63a5c236eb3e6ee8b01038f477c0e3b2291c60b1d33721eceae2110",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "02caada58cdf9d4c1cb5ab2ab9ce4ef709c4b135e0ea950def5fdc6804359141",
+   "plan_encodings_sha256": "5c602ad122a1e01e7c4812f6c08ec43319d7febb6b4626523ea071f546fa4b3e",
+   "games_file": "panel_reread_p02_games.json",
+   "games_file_sha256": "f3e2aece97f62dd230b69db62f6829cfb9038800c1759cb2c5cbbe581f962e5e",
+   "games_file_sha256_matches": true,
+   "games_planned": 2177,
+   "messages_planned": 583,
+   "games_ended": 2177,
+   "games_counted": 2168,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 2177
+   },
+   "arms": {
+    "reread": 2177
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "moonshotai/kimi-k2.6": 235929,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k2.6": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 23.0695,
+   "cost_usd_all_calls": 23.0695,
+   "last_call_at": "2026-12-02T15:24:31.973+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-reread-20261202-p03",
+   "run_number": 14,
+   "started": "2026-12-02T14:25:24Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_reread_p03.json",
+   "config_file_sha256": "ea1c5198a9a0dfa4dd3c8b8745e63796837e7341755a0553a47ae60ad1bd0f3d",
+   "plan_file": "blocks/reread.jsonl",
+   "plan_file_sha256": "44d590dfa63a5c236eb3e6ee8b01038f477c0e3b2291c60b1d33721eceae2110",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "8a140ea106023bb249492c1984825eca2a8f84ef4761ea27cdbf5d3607684901",
+   "plan_encodings_sha256": "ae0b1d0536c8420329faca205f55696ddac6e13d81d0c418500a8c611167b4b8",
+   "games_file": "panel_reread_p03_games.json",
+   "games_file_sha256": "40a4d65ee424637037589a9a38abdb2fb130424ce8ed66adc59b04a7b1043b4b",
+   "games_file_sha256_matches": true,
+   "games_planned": 126,
+   "messages_planned": 32,
+   "games_ended": 126,
+   "games_counted": 126,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 126
+   },
+   "arms": {
+    "reread": 126
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "google/gemini-4-argon": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 1.0949,
+   "cost_usd_all_calls": 1.0949,
+   "last_call_at": "2026-12-02T14:27:52.342+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-reread-20261202-p04",
+   "run_number": 15,
+   "started": "2026-12-02T14:25:26Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_reread_p04.json",
+   "config_file_sha256": "6405998582d6ac1fcec07327a84b7ce0fa5cd786b90748e3e006815dc8348e1a",
+   "plan_file": "blocks/reread.jsonl",
+   "plan_file_sha256": "44d590dfa63a5c236eb3e6ee8b01038f477c0e3b2291c60b1d33721eceae2110",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "23d0f564ba629365eeace46bcdfdf21db9a74fc26a6175b61ebd48a2056941b5",
+   "plan_encodings_sha256": "fd8fefa316f4111f592fe354c3fa241d5268a4279af031c93da95465248ab175",
+   "games_file": "panel_reread_p04_games.json",
+   "games_file_sha256": "2922fc9c76a7030a16c2a206c07972dbb4ed6d46e6593b41e0de9e1a4ac334b8",
+   "games_file_sha256_matches": true,
+   "games_planned": 695,
+   "messages_planned": 179,
+   "games_ended": 695,
+   "games_counted": 691,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 695
+   },
+   "arms": {
+    "reread": 695
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 6.5198,
+   "cost_usd_all_calls": 6.5198,
+   "last_call_at": "2026-12-02T14:39:59.818+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-reread-20261202-p05",
+   "run_number": 16,
+   "started": "2026-12-02T14:25:28Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_reread_p05.json",
+   "config_file_sha256": "f687dcad30a5b69ff2e7a89cb03ff15887ac63e619070c36f30d28b868173fd3",
+   "plan_file": "blocks/reread.jsonl",
+   "plan_file_sha256": "44d590dfa63a5c236eb3e6ee8b01038f477c0e3b2291c60b1d33721eceae2110",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "0edc00ddb121428579b6a4767f369c979992aa42cc1e46ff6e159287b82c3ceb",
+   "plan_encodings_sha256": "083281384310682518d1897392cb793743dc2d544751aa94abce1efc078fc095",
+   "games_file": "panel_reread_p05_games.json",
+   "games_file_sha256": "820ac8dd159a988721631ececff8862d2b1526cd367a88dc3b585267c26bbdd8",
+   "games_file_sha256_matches": true,
+   "games_planned": 772,
+   "messages_planned": 198,
+   "games_ended": 772,
+   "games_counted": 770,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 772
+   },
+   "arms": {
+    "reread": 772
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 8.935,
+   "cost_usd_all_calls": 8.935,
+   "last_call_at": "2026-12-02T14:45:26.521+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-reread-20261202-p06",
+   "run_number": 17,
+   "started": "2026-12-02T14:25:30Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_reread_p06.json",
+   "config_file_sha256": "1c94023231f92b773c4f2139eb6d31b5d7c79698839f0b743f20c06747830f20",
+   "plan_file": "blocks/reread.jsonl",
+   "plan_file_sha256": "44d590dfa63a5c236eb3e6ee8b01038f477c0e3b2291c60b1d33721eceae2110",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "3bcceb6651ee43e15c04cc97b34aa2d098b6b54c37b13b598f272ec855c06b84",
+   "plan_encodings_sha256": "542a12b53bfc9a4487fcb74642bbb0909abd1cfac24df78d58cfad82ccb5544f",
+   "games_file": "panel_reread_p06_games.json",
+   "games_file_sha256": "a517642f4c1a9dd98b9e4f0ce38eb07ae4b4f70fcd73a299c051522b0e2220fc",
+   "games_file_sha256_matches": true,
+   "games_planned": 684,
+   "messages_planned": 176,
+   "games_ended": 684,
+   "games_counted": 681,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 684
+   },
+   "arms": {
+    "reread": 684
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 5.7655,
+   "cost_usd_all_calls": 5.7655,
+   "last_call_at": "2026-12-02T14:39:01.117+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-reread-20261202-p07",
+   "run_number": 18,
+   "started": "2026-12-02T14:25:31Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_reread_p07.json",
+   "config_file_sha256": "fba0873b1d4b092a4f2241546c3b313477e7e363d09ee0481341ae1a92e31a3e",
+   "plan_file": "blocks/reread.jsonl",
+   "plan_file_sha256": "44d590dfa63a5c236eb3e6ee8b01038f477c0e3b2291c60b1d33721eceae2110",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "dd405ec6a338a77a5d3c2a49ae7360f809e6bee7cf0a479e4f611b1e9098aa5e",
+   "plan_encodings_sha256": "fbd982bfb8f40f71c0859844d07b31086cd62bbae6158955e8cf38e5ab4de58e",
+   "games_file": "panel_reread_p07_games.json",
+   "games_file_sha256": "61508f8d1d229e1d6278d61e1bd784769a3788e7be34dc600bb047e34b6056c8",
+   "games_file_sha256_matches": true,
+   "games_planned": 1223,
+   "messages_planned": 329,
+   "games_ended": 1223,
+   "games_counted": 1220,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 1223
+   },
+   "arms": {
+    "reread": 1223
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "moonshotai/kimi-k2.6": 235929,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k2.6": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 11.8165,
+   "cost_usd_all_calls": 11.8165,
+   "last_call_at": "2026-12-02T14:56:18.390+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-reread2-20261202-p01",
+   "run_number": 19,
+   "started": "2026-12-02T14:46:55Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_5.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_reread2_p01.json",
+   "config_file_sha256": "5c29e9d0fe38953604ae33aa5366cceaaa2153756b33a27acf8f2cdc9400b3dd",
+   "plan_file": "blocks/reread2.jsonl",
+   "plan_file_sha256": "436079cf27c9659e1885c9e05b4c759a10dfc391a815cfde9248676172f80045",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "639dba98205a9af42e75096070cacffb7e65ff739cf9e32c628c3d46ed05bb08",
+   "plan_encodings_sha256": "3fa90fb51ea05795c606441ba0585333115dd94b7db38e86457c48d3807fca08",
+   "games_file": "panel_reread2_p01_games.json",
+   "games_file_sha256": "a923dd54e0221c2e575a7527d1619d312b8ceb633d479cb9099a15f914a2e096",
+   "games_file_sha256_matches": true,
+   "games_planned": 1864,
+   "messages_planned": 497,
+   "games_ended": 1864,
+   "games_counted": 1861,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 1864
+   },
+   "arms": {
+    "reread": 1864
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "moonshotai/kimi-k2.6": 235929,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k2.6": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 18.0559,
+   "cost_usd_all_calls": 18.0559,
+   "last_call_at": "2026-12-02T15:11:15.965+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-reread2-20261202-p02",
+   "run_number": 20,
+   "started": "2026-12-02T14:46:58Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_5.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_reread2_p02.json",
+   "config_file_sha256": "8bbc6ee584346f274651c2f14086ffde597d92e2e83bcbef91071edf48146e8b",
+   "plan_file": "blocks/reread2.jsonl",
+   "plan_file_sha256": "436079cf27c9659e1885c9e05b4c759a10dfc391a815cfde9248676172f80045",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "6222917a69a911deecee7137a20354de9f02394988da2c4ec45bd6a786c3d7dc",
+   "plan_encodings_sha256": "f3dbcfcdfa566b45b941b555bc939fb5e1f3ff0136ce8811c1cc480e11bd56a0",
+   "games_file": "panel_reread2_p02_games.json",
+   "games_file_sha256": "e28396abdedef301c6a86a632d1869644dd66639f7ec45a562bac8b3575b69f4",
+   "games_file_sha256_matches": true,
+   "games_planned": 4258,
+   "messages_planned": 1144,
+   "games_ended": 4258,
+   "games_counted": 4248,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 4258
+   },
+   "arms": {
+    "reread": 4258
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 46.3061,
+   "cost_usd_all_calls": 46.3061,
+   "last_call_at": "2026-12-02T15:47:08.904+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-reread2-20261202-p03",
+   "run_number": 21,
+   "started": "2026-12-02T14:47:00Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_reread2_p03.json",
+   "config_file_sha256": "e30d9856b8f3446697756c31f634f9bd55d54afa8a8c7729dbec8896c874602e",
+   "plan_file": "blocks/reread2.jsonl",
+   "plan_file_sha256": "436079cf27c9659e1885c9e05b4c759a10dfc391a815cfde9248676172f80045",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "2a717c1f5d1e2816eb3cbb88fb3956d4e1917d6a11437d0a93f44b0b2004526b",
+   "plan_encodings_sha256": "6461533a77c705cff9484e8426017b4d80b0e0f938b0d7bb5fce47c0de4be424",
+   "games_file": "panel_reread2_p03_games.json",
+   "games_file_sha256": "392b7ceaec5f2ca6ce75993ba6f9257945a77ac221451d32acf3b6d0add6b905",
+   "games_file_sha256_matches": true,
+   "games_planned": 243,
+   "messages_planned": 62,
+   "games_ended": 243,
+   "games_counted": 242,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 243
+   },
+   "arms": {
+    "reread": 243
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "google/gemini-4-argon": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 2.3619,
+   "cost_usd_all_calls": 2.3619,
+   "last_call_at": "2026-12-02T14:50:59.430+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-reread2-20261202-p04",
+   "run_number": 22,
+   "started": "2026-12-02T14:47:02Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_reread2_p04.json",
+   "config_file_sha256": "4c5ea91133ccd30b8561e07d81a63b8525fd5444d410dca9c5f7e80239bc5e40",
+   "plan_file": "blocks/reread2.jsonl",
+   "plan_file_sha256": "436079cf27c9659e1885c9e05b4c759a10dfc391a815cfde9248676172f80045",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "391c470d9af9298fbd06ec3b36d23502417488a969bab12b65bde969bbd2cf5f",
+   "plan_encodings_sha256": "63bb473de5f034dc382f379355f11a098d57b1118098f09730e24fc93859d8cd",
+   "games_file": "panel_reread2_p04_games.json",
+   "games_file_sha256": "33358b4e358ec9358339d051f5c983201f3d9f17529fd955aef6b2b5dacbab7c",
+   "games_file_sha256_matches": true,
+   "games_planned": 1255,
+   "messages_planned": 323,
+   "games_ended": 1255,
+   "games_counted": 1251,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 1255
+   },
+   "arms": {
+    "reread": 1255
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 11.1646,
+   "cost_usd_all_calls": 11.1646,
+   "last_call_at": "2026-12-02T14:59:12.023+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-reread2-20261202-p05",
+   "run_number": 23,
+   "started": "2026-12-02T14:47:04Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_reread2_p05.json",
+   "config_file_sha256": "c797c684e82ed6eacb334612c6a4441d49949c87bec54d3199e983166adc60b0",
+   "plan_file": "blocks/reread2.jsonl",
+   "plan_file_sha256": "436079cf27c9659e1885c9e05b4c759a10dfc391a815cfde9248676172f80045",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "4ba384305058d2cf8d50394c46d5deef7cf70313ce8a974dc49248ca976c2e97",
+   "plan_encodings_sha256": "fabaca461da4d0094825451050472369c1608373e7dbf8bfd2765473be784cce",
+   "games_file": "panel_reread2_p05_games.json",
+   "games_file_sha256": "7855d16da0902d5508ba99f1b7105598f2b4371dc78a5183fd5e76d782bd7fa6",
+   "games_file_sha256_matches": true,
+   "games_planned": 1092,
+   "messages_planned": 282,
+   "games_ended": 1092,
+   "games_counted": 1085,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 1092
+   },
+   "arms": {
+    "reread": 1092
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 10.8665,
+   "cost_usd_all_calls": 10.8665,
+   "last_call_at": "2026-12-02T14:58:26.914+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-reread2-20261202-p06",
+   "run_number": 24,
+   "started": "2026-12-02T14:47:06Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_reread2_p06.json",
+   "config_file_sha256": "7f3de2fc1cc3eab4a131b69ca1e319538490d6cdfd0526cf23632c8ed3cd88d7",
+   "plan_file": "blocks/reread2.jsonl",
+   "plan_file_sha256": "436079cf27c9659e1885c9e05b4c759a10dfc391a815cfde9248676172f80045",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "3fdb28b9c0a267440baf3e650db16e3306d20e466aa6677e846365050f331297",
+   "plan_encodings_sha256": "22b70c9aa193ed21814ba3c5230a18daafa7e24c10337d65248eec8c34e71968",
+   "games_file": "panel_reread2_p06_games.json",
+   "games_file_sha256": "c4240f765f93dc8508ceb41e330e94bcb1d6a5d22013f887fe2b0086045484d7",
+   "games_file_sha256_matches": true,
+   "games_planned": 1303,
+   "messages_planned": 336,
+   "games_ended": 1303,
+   "games_counted": 1298,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 1303
+   },
+   "arms": {
+    "reread": 1303
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 13.5815,
+   "cost_usd_all_calls": 13.5815,
+   "last_call_at": "2026-12-02T15:02:34.755+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-rereadtop-20261202-p01",
+   "run_number": 25,
+   "started": "2026-12-02T14:46:53Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_5.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_6.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_rereadtop_p01.json",
+   "config_file_sha256": "c630da7db55b50ed8139eea54edf7edbc190d3b4b147927410441ee00945362b",
+   "plan_file": "blocks/rereadtop.jsonl",
+   "plan_file_sha256": "66b50bb069e0e329ae4f0d12c8bddbf472ef5cdd30d66ff3549f2c7bbffaed78",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "7c9f30dc5efb38f49eddabb51d5456b9d80eacf1238b7940cbb6b7f85e754804",
+   "plan_encodings_sha256": "1701dd4ff15a593f6e2f12597f00bf9669fa3008123b3f8ea7151ff1f2b3b8b1",
+   "games_file": "panel_rereadtop_p01_games.json",
+   "games_file_sha256": "c9081b3992c562920fd3f1f7de7e1874b38ff989dcd07c22349ee1c8519c5976",
+   "games_file_sha256_matches": true,
+   "games_planned": 1706,
+   "messages_planned": 478,
+   "games_ended": 1706,
+   "games_counted": 1699,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 1706
+   },
+   "arms": {
+    "reread-top": 1706
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 18.8871,
+   "cost_usd_all_calls": 18.8871,
+   "last_call_at": "2026-12-02T15:12:07.610+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-rereadtop-20261202-p02",
+   "run_number": 26,
+   "started": "2026-12-02T14:46:55Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_5.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_rereadtop_p02.json",
+   "config_file_sha256": "93f8fa1feb77da6ac85cb5df77f26eed44f961a7fcb8f538631e80228bbbfdc9",
+   "plan_file": "blocks/rereadtop.jsonl",
+   "plan_file_sha256": "66b50bb069e0e329ae4f0d12c8bddbf472ef5cdd30d66ff3549f2c7bbffaed78",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "d04b37c837c72ae9fbee8bd4474f8593bc45a9672db7b32eafe31fc090053d4b",
+   "plan_encodings_sha256": "c19fff99c2607076914239fc4ad338cdb89409def62c15ab45dbab996cc09592",
+   "games_file": "panel_rereadtop_p02_games.json",
+   "games_file_sha256": "b2cc027826cfbe6a1f87d505d851c6ec8ff61e0b47c9bf343055319487200e8a",
+   "games_file_sha256_matches": true,
+   "games_planned": 699,
+   "messages_planned": 178,
+   "games_ended": 699,
+   "games_counted": 696,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 699
+   },
+   "arms": {
+    "reread-top": 699
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "openai/gpt-6.2-sol": 128000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 8.7647,
+   "cost_usd_all_calls": 8.7647,
+   "last_call_at": "2026-12-02T14:55:15.885+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-rereadtop-20261202-p03",
+   "run_number": 27,
+   "started": "2026-12-02T14:46:57Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_rereadtop_p03.json",
+   "config_file_sha256": "d23d9a44189cdd0ebd9c8fbb7f250227a35b11132751273db548d4d65850db6f",
+   "plan_file": "blocks/rereadtop.jsonl",
+   "plan_file_sha256": "66b50bb069e0e329ae4f0d12c8bddbf472ef5cdd30d66ff3549f2c7bbffaed78",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "49cb1789aeb6833c4ff2e0f682086185962d682bba48b3f4d2e025ffacc5070f",
+   "plan_encodings_sha256": "28f88da6478e603eb861c34c84dd170ec244e2161e40d7afe0d12b9da919dbe8",
+   "games_file": "panel_rereadtop_p03_games.json",
+   "games_file_sha256": "0c1ff91fb1ed7350bffc7bd9af11c9c4beeb4070aee2b948e6cd5d8ac16ea8f6",
+   "games_file_sha256_matches": true,
+   "games_planned": 3107,
+   "messages_planned": 802,
+   "games_ended": 3107,
+   "games_counted": 3093,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 3107
+   },
+   "arms": {
+    "reread-top": 3107
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 30.0794,
+   "cost_usd_all_calls": 30.0794,
+   "last_call_at": "2026-12-02T15:20:55.177+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-rereadtop-20261202-p04",
+   "run_number": 28,
+   "started": "2026-12-02T14:46:59Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_rereadtop_p04.json",
+   "config_file_sha256": "a62b3967b8e6d5f70657dffe77e075ccdd0927a6e4934c5fed83299984478c70",
+   "plan_file": "blocks/rereadtop.jsonl",
+   "plan_file_sha256": "66b50bb069e0e329ae4f0d12c8bddbf472ef5cdd30d66ff3549f2c7bbffaed78",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "683d95916afab62dc524f85384fc74a572679d5fcc92a732e64d91731d727d8b",
+   "plan_encodings_sha256": "0af15c839b66af95d5f12e793b066bdfaf68ff4b8a47e854e7ab4908f1f7991f",
+   "games_file": "panel_rereadtop_p04_games.json",
+   "games_file_sha256": "d31f8b8b451827ef795986c424e30d0335f76a928dcd060eca0eaa9f181b1fd1",
+   "games_file_sha256_matches": true,
+   "games_planned": 1748,
+   "messages_planned": 437,
+   "games_ended": 1748,
+   "games_counted": 1743,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "played": 1748
+   },
+   "arms": {
+    "reread-top": 1748
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 17.6703,
+   "cost_usd_all_calls": 17.6703,
+   "last_call_at": "2026-12-02T15:04:28.506+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-topread-20261202-p01",
+   "run_number": 29,
+   "started": "2026-12-02T14:25:18Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_5.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_6.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_topread_p01.json",
+   "config_file_sha256": "11b8bf0a028a40fc9d8e08dd5e276b68c4148ffa135a330115386a887dd84102",
+   "plan_file": "blocks/topread.jsonl",
+   "plan_file_sha256": "6cb6dc2e6856d3ae015756d67c6db807d1207f94e064702c7f12b00964a503d4",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "a5315433a507986f81cb19ba9d73142bdb3753de5e95650fb4b096c990999c9f",
+   "plan_encodings_sha256": "2bac1df77b8e9ab2c590ac3df239cfd7aab823f4821bf1b80219ca8aa004125b",
+   "games_file": "panel_topread_p01_games.json",
+   "games_file_sha256": "61e476eb405561a1db14c564a0e5e44557d25f09f11c329d55fdcdea1bb83da3",
+   "games_file_sha256_matches": true,
+   "games_planned": 880,
+   "messages_planned": 39,
+   "games_ended": 880,
+   "games_counted": 880,
+   "messages_written_here": 0,
+   "by_outcome": {
+    "cut": 18,
+    "decoder_refused": 90,
+    "played": 772
+   },
+   "arms": {
+    "ladder-top": 880
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-haiku-5.5": 128000,
+    "anthropic/claude-haiku-4.5": 64000,
+    "anthropic/claude-opus-4.8": 128000,
+    "anthropic/claude-opus-4.7": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "openai/gpt-6-luna": 128000,
+    "openai/gpt-5.6-sol": 128000,
+    "openai/gpt-5.6-terra": 128000,
+    "openai/gpt-5.6-luna": 128000,
+    "openai/gpt-5.5": 128000,
+    "x-ai/grok-4.7": 256000,
+    "moonshotai/kimi-k3.1-pro": 256000,
+    "google/gemini-4-carbon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000,
+    "google/gemini-4-neon": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-4.5": [
+     "anthropic"
+    ],
+    "anthropic/claude-haiku-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.7": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-4.8": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-neon": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "moonshotai/kimi-k3.1-pro": [
+     "moonshotai/mxfp4"
+    ],
+    "openai/gpt-5.5": [
+     "openai"
+    ],
+    "openai/gpt-5.6-luna": [
+     "openai"
+    ],
+    "openai/gpt-5.6-sol": [
+     "openai"
+    ],
+    "openai/gpt-5.6-terra": [
+     "openai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6-luna": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ],
+    "x-ai/grok-4.7": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 143.7279,
+   "cost_usd_all_calls": 143.7279,
+   "last_call_at": "2026-12-02T15:22:13.216+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-topwrite-20261202-p01",
+   "run_number": 30,
+   "started": "2026-12-02T14:25:18Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_3.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_4.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_5.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_topwrite_p01.json",
+   "config_file_sha256": "b9f6ab66491ffd5046b6fede459220be9e1b9f43655c520eaeaeb9d0a62ac839",
+   "plan_file": "blocks/topwrite.jsonl",
+   "plan_file_sha256": "31f72ee7e2789f547d5be79d11ebf0fecdd318eff4d1cd94eb96b924138d376f",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "1e0dbd941e432f2576cc9521fbc4ead46cdb76820e910c2945431e64e63e556c",
+   "plan_encodings_sha256": "9a8caebf5d4c3acf1db50e3d66986c73c4feff717f92e70ba7c47ff5b3ee647d",
+   "games_file": "panel_topwrite_p01_games.json",
+   "games_file_sha256": "e3f9a9eda3f341c32b33a5ddfdf9b3d158fb10fac1dd3135578f080a64df9b59",
+   "games_file_sha256_matches": true,
+   "games_planned": 874,
+   "messages_planned": 220,
+   "games_ended": 874,
+   "games_counted": 872,
+   "messages_written_here": 161,
+   "by_outcome": {
+    "cut": 28,
+    "encoder_refused": 12,
+    "played": 834
+   },
+   "arms": {
+    "top-reread": 230,
+    "top-write": 644
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-opus-5.5": 128000,
+    "anthropic/claude-opus-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000,
+    "google/gemini-4-neon": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-opus-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-neon": [
+     "google-vertex/global"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 106.1667,
+   "cost_usd_all_calls": 106.1667,
+   "last_call_at": "2026-12-02T15:18:33.254+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-wave4-20261202-p01",
+   "run_number": 31,
+   "started": "2026-12-02T16:44:20Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_wave4_p01.json",
+   "config_file_sha256": "638dfcef22d940ece8d61bef9c0d3c7bedeb73e080cfbac52989568e7630ebdf",
+   "plan_file": "blocks/wave4.jsonl",
+   "plan_file_sha256": "2a57bc46dc1a8b5cda1aa1b6375096f6ffb5bcee321a16437d85bc960818567a",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "675d07e13d9cfb5298f966511f46e8cebd87b49c54a0f6c85c1b8a20b7c239db",
+   "plan_encodings_sha256": "aa4fe4a578e1dca77c5387a1f1de10f9e593ef2d5fae8ebdc6c13d3aff7821c5",
+   "games_file": "panel_wave4_p01_games.json",
+   "games_file_sha256": "84393659a3141437e70143299a91c9d487d0565bda52909d5e4a9f5c8b6a6aa8",
+   "games_file_sha256_matches": true,
+   "games_planned": 5972,
+   "messages_planned": 1493,
+   "games_ended": 5972,
+   "games_counted": 5955,
+   "messages_written_here": 1493,
+   "by_outcome": {
+    "cut": 24,
+    "encoder_empty": 36,
+    "encoder_refused": 60,
+    "played": 5852
+   },
+   "arms": {
+    "fresh-top": 5372,
+    "fresh-top-settings": 600
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-fable-5.1": 128000,
+    "anthropic/claude-fable-5": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-argon": 256000,
+    "x-ai/grok-4.6": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-fable-5.1": [
+     "anthropic"
+    ],
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-argon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ],
+    "x-ai/grok-4.6": [
+     "xai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 270.8496,
+   "cost_usd_all_calls": 270.8496,
+   "last_call_at": "2026-12-02T17:39:30.358+00:00",
+   "last_go_ended": true
+  },
+  {
+   "run": "panel-write-20261202-p01",
+   "run_number": 32,
+   "started": "2026-12-02T14:25:17Z",
+   "harness_commit": "c328fc85648053caccc61a6b60822b1ff7a7f66e",
+   "harness_dirty": true,
+   "code_diffs": [
+    {
+     "file": "code_diff_1.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    },
+    {
+     "file": "code_diff_2.patch",
+     "sha256": "c21a797156168f631016b5e1a6572639a2b3123c284f0c2ddea9624170d7f2e6"
+    }
+   ],
+   "config_file": "panel_write_p01.json",
+   "config_file_sha256": "c69a547aa201354f1c59e3025401ae557131b7d6783eed63b7d79f1a9d928bcf",
+   "plan_file": "blocks/write.jsonl",
+   "plan_file_sha256": "808f8f2defa0fa2707ba0f79a8decaa944ab495e9a197ac01b82490616985fba",
+   "plan_file_sha256_matches": true,
+   "plan_jsonl_sha256": "bc1548aa03a89ad7a28a416725793dadc26c6c3fa518a9b9dabf710266dee630",
+   "plan_encodings_sha256": "c0913fe3a00e534049cc9526055d3d25103141f01f531fe0a6b34d00dbd4d48f",
+   "games_file": "panel_write_p01_games.json",
+   "games_file_sha256": "41311665f7c33a449f8e38e5f60bd9eb1b5cdca39621d44516b625dc181a5216",
+   "games_file_sha256_matches": true,
+   "games_planned": 1356,
+   "messages_planned": 339,
+   "games_ended": 1356,
+   "games_counted": 1345,
+   "messages_written_here": 339,
+   "by_outcome": {
+    "cut": 4,
+    "encoder_empty": 8,
+    "encoder_refused": 16,
+    "played": 1328
+   },
+   "arms": {
+    "fresh-pinned": 960,
+    "missing": 156,
+    "neon": 240
+   },
+   "max_tokens_by_model": {
+    "anthropic/claude-fable-5.2": 128000,
+    "anthropic/claude-sonnet-5.5": 128000,
+    "anthropic/claude-opus-4.6": 128000,
+    "openai/gpt-6.1-sol": 128000,
+    "openai/gpt-6.1-terra": 128000,
+    "openai/gpt-6-astra": 128000,
+    "google/gemini-4-carbon": 256000,
+    "google/gemini-4-hydrogen": 256000,
+    "moonshotai/kimi-k3": 256000,
+    "openai/gpt-6.2-sol": 128000,
+    "openai/gpt-6.2-astra": 128000,
+    "google/gemini-4-neon": 256000
+   },
+   "provider_pins": {
+    "anthropic/claude-fable-5.2": [
+     "anthropic"
+    ],
+    "anthropic/claude-opus-4.6": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-opus-5.5": [
+     "claude-on-aws"
+    ],
+    "anthropic/claude-sonnet-5.5": [
+     "claude-on-aws"
+    ],
+    "google/gemini-4-carbon": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-hydrogen": [
+     "google-vertex/global"
+    ],
+    "google/gemini-4-neon": [
+     "google-vertex/global"
+    ],
+    "moonshotai/kimi-k3": [
+     "moonshotai"
+    ],
+    "openai/gpt-6-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.1-sol": [
+     "openai"
+    ],
+    "openai/gpt-6.1-terra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-astra": [
+     "openai"
+    ],
+    "openai/gpt-6.2-sol": [
+     "openai"
+    ]
+   },
+   "evaluator_max_tokens": 6000,
+   "cost_usd_rows": 51.7321,
+   "cost_usd_all_calls": 51.7321,
+   "last_call_at": "2026-12-02T15:09:07.384+00:00",
+   "last_go_ended": true
+  }
+ ]
+}

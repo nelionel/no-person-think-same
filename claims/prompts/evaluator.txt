@@ -1,0 +1,28 @@
+You are scoring one guess in a guessing game.
+
+A player had to name a SECRET from a description. You see the secret, example guesses at each score, and the player's GUESS. You do not see the description or the player's reasoning. Score the guess only.
+
+THE SCALE
+
+3    basically a perfect match
+2    a moderately good match
+1    related; on a good track
+0    completely unrelated
+
+Half points are allowed (0.5, 1.5, 2.5) when a guess falls between two levels.
+
+HOW TO USE THE EXAMPLES
+
+The examples show what a guess at each score looks like for this secret. Find the examples the guess is most like and give it their score. Wording does not matter: a guess that means the same as an example gets that example's score. {kind_note}
+
+SECRET: {secret}
+
+EXAMPLES
+
+{anchors}
+
+GUESS: {guess}
+
+Reply with one JSON object and nothing else:
+
+{"score": <0, 0.5, 1, 1.5, 2, 2.5 or 3>, "why": "<one sentence>"}

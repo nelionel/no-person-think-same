@@ -1,0 +1,484 @@
+diff --git a/evals/prompt_parts_v0.json b/evals/prompt_parts_v0.json
+index 82f39e37..96605c0b 100644
+--- a/evals/prompt_parts_v0.json
++++ b/evals/prompt_parts_v0.json
+@@ -7,12 +7,14 @@
+     "string": "a string of characters"
+   },
+   "decoder_kind": {
++    "question": "a question or request. Give the question or request itself in English",
+     "word": "a single word or a name",
+     "statement": "a statement about the world, which may be false or odd: report what the explanation says and do not correct it",
+     "list": "a list of N unrelated things, in order: give them separated by commas",
+     "string": "a string of characters, which may be letters, digits and signs"
+   },
+   "evaluator_kind_note": {
++    "question": "Score recovery of the request, including its direction and subject. A question or an instruction soliciting the same information can receive full credit. A response expressing a view may recover the topic but does not itself reconstruct the request.",
+     "word": "",
+     "statement": "The secret is a statement that may be false or odd. Score how much of what it says the guess recovers, not whether the guess is true.",
+     "list": "The secret is a list in a fixed order. Score how many positions the guess gets right; a close neighbour counts for half a position.",
+diff --git a/games/versions_v0.md b/games/versions_v0.md
+index 181baa7a..58bab026 100644
+--- a/games/versions_v0.md
++++ b/games/versions_v0.md
+@@ -1,5 +1,13 @@
+ # Game versions and prompt history
+ 
++## Five-word and Bear short encodings, 18 November 2026
++
++`brain-fuck-v1` is an explicit experimental version with the flat vocabulary `apple, brain, can, fuck, plus`. The short-encoding comparison renders both this version and `bear-eat-fish-v1` under the neutral prompt title “a word game.” Both roles get the same alphabetical vocabulary and the regular meaning-only rule. The writer receives the target. The reader receives its type and the cleaned clue. Per-request prompt hashes and the six word caps are recorded in `results/short-encodings-followup-20261118/`.
++
++`gen-z-v1` records the owner's initial 33-word Gen-Z list. The file preserves the proposed groups and capitalized forms. Game tokens use the lowercase alphabetical list, and both prompts use the neutral game title and the same vocabulary line. [Short Encodings extension](../results/short-encodings-gen-z-20261121/protocol.md)
++
++`gen-z-v2` records the owner's revised list for the collected grid. Each listed entry counts once. For example, `run-it-back`, `67`, and each listed emoji are single game words. Punctuation may attach to the outside of an entry. The writer and decoder get the same list in lowercase and without category headings. [Gen-Z v2 vocabulary](gen-z-v2.json)
++
+ ## Bear-Eat-Fish prompt change, 18 November 2026
+ 
+ | Stored condition ID | Encoder prompt | Decoder prompt | Evaluation record |
+diff --git a/pst/clean.py b/pst/clean.py
+index 2ced4b3b..98a76dac 100644
+--- a/pst/clean.py
++++ b/pst/clean.py
+@@ -6,6 +6,7 @@ tests/test_clean.py runs both on the same inputs and requires equal results.
+ """
+ import re
+ from collections.abc import Iterable
++from pst.games import game_words
+ 
+ MAX_WORDS = 1000
+ 
+@@ -20,6 +21,38 @@ _NOT_ALLOWED = re.compile(r"""[^a-z.,!?;:'"()\-]""")
+ _LETTER = re.compile(r"[a-z]")
+ _LETTERS_OR_MARKS = re.compile(r"[a-z]+|[^a-z]+")
+ _LETTER_OR_UNDERSCORE = re.compile(r"[a-z_]")
++ENTRY_PUNCTUATION = """.,!?;:'"()"""
++
++
++def clean_for_game(text: str, game: dict) -> dict:
++    if game.get("word_units") == "vocabulary-entries":
++        return _clean_entries(text, set(game_words(game)))
++    return clean(text, game_words(game))
++
++
++def _clean_entries(text: str, allowed: set[str]) -> dict:
++    """Count each space-separated vocabulary entry once, including a compound or emoji."""
++    normalized = _WHITESPACE_RUN.sub(" ", text.lower()).strip(" ")
++    out = []
++    words = struck = dropped = cut = 0
++    for chunk in normalized.split(" ") if normalized else []:
++        after_leading = chunk.lstrip(ENTRY_PUNCTUATION)
++        entry = after_leading.rstrip(ENTRY_PUNCTUATION)
++        if not entry:
++            dropped += 1
++            continue
++        if words == MAX_WORDS:
++            cut += 1
++            continue
++        words += 1
++        if entry in allowed:
++            out.append(chunk)
++        else:
++            struck += 1
++            leading = chunk[:len(chunk) - len(after_leading)]
++            trailing = after_leading[len(entry):]
++            out.append(leading + "___" + trailing)
++    return {"text": " ".join(out), "words": words, "struck": struck, "dropped": dropped, "cut": cut}
+ 
+ 
+ def clean(text: str, allowed_words: Iterable[str]) -> dict:
+diff --git a/pst/games.py b/pst/games.py
+index 410c4b9f..0a6ee577 100644
+--- a/pst/games.py
++++ b/pst/games.py
+@@ -11,8 +11,11 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
+ 
+ BEAR_V0 = "bear-eat-fish"  # Immutable ID in the historical plans and logs.
+ BEAR_V1 = "bear-eat-fish-v1"
++BRAIN_V1 = "brain-fuck-v1"
++GEN_Z_V1 = "gen-z-v1"
++GEN_Z_V2 = "gen-z-v2"
+ GAME_IDS = ["person-do-thing", "thing-do-thing", BEAR_V1]
+-RECORDED_GAME_IDS = ["person-do-thing", "thing-do-thing", BEAR_V0, BEAR_V1]
++RECORDED_GAME_IDS = ["person-do-thing", "thing-do-thing", BEAR_V0, BEAR_V1, BRAIN_V1, GEN_Z_V1, GEN_Z_V2]
+ 
+ # The four kinds of word, in the order they are listed in a prompt.
+ WORD_KINDS = ["world", "do", "how", "glue"]
+@@ -24,7 +27,7 @@ PAIRS_PER_LINE = 5
+ 
+ def current_game_id(game_id: str) -> str:
+     """Resolve the unqualified Bear game for a newly requested prompt or plan."""
+-    return BEAR_V1 if game_id == BEAR_V0 else game_id
++    return {BEAR_V0: BEAR_V1, "brain-fuck": BRAIN_V1, "gen-z": GEN_Z_V2}.get(game_id, game_id)
+ 
+ 
+ def load_recorded_game(game_id: str) -> dict:
+diff --git a/pst/openrouter.py b/pst/openrouter.py
+index 9c21f2ad..0672e5c4 100644
+--- a/pst/openrouter.py
++++ b/pst/openrouter.py
+@@ -198,6 +198,8 @@ def build_body(entry: dict, model: str, prompt: str, effort, max_tokens: int, js
+     }
+     if effort is not None:
+         body["reasoning"] = {"effort": effort}
++    if entry.get("provider"):
++        body["provider"] = dict(entry["provider"])
+     if json_mode and entry.get("json_mode"):
+         body["response_format"] = {"type": "json_object"}
+     return body
+@@ -397,12 +399,34 @@ def _failure(exchange: _Exchange) -> tuple[str | None, int | None, dict]:
+ 
+ 
+ def _field_to_drop(code, exchange: _Exchange, body: dict) -> str | None:
+-    """The body field to leave out after a 400 that mentions it, if there is one."""
++    """Only a parameter-validation error can trigger a parameter fallback."""
+     if code != 400:
+         return None
+-    said = exchange.body_text.lower()
++    if isinstance(exchange.data, dict):
++        error = exchange.data.get("error") or _first_choice(exchange.data).get("error")
++        message, _, metadata = _error_parts(error)
++        detail = metadata.get("raw", "")
++        if isinstance(detail, str):
++            try:
++                detail = json.loads(detail)
++            except (ValueError, RecursionError):
++                pass
++        if isinstance(detail, dict):
++            detail = detail.get("error", detail)
++        if isinstance(detail, dict):
++            detail = " ".join(str(detail.get(k, "")) for k in ("message", "param", "code"))
++        parameter = error.get("param", "") if isinstance(error, dict) else ""
++        said = f"{message} {parameter} {detail}"
++    else:
++        said = exchange.body_text
++    # A moderation error can link to /guides/reasoning. Its URL and the empty
++    # reasoning fields in the response envelope say nothing about parameter support.
++    said = re.sub(r"https?://[^\s\"'<>]+", "", said).lower()
++    if not re.search(r"unsupported|not supported|does not support|not available|cannot be combined|"
++                     r"(?:unknown|unrecognized|invalid)[ _](?:parameter|field|argument|value)", said):
++        return None
+     for name in DROPPABLE_FIELDS:
+-        if name in body and name in said:
++        if name in body and re.search(r"\b" + name + r"(?:_effort)?\b", said):
+             return name
+     return None
+ 
+@@ -540,6 +564,7 @@ class OpenRouterClient:
+         entry = _check_call(self._models, model, effort, max_tokens)
+         prompt_sha256 = _prompt_sha256(prompt)
+         body = build_body(entry, model, prompt, effort, max_tokens, json_mode)
++        strict_parameters = bool(body.get("provider", {}).get("require_parameters"))
+ 
+         downgrades: list[str] = []
+         tries: list[dict] = []
+@@ -561,7 +586,7 @@ class OpenRouterClient:
+                 break
+ 
+             # A 400 about a field we can do without: once per field, at once.
+-            dropped = _field_to_drop(code, exchange, body)
++            dropped = None if strict_parameters else _field_to_drop(code, exchange, body)
+             if dropped:
+                 del body[dropped]
+                 downgrades.append(dropped)
+diff --git a/pst/prompts.py b/pst/prompts.py
+index 74f2dcb3..4900b413 100644
+--- a/pst/prompts.py
++++ b/pst/prompts.py
+@@ -80,7 +80,7 @@ def anchors_text(question: dict) -> str:
+ 
+ def _game_values(game: dict) -> dict[str, str]:
+     return {
+-        "game_name": game["name"],
++        "game_name": game.get("prompt_name", game["name"]),
+         "word_count": str(len(game_words(game))),
+         "word_list": word_list_text(game),
+         "word_table": word_table_text(game),
+@@ -96,7 +96,46 @@ def encoder_prompt(game: dict, question: dict) -> str:
+         kind=kind_text(parts["encoder_kind"], question),
+         phrase=question["secret"],
+     )
+-    return fill(load_template("encoder"), values)
++    template = load_template("encoder")
++    if game.get("word_units") == "vocabulary-entries":
++        start = template.index("\n2. ")
++        end = template.index("\n4. ", start)
++        rules = (EVALS_DIR / "encoder_entry_rules_v1.txt").read_text(encoding="utf-8").strip()
++        template = template[:start] + "\n" + rules + "\n" + template[end:]
++    return fill(template, values)
++
++
++def encoder_prompt_for_budget(game: dict, question: dict, word_cap: int, *, length_protocol: str = "count-target-range-v5") -> str:
++    """Render a budget-specific writer prompt. The earlier encoder template remains replayable."""
++    if type(word_cap) is not int or not 1 <= word_cap <= 1000:
++        raise ValueError("The game word budget must be an integer between 1 and 1000")
++    original = encoder_prompt(game, question)
++    old_cap = load_parts()["max_words"]
++    old_rule = f"4. At most {old_cap} words. Longer explanations are better: say as much as you can within the limit."
++    if original.count(old_rule) != 1:
++        raise ValueError("The archived encoder length rule is missing or ambiguous")
++    if length_protocol == "cap-encouragement-v0":
++        rule = old_rule.replace(f"At most {old_cap} words.", f"At most {word_cap} words.")
++    elif length_protocol == "full-budget-aim-v1":
++        template = (EVALS_DIR / "encoder_length_full_budget_v1.txt").read_text(encoding="utf-8").strip()
++        rule = fill(template, {"max_words": str(word_cap)})
++    elif length_protocol in ("aim-range-25-v2", "match-target-range-v3", "explanation-word-range-v4", "count-target-range-v5"):
++        minimum = (3 * word_cap + 3) // 4
++        filenames = {
++            "aim-range-25-v2": "encoder_length_range_25_v2.txt",
++            "match-target-range-v3": "encoder_length_match_target_v3.txt",
++            "explanation-word-range-v4": "encoder_length_between_v4.txt",
++            "count-target-range-v5": "encoder_length_count_target_v5.txt",
++        }
++        if length_protocol in ("explanation-word-range-v4","count-target-range-v5") and minimum == word_cap:
++            unit = "word" if word_cap == 1 else "words"
++            rule = f"4. Generate an explanation that uses exactly {word_cap} {unit}."
++        else:
++            template = (EVALS_DIR / filenames[length_protocol]).read_text(encoding="utf-8").strip()
++            rule = fill(template, {"min_words": str(minimum), "max_words": str(word_cap)})
++    else:
++        raise ValueError(f"Unknown writer length protocol {length_protocol!r}")
++    return original.replace(old_rule, rule)
+ 
+ 
+ def decoder_prompt(game: dict, question: dict, cleaned_explanation: str) -> str:
+@@ -107,7 +146,10 @@ def decoder_prompt(game: dict, question: dict, cleaned_explanation: str) -> str:
+         reading_rule=rule_text(parts["reading_rule"], question),
+         explanation=cleaned_explanation,
+     )
+-    return fill(load_template("decoder"), values)
++    template = load_template("decoder")
++    if game.get("word_units") == "vocabulary-entries":
++        template = template.replace("\nSo the explanation", "\nEach listed entry counts as one game word.\n\nSo the explanation", 1)
++    return fill(template, values)
+ 
+ 
+ def evaluator_prompt(question: dict, guess: str) -> str:
+diff --git a/pst/questions.py b/pst/questions.py
+index a3845eed..f7b8b24a 100644
+--- a/pst/questions.py
++++ b/pst/questions.py
+@@ -8,6 +8,7 @@ from pst.games import PROJECT_ROOT
+ 
+ QUESTIONS_FILE = PROJECT_ROOT / "questions" / "proposed_v0.md"
+ RUBRIC_FILE = PROJECT_ROOT / "questions" / "rubric_v0.jsonl"
++ADDITIONS_FILE = PROJECT_ROOT / "questions" / "added_v1.jsonl"
+ 
+ KIND_BY_LETTER = {
+     "A": "word", "B": "word", "C": "word",
+@@ -53,8 +54,8 @@ def _load_rubric() -> dict[str, dict]:
+     return rubric
+ 
+ 
+-def load_questions() -> list[dict]:
+-    """The questions, in table order."""
++def load_questions(*, include_additions: bool = False) -> list[dict]:
++    """The original table in order, with newer registered targets when requested."""
+     rubric = _load_rubric()
+     questions = []
+     seen = set()
+@@ -93,4 +94,16 @@ def load_questions() -> list[dict]:
+     extra = set(rubric) - seen - {WORKED_EXAMPLE_ID}
+     if extra:
+         raise ValueError(f"rubric records with no question in the table: {sorted(extra)}")
++    if include_additions:
++        for line in ADDITIONS_FILE.read_text(encoding="utf-8").splitlines():
++            if not line.strip():
++                continue
++            question = json.loads(line)
++            qid = question["id"]
++            if not QUESTION_ID.fullmatch(qid) or qid in seen:
++                raise ValueError(f"invalid or duplicate additional target {qid!r}")
++            if question["kind"] != KIND_BY_LETTER[qid[0]] or set(question["anchors"]) - set(SCORES):
++                raise ValueError(f"invalid type or score anchors for {qid}")
++            questions.append(question)
++            seen.add(qid)
+     return questions
+diff --git a/pst/run.py b/pst/run.py
+index 7184367b..3988bb58 100644
+--- a/pst/run.py
++++ b/pst/run.py
+@@ -103,8 +103,8 @@ from datetime import datetime, timezone
+ from pathlib import Path
+ 
+ from pst import openrouter, provenance
+-from pst.clean import clean
+-from pst.games import BEAR_V0, BEAR_V1, GAME_IDS, RECORDED_GAME_IDS, PROJECT_ROOT, current_game_id, game_words, load_game
++from pst.clean import clean_for_game
++from pst.games import BEAR_V0, BEAR_V1, GAME_IDS, RECORDED_GAME_IDS, PROJECT_ROOT, current_game_id, load_game
+ from pst.parse import parse_reply
+ from pst.prompts import decoder_prompt, encoder_prompt, evaluator_prompt
+ from pst.questions import load_questions
+@@ -1276,13 +1276,11 @@ def do_encoding(session: Session, encoding: dict) -> dict | None:
+     """Ask the encoder for its explanation, then clean it."""
+     game = session.games[encoding["version"]]
+     question = session.questions[encoding["question_id"]]
+-    allowed = game_words(game)
+-
+     def read(text):
+         reply, problem = parse_reply(text, {"explanation": str})
+         if problem:
+             return None, problem
+-        return {"explanation": reply["explanation"], "clean": clean(reply["explanation"], allowed)}, None
++        return {"explanation": reply["explanation"], "clean": clean_for_game(reply["explanation"], game)}, None
+ 
+     return session.ask(
+         "encode", {field: encoding[field] for field in ENCODING_FIELDS}, encoding["encoder"],
+@@ -1851,10 +1849,15 @@ def cmd_go(args) -> int:
+     read_plan(run_dir)
+ 
+     logging.basicConfig(level=logging.WARNING, format="%(levelname)s %(name)s: %(message)s")
++    models = load_models()
++    for model in models["models"]:
++        # Scored players are identified by their assigned effort. Routing or
++        # retrying without that setting would create a different treatment.
++        model["provider"] = {**model.get("provider", {}), "require_parameters": True}
+     if args.dry_run:
+-        client = openrouter.FakeClient(load_models())
++        client = openrouter.FakeClient(models)
+     else:
+-        client = openrouter.OpenRouterClient(openrouter.load_key(), load_models())
++        client = openrouter.OpenRouterClient(openrouter.load_key(), models)
+     try:
+         summary = go(run_dir, client, max_usd=args.max_usd, workers=args.workers,
+                      stage=args.stage, dry_run=args.dry_run, per_model=args.per_model,
+diff --git a/pst/verify.py b/pst/verify.py
+index 789f6b62..f1a44aa1 100644
+--- a/pst/verify.py
++++ b/pst/verify.py
+@@ -40,8 +40,8 @@ from pathlib import Path
+ 
+ from pst import openrouter, provenance
+ from pst import run as runner
+-from pst.clean import clean
+-from pst.games import BEAR_V0, game_words, load_recorded_game
++from pst.clean import clean_for_game
++from pst.games import BEAR_V0, load_recorded_game
+ from pst.prompts import decoder_prompt, encoder_prompt, evaluator_prompt
+ from pst.questions import load_questions
+ from pst.score import misquotes, misquotes_v0, shortcut, shortcut_v0
+@@ -341,7 +341,7 @@ def check_cleaning(run: dict) -> tuple[str, str]:
+             continue
+         checked += 1
+         game = _game(row.get("version"))
+-        if game is None or clean(row["explanation"], game_words(game)) != row.get("clean"):
++        if game is None or clean_for_game(row["explanation"], game) != row.get("clean"):
+             differs.append(row.get("encoding_id"))
+     if differs:
+         return FAIL, f"{len(differs)} of {checked} explanations clean differently today: {_some(differs)}"
+diff --git a/tests/test_clean.py b/tests/test_clean.py
+index aa3827c2..a2b51c81 100644
+--- a/tests/test_clean.py
++++ b/tests/test_clean.py
+@@ -11,7 +11,8 @@ import subprocess
+ 
+ import pytest
+ 
+-from pst.clean import MAX_WORDS, clean
++from pst.clean import MAX_WORDS, clean, clean_for_game
++from pst.games import load_game as get_game
+ 
+ ROOT = pathlib.Path(__file__).resolve().parent.parent
+ KINDS = ["world", "do", "how", "glue"]
+@@ -19,6 +20,15 @@ GAME_IDS = ["person-do-thing", "thing-do-thing", "bear-eat-fish"]
+ PDT, TDT, BEF = GAME_IDS
+ 
+ 
++def test_gen_z_counts_listed_compounds_numbers_and_emoji_as_entries():
++    game = get_game("gen-z-v2")
++    result = clean_for_game("NPC (67)! Skill-issue, 🥵. 💀? Run-it-back plot-twist. 68, ... cheese", game)
++    assert result == {"text": "npc (67)! skill-issue, 🥵. 💀? run-it-back plot-twist. ___, cheese",
++                      "words": 9, "struck": 1, "dropped": 1, "cut": 0}
++    assert clean_for_game("67 " * 1001, game)["cut"] == 1
++    assert clean_for_game("67 💀", get_game("person-do-thing"))["text"] == "___ ___"
++
++
+ def load_game(game_id: str) -> dict:
+     return json.loads((ROOT / "games" / (game_id + ".json")).read_text(encoding="utf-8"))
+ 
+diff --git a/tests/test_openrouter.py b/tests/test_openrouter.py
+index 3634e17b..6d75b800 100644
+--- a/tests/test_openrouter.py
++++ b/tests/test_openrouter.py
+@@ -1198,6 +1198,18 @@ def test_a_very_long_error_text_is_cut():
+ 
+ # ---------------------------------------------------------------- downgrades
+ 
++def test_strict_provider_cannot_drop_the_no_reasoning_setting():
++    config = copy.deepcopy(CONFIG)
++    reader = next(m for m in config["models"] if m["id"] == "moonshotai/kimi-k3.1-pro")
++    reader["provider"] = {"only": ["alibaba"], "require_parameters": True, "allow_fallbacks": False}
++    client, stub, _ = make_client(bad(400, "Reasoning effort is not supported"), good(), config=config)
++    result = chat(client, model=reader["id"], effort="none")
++    assert result["http_status"] == 400
++    assert result["downgrades"] == [] and len(stub.bodies) == 1
++    assert stub.bodies[0]["reasoning"] == {"effort": "none"}
++    assert stub.bodies[0]["provider"] == reader["provider"]
++
++
+ def test_a_400_about_response_format_is_tried_once_more_without_it():
+     client, stub, waits = make_client(bad(400, "response_format is not supported by this model"), good())
+     result = chat(client)
+@@ -1263,6 +1275,16 @@ def test_a_400_about_something_else_is_not_tried_again():
+     assert len(stub.requests) == 1 and result["downgrades"] == []
+ 
+ 
++def test_moderation_help_link_cannot_change_the_experimental_effort():
++    error = {"code": 400, "message": "Invalid prompt: your prompt was flagged as potentially violating "
++             "our usage policy. https://platform.openai.com/docs/guides/reasoning#advice-on-prompting"}
++    choice = {"finish_reason": "error", "message": {"reasoning": None, "content": None}, "error": error}
++    client, stub, _ = make_client(reply(200, {"choices": [choice]}), good())
++    result = chat(client, effort="max")
++    assert result["error"] and result["downgrades"] == [] and len(stub.requests) == 1
++    assert stub.bodies[0]["reasoning"] == {"effort": "max"}
++
++
+ @pytest.mark.parametrize("status", [403, 422, 500])
+ def test_only_a_400_triggers_a_downgrade(status):
+     client, stub, waits = make_client(bad(status, "response_format and reasoning"), good())
+diff --git a/tests/test_prompts.py b/tests/test_prompts.py
+index 51367b47..313c8ffc 100644
+--- a/tests/test_prompts.py
++++ b/tests/test_prompts.py
+@@ -104,6 +104,42 @@ def test_game_ids():
+     assert GAME_IDS == ["person-do-thing", "thing-do-thing", BEAR_V1]
+ 
+ 
++def test_five_word_condition_shows_one_unkeyed_list_to_both_roles(by_id):
++    game=load_game("brain-fuck")
++    expected=["apple","brain","can","fuck","plus"]
++    assert game["id"]=="brain-fuck-v1" and game_words(game)==expected
++    assert not word_table_text(game)
++    for text in (encoder_prompt(game,by_id["F1"]),decoder_prompt(game,by_id["F1"],"apple plus brain")):
++        assert text.startswith("You are playing a word game.") and text.count(", ".join(expected))==1
++        assert " = " not in text and "stands for" not in text and "Brain-Fuck" not in text
++    assert decoder_prompt(game,by_id["F1"],"apple plus brain")==decoder_prompt(game,by_id["F2"],"apple plus brain")
++
++
++def test_budget_wording_is_versioned_guidance(by_id):
++    game=load_game("brain-fuck-v1")
++    old=prompts.encoder_prompt_for_budget(game,by_id["H2"],500,length_protocol="cap-encouragement-v0")
++    new=prompts.encoder_prompt_for_budget(game,by_id["H2"],500)
++    delta=[(a,b) for a,b in zip(old.splitlines(),new.splitlines()) if a!=b]
++    assert len(delta)==1 and delta[0][0].startswith("4. At most 500 words.")
++    assert "Aim for exactly 500 game words." in delta[0][1] and "revise toward 500" in delta[0][1]
++    v4=prompts.encoder_prompt_for_budget(game,by_id["H2"],500,length_protocol="explanation-word-range-v4")
++    assert next(line for line in v4.splitlines() if line.startswith("4. "))=="4. Generate an explanation that uses between 375 and 500 words."
++    prior=prompts.encoder_prompt_for_budget(game,by_id["H2"],500,length_protocol="match-target-range-v3")
++    assert "suggested range of 375 to 500 words" in prior
++    previous=prompts.encoder_prompt_for_budget(game,by_id["H2"],500,length_protocol="full-budget-aim-v1")
++    assert "Use as many words as possible without exceeding 500 words" in previous
++    assert "950" not in new and "minimum" not in new and game["name"] not in new
++
++
++@pytest.mark.parametrize(("cap","lower"),((25,19),(50,38),(100,75),(250,188),(500,375),(1000,750)))
++def test_writer_range_tracks_the_word_cap(by_id,cap,lower):
++    p=prompts.encoder_prompt_for_budget(load_game("bear-eat-fish-v1"),by_id["H3"],cap)
++    assert f"4. Generate an explanation that uses between {lower} and {cap} words." in p
++    assert f"Aim for exactly {cap} game words." in p
++    archived=prompts.encoder_prompt_for_budget(load_game("bear-eat-fish-v1"),by_id["H3"],cap,length_protocol="aim-range-25-v2")
++    assert f"4. Aim for {lower} to {cap} words." in archived
++
++
+ def test_load_game_refuses_an_unknown_id():
+     with pytest.raises(ValueError):
+         load_game("../evals/prompt_parts_v0")

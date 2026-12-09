@@ -1,0 +1,1256 @@
+{
+ "rows_file": "data/studies/balanced-20261202/readings.jsonl.gz",
+ "rows_file_sha256": "39afd31a21b0128d7b8128add4e2fe7e380f87c9a34dccb354e80378e24b1c94",
+ "later_rows": 38878,
+ "later_rows_by_outcome": {
+  "played": 37977,
+  "decoder_refused": 648,
+  "encoder_out_of_tokens": 66,
+  "decoder_out_of_tokens": 50,
+  "decoder_unreadable": 1,
+  "encoder_refused": 92,
+  "encoder_empty": 44
+ },
+ "later_rows_not_counted": 125,
+ "later_rows_dropped_host_KT": 0,
+ "later_rows_by_arm_graded": {
+  "connectivity": 58,
+  "missing": 355,
+  "ladder": 3782,
+  "ladder-top": 1161,
+  "neon": 670,
+  "random": 808,
+  "reread": 16166,
+  "reread-top": 7231,
+  "top-write": 603,
+  "top-reread": 229,
+  "fresh-top": 5259,
+  "fresh-top-settings": 576,
+  "fresh-pinned": 954
+ },
+ "graded_readings": {
+  "released": 24160,
+  "later": 37852,
+  "fitted": 62012
+ },
+ "released_corrections": {
+  "kt_host": "drop",
+  "multi_answer": "fix"
+ },
+ "models": 30,
+ "models_not_in_the_release": [
+  "google/gemini-4-neon"
+ ],
+ "secrets_not_in_the_release": [],
+ "origin": "100 = mean rating of the 29 models of the release in each role; later models are placed on that scale",
+ "headline": "top",
+ "fit": {
+  "parameters": 3052,
+  "messages": 11397,
+  "message_reader_cells": 44684,
+  "iterations": 16,
+  "grad_max": 5.77441067184381e-10,
+  "converged": true,
+  "factorisations": 16,
+  "spec": {
+   "tau_u": 5.0,
+   "tau_w": 7.5,
+   "rho_msg": 0.3,
+   "rho_cell": 0.25,
+   "tau_ws": 10.0,
+   "tau_rs": 10.0
+  }
+ },
+ "origin_check": {
+  "mean_rating_of_the_released_models": 100.0,
+  "shift_if_every_model_defined_the_origin": -0.974
+ },
+ "released_games_alone_intervals_from": "not available (left blank)",
+ "message_tie": {
+  "messages_with_released_and_later_readings": 6316,
+  "later_readings_of_recorded_messages": 29114,
+  "later_readings_of_messages_written_later": 8505,
+  "example": {
+   "encoding_id": 2904,
+   "writer": "anthropic/claude-sonnet-5.5@low",
+   "secret": "F5",
+   "word_list": "thing-do-thing",
+   "one_block_in_the_fit": true,
+   "released_readings": 42,
+   "later_readings": 38,
+   "source_runs_released": [
+    "matched-read-20261117"
+   ],
+   "mean_residual_grade_points_released": 0.307,
+   "mean_residual_grade_points_later": 0.258,
+   "message_term_rating_points": 8.08
+  },
+  "across_messages_with_3_or_more_readings_in_each_period": {
+   "messages": 1636,
+   "correlation_of_mean_residual_then_and_now": 0.458
+  }
+ },
+ "top_ten": [
+  {
+   "rank": 1,
+   "model": "gemini-4-neon",
+   "rating": 129.22,
+   "tie_group": "1",
+   "lo_secrets": 125.5,
+   "hi_secrets": 134.31,
+   "lo_messages_given_these_45_secrets": 126.45,
+   "hi_messages_given_these_45_secrets": 133.62,
+   "released_games_alone": null
+  },
+  {
+   "rank": 2,
+   "model": "gemini-4-carbon",
+   "rating": 126.15,
+   "tie_group": "2-4",
+   "lo_secrets": 122.85,
+   "hi_secrets": 130.15,
+   "lo_messages_given_these_45_secrets": 123.88,
+   "hi_messages_given_these_45_secrets": 129.19,
+   "released_games_alone": 125.41
+  },
+  {
+   "rank": 3,
+   "model": "claude-fable-5.2",
+   "rating": 125.46,
+   "tie_group": "2-4",
+   "lo_secrets": 122.44,
+   "hi_secrets": 128.57,
+   "lo_messages_given_these_45_secrets": 123.83,
+   "hi_messages_given_these_45_secrets": 127.92,
+   "released_games_alone": 127.25
+  },
+  {
+   "rank": 4,
+   "model": "gemini-4-argon",
+   "rating": 124.82,
+   "tie_group": "2-4",
+   "lo_secrets": 121.93,
+   "hi_secrets": 127.82,
+   "lo_messages_given_these_45_secrets": 123.53,
+   "hi_messages_given_these_45_secrets": 126.83,
+   "released_games_alone": 121.96
+  },
+  {
+   "rank": 5,
+   "model": "gpt-6-astra",
+   "rating": 122.2,
+   "tie_group": "5-6",
+   "lo_secrets": 119.74,
+   "hi_secrets": 125.74,
+   "lo_messages_given_these_45_secrets": 120.58,
+   "hi_messages_given_these_45_secrets": 124.11,
+   "released_games_alone": 120.19
+  },
+  {
+   "rank": 6,
+   "model": "gpt-6.1-sol",
+   "rating": 121.36,
+   "tie_group": "5-6",
+   "lo_secrets": 119.33,
+   "hi_secrets": 124.05,
+   "lo_messages_given_these_45_secrets": 120.07,
+   "hi_messages_given_these_45_secrets": 123.18,
+   "released_games_alone": 119.68
+  },
+  {
+   "rank": 7,
+   "model": "gemini-4-hydrogen",
+   "rating": 118.62,
+   "tie_group": "7-10",
+   "lo_secrets": 116.76,
+   "hi_secrets": 120.72,
+   "lo_messages_given_these_45_secrets": 117.69,
+   "hi_messages_given_these_45_secrets": 120.18,
+   "released_games_alone": 116.84
+  },
+  {
+   "rank": 8,
+   "model": "gpt-6.2-astra",
+   "rating": 117.52,
+   "tie_group": "7-10",
+   "lo_secrets": 114.9,
+   "hi_secrets": 120.55,
+   "lo_messages_given_these_45_secrets": 116.04,
+   "hi_messages_given_these_45_secrets": 119.66,
+   "released_games_alone": 114.98
+  },
+  {
+   "rank": 9,
+   "model": "claude-fable-5.1",
+   "rating": 116.96,
+   "tie_group": "7-10",
+   "lo_secrets": 113.98,
+   "hi_secrets": 120.15,
+   "lo_messages_given_these_45_secrets": 115.39,
+   "hi_messages_given_these_45_secrets": 118.91,
+   "released_games_alone": 113.68
+  },
+  {
+   "rank": 10,
+   "model": "claude-fable-5",
+   "rating": 116.61,
+   "tie_group": "7-10",
+   "lo_secrets": 114.27,
+   "hi_secrets": 119.3,
+   "lo_messages_given_these_45_secrets": 114.7,
+   "hi_messages_given_these_45_secrets": 118.79,
+   "released_games_alone": 114.15
+  }
+ ],
+ "ties": {
+  "rule": "neighbours in the ranking are tied when their rating difference is smaller than the SD of that difference over the secrets refits (no widening); ties chain, so a group is a run of such neighbours",
+  "refits": 100,
+  "groups": [
+   "2 gemini-4-carbon / 3 claude-fable-5.2 / 4 gemini-4-argon",
+   "5 gpt-6-astra / 6 gpt-6.1-sol",
+   "7 gemini-4-hydrogen / 8 gpt-6.2-astra / 9 claude-fable-5.1 / 10 claude-fable-5",
+   "12 gpt-6.1-terra / 13 gpt-5.5 / 14 gpt-5.6-sol / 15 gpt-6.2-sol",
+   "16 claude-opus-4.6 / 17 kimi-k3.1-pro",
+   "19 grok-4.7 / 20 claude-opus-4.7",
+   "23 claude-sonnet-5.5 / 24 kimi-k2.6 / 25 kimi-k3 / 26 gpt-5.6-luna / 27 grok-4.6"
+  ]
+ },
+ "first_place": {
+  "share_of_secrets_refits_in_which_each_of_the_top_three_is_first": {
+   "gemini-4-neon": 0.97,
+   "gemini-4-carbon": 0.02,
+   "claude-fable-5.2": 0.01
+  },
+  "every_model_first_in_at_least_one_secrets_refit": {
+   "gemini-4-neon": 0.97,
+   "gemini-4-carbon": 0.02,
+   "claude-fable-5.2": 0.01
+  },
+  "same_over_messages_given_these_45_secrets_refits": {
+   "gemini-4-neon": 0.95,
+   "gemini-4-carbon": 0.03,
+   "claude-fable-5.2": 0.02
+  },
+  "refits": 100
+ },
+ "what_no_interval_contains": {
+  "secrets_interval": "approximate and somewhat narrow: in the reviewer's simulation the secrets-bootstrap SD was 0.88 of the true RMSE (audit/14-robust-ratings/findings.json)",
+  "messages_interval": "conditional on these 45 secrets (messages resampled within secret); it says nothing about other secrets",
+  "partners": "no interval contains the choice of partners: neither bootstrap resamples reader or writer models; a writer-skill x reader-skill pairing term (open_questions.pairing_term) is not in the fit; the review found writer x reader-model residual shifts with SD 5.8 points against 2.4 expected from sampling (audit/14-robust-ratings/findings.json)",
+  "effective_scales": "the working variance is mu(1-mu) while the grades' dispersion is about 0.37 of it, so every penalty acts at about 0.61 of its stated scale: per-effort terms 3.1 (writer) and 4.6 (reader) instead of 5 and 7.5, secret terms 6.1 instead of 10, model terms 18 instead of 30 (audit/14-robust-ratings/findings.json)",
+  "departures": "per-model departures from the common effort effect are compressed toward it: fitted on paired high-minus-low changes, slope 0.65 where the paired contrasts' reliability allows 0.86 (about 3/4 shown); Claude Opus 5 writer +21.0 in the fit against about +28 paired (audit/14-robust-ratings/findings.json)",
+  "weights": "no arm of the later games is weighted: the inclusion probability carried by the random arm is not used",
+  "reader_models_with_most_readings": {
+   "gpt-6.1-terra": 17112,
+   "claude-sonnet-5.5": 9333,
+   "gemini-4-hydrogen": 8954
+  },
+  "share_of_all_graded_readings_by_those_three": 0.571,
+  "writer_most_dependent_on_them": "gemini-4-neon: 689 of 714 readings (0.96)",
+  "later_readings_left_out_not_counted": {
+   "readings": 125,
+   "by_cell": {
+    "claude-sonnet-5.5 reading at low": 112,
+    "kimi-k3 reading at low": 7,
+    "kimi-k3 reading at high": 3,
+    "gemini-4-hydrogen reading at low": 1,
+    "gpt-6.1-terra reading at high": 1,
+    "gpt-6.1-terra reading at low": 1
+   }
+  },
+  "refusals_and_cut_replies": "missing, not graded and not counted as 0 (later_rows_by_outcome; cuts.csv)",
+  "later_rows_carrying_an_unused_inclusion_probability": {
+   "random": 928
+  }
+ },
+ "gaps": [
+  {
+   "gap": "gpt-6.2-astra minus gpt-6-astra",
+   "of": "rating",
+   "value": -4.68,
+   "shrinkage_sd": 0.71,
+   "lo_secrets": -7.4,
+   "hi_secrets": -1.78,
+   "share_of_refits_above_0_secrets": 0.0,
+   "lo_messages_given_these_45_secrets": -7.24,
+   "hi_messages_given_these_45_secrets": -2.18,
+   "share_of_refits_above_0_messages_given_these_45_secrets": 0.0
+  },
+  {
+   "gap": "gpt-6.2-astra minus gpt-6-astra",
+   "of": "writer",
+   "value": -10.66,
+   "shrinkage_sd": 0.88,
+   "lo_secrets": -13.9,
+   "hi_secrets": -6.71,
+   "share_of_refits_above_0_secrets": 0.0,
+   "lo_messages_given_these_45_secrets": -14.03,
+   "hi_messages_given_these_45_secrets": -7.2,
+   "share_of_refits_above_0_messages_given_these_45_secrets": 0.0
+  },
+  {
+   "gap": "gpt-6.2-astra minus gpt-6-astra",
+   "of": "reader",
+   "value": 1.3,
+   "shrinkage_sd": 1.11,
+   "lo_secrets": -2.4,
+   "hi_secrets": 4.78,
+   "share_of_refits_above_0_secrets": 0.79,
+   "lo_messages_given_these_45_secrets": -1.94,
+   "hi_messages_given_these_45_secrets": 4.73,
+   "share_of_refits_above_0_messages_given_these_45_secrets": 0.86
+  },
+  {
+   "gap": "gpt-6.2-sol minus gpt-6.1-sol",
+   "of": "rating",
+   "value": -16.23,
+   "shrinkage_sd": 0.61,
+   "lo_secrets": -19.39,
+   "hi_secrets": -13.61,
+   "share_of_refits_above_0_secrets": 0.0,
+   "lo_messages_given_these_45_secrets": -18.42,
+   "hi_messages_given_these_45_secrets": -14.51,
+   "share_of_refits_above_0_messages_given_these_45_secrets": 0.0
+  },
+  {
+   "gap": "gpt-6.2-sol minus gpt-6.1-sol",
+   "of": "writer",
+   "value": -23.19,
+   "shrinkage_sd": 0.82,
+   "lo_secrets": -26.88,
+   "hi_secrets": -19.31,
+   "share_of_refits_above_0_secrets": 0.0,
+   "lo_messages_given_these_45_secrets": -26.37,
+   "hi_messages_given_these_45_secrets": -20.31,
+   "share_of_refits_above_0_messages_given_these_45_secrets": 0.0
+  },
+  {
+   "gap": "gpt-6.2-sol minus gpt-6.1-sol",
+   "of": "reader",
+   "value": -9.26,
+   "shrinkage_sd": 0.9,
+   "lo_secrets": -13.4,
+   "hi_secrets": -6.31,
+   "share_of_refits_above_0_secrets": 0.0,
+   "lo_messages_given_these_45_secrets": -12.58,
+   "hi_messages_given_these_45_secrets": -6.87,
+   "share_of_refits_above_0_messages_given_these_45_secrets": 0.0
+  }
+ ],
+ "rank_changes_against_released_games_alone": [
+  "claude-fable-5.2 1 to 3",
+  "gemini-4-argon 3 to 4",
+  "gpt-6-astra 4 to 5",
+  "gpt-6.1-sol 5 to 6",
+  "gemini-4-hydrogen 6 to 7",
+  "gpt-6.2-astra 7 to 8",
+  "claude-fable-5 8 to 10",
+  "claude-opus-5.5 10 to 11",
+  "gpt-6.1-terra 13 to 12",
+  "gpt-5.5 11 to 13",
+  "gpt-6.2-sol 12 to 15",
+  "claude-opus-4.6 15 to 16",
+  "kimi-k3.1-pro 16 to 17",
+  "claude-opus-5 17 to 18",
+  "grok-4.7 18 to 19",
+  "claude-opus-4.7 19 to 20",
+  "gpt-5.6-terra 20 to 21",
+  "claude-opus-4.8 21 to 22",
+  "kimi-k2.6 22 to 24",
+  "kimi-k3 24 to 25",
+  "gpt-5.6-luna 25 to 26",
+  "grok-4.6 26 to 27",
+  "gpt-6-luna 27 to 28",
+  "claude-haiku-4.5 28 to 29",
+  "claude-haiku-5.5 29 to 30"
+ ],
+ "largest_changes_against_released_games_alone": [
+  [
+   -5.78,
+   "kimi-k2.6"
+  ],
+  [
+   3.28,
+   "claude-fable-5.1"
+  ],
+  [
+   2.86,
+   "gemini-4-argon"
+  ],
+  [
+   -2.68,
+   "kimi-k3"
+  ],
+  [
+   -2.65,
+   "claude-haiku-4.5"
+  ],
+  [
+   2.54,
+   "gpt-6.2-astra"
+  ],
+  [
+   2.46,
+   "claude-fable-5"
+  ],
+  [
+   -2.14,
+   "gpt-6-luna"
+  ]
+ ],
+ "effort": {
+  "models_with_games_at_both_reference_efforts_in_both_roles": 30,
+  "high_minus_low_differs_from_the_common_effect_by_more_than_its_interval": {
+   "as_writer": [
+    "gemini-4-argon +8.4",
+    "gemini-4-hydrogen +8.8",
+    "claude-fable-5.1 -7.9",
+    "claude-fable-5 +5.9",
+    "claude-opus-4.6 +7.2",
+    "claude-opus-5 +8.4",
+    "gpt-5.6-terra -8.7",
+    "kimi-k3 -7.6",
+    "claude-haiku-4.5 -8.6"
+   ],
+   "as_reader": [
+    "gpt-6-astra -3.3",
+    "gemini-4-hydrogen +3.2",
+    "claude-fable-5.1 -7.0",
+    "gpt-6.1-terra +1.4",
+    "gpt-5.6-sol +4.1",
+    "gpt-6.2-sol +5.8",
+    "claude-sonnet-5.5 +7.6",
+    "claude-opus-4.8 -7.1",
+    "gpt-5.6-luna +8.2",
+    "claude-haiku-5.5 -4.8",
+    "claude-haiku-4.5 -8.5"
+   ],
+   "mean_of_the_two_roles": [
+    "gemini-4-argon +5.2",
+    "gemini-4-hydrogen +6.0",
+    "claude-fable-5.1 -7.4",
+    "gpt-5.6-sol +3.9",
+    "gpt-6.2-sol +4.2",
+    "gpt-5.5 +4.1",
+    "claude-opus-4.6 +5.0",
+    "claude-opus-5 +6.2",
+    "gpt-5.6-terra -3.0",
+    "claude-sonnet-5.5 +3.2",
+    "kimi-k3 -4.5",
+    "claude-haiku-5.5 -4.7",
+    "claude-haiku-4.5 -8.5"
+   ],
+   "in_at_least_one_role": [
+    "claude-fable-5",
+    "claude-fable-5.1",
+    "claude-haiku-4.5",
+    "claude-haiku-5.5",
+    "claude-opus-4.6",
+    "claude-opus-4.8",
+    "claude-opus-5",
+    "claude-sonnet-5.5",
+    "gemini-4-argon",
+    "gemini-4-hydrogen",
+    "gpt-5.6-luna",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-6-astra",
+    "gpt-6.1-terra",
+    "gpt-6.2-sol",
+    "kimi-k3"
+   ],
+   "count_in_at_least_one_role": 17,
+   "margin_to_zero": {
+    "gemini-4-argon writer": 3.85,
+    "gemini-4-argon mean of writer and reader": 1.97,
+    "gpt-6-astra reader": 0.66,
+    "gemini-4-hydrogen writer": 5.11,
+    "gemini-4-hydrogen reader": 0.17,
+    "gemini-4-hydrogen mean of writer and reader": 3.63,
+    "claude-fable-5.1 writer": 4.45,
+    "claude-fable-5.1 reader": 2.48,
+    "claude-fable-5.1 mean of writer and reader": 4.64,
+    "claude-fable-5 writer": 1.38,
+    "gpt-6.1-terra reader": 0.03,
+    "gpt-5.6-sol reader": 0.74,
+    "gpt-5.6-sol mean of writer and reader": 0.55,
+    "gpt-6.2-sol reader": 0.43,
+    "gpt-6.2-sol mean of writer and reader": 1.4,
+    "gpt-5.5 mean of writer and reader": 0.0,
+    "claude-opus-4.6 writer": 1.38,
+    "claude-opus-4.6 mean of writer and reader": 1.35,
+    "claude-opus-5 writer": 1.6,
+    "claude-opus-5 mean of writer and reader": 2.34,
+    "gpt-5.6-terra writer": 4.82,
+    "gpt-5.6-terra mean of writer and reader": 0.18,
+    "claude-sonnet-5.5 reader": 5.63,
+    "claude-sonnet-5.5 mean of writer and reader": 1.22,
+    "claude-opus-4.8 reader": 0.82,
+    "kimi-k3 writer": 2.76,
+    "kimi-k3 mean of writer and reader": 1.36,
+    "gpt-5.6-luna reader": 3.87,
+    "claude-haiku-5.5 reader": 0.08,
+    "claude-haiku-5.5 mean of writer and reader": 1.29,
+    "claude-haiku-4.5 writer": 3.58,
+    "claude-haiku-4.5 reader": 1.91,
+    "claude-haiku-4.5 mean of writer and reader": 3.6
+   },
+   "model_role_contrasts_flagged": 20,
+   "model_role_contrasts": 60
+  },
+  "common_effects": {
+   "writer medium": [
+    5.99,
+    4.14,
+    7.64,
+    ""
+   ],
+   "writer high": [
+    12.64,
+    11.52,
+    14.05,
+    ""
+   ],
+   "writer xhigh": [
+    14.75,
+    12.27,
+    17.66,
+    ""
+   ],
+   "writer max": [
+    22.24,
+    19.53,
+    26.07,
+    ""
+   ],
+   "reader medium": [
+    6.05,
+    4.05,
+    8.01,
+    ""
+   ],
+   "reader high": [
+    8.37,
+    7.2,
+    9.86,
+    ""
+   ],
+   "reader xhigh": [
+    10.38,
+    8.42,
+    12.92,
+    ""
+   ],
+   "reader max": [
+    14.22,
+    11.63,
+    18.08,
+    ""
+   ],
+   "mean of writer and reader medium": [
+    6.02,
+    4.7,
+    7.4,
+    ""
+   ],
+   "mean of writer and reader high": [
+    10.5,
+    9.56,
+    11.72,
+    ""
+   ],
+   "mean of writer and reader xhigh": [
+    12.57,
+    10.67,
+    15.26,
+    ""
+   ],
+   "mean of writer and reader max": [
+    18.23,
+    15.73,
+    21.68,
+    ""
+   ]
+  },
+  "departure_share_shown_high_minus_low_median_and_range": [
+   0.83,
+   0.53,
+   0.99
+  ]
+ },
+ "cells_under_30_graded_readings_or_reference_cells_without_games": [
+  "gemini-4-neon writer xhigh: 16",
+  "gemini-4-carbon reader medium: 25",
+  "gemini-4-hydrogen reader medium: 8",
+  "claude-fable-5 reader xhigh: 15",
+  "claude-fable-5 reader max: 17",
+  "gpt-5.6-sol reader max: 28",
+  "gpt-5.5 reader xhigh: 28",
+  "claude-opus-4.6 reader max: 19",
+  "claude-opus-4.7 reader xhigh: 24",
+  "claude-opus-4.7 reader max: 23",
+  "claude-opus-4.8 reader medium: 24",
+  "claude-opus-4.8 reader xhigh: 13",
+  "claude-opus-4.8 reader max: 14",
+  "gpt-5.6-luna reader medium: 24",
+  "grok-4.6 reader medium: 16",
+  "claude-haiku-5.5 reader medium: 29",
+  "claude-haiku-4.5 reader medium: 24"
+ ],
+ "selected_cells": [
+  "gemini-4-neon writer xhigh: 6 of 10 calls cut (later games: 6 of 10); 16 graded",
+  "claude-haiku-5.5 reader max: 83 of 173 calls cut (later games: 7 of 20); 41 graded",
+  "claude-sonnet-5.5 writer max: 7 of 18 calls cut (later games: 1 of 9); 53 graded",
+  "gpt-5.6-luna reader max: 76 of 231 calls cut (later games: 1 of 20); 155 graded",
+  "claude-haiku-5.5 writer max: 32 of 99 calls cut (later games: 0 of 0); 305 graded",
+  "claude-fable-5.2 writer max: 8 of 29 calls cut (later games: 0 of 20); 85 graded",
+  "gemini-4-carbon writer high: 22 of 83 calls cut (later games: 7 of 57); 204 graded",
+  "claude-opus-5.5 writer max: 4 of 16 calls cut (later games: 0 of 7); 70 graded",
+  "gemini-4-neon reader xhigh: 10 of 40 calls cut (later games: 10 of 40); 30 graded",
+  "gemini-4-carbon reader medium: 7 of 32 calls cut (later games: 0 of 0); 25 graded",
+  "gemini-4-hydrogen reader xhigh: 29 of 134 calls cut (later games: 9 of 40); 105 graded",
+  "claude-sonnet-5.5 reader max: 8 of 49 calls cut (later games: 6 of 40); 38 graded",
+  "gemini-4-hydrogen writer xhigh: 4 of 25 calls cut (later games: 2 of 16); 106 graded",
+  "gemini-4-carbon reader high: 30 of 199 calls cut (later games: 8 of 75); 169 graded",
+  "claude-opus-4.6 writer max: 1 of 8 calls cut (later games: 0 of 0); 39 graded",
+  "gemini-4-carbon writer low: 25 of 215 calls cut (later games: 0 of 85); 1197 graded",
+  "gpt-5.6-terra reader max: 4 of 36 calls cut (later games: 0 of 20); 32 graded"
+ ],
+ "intervals": {
+  "refits_each": 100,
+  "processes": 4,
+  "halfwidth_secrets_median_and_range": [
+   2.83,
+   1.56,
+   5.05
+  ],
+  "halfwidth_messages_given_these_45_secrets_median_and_range": [
+   1.81,
+   1.24,
+   4.33
+  ],
+  "monte_carlo_se_of_a_halfwidth_relative_median": 0.083,
+  "monte_carlo_se_of_a_halfwidth_points_median_and_max": [
+   0.19,
+   0.55
+  ],
+  "secrets_interval": "approximate and somewhat narrow: in the reviewer's simulation the secrets-bootstrap SD was 0.88 of the true RMSE (audit/14-robust-ratings/findings.json)",
+  "messages_given_these_45_secrets_interval": "conditional on these 45 secrets (messages resampled within secret); it says nothing about other secrets"
+ },
+ "secret_difficulties": {
+  "A1": 1.27,
+  "A2": -26.16,
+  "A3": -21.61,
+  "A4": -66.99,
+  "A5": -46.12,
+  "A6": -45.02,
+  "B1": -33.05,
+  "B2": -30.03,
+  "B3": -75.24,
+  "B4": -33.58,
+  "B5": 3.52,
+  "B6": 3.81,
+  "C1": -103.79,
+  "C2": -4.26,
+  "C3": -0.35,
+  "C4": -74.66,
+  "C5": -15.46,
+  "C6": -51.13,
+  "D1": 7.78,
+  "D2": 4.45,
+  "D3": 8.93,
+  "D4": -11.16,
+  "D5": 3.9,
+  "D6": 25.41,
+  "E1": -38.52,
+  "E2": -62.98,
+  "E3": -49.26,
+  "E4": -21.6,
+  "E5": -45.62,
+  "E6": -25.72,
+  "F1": 19.57,
+  "F2": 13.7,
+  "F3": 10.85,
+  "F4": -8.46,
+  "F5": -21.37,
+  "F6": -26.76,
+  "G1": -18.06,
+  "G2": 7.99,
+  "G3": 18.4,
+  "G4": -4.38,
+  "G5": -0.31,
+  "G6": -4.6,
+  "H1": 50.49,
+  "H2": 35.37,
+  "H3": 35.49
+ },
+ "vocab_handicaps": {
+  "person-do-thing": 0.0,
+  "thing-do-thing": 19.51
+ },
+ "headline_top_setting": {
+  "definition": "the model's value at its top setting: per role its curve value there, the rating the mean of the two roles; the top setting is the highest effort at which the model has graded readings in both roles",
+  "scale": "the same scale as the low-and-high rating (100 = mean low-and-high value of the release's models in each role); no shift, so the top-setting values average above 100",
+  "mean_over_the_release_models": 111.11,
+  "mean_over_the_release_models_writer_reader": [
+   113.4,
+   108.82
+  ],
+  "models_by_top_setting": {
+   "max": [
+    "claude-fable-5.2",
+    "gpt-6-astra",
+    "gpt-6.1-sol",
+    "claude-fable-5.1",
+    "gpt-6.2-astra",
+    "claude-fable-5",
+    "claude-opus-5.5",
+    "gpt-6.1-terra",
+    "gpt-5.6-sol",
+    "gpt-6.2-sol",
+    "claude-opus-4.6",
+    "kimi-k3.1-pro",
+    "claude-opus-5",
+    "claude-opus-4.7",
+    "gpt-5.6-terra",
+    "claude-sonnet-5.5",
+    "claude-opus-4.8",
+    "kimi-k3",
+    "gpt-5.6-luna",
+    "gpt-6-luna",
+    "claude-haiku-5.5"
+   ],
+   "xhigh": [
+    "gemini-4-neon",
+    "gemini-4-hydrogen",
+    "gpt-5.5",
+    "grok-4.7",
+    "grok-4.6",
+    "claude-haiku-4.5"
+   ],
+   "high": [
+    "gemini-4-argon",
+    "gemini-4-carbon",
+    "kimi-k2.6"
+   ]
+  },
+  "top_ten": [
+   {
+    "rank_top": 1,
+    "model": "claude-fable-5.2",
+    "top_setting": "max",
+    "rating_top": 136.69,
+    "tie_group_top": "1-2",
+    "lo_secrets": 129.71,
+    "hi_secrets": 144.92,
+    "lo_messages_given_these_45_secrets": 131.12,
+    "hi_messages_given_these_45_secrets": 143.43,
+    "lo_widened": 126.95,
+    "hi_widened": 147.69,
+    "flagged_cells_behind": "writer max (8 of 29 calls cut; leverage 0.16)",
+    "rating_low_high": 125.46,
+    "rank_low_high": 3
+   },
+   {
+    "rank_top": 2,
+    "model": "gemini-4-neon",
+    "top_setting": "xhigh",
+    "rating_top": 136.16,
+    "tie_group_top": "1-2",
+    "lo_secrets": 127.23,
+    "hi_secrets": 146.51,
+    "lo_messages_given_these_45_secrets": 127.73,
+    "hi_messages_given_these_45_secrets": 145.61,
+    "lo_widened": 122.55,
+    "hi_widened": 151.19,
+    "flagged_cells_behind": "reader xhigh (10 of 40 calls cut; leverage 0.21)",
+    "rating_low_high": 129.22,
+    "rank_low_high": 1
+   },
+   {
+    "rank_top": 3,
+    "model": "gemini-4-argon",
+    "top_setting": "high",
+    "rating_top": 132.68,
+    "tie_group_top": "3-5",
+    "lo_secrets": 128.82,
+    "hi_secrets": 136.72,
+    "lo_messages_given_these_45_secrets": 130.73,
+    "hi_messages_given_these_45_secrets": 135.54,
+    "lo_widened": 128.82,
+    "hi_widened": 136.72,
+    "flagged_cells_behind": "",
+    "rating_low_high": 124.82,
+    "rank_low_high": 4
+   },
+   {
+    "rank_top": 4,
+    "model": "gemini-4-carbon",
+    "top_setting": "high",
+    "rating_top": 132.44,
+    "tie_group_top": "3-5",
+    "lo_secrets": 127.75,
+    "hi_secrets": 138.4,
+    "lo_messages_given_these_45_secrets": 128.43,
+    "hi_messages_given_these_45_secrets": 137.13,
+    "lo_widened": 120.81,
+    "hi_widened": 145.35,
+    "flagged_cells_behind": "writer low (25 of 215 calls cut; leverage 0.12); writer high (22 of 83 calls cut; leverage 0.30); reader high (30 of 199 calls cut; leverage 0.41)",
+    "rating_low_high": 126.15,
+    "rank_low_high": 2
+   },
+   {
+    "rank_top": 5,
+    "model": "gpt-6-astra",
+    "top_setting": "max",
+    "rating_top": 131.51,
+    "tie_group_top": "3-5",
+    "lo_secrets": 125.36,
+    "hi_secrets": 140.44,
+    "lo_messages_given_these_45_secrets": 126.04,
+    "hi_messages_given_these_45_secrets": 137.6,
+    "lo_widened": 125.36,
+    "hi_widened": 140.44,
+    "flagged_cells_behind": "",
+    "rating_low_high": 122.2,
+    "rank_low_high": 5
+   },
+   {
+    "rank_top": 6,
+    "model": "gpt-6.1-sol",
+    "top_setting": "max",
+    "rating_top": 129.02,
+    "tie_group_top": "6-10",
+    "lo_secrets": 125.69,
+    "hi_secrets": 132.8,
+    "lo_messages_given_these_45_secrets": 126.7,
+    "hi_messages_given_these_45_secrets": 131.98,
+    "lo_widened": 125.69,
+    "hi_widened": 132.8,
+    "flagged_cells_behind": "",
+    "rating_low_high": 121.36,
+    "rank_low_high": 6
+   },
+   {
+    "rank_top": 7,
+    "model": "gemini-4-hydrogen",
+    "top_setting": "xhigh",
+    "rating_top": 128.73,
+    "tie_group_top": "6-10",
+    "lo_secrets": 123.38,
+    "hi_secrets": 135.32,
+    "lo_messages_given_these_45_secrets": 123.53,
+    "hi_messages_given_these_45_secrets": 134.47,
+    "lo_widened": 118.54,
+    "hi_widened": 140.17,
+    "flagged_cells_behind": "writer xhigh (4 of 25 calls cut; leverage 0.20); reader xhigh (29 of 134 calls cut; leverage 0.36)",
+    "rating_low_high": 118.62,
+    "rank_low_high": 7
+   },
+   {
+    "rank_top": 8,
+    "model": "claude-fable-5.1",
+    "top_setting": "max",
+    "rating_top": 127.96,
+    "tie_group_top": "6-10",
+    "lo_secrets": 121.06,
+    "hi_secrets": 136.03,
+    "lo_messages_given_these_45_secrets": 121.87,
+    "hi_messages_given_these_45_secrets": 134.19,
+    "lo_widened": 121.06,
+    "hi_widened": 136.03,
+    "flagged_cells_behind": "",
+    "rating_low_high": 116.96,
+    "rank_low_high": 9
+   },
+   {
+    "rank_top": 9,
+    "model": "gpt-6.2-astra",
+    "top_setting": "max",
+    "rating_top": 127.87,
+    "tie_group_top": "6-10",
+    "lo_secrets": 121.6,
+    "hi_secrets": 135.0,
+    "lo_messages_given_these_45_secrets": 122.98,
+    "hi_messages_given_these_45_secrets": 133.71,
+    "lo_widened": 121.6,
+    "hi_widened": 135.0,
+    "flagged_cells_behind": "",
+    "rating_low_high": 117.52,
+    "rank_low_high": 8
+   },
+   {
+    "rank_top": 10,
+    "model": "claude-fable-5",
+    "top_setting": "max",
+    "rating_top": 127.6,
+    "tie_group_top": "6-10",
+    "lo_secrets": 119.79,
+    "hi_secrets": 135.7,
+    "lo_messages_given_these_45_secrets": 120.34,
+    "hi_messages_given_these_45_secrets": 135.56,
+    "lo_widened": 119.79,
+    "hi_widened": 135.7,
+    "flagged_cells_behind": "",
+    "rating_low_high": 116.61,
+    "rank_low_high": 10
+   }
+  ],
+  "ties": {
+   "rule": "neighbours in the ranking are tied when their rating difference is smaller than the SD of that difference over the secrets refits (no widening); ties chain, so a group is a run of such neighbours",
+   "refits": 100,
+   "groups": [
+    "1 claude-fable-5.2 / 2 gemini-4-neon",
+    "3 gemini-4-argon / 4 gemini-4-carbon / 5 gpt-6-astra",
+    "6 gpt-6.1-sol / 7 gemini-4-hydrogen / 8 claude-fable-5.1 / 9 gpt-6.2-astra / 10 claude-fable-5",
+    "12 gpt-6.1-terra / 13 gpt-5.6-sol / 14 gpt-6.2-sol",
+    "16 claude-opus-4.6 / 17 kimi-k3.1-pro / 18 claude-opus-5",
+    "19 claude-opus-4.7 / 20 gpt-5.6-terra",
+    "21 grok-4.7 / 22 claude-sonnet-5.5 / 23 claude-opus-4.8",
+    "24 kimi-k3 / 25 gpt-5.6-luna",
+    "26 kimi-k2.6 / 27 grok-4.6 / 28 gpt-6-luna"
+   ]
+  },
+  "first_place": {
+   "share_of_secrets_refits_in_which_each_of_the_top_three_is_first": {
+    "claude-fable-5.2": 0.48,
+    "gemini-4-neon": 0.47,
+    "gemini-4-argon": 0.01
+   },
+   "every_model_first_in_at_least_one_secrets_refit": {
+    "claude-fable-5.2": 0.48,
+    "gemini-4-neon": 0.47,
+    "gemini-4-argon": 0.01,
+    "gemini-4-carbon": 0.04
+   },
+   "same_over_messages_given_these_45_secrets_refits": {
+    "claude-fable-5.2": 0.57,
+    "gemini-4-neon": 0.41,
+    "gemini-4-argon": 0.01,
+    "gemini-4-carbon": 0.01
+   },
+   "refits": 100
+  },
+  "gaps": [
+   {
+    "gap": "gpt-6.2-astra at max minus gpt-6-astra at max",
+    "of": "rating",
+    "value": -3.65,
+    "shrinkage_sd": 3.33,
+    "lo_secrets": -10.99,
+    "hi_secrets": 3.76,
+    "share_of_refits_above_0_secrets": 0.03,
+    "lo_messages_given_these_45_secrets": -10.77,
+    "hi_messages_given_these_45_secrets": 3.9,
+    "share_of_refits_above_0_messages_given_these_45_secrets": 0.04
+   },
+   {
+    "gap": "gpt-6.2-astra at max minus gpt-6-astra at max",
+    "of": "writer",
+    "value": -9.46,
+    "shrinkage_sd": 4.56,
+    "lo_secrets": -19.12,
+    "hi_secrets": 0.11,
+    "share_of_refits_above_0_secrets": 0.0,
+    "lo_messages_given_these_45_secrets": -19.16,
+    "hi_messages_given_these_45_secrets": 0.27,
+    "share_of_refits_above_0_messages_given_these_45_secrets": 0.0
+   },
+   {
+    "gap": "gpt-6.2-astra at max minus gpt-6-astra at max",
+    "of": "reader",
+    "value": 2.17,
+    "shrinkage_sd": 4.86,
+    "lo_secrets": -8.98,
+    "hi_secrets": 12.74,
+    "share_of_refits_above_0_secrets": 0.74,
+    "lo_messages_given_these_45_secrets": -8.58,
+    "hi_messages_given_these_45_secrets": 13.48,
+    "share_of_refits_above_0_messages_given_these_45_secrets": 0.79
+   },
+   {
+    "gap": "gpt-6.2-sol at max minus gpt-6.1-sol at max",
+    "of": "rating",
+    "value": -9.73,
+    "shrinkage_sd": 1.22,
+    "lo_secrets": -12.93,
+    "hi_secrets": -6.49,
+    "share_of_refits_above_0_secrets": 0.0,
+    "lo_messages_given_these_45_secrets": -13.1,
+    "hi_messages_given_these_45_secrets": -6.01,
+    "share_of_refits_above_0_messages_given_these_45_secrets": 0.0
+   },
+   {
+    "gap": "gpt-6.2-sol at max minus gpt-6.1-sol at max",
+    "of": "writer",
+    "value": -14.06,
+    "shrinkage_sd": 1.96,
+    "lo_secrets": -19.3,
+    "hi_secrets": -8.63,
+    "share_of_refits_above_0_secrets": 0.0,
+    "lo_messages_given_these_45_secrets": -19.16,
+    "hi_messages_given_these_45_secrets": -8.98,
+    "share_of_refits_above_0_messages_given_these_45_secrets": 0.0
+   },
+   {
+    "gap": "gpt-6.2-sol at max minus gpt-6.1-sol at max",
+    "of": "reader",
+    "value": -5.4,
+    "shrinkage_sd": 1.44,
+    "lo_secrets": -9.95,
+    "hi_secrets": -0.72,
+    "share_of_refits_above_0_secrets": 0.0,
+    "lo_messages_given_these_45_secrets": -10.01,
+    "hi_messages_given_these_45_secrets": -0.85,
+    "share_of_refits_above_0_messages_given_these_45_secrets": 0.01
+   }
+  ],
+  "rank_changes_against_the_low_high_headline": {
+   "models_changing_rank": 19,
+   "of": 30,
+   "changes": [
+    "claude-fable-5.2 3 to 1",
+    "gemini-4-neon 1 to 2",
+    "gemini-4-argon 4 to 3",
+    "gemini-4-carbon 2 to 4",
+    "claude-fable-5.1 9 to 8",
+    "gpt-6.2-astra 8 to 9",
+    "gpt-5.6-sol 14 to 13",
+    "gpt-6.2-sol 15 to 14",
+    "gpt-5.5 13 to 15",
+    "claude-opus-4.7 20 to 19",
+    "gpt-5.6-terra 21 to 20",
+    "grok-4.7 19 to 21",
+    "claude-sonnet-5.5 23 to 22",
+    "claude-opus-4.8 22 to 23",
+    "kimi-k3 25 to 24",
+    "gpt-5.6-luna 26 to 25",
+    "kimi-k2.6 24 to 26",
+    "claude-haiku-5.5 30 to 29",
+    "claude-haiku-4.5 29 to 30"
+   ]
+  },
+  "headlines_resting_on_a_cell_selected_by_a_ceiling": {
+   "claude-fable-5.2": "writer max (8 of 29 calls cut; leverage 0.16)",
+   "gemini-4-neon": "reader xhigh (10 of 40 calls cut; leverage 0.21)",
+   "gemini-4-carbon": "writer low (25 of 215 calls cut; leverage 0.12); writer high (22 of 83 calls cut; leverage 0.30); reader high (30 of 199 calls cut; leverage 0.41)",
+   "gemini-4-hydrogen": "writer xhigh (4 of 25 calls cut; leverage 0.20); reader xhigh (29 of 134 calls cut; leverage 0.36)",
+   "claude-opus-5.5": "writer max (4 of 16 calls cut; leverage 0.15)",
+   "claude-opus-4.6": "writer max (1 of 8 calls cut; leverage 0.10)",
+   "gpt-5.6-terra": "reader max (4 of 36 calls cut; leverage 0.33)",
+   "claude-sonnet-5.5": "writer max (7 of 18 calls cut; leverage 0.16); reader max (8 of 49 calls cut; leverage 0.36)",
+   "gpt-5.6-luna": "reader max (76 of 231 calls cut; leverage 0.43)",
+   "claude-haiku-5.5": "writer max (32 of 99 calls cut; leverage 0.36); reader max (83 of 173 calls cut; leverage 0.33)"
+  },
+  "top_cells_under_30_graded_readings": {
+   "gemini-4-neon": "xhigh: writer 16, reader 30",
+   "claude-fable-5": "max: writer 78, reader 17",
+   "gpt-5.6-sol": "max: writer 40, reader 28",
+   "gpt-5.5": "xhigh: writer 40, reader 28",
+   "claude-opus-4.6": "max: writer 39, reader 19",
+   "claude-opus-4.7": "max: writer 41, reader 23",
+   "claude-opus-4.8": "max: writer 36, reader 14"
+  },
+  "intervals": {
+   "halfwidth_secrets_median_and_range": [
+    6.1,
+    3.03,
+    9.64
+   ],
+   "halfwidth_messages_given_these_45_secrets_median_and_range": [
+    5.5,
+    2.41,
+    8.94
+   ],
+   "monte_carlo_se_of_a_halfwidth_relative_median": 0.095
+  },
+  "pairing_term_largest_changes": [
+   [
+    4.43,
+    "gemini-4-neon"
+   ],
+   [
+    4.15,
+    "claude-fable-5.2"
+   ],
+   [
+    3.71,
+    "gemini-4-carbon"
+   ],
+   [
+    3.66,
+    "claude-fable-5.1"
+   ],
+   [
+    3.52,
+    "gpt-6-astra"
+   ],
+   [
+    3.12,
+    "claude-fable-5"
+   ],
+   [
+    3.08,
+    "gemini-4-hydrogen"
+   ],
+   [
+    2.54,
+    "gpt-6.1-sol"
+   ]
+  ]
+ },
+ "open_questions": {
+  "pairing_term": {
+   "gamma": 0.534,
+   "largest_changes": [
+    [
+     3.82,
+     "gemini-4-neon"
+    ],
+    [
+     2.82,
+     "gemini-4-carbon"
+    ],
+    [
+     2.34,
+     "claude-fable-5.2"
+    ],
+    [
+     -2.33,
+     "kimi-k2.6"
+    ],
+    [
+     2.26,
+     "gpt-6.1-sol"
+    ],
+    [
+     2.02,
+     "gpt-6-astra"
+    ],
+    [
+     1.97,
+     "claude-fable-5.1"
+    ],
+    [
+     1.88,
+     "claude-fable-5"
+    ]
+   ],
+   "models_moving_more_than_2": 6,
+   "models_moving_more_than_1": 16,
+   "rank_changes_in_top_ten": [
+    "gpt-6.2-astra 8 to 9",
+    "claude-fable-5.1 9 to 8"
+   ],
+   "on_released_games_alone": "gamma 0.563; Kimi K2.6 -3.28, Fable 5.2 +2.29, Carbon +2.24, GPT-6.1 Sol +2.04; 11 models above 1 (tests/summary.json)",
+   "held_out_loss": "not recomputed on released plus later games"
+  },
+  "reference_efforts": {
+   "released_plus_later": {
+    "low alone": {
+     "largest_changes": [
+      [
+       4.3,
+       "claude-haiku-4.5"
+      ],
+      [
+       3.76,
+       "claude-fable-5.1"
+      ],
+      [
+       -3.06,
+       "claude-opus-5"
+      ],
+      [
+       -2.95,
+       "gemini-4-hydrogen"
+      ],
+      [
+       -2.57,
+       "gemini-4-argon"
+      ]
+     ],
+     "models_changing_rank": 17
+    },
+    "high alone": {
+     "largest_changes": [
+      [
+       -4.3,
+       "claude-haiku-4.5"
+      ],
+      [
+       -3.76,
+       "claude-fable-5.1"
+      ],
+      [
+       3.06,
+       "claude-opus-5"
+      ],
+      [
+       2.95,
+       "gemini-4-hydrogen"
+      ],
+      [
+       2.57,
+       "gemini-4-argon"
+      ]
+     ],
+     "models_changing_rank": 16
+    }
+   },
+   "released_games_alone": {
+    "low alone": {
+     "largest_changes": [
+      [
+       3.82,
+       "claude-fable-5.1"
+      ],
+      [
+       3.73,
+       "claude-haiku-4.5"
+      ],
+      [
+       -2.82,
+       "gemini-4-hydrogen"
+      ],
+      [
+       -2.24,
+       "gpt-5.5"
+      ],
+      [
+       -2.17,
+       "gemini-4-argon"
+      ]
+     ],
+     "models_changing_rank": 15
+    },
+    "high alone": {
+     "largest_changes": [
+      [
+       -3.82,
+       "claude-fable-5.1"
+      ],
+      [
+       -3.73,
+       "claude-haiku-4.5"
+      ],
+      [
+       2.82,
+       "gemini-4-hydrogen"
+      ],
+      [
+       2.24,
+       "gpt-5.5"
+      ],
+      [
+       2.17,
+       "gemini-4-argon"
+      ]
+     ],
+     "models_changing_rank": 11
+    }
+   }
+  }
+ },
+ "seconds": 154.0
+}

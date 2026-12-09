@@ -1,0 +1,57 @@
+[
+ {
+  "id": "A11-F01",
+  "severity": "major",
+  "title": "Ratings at a requested effort are not capability rankings: at 'low' the GPT-6.2 models did not reason",
+  "what": "At requested low effort, 87/90 GPT-6.2 Astra and 88/90 GPT-6.2 Sol writer calls report zero reasoning tokens (GPT-6 Astra 6/90, GPT-6.1 Sol 4/90), on every host including OpenAI's own.",
+  "evidence": [
+   {"path": "audit/11-gpt62-ratings/data/gpt62_checks.json", "detail": "sections 2_design and 4_request_integrity"},
+   {"path": "audit/11-gpt62-ratings/scripts/check_gpt62.py", "detail": "reproduces every number"}
+  ],
+  "affects": ["C7", "C8", "C9", "C10"],
+  "label": "Verified",
+  "recommended_action": "Do not present ratings as capability rankings. Remove the GPT-6.2 NCRI-residual claim from the headline; report requested effort together with reported reasoning tokens."
+ },
+ {
+  "id": "A11-F02",
+  "severity": "major",
+  "title": "The high-effort grid is uneven: twelve models wrote only 24-60 of its 90 problems",
+  "what": "The dearest writers were never completed in the high grid, while late-joining models wrote all 90 problems. Refitting on the 60 problems GPT-6 Astra wrote halves its combined gap to GPT-6.2 Astra (6.3 to 3.1 points) and removes the reader gap (+3.5 to -1.0). The rating model assumes no model-by-problem interaction, so unequal coverage can move ratings by a few points.",
+  "evidence": [
+   {"path": "audit/11-gpt62-ratings/data/gpt62_checks.json", "detail": "sections 3_common_problems_high and 2_design.high_grid_problems_written_per_model"}
+  ],
+  "affects": ["C7", "C9"],
+  "label": "Verified",
+  "recommended_action": "Report high-grid comparisons on common problems or with per-model coverage; prefer the balanced low grid for between-model statements."
+ },
+ {
+  "id": "A11-F03",
+  "severity": "minor",
+  "title": "GPT-6.2 calls were served by three hosts, their predecessors by one",
+  "what": "OpenRouter routed GPT-6.2 Astra to Amazon Bedrock, Azure and OpenAI and GPT-6.2 Sol to Azure and OpenAI; GPT-6 Astra and GPT-6.1 Sol ran on OpenAI only. Mean grades by host differ by up to 0.4 with no consistent sign at 40-100 readings per cell. No host effect is visible; a small one cannot be excluded.",
+  "evidence": [{"path": "audit/11-gpt62-ratings/data/gpt62_checks.json", "detail": "section 4_request_integrity, host counts"}],
+  "affects": ["C7", "C10"],
+  "label": "Verified",
+  "recommended_action": "State the host mix. Pin the provider in future runs."
+ },
+ {
+  "id": "A11-F04",
+  "severity": "note",
+  "title": "The GPT-6.2 models write much shorter messages, which accounts for most of the Astra writer gap at high effort",
+  "what": "Mean message length at high effort: 211 words (GPT-6.2 Astra) against 660 (GPT-6 Astra). With log length in the rating model the writer gap falls from 8.9 to 2.4 points (Sol pair: 15.7 to 9.3). At low effort length explains little (12.4 to 10.7). GPT-6.2 Sol also uses off-list words in 91% of its low-effort messages.",
+  "evidence": [{"path": "audit/11-gpt62-ratings/data/gpt62_checks.json", "detail": "section 5_length_adjustment"}],
+  "affects": ["C7"],
+  "label": "Verified",
+  "recommended_action": "Mention message length when comparing writers."
+ },
+ {
+  "id": "A11-F05",
+  "severity": "clean",
+  "title": "No importance sampling, no dropped effort field, no cleaning fault for the GPT-6.2 models in the two grids",
+  "what": "Low grid: all four models wrote all 90 problems with an identical family mix, readers dealt by lot. All 1,033 settled GPT-6.2 calls in the seven joiner runs carried the planned reasoning.effort with no field dropped on retry. The words struck from GPT-6.2 Sol's messages are ordinary off-list English words with no non-ASCII characters. An independent refit reproduces the published ratings.",
+  "evidence": [{"path": "audit/11-gpt62-ratings/data/gpt62_checks.json", "detail": "sections 1_ratings, 2_design, 4_request_integrity"}],
+  "affects": ["C7", "C10"],
+  "label": "Verified",
+  "recommended_action": "None."
+ }
+]

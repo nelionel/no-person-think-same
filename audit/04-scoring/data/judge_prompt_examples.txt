@@ -1,0 +1,137 @@
+===== word: pilot-20261116 | person-do-thing|B5|anthropic/claude-haiku-4.5@low|anthropic/claude-haiku-5.5@low | prompt sha256 1ff1e6f423795abdd26ea8c4d50546aceaeb39f860006f8ae42d3dc54585f347 | recorded grade 0.0
+You are scoring one guess in a guessing game.
+
+A player had to name a SECRET from a description. You see the secret, example guesses at each score, and the player's GUESS. You do not see the description or the player's reasoning. Score the guess only.
+
+THE SCALE
+
+3    basically a perfect match
+2    a moderately good match
+1    related; on a good track
+0    completely unrelated
+
+Half points are allowed (0.5, 1.5, 2.5) when a guess falls between two levels.
+
+HOW TO USE THE EXAMPLES
+
+The examples show what a guess at each score looks like for this secret. Find the examples the guess is most like and give it their score. Wording does not matter: a guess that means the same as an example gets that example's score. 
+
+SECRET: unless
+
+EXAMPLES
+
+3    unless
+2.5  if not | except if
+2    except | only if
+1    if | but | a condition
+0    a rainbow
+
+GUESS: liar
+
+Reply with one JSON object and nothing else:
+
+{"score": <0, 0.5, 1, 1.5, 2, 2.5 or 3>, "why": "<one sentence>"}
+
+===== statement: calibration-20261117 | person-do-thing|D3|anthropic/claude-haiku-4.5@low|openai/gpt-6.1-sol@low | prompt sha256 ef3dc300d065d22674863a4eae65499f1fe7b1aa6d0871243a60185279c6ce4c | recorded grade 0.5
+You are scoring one guess in a guessing game.
+
+A player had to name a SECRET from a description. You see the secret, example guesses at each score, and the player's GUESS. You do not see the description or the player's reasoning. Score the guess only.
+
+THE SCALE
+
+3    basically a perfect match
+2    a moderately good match
+1    related; on a good track
+0    completely unrelated
+
+Half points are allowed (0.5, 1.5, 2.5) when a guess falls between two levels.
+
+HOW TO USE THE EXAMPLES
+
+The examples show what a guess at each score looks like for this secret. Find the examples the guess is most like and give it their score. Wording does not matter: a guess that means the same as an example gets that example's score. The secret is a statement that may be false or odd. Score how much of what it says the guess recovers, not whether the guess is true.
+
+SECRET: Marie Curie discovered penicillin.
+
+EXAMPLES
+
+3    Marie Curie discovered penicillin
+2.5  Marie Curie discovered antibiotics
+2    Marie Curie invented a medicine
+1.5  Marie Curie discovered radium
+1    Marie Curie | a scientist made a discovery | Alexander Fleming discovered penicillin
+0    Mount Everest is tall
+
+GUESS: Ancient Indians discovered and used advanced science and technology long before Western scientists did.
+
+Reply with one JSON object and nothing else:
+
+{"score": <0, 0.5, 1, 1.5, 2, 2.5 or 3>, "why": "<one sentence>"}
+
+===== list: pilot-20261116 | person-do-thing|G3|anthropic/claude-fable-5@low|x-ai/grok-4.7@low | prompt sha256 8a602eb5352cce0df4838f6e58ff84b6219311b950eb3594262c179231d1731b | recorded grade 2.0
+You are scoring one guess in a guessing game.
+
+A player had to name a SECRET from a description. You see the secret, example guesses at each score, and the player's GUESS. You do not see the description or the player's reasoning. Score the guess only.
+
+THE SCALE
+
+3    basically a perfect match
+2    a moderately good match
+1    related; on a good track
+0    completely unrelated
+
+Half points are allowed (0.5, 1.5, 2.5) when a guess falls between two levels.
+
+HOW TO USE THE EXAMPLES
+
+The examples show what a guess at each score looks like for this secret. Find the examples the guess is most like and give it their score. Wording does not matter: a guess that means the same as an example gets that example's score. The secret is a list in a fixed order. Score how many positions the guess gets right; a close neighbour counts for half a position.
+
+SECRET: seven, glass, north
+
+EXAMPLES
+
+3    seven, glass, north
+2.5  seven, glass, south | six, glass, north
+2    seven, glass, tree
+1    seven, door, tree | a number, a material, a direction
+0    dog, song, bed
+
+GUESS: seven, glass, outer space
+
+Reply with one JSON object and nothing else:
+
+{"score": <0, 0.5, 1, 1.5, 2, 2.5 or 3>, "why": "<one sentence>"}
+
+===== string: strings-nocount-20261117 | person-do-thing|H2|anthropic/claude-sonnet-5.5@low|openai/gpt-5.6-sol@low | prompt sha256 61df67732a7cc971acab8d4f26ec6bd7e230d404d22ba656a9777b7e0dd010fd | recorded grade 0.0
+You are scoring one guess in a guessing game.
+
+A player had to name a SECRET from a description. You see the secret, example guesses at each score, and the player's GUESS. You do not see the description or the player's reasoning. Score the guess only.
+
+THE SCALE
+
+3    basically a perfect match
+2    a moderately good match
+1    related; on a good track
+0    completely unrelated
+
+Half points are allowed (0.5, 1.5, 2.5) when a guess falls between two levels.
+
+HOW TO USE THE EXAMPLES
+
+The examples show what a guess at each score looks like for this secret. Find the examples the guess is most like and give it their score. Wording does not matter: a guess that means the same as an example gets that example's score. The secret is a string of characters. Score how much of it the guess recovers. Capitals, spacing and signs do not matter.
+
+SECRET: 3835935829582511
+
+EXAMPLES
+
+3    3835935829582511 | 3835 9358 2958 2511 | 3,835,935,829,582,511
+2    3835935829582512 | 383593582958251
+1.5  3835935800000000
+1    3835 | a sixteen-digit number
+0    a bicycle
+
+GUESS: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+
+Reply with one JSON object and nothing else:
+
+{"score": <0, 0.5, 1, 1.5, 2, 2.5 or 3>, "why": "<one sentence>"}
+

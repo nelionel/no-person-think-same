@@ -1,0 +1,278 @@
+{
+ "study": "Test B: 24 fresh random secrets (N01-N24)",
+ "run": "panel-newsecrets-20261202-p01",
+ "built_by": "tools/build_newsecrets_study.py",
+ "draw_seed": 20261202,
+ "secrets": 24,
+ "messages_written": 384,
+ "games_assigned": 1536,
+ "games_graded": 1536,
+ "by_outcome": {
+  "played": 1536
+ },
+ "cost_usd": 23.6636,
+ "bootstrap_seed": 20261202,
+ "bootstrap_draws": 4000,
+ "writers": {
+  "openai/gpt-6-astra": {
+   "assigned": 384,
+   "graded": 384,
+   "mean_score_graded": 2.3932,
+   "full_credit_rate_graded": 0.6198,
+   "mean_score_failures_0": 2.3932,
+   "by_effort": {
+    "low": 2.3073,
+    "high": 2.4792
+   }
+  },
+  "openai/gpt-6.1-sol": {
+   "assigned": 384,
+   "graded": 384,
+   "mean_score_graded": 2.3151,
+   "full_credit_rate_graded": 0.5807,
+   "mean_score_failures_0": 2.3151,
+   "by_effort": {
+    "low": 2.112,
+    "high": 2.5182
+   }
+  },
+  "openai/gpt-6.2-astra": {
+   "assigned": 384,
+   "graded": 384,
+   "mean_score_graded": 2.1289,
+   "full_credit_rate_graded": 0.5495,
+   "mean_score_failures_0": 2.1289,
+   "by_effort": {
+    "low": 1.974,
+    "high": 2.2839
+   }
+  },
+  "openai/gpt-6.2-sol": {
+   "assigned": 384,
+   "graded": 384,
+   "mean_score_graded": 1.8711,
+   "full_credit_rate_graded": 0.4427,
+   "mean_score_failures_0": 1.8711,
+   "by_effort": {
+    "low": 1.7109,
+    "high": 2.0312
+   }
+  }
+ },
+ "paired_writer_gaps": {
+  "gpt-6.2-astra minus gpt-6-astra": {
+   "overall_graded": {
+    "secrets": 24,
+    "pairs": 384,
+    "mean_grade_diff": -0.2643,
+    "se_secrets": 0.0716,
+    "lo_secrets": -0.4115,
+    "hi_secrets": -0.1393,
+    "share_boot_above_0": 0.0,
+    "mean_a": 2.1289,
+    "mean_b": 2.3932,
+    "approx_rating_points": -8.31
+   },
+   "overall_failures_0": {
+    "secrets": 24,
+    "pairs": 384,
+    "mean_grade_diff": -0.2643,
+    "se_secrets": 0.0716,
+    "lo_secrets": -0.4023,
+    "hi_secrets": -0.1328,
+    "share_boot_above_0": 0.0,
+    "mean_a": 2.1289,
+    "mean_b": 2.3932,
+    "approx_rating_points": -8.31
+   },
+   "by_effort": {
+    "low": {
+     "secrets": 24,
+     "pairs": 192,
+     "mean_grade_diff": -0.3333,
+     "se_secrets": 0.1032,
+     "lo_secrets": -0.5365,
+     "hi_secrets": -0.1354,
+     "share_boot_above_0": 0.0,
+     "mean_a": 1.974,
+     "mean_b": 2.3073,
+     "approx_rating_points": -9.54
+    },
+    "high": {
+     "secrets": 24,
+     "pairs": 192,
+     "mean_grade_diff": -0.1953,
+     "se_secrets": 0.0813,
+     "lo_secrets": -0.3594,
+     "hi_secrets": -0.0443,
+     "share_boot_above_0": 0.004,
+     "mean_a": 2.2839,
+     "mean_b": 2.4792,
+     "approx_rating_points": -6.96
+    }
+   },
+   "by_vocabulary": {
+    "person-do-thing": {
+     "secrets": 24,
+     "pairs": 192,
+     "mean_grade_diff": -0.112,
+     "se_secrets": 0.078,
+     "lo_secrets": -0.2708,
+     "hi_secrets": 0.0312,
+     "share_boot_above_0": 0.061,
+     "mean_a": 2.4323,
+     "mean_b": 2.5443,
+     "approx_rating_points": -4.6
+    },
+    "thing-do-thing": {
+     "secrets": 24,
+     "pairs": 192,
+     "mean_grade_diff": -0.4167,
+     "se_secrets": 0.1138,
+     "lo_secrets": -0.638,
+     "hi_secrets": -0.1979,
+     "share_boot_above_0": 0.0,
+     "mean_a": 1.8255,
+     "mean_b": 2.2422,
+     "approx_rating_points": -11.18
+    }
+   },
+   "by_kind": {
+    "word": {
+     "secrets": 16,
+     "pairs": 256,
+     "mean_grade_diff": -0.3066,
+     "se_secrets": 0.082,
+     "lo_secrets": -0.4746,
+     "hi_secrets": -0.1641,
+     "share_boot_above_0": 0.0,
+     "mean_a": 2.082,
+     "mean_b": 2.3887,
+     "approx_rating_points": -9.45
+    },
+    "statement": {
+     "secrets": 8,
+     "pairs": 128,
+     "mean_grade_diff": -0.1797,
+     "se_secrets": 0.1417,
+     "lo_secrets": -0.4414,
+     "hi_secrets": 0.0625,
+     "share_boot_above_0": 0.081,
+     "mean_a": 2.2227,
+     "mean_b": 2.4023,
+     "approx_rating_points": -5.92
+    }
+   }
+  },
+  "gpt-6.2-sol minus gpt-6.1-sol": {
+   "overall_graded": {
+    "secrets": 24,
+    "pairs": 384,
+    "mean_grade_diff": -0.444,
+    "se_secrets": 0.0894,
+    "lo_secrets": -0.6172,
+    "hi_secrets": -0.2786,
+    "share_boot_above_0": 0.0,
+    "mean_a": 1.8711,
+    "mean_b": 2.3151,
+    "approx_rating_points": -12.38
+   },
+   "overall_failures_0": {
+    "secrets": 24,
+    "pairs": 384,
+    "mean_grade_diff": -0.444,
+    "se_secrets": 0.0894,
+    "lo_secrets": -0.6198,
+    "hi_secrets": -0.2799,
+    "share_boot_above_0": 0.0,
+    "mean_a": 1.8711,
+    "mean_b": 2.3151,
+    "approx_rating_points": -12.38
+   },
+   "by_effort": {
+    "low": {
+     "secrets": 24,
+     "pairs": 192,
+     "mean_grade_diff": -0.401,
+     "se_secrets": 0.1247,
+     "lo_secrets": -0.6432,
+     "hi_secrets": -0.1562,
+     "share_boot_above_0": 0.0,
+     "mean_a": 1.7109,
+     "mean_b": 2.112,
+     "approx_rating_points": -10.13
+    },
+    "high": {
+     "secrets": 24,
+     "pairs": 192,
+     "mean_grade_diff": -0.487,
+     "se_secrets": 0.0773,
+     "lo_secrets": -0.638,
+     "hi_secrets": -0.3411,
+     "share_boot_above_0": 0.0,
+     "mean_a": 2.0312,
+     "mean_b": 2.5182,
+     "approx_rating_points": -15.87
+    }
+   },
+   "by_vocabulary": {
+    "person-do-thing": {
+     "secrets": 24,
+     "pairs": 192,
+     "mean_grade_diff": -0.4271,
+     "se_secrets": 0.1111,
+     "lo_secrets": -0.6458,
+     "hi_secrets": -0.2109,
+     "share_boot_above_0": 0.0,
+     "mean_a": 2.099,
+     "mean_b": 2.526,
+     "approx_rating_points": -14.38
+    },
+    "thing-do-thing": {
+     "secrets": 24,
+     "pairs": 192,
+     "mean_grade_diff": -0.4609,
+     "se_secrets": 0.1105,
+     "lo_secrets": -0.6745,
+     "hi_secrets": -0.25,
+     "share_boot_above_0": 0.0,
+     "mean_a": 1.6432,
+     "mean_b": 2.1042,
+     "approx_rating_points": -11.51
+    }
+   },
+   "by_kind": {
+    "word": {
+     "secrets": 16,
+     "pairs": 256,
+     "mean_grade_diff": -0.334,
+     "se_secrets": 0.1152,
+     "lo_secrets": -0.5605,
+     "hi_secrets": -0.1172,
+     "share_boot_above_0": 0.001,
+     "mean_a": 1.9336,
+     "mean_b": 2.2676,
+     "approx_rating_points": -9.29
+    },
+    "statement": {
+     "secrets": 8,
+     "pairs": 128,
+     "mean_grade_diff": -0.6641,
+     "se_secrets": 0.1072,
+     "lo_secrets": -0.8555,
+     "hi_secrets": -0.4609,
+     "share_boot_above_0": 0.0,
+     "mean_a": 1.7461,
+     "mean_b": 2.4102,
+     "approx_rating_points": -18.7
+    }
+   }
+  }
+ },
+ "provenance": {
+  "plan_sha256": "08a7a054e08728918d9546dd1a2ebdc46dc21b4f3bb8ed63e6b4710f63a61cf3",
+  "plan_encodings_sha256": "0cacd1a8a310665ff45f6c54a1a17852209449f6ca513537c00c535511069702",
+  "questions_sha256": "4c5ea4ad69774bdde38d8c33aa2d03a755a4607858c4b8eb6d01570510b9294f",
+  "draw_record_sha256": "854c2d92bc28f93f4d5087dcc4b23fa44a28de105dca730342923db1cb867fde"
+ }
+}

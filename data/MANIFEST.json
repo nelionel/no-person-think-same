@@ -1,0 +1,266 @@
+{
+ "what": "Every file under data/ with its sha256 and size. Written by tools/build_manifest.py.",
+ "files": {
+  "data/README.md": {
+   "sha256": "cdcfbddeb4ef37b215b8c1f4f9c0fabe63dbb9f3aa721c25c97bf3976f7bd890",
+   "bytes": 54086
+  },
+  "data/analysis/global/README.md": {
+   "sha256": "0e2b759e4b485e2a7292160b54908038c0b99aa6511fdebc048530f1bbd1dae6",
+   "bytes": 21060
+  },
+  "data/analysis/global/calibration.csv": {
+   "sha256": "4e73f9008d12dea66ed0dbffc496439a2d2df588e09e400fb0c7997282e15aea",
+   "bytes": 611
+  },
+  "data/analysis/global/connectivity.json": {
+   "sha256": "1f5c3083ea0a04d4523b6da5f178edfe871870b47484fdb205aae737b55603f1",
+   "bytes": 7278
+  },
+  "data/analysis/global/cv.json": {
+   "sha256": "194c11f748b3d720cbae0d2aa1333ad7e9a4e9d420602829755b772fd87a6884",
+   "bytes": 15628
+  },
+  "data/analysis/global/effort_effects.json": {
+   "sha256": "0e17f476b93371857c2796d2fb693beba309451fc12eeb6fe7ab566ab72a4095",
+   "bytes": 376875
+  },
+  "data/analysis/global/matched_pairs.csv": {
+   "sha256": "d89d4472246f1d4cef83066a6e046d4cb1626a32c0bd1960e8ed4850fd4ce914",
+   "bytes": 2194312
+  },
+  "data/analysis/global/models.csv": {
+   "sha256": "b905a841be764a8d26ca72f76a9e1e4691979eb24984574c0db2cb0fced92572",
+   "bytes": 10580
+  },
+  "data/analysis/global/players.csv": {
+   "sha256": "5adfc746f61ac78b43d93d490c90ca6b57c5cb633ddf71dfb67ffdbdd8d70913",
+   "bytes": 48371
+  },
+  "data/analysis/global/same_developer.json": {
+   "sha256": "2a73157b9e05febb77f236ec0923816aff74aebbcae578fcd18ccd12d6744ce0",
+   "bytes": 4255
+  },
+  "data/analysis/global/sensitivity.json": {
+   "sha256": "4333d6073237f1f80b7cc07f9425867f582bc7486112d705dfc4eb0207f9fec7",
+   "bytes": 81366
+  },
+  "data/analysis/global/unified.csv": {
+   "sha256": "d1e7cd0e8bbf12608c12f84f1fd732ffc0d3de65b00a8e12a715212e6f9d69b8",
+   "bytes": 6117
+  },
+  "data/analysis/global/unified.json": {
+   "sha256": "e2b4666ec92d1c456ba2bced370c54ed4832eb5b4d2a54c31eb23eac0e24613d",
+   "bytes": 2134
+  },
+  "data/analysis/random_sample.json": {
+   "sha256": "85308bab09036b686b51c37d8bf9271e178ae652b12550616d8af60e25db3108",
+   "bytes": 2586
+  },
+  "data/analysis/robust/README.md": {
+   "sha256": "1abe0a28037043d7ec0c2008b18ecb87e1759a100520c296e0af75ebd9ace9f6",
+   "bytes": 17034
+  },
+  "data/analysis/robust/cuts.csv": {
+   "sha256": "9341d43d483d0734575751d4fbe68fdd34ea318204497f6c78971eca6ef0ccf2",
+   "bytes": 29283
+  },
+  "data/analysis/robust/effort_common.csv": {
+   "sha256": "1d72bfaa5b0caac197501129ac7380afd32ac6077336102ee4684db4f61feafc",
+   "bytes": 2044
+  },
+  "data/analysis/robust/effort_contrasts.csv": {
+   "sha256": "2da03a36ad7616a6fd402637c3afc1fbc27fc5773e10ae5062b00478aec1273c",
+   "bytes": 126656
+  },
+  "data/analysis/robust/effort_curves.csv": {
+   "sha256": "8d464a8246c6261b730a5f43e22ac6709eba1db5af4c31a4f4dea12362e70325",
+   "bytes": 147509
+  },
+  "data/analysis/robust/ratings.csv": {
+   "sha256": "ce8c1592f92cc14995ff0eaeebc17253e9c821cb2ddab282ad5498a284a4d660",
+   "bytes": 15321
+  },
+  "data/analysis/robust/summary.json": {
+   "sha256": "85a5eaba89c7043877eabfc7774ef6c483df820bbf8113bc6ddd5dcdc2d89aef",
+   "bytes": 34466
+  },
+  "data/analysis/same_developer.json": {
+   "sha256": "4bcbd654fd1c8bbe1ef7ef97e8d65d78184145e4fbcfa8f76aa0a4a32d328b39",
+   "bytes": 10537
+  },
+  "data/benchmark/EXPORT.json": {
+   "sha256": "7199543bdb2bb1d1c217c69d22d0ab3857d69d27350d84372d15f376c1c1e99f",
+   "bytes": 18614
+  },
+  "data/benchmark/encodings.jsonl.gz": {
+   "sha256": "97c64aa4245a2f23e418ad216323929f0cbe80a6e2cb7ac514f3622cb7f2ffb3",
+   "bytes": 3552863
+  },
+  "data/benchmark/games.csv": {
+   "sha256": "fbb1c278a85f19bc8b671d20fde962994d0a126a0d4c0ace665a995f78135a02",
+   "bytes": 6709278
+  },
+  "data/benchmark/models.json": {
+   "sha256": "9681fd5e28f132df245846bd345bbbc82f85fb0c919414d641c34e4ef0029129",
+   "bytes": 3247
+  },
+  "data/benchmark/notes.json": {
+   "sha256": "c91580823b8d8c33c843c8208362dae3b91e640e5f35c75232bb5fee224605c1",
+   "bytes": 4791
+  },
+  "data/benchmark/prompt_templates.json": {
+   "sha256": "e4cf347eda72e9a08d02da95cfc193ada2f8eaf7a483a56c9bdaae38459becf2",
+   "bytes": 671599
+  },
+  "data/benchmark/questions.json": {
+   "sha256": "ea445064609e20d926ef18be43a91c3bbd4a24078f5f9c0255f4ed30d7507d08",
+   "bytes": 5852
+  },
+  "data/benchmark/rating_sets.json": {
+   "sha256": "ff69e22132b7fe17db3716c1445d28b1508a738f6387a46f152de95dc9f0056a",
+   "bytes": 1899
+  },
+  "data/benchmark/readings.jsonl.gz": {
+   "sha256": "aba0aed4139c9c706218c4f57c90d42863a1a4923392921da1037558939263f3",
+   "bytes": 11795399
+  },
+  "data/benchmark/reasoning.jsonl.gz": {
+   "sha256": "616ffa3be310a35ed79e67c7448323bf2e58ea1868bbea4a259048afbc4553bc",
+   "bytes": 49805755
+  },
+  "data/benchmark/sources.json": {
+   "sha256": "39c538c8d609b722fbbd6240f84e7825eafc2573f1e1d70d5bc6a832e0fb2162",
+   "bytes": 14323
+  },
+  "data/benchmark/vocabularies.json": {
+   "sha256": "edab444406a7720d6a331e361c3176615cc4b976ee8211ca901e8ba40186ea7b",
+   "bytes": 3790
+  },
+  "data/studies/balanced-20261202/README.md": {
+   "sha256": "3c7dfd9f07adcb9b9fd1f740f6bf07b7446210bae1539fb424744ff1ac2cd54b",
+   "bytes": 7486
+  },
+  "data/studies/balanced-20261202/encodings.jsonl.gz": {
+   "sha256": "ce3ac6206b3c13adf6f2d79b90036cf6a03802090e02daa7dade7333bbdb02e0",
+   "bytes": 1540765
+  },
+  "data/studies/balanced-20261202/length-20261201/README.md": {
+   "sha256": "7d46a38b4275726e01d0314eadacacae4fbd00f7f3db62bfe63e5b3cdc5fb9a7",
+   "bytes": 2994
+  },
+  "data/studies/balanced-20261202/length-20261201/encodings.jsonl.gz": {
+   "sha256": "1e7c7d48cbf00b362a62ad57f5667cdfea9fa91994a545bbd99d301f69b3da85",
+   "bytes": 220982
+  },
+  "data/studies/balanced-20261202/length-20261201/readings.jsonl.gz": {
+   "sha256": "73aeadbb578eac4506c7caafeea8618d42b04b5f9778767ab0e4aa72b503465f",
+   "bytes": 1160978
+  },
+  "data/studies/balanced-20261202/length-20261201/runs.json": {
+   "sha256": "13308d5fa694ca13622c909e323dd34dd13e2d0e9d850b16b74b9b803b213355",
+   "bytes": 24451
+  },
+  "data/studies/balanced-20261202/readings.jsonl.gz": {
+   "sha256": "39afd31a21b0128d7b8128add4e2fe7e380f87c9a34dccb354e80378e24b1c94",
+   "bytes": 22313588
+  },
+  "data/studies/balanced-20261202/runs.json": {
+   "sha256": "9b39c187a1413a15e0638cc3f6d9335741884ea6f07a15ab73032a2d211713b9",
+   "bytes": 149687
+  },
+  "data/studies/erasure/SOURCE.md": {
+   "sha256": "b3f22391165a8331e9971e5f5fcb80464fcbb02adfba5db902c443b3bd91abd0",
+   "bytes": 1873
+  },
+  "data/studies/erasure/reads.jsonl": {
+   "sha256": "e693a3564a589a6f48ac8b76272c6da99a015171fa2c2fe9e2d0205072f4f03f",
+   "bytes": 6479793
+  },
+  "data/studies/judge-regrade/SOURCE.md": {
+   "sha256": "49fa0ffee3106bbb341d05cdf41d1a19c9b314bd2d7e120b6bd86371657bbfdd",
+   "bytes": 1838
+  },
+  "data/studies/judge-regrade/regrades.jsonl": {
+   "sha256": "b6092688f5bc1bf2b96dbd1fa77bfdf2cb87507ff94a1455ed6b1846c6fac199",
+   "bytes": 483422
+  },
+  "data/studies/multimedia-exploratory/README.md": {
+   "sha256": "d86d0984b96b802b4d73a6892156dbb6c5da729593d3cfc1baae407ce12dc86e",
+   "bytes": 2009
+  },
+  "data/studies/multimedia-exploratory/codex_sessions.csv": {
+   "sha256": "3d47682b11e4c0db74513c933af0f479c113b2dfbc93f3886bfbdbb2585642ee",
+   "bytes": 24185
+  },
+  "data/studies/multimedia-exploratory/codex_transcripts.jsonl.gz": {
+   "sha256": "76b60a4af5a7e5dbfa10d1ae1d5d25f90af95a9a625dac7a197cf388ba8160d6",
+   "bytes": 37143
+  },
+  "data/studies/new-secrets-20261202/README.md": {
+   "sha256": "5c373b926f853c2abce86d4cbbdc743bec6460903fb7e6c83a11053da8177d6c",
+   "bytes": 1747
+  },
+  "data/studies/new-secrets-20261202/encodings.jsonl.gz": {
+   "sha256": "1bc0b2a1fbd3ddac6a2b16afc0885e4da5c159b420c561569b5e464ac603fa54",
+   "bytes": 160892
+  },
+  "data/studies/new-secrets-20261202/questions.json": {
+   "sha256": "444eb4f71b6ddd93c265f149c13efe1e5de4669062dee539b2301edaf9bcb85d",
+   "bytes": 12161
+  },
+  "data/studies/new-secrets-20261202/readings.jsonl.gz": {
+   "sha256": "b657f8dcca0d87b145639bda668ab25b95ecf9f4513133637077ad234d6c53ca",
+   "bytes": 793654
+  },
+  "data/studies/new-secrets-20261202/summary.json": {
+   "sha256": "00bf44c15f654a637569e174adfdefa8ba30efc9863a51ecf676bd693f0622ff",
+   "bytes": 6640
+  },
+  "data/studies/no-reasoning/SOURCE.md": {
+   "sha256": "7357d55a4af750700a7bad9b105ed82221363f79f70e2f183b3d59e9c56ef169",
+   "bytes": 1223
+  },
+  "data/studies/no-reasoning/kimi.jsonl": {
+   "sha256": "8ef4ec32c76159d751142332822f72d243f8a77c0faf530cc41284e66744e419",
+   "bytes": 57310
+  },
+  "data/studies/other-masking/SOURCE.md": {
+   "sha256": "48227ee4bb0b18c0e45eda213cf24293e56c41238b130d6661f429d68666d931",
+   "bytes": 1537
+  },
+  "data/studies/other-masking/readings.jsonl": {
+   "sha256": "6f1e558b617f4eee126bf45d4d0635255acb0993120859703d3e3996cf742e63",
+   "bytes": 928850
+  },
+  "data/studies/reasoning/SOURCE.md": {
+   "sha256": "9fdd546637e7744477d57512cf69673383e4c56de3773af72e5e8aa89bfdb9ae",
+   "bytes": 2131
+  },
+  "data/studies/reasoning/pattern_counts.csv": {
+   "sha256": "5e3a43ce7587250ab8fc5228e243e8dc465716eff569f9dd181306f3bdf067e6",
+   "bytes": 5847
+  },
+  "data/studies/reasoning/summaries.jsonl": {
+   "sha256": "e7184087329b6160ad35f131a69be5e7339d4db2ff2c2d66d4cda569b2bc453d",
+   "bytes": 208500
+  },
+  "data/studies/reasoning/trace_types.csv": {
+   "sha256": "ad6134339317696585804de31aca2992dc905bfa2e507650780e4ad5f75c88e6",
+   "bytes": 5450
+  },
+  "data/studies/targets.json": {
+   "sha256": "f9f30e071c3e55edfeb8c5b455eb80c5d2c908c9ad9ab2bb52adee4859c6a0cd",
+   "bytes": 2011
+  },
+  "data/studies/vocabulary-and-length/SOURCE.md": {
+   "sha256": "d8103343024c09cdfeecb4d6e5e3b78fbb0c68249a4d3f02ad58dfb8ae37ab62",
+   "bytes": 1936
+  },
+  "data/studies/vocabulary-and-length/readings.jsonl": {
+   "sha256": "25b0165f36bf1d926cf40098c39d6822f232fdb389daf82f1a3bfeac90ac59e1",
+   "bytes": 5028533
+  }
+ },
+ "total_bytes": 115465135
+}
