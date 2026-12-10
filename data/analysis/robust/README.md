@@ -6,6 +6,7 @@ claims report. The November fit stays in `data/analysis/global/` (`unified.csv`)
 
 ## What the rating is
 
+The rating is PELO, the mean of a model's writer and reader values (Encoder ELO and Decoder ELO).
 One scale, two headlines per model: **(1) top setting** (each model at the highest effort where it has graded
 readings in both roles, shown first) and **(2) low-and-high mean** (equal weight on low and high effort, the 45
 secrets, and both word lists, averaged across writer and reader). 100 is the low-and-high mean of the 29 models
@@ -128,7 +129,7 @@ Fitted on 62,012 graded readings: 24,160 of November and 37,852 of
 | `model` | the OpenRouter model id |
 | `developer` | its developer |
 | `in_the_release` | 1 for the 29 models of the November release (they set the origin), 0 for Gemini 4 Neon |
-| `rating` | the rating: mean of the writer and reader values on the reference population (low and high effort, the 45 secrets, both word lists, equal weights); 100 is the mean of the 29 released models, 40 points are tenfold odds of the expected grade |
+| `rating` | PELO, the rating: mean of the writer and reader values on the reference population (low and high effort, the 45 secrets, both word lists, equal weights); 100 is the mean of the 29 released models, 40 points are tenfold odds of the expected grade |
 | `tie_group` | the ranks this model shares: neighbours are tied when their rating difference is smaller than the SD of that difference over the secrets refits, and ties chain ("2-4": tied with ranks 2 to 4; a single number: not tied) |
 | `gap_to_next` | rating minus the next model's |
 | `gap_to_next_sd_secrets` | SD of that gap over the secrets refits |

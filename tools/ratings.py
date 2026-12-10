@@ -9,7 +9,9 @@ An independent re-implementation of the first draft's rating model:
 E_i: writer (encoder) rating of model i. D_j: reader (decoder) rating of model j. q_k: target
 difficulty. v_l: vocabulary handicap (0 for the 33-word list). Gaussian penalties: scale 30 on the
 model effects and on the centred target difficulties, scale 100 on the vocabulary handicaps.
-The combined rating ("PST-Elo") is sqrt(E_i * D_i).
+The first draft's combined rating ("PST-Elo") was sqrt(E_i * D_i). This tool still reports it, as `combined`,
+only so that tools/global_ratings.py can show that it reproduces the first draft. It is not PELO, the release's
+combined rating, which is the mean (E_i + D_i) / 2 (audit finding A12-F12).
 
 `b` is NOT in the original model. It is added here to ask one question the first draft did not:
 do two models from the same developer understand each other better than models from different
@@ -163,7 +165,7 @@ def main() -> int:
         top = sorted(((v["combined"], k) for k, v in r["ratings"].items() if v["combined"] is not None), reverse=True)
         for c, name in top[:8]:
             v = r["ratings"][name]
-            print(f"  {name:38s} writer {v['writer']:6.1f} reader {v['reader']:6.1f} combined {c:6.1f}")
+            print(f"  {name:38s} writer {v['writer']:6.1f} reader {v['reader']:6.1f} sqrt(E*D) of the first draft {c:6.1f}")
         print("  vocabulary handicap:", r["vocabulary_handicap"])
         if args.same_developer:
             print(f"  same-developer term: {r['same_developer_points']:+.2f} points on "

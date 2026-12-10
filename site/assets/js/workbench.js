@@ -539,7 +539,7 @@ export async function renderGames(root, { core, store, route }) {
             <button type="button" data-mr="reader" aria-pressed="${!writer}">As reader</button>
           </div>
         </div>
-        <p>Rating <b>${fmt(cur.top?.both?.[0])}</b> at its top setting, ${esc(cur.top_setting)} effort. <a href="#ratings-${slug(cur.id)}">Its rating card &rarr;</a></p>
+        <p>PELO <b>${fmt(cur.top?.both?.[0])}</b> at its top setting, ${esc(cur.top_setting)} effort. <a href="#ratings-${slug(cur.id)}">Its rating card &rarr;</a></p>
         <div class="mrec" id="m-rec">
           <h4>${writer ? "What it wrote" : "What it guessed"}, secret by secret</h4>
           <div class="seg mrec-fams" role="group" aria-label="Kind of secret">${famOrder.map((f, i) => `<button type="button" data-fam="${i}" aria-pressed="${f === S.fam}">${esc(/^Test B/.test(f) ? "Test B" : f)}</button>`).join("")}</div>

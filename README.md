@@ -11,7 +11,8 @@ secret.
 
 A picked example, from the start of the video on the website: of the 25-word Gen-Z messages for statements, models from another developer read 1 of 4 in full.
 
-**Play it:** the website in [`site/`](site/) lets you guess a secret, write for a model, or watch two models.
+**Play it:** the website, https://universal-semantic-tunneling.github.io (source in [`site/`](site/)), lets you guess
+a secret, write for a model, or watch two models.
 **Check it:** `python3 -B tools/check_all.py` recomputes every number below from the data.
 
 ## What the data show
@@ -32,10 +33,12 @@ instrument exists: the site serves a fixed sample of messages first and saves a 
 [`evals/humans`](evals/humans/) scores them against the models on the same messages. Nothing has been run, and
 a web page cannot enforce test conditions.
 
-## The rating
+## The rating: PELO
 
-One rating per model from every valid game of November and of 2 December (62,012 graded readings, 30
-models), in [`data/analysis/robust/ratings.csv`](data/analysis/robust/ratings.csv) with its intervals and tie groups.
+PELO is one number per model, the mean of its Encoder ELO (its rating as writer) and its Decoder ELO (as reader),
+from every valid game of November and of 2 December (62,012 graded readings, 30 models): the column
+`rating` of [`data/analysis/robust/ratings.csv`](data/analysis/robust/ratings.csv), beside `writer`, `reader`, the intervals
+and the tie groups.
 Models that the data do not separate share a tie group. On one common scale (100 = mean of the 29 released models
 averaged over low and high effort):
 
@@ -46,7 +49,7 @@ averaged over low and high effort):
   and in 97 of 100 refits (15 groups); with intervals that are
   somewhat narrow and leave partners out, its first place is not established.
 
-What the rating cannot show:
+What PELO cannot show:
 
 - **The intervals are approximate and somewhat narrow.** In a small simulation their spread was 0.88
   of the true error.

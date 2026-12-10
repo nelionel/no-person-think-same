@@ -62,6 +62,10 @@ def run_check(folder: Path) -> str:
     return "\n\n".join(out)
 
 
+PST_NOTE = ("PST-Elo, in these findings, is the first draft's combined rating, sqrt(writer × reader); since A12-F12 "
+            "the combined rating is PELO, the mean (writer + reader) / 2.")
+
+
 def issues_for(eid: str) -> str:
     """The audit findings that bear on this evaluation, most severe first, with what was done about each."""
     rel = RELEVANT.get(eid, {"claims": set(), "audits": set()})
@@ -172,7 +176,8 @@ def build(eid: str) -> str:
              "## The evaluation", "", (folder / "README.md").read_text(encoding="utf-8").strip(), "",
              "## Output of the check script", "", "```text", run_check(folder), "```", "",
              "## Data rows", "", data_section(eid), "",
-             "## Known issues that bear on this evaluation", "", issues_for(eid), ""]
+             "## Known issues that bear on this evaluation", "",
+             *([PST_NOTE, ""] if "PST-Elo" in issues_for(eid) else []), issues_for(eid), ""]
     return "\n".join(parts)
 
 

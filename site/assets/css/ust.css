@@ -864,7 +864,7 @@ details.msg-row > summary > .rd-who, details.msg-row > summary > .facts, details
 /* On these pages a menu and a model's setting take the weight of text. A word to click (a tab, a switch) rests at
    600 by its shared rule, as on every other page. */
 .d-view .field select, .d-view .bench-list .pick select, .d-view .effort { font-weight: 400; }
-/* One recorded reading on a study page (studies_audit.js readingSceneHtml). Its parts are the kit's and the reading
+/* One recorded reading on a study page (findings.js readingSceneHtml). Its parts are the kit's and the reading
    scene's (.rd-scene, .turn, .speaker, .box.file.rd-file, .rd-stamp, .rd-mail) and Play's .secret-tag; these rules
    only place them: message.txt above guess.txt, and secret.txt beside what the judge decided. */
 .d-files { display: grid; gap: 18px; min-width: 0; justify-items: start; }
@@ -880,7 +880,7 @@ details.msg-row > summary > .rd-who, details.msg-row > summary > .facts, details
 /* a picker that holds a secret or an audit's name writes its chosen entry whole, on a second line if it must: nothing is cut with "…" */
 .d-pickers .sel-now, .d-view .bench-list .pick .sel-now { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; text-align: left; }
 .d-levels { display: flex; flex-wrap: wrap; gap: 4px 17px; }
-/* The 95% interval of a share, drawn over its bar (studies_audit.js: the kinds of secret, the refusals, the effects;
+/* The 95% interval of a share, drawn over its bar (findings.js: the kinds of secret, the refusals, the effects;
    ratings.js: the calls cut short): a thin ink line with a mark at each limit. .c1 lies on the upper of two bars,
    .c2 on the lower. */
 .bar-row .track i.d-ci { top: 50%; bottom: auto; height: 2px; margin-top: -1px; background: var(--ink); }

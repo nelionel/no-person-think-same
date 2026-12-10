@@ -129,13 +129,11 @@ export function createStore({ dataPath = "data", inspectPath = "inspect/data" } 
     getCore: () => fetchJson(`${dataPath}/core.json`),
     getExternal: () => fetchJson(`${dataPath}/external_correlates.json`).catch(() => null),
     getStormSvgs: () => fetchJson(`${dataPath}/storm_svgs.json.gz`).catch(() => null),
-    getLimitNumbers: () => fetchJson(`${dataPath}/limit_numbers.json`).catch(() => ({})),
     getRecorded: (vocab) => fetchJson(`${dataPath}/recorded/${vocab}.json`),
     getIndex: () => fetchJson(`${inspectPath}/index.json.gz`, { checkBuild: true }),
     getGame: (qid) => fetchJson(`${inspectPath}/games/${qid}.json.gz`, { checkBuild: true }),
     getTrace: (qid, part) => fetchJson(`${inspectPath}/traces/${qid}.${part}.json.gz`, { checkBuild: true }),
     getStudy: (name) => fetchJson(`${inspectPath}/studies/${name}.json.gz`, { checkBuild: true }),
-    getAudit: () => fetchJson(`${inspectPath}/audit.json.gz`, { checkBuild: true }),
   };
 }
 

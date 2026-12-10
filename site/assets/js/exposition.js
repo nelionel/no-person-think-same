@@ -1,13 +1,13 @@
 /* Start page: the whole story from top to bottom, in the order of the section rail.
  *   The title, the launch video and the game in one picture, then one round to play (#play), what was found,
- *   how narrow the channel can get, ratings, limits, the games, the method.
+ *   how narrow the channel can get, ratings, the games, the method.
  * Each section opens with one caption line between two rules, shows one statement and its plot, and ends with
  * links to the full page. Detail a first reading does not need sits in a drawer.
  */
 import { esc, fmt, intFmt, mailIcon, renderMath, renderCleanText, sceneHtml, playScene, bindScenes, fileBoxHtml, avatarFor, stampHtml, wilson, INTERVAL } from "./data.js";
 import { slug, pagerHtml } from "./router.js";
 import { mountPlay } from "./play.js";
-import { vocabLengthPlotHtml } from "./studies_audit.js";
+import { vocabLengthPlotHtml } from "./findings.js";
 import { remarkableHtml, bindRemarkable } from "./remarkable.js";
 
 /* The launch video, as files of the site itself (site/media). The 4K copy (HEVC) first, with its full codec
@@ -28,19 +28,6 @@ const KIT_SCENES = [
   { file: "q_curie.html", name: "Marie Curie", sub: "Gen-Z slang, 33 entries" },
   { file: "q_humans.html", name: "Five Words", sub: "Only apple, brain, can, fuck, plus" },
   { file: "rules.html", name: "The rules", sub: "How one round of Person-Do-Thing works" },
-];
-
-const LIMITATIONS = [
-  ["Arbitrary, one-shot secrets (plus a 24-secret random check)",
-   "The 45 benchmark secrets were written in a proposal rather than sampled at random. To test whether secret choice drove the GPT-6.2 regressions, Test B drew 24 fresh random secrets (1,536 graded readings): both Astra and Sol writer gaps held."],
-  ["Prompt templates strongly influence performance",
-   "Small wording changes shift performance substantially — naming excluded common words cut off-list struck words from 25% to 14% on matched pairs. Every exact sent prompt is inspectable with color-coded template-vs-insertion diffs in Games."],
-  ["No human baseline has been measured yet",
-   "No person was tested as a reader or grader under benchmark conditions. Published human-vs-model studies on related restricted-channel games point both ways. Play a couple rounds above to test yourself."],
-  ["Anthropic content-filter refusals & single judge",
-   "Provider content filters stopped almost exclusively Anthropic models (treated as missing or scored zero in sensitivity checks). Claude Opus 5.5 graded non-exact answers; two blind re-grades matched 80%–83% of 400 grades exactly."],
-  ["Exact strings travel as codes, not meaning",
-   "Literal recoveries of the 16-digit string used forbidden digit codes; exact strings are kept out of every claim about semantic transfer. Readers also receive the answer-type hint (word, statement, list count, or string)."],
 ];
 
 /* A section's caption. The rule above it ends the section before, the rule under it opens this one.
@@ -205,7 +192,6 @@ export function renderStart(root, { core, store, route, avatar, openKeyDialog })
       </div>`;
   }
   const nModels = intFmt(f.models || models.length);
-  const nAudits = f.audit_counts && f.audit_counts.audits;
 
   const sections = [
     /* The title and the video */
@@ -259,20 +245,20 @@ export function renderStart(root, { core, store, route, avatar, openKeyDialog })
       <div id="play-mount"></div>
     </section>`,
 
-    /* 2. What was found */
+    /* 2. Findings: what gets through */
     `<section class="step" id="found">
       ${stepCap("What gets through")}
       ${remarkableHtml(plots.remarkable)}
       ${eraseHtml()}
     </section>`,
 
-    /* 3. How narrow the channel can get */
+    /* 2. Findings: how narrow the channel can get */
     `<section class="step" id="narrow">
       ${stepCap("How narrow the channel can get")}
       ${vocabLengthPlotHtml(plots.vocab_length, { maxW: 1080 })}
     </section>`,
 
-    /* 4. Ratings */
+    /* 3. Ratings */
     `<section class="step" id="who">
       ${stepCap("Who plays best")}
       <div class="card">
@@ -284,13 +270,13 @@ export function renderStart(root, { core, store, route, avatar, openKeyDialog })
           </div>
         </div>
         <div class="leaders" id="start-leaders">${leaderRowsHtml()}</div>
-        <p class="cap">One rating per model, on one scale. 100 is the average of the ${intFmt(f.released_models)} released models at low and high effort, and 40 points multiply the odds by ten. Ties are shown as shared places.${anyFlagged ? " ‡ marks a model whose top setting had some calls cut short. Its card lists them." : ""}</p>
+        <p class="cap">One PELO per model, on one scale: the mean of its Encoder ELO (as writer) and Decoder ELO (as reader). 100 is the average of the ${intFmt(f.released_models)} released models at low and high effort, and 40 points multiply the odds by ten. Ties are shown as shared places.${anyFlagged ? " ‡ marks a model whose top setting had some calls cut short. Its card lists them." : ""}</p>
         <details class="more">
-          <summary>How the rating is computed</summary>
+          <summary>How PELO is computed</summary>
           <div class="body">
             <p>For reading ${mv("r")} of a message written by model ${mv("i")} at effort ${mv("a")} on secret ${mv("k")} in word list ${mv("l")}, read by model ${mv("j")} at effort ${mv("b")}, let expected normalized grade be ${renderMath(String.raw`y = \text{grade} / 3`, false, "y = grade / 3")}:</p>
             <div class="math-eq">${eqElo}</div>
-            <p>Each message carries a shared random effect so re-read clues do not inflate precision. A specific clue's <b>decoding difficulty ELO</b> is ${eqDecode} — the reader ELO needed for 50% expected grade. <a href="#method">Full method and effort analysis &rarr;</a></p>
+            <p>Each message carries a shared random effect so re-read clues do not inflate precision. A specific clue's <b>decoding difficulty ELO</b> is ${eqDecode} — the Decoder ELO needed for 50% expected grade. <a href="#method">Full method and effort analysis &rarr;</a></p>
           </div>
         </details>
       </div>
@@ -300,18 +286,7 @@ export function renderStart(root, { core, store, route, avatar, openKeyDialog })
       </div>
     </section>`,
 
-    /* 5. Limits */
-    `<section class="step" id="limitations-block">
-      ${stepCap("What this benchmark cannot show")}
-      <div class="stack">
-        ${LIMITATIONS.map(([title, body]) => `<details class="more"><summary>${esc(title)}</summary><div class="body"><p>${esc(body)}</p></div></details>`).join("")}
-      </div>
-      <div class="step-more">
-        <a class="textlink" href="#limitations">${nAudits ? `All ${intFmt(nAudits)} audits and the known issues` : "All audits and the known issues"} &rarr;</a>
-      </div>
-    </section>`,
-
-    /* 6. Games */
+    /* 4. Games */
     `<section class="step" id="deeper">
       ${stepCap("Every message, guess and grade")}
       <p class="lede">Every game can be opened with its exact prompts, the reasoning and the rubric.</p>
@@ -330,7 +305,7 @@ export function renderStart(root, { core, store, route, avatar, openKeyDialog })
       </div>
     </section>`,
 
-    /* 7. Method */
+    /* 5. Method */
     `<section class="step" id="how">
       ${stepCap("How it is measured")}
       <p class="lede">How a grade becomes a rating, and what effort does.</p>

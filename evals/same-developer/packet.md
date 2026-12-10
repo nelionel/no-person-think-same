@@ -130,7 +130,7 @@ with code 1. With the true data and a copy of `same_developer.json` whose estima
 | File | What |
 |---|---|
 | `data/analysis/global/same_developer.json` | the term in the global model: intervals, permutation test, splits, refusal counts |
-| `data/analysis/same_developer.json` | the first draft's model fitted on each grid alone, with the term |
+| `data/analysis/same_developer.json` | the first draft's model fitted on each grid alone, with the term; its `combined` is the first draft's sqrt(E × D), not PELO |
 | `tools/global_ratings.py`, `tools/ratings.py` | the code that wrote them |
 | `evals/same-developer/expected.json` | the values the check compares against |
 
@@ -191,6 +191,8 @@ Eight same-developer assignments from the low-effort grid. Drawn with seed 20261
 
 
 ## Known issues that bear on this evaluation
+
+PST-Elo, in these findings, is the first draft's combined rating, sqrt(writer × reader); since A12-F12 the combined rating is PELO, the mean (writer + reader) / 2.
 
 - **A11-F01** (major; stated) Ratings at a requested effort are not capability rankings: at 'low' the GPT-6.2 models did not reason. At requested low effort, 87/90 GPT-6.2 Astra and 88/90 GPT-6.2 Sol writer calls report zero reasoning tokens (GPT-6 Astra 6/90, GPT-6.1 Sol 4/90), on every host including OpenAI's own. What was done: No rating here is compared with an outside index. evals/effort and evals/ratings say a requested effort is a request, not a measured amount of reasoning.
 - **A11-F02** (major; fixed) The high-effort grid is uneven: twelve models wrote only 24-60 of its 90 problems. The dearest writers were never completed in the high grid, while late-joining models wrote all 90 problems. Refitting on the 60 problems GPT-6 Astra wrote halves its combined gap to GPT-6.2 Astra (6.3 to 3.1 points) and removes the reader gap (+3.5 to -1.0). The rating model assumes no model-by-problem interaction, so unequal coverage can move ratings by a few points. What was done: One global model replaces the per-grid fits, with a sensitivity check on the problems every high-grid writer wrote; evals/cross-developer reports the incomplete grid.

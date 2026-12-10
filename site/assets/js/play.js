@@ -127,7 +127,7 @@ const countWords = typeof shared.wordCount === "function" ? shared.wordCount : (
 const answeredOf = (clue) => ((clue && clue.readings) || []).filter((r) => r.state === "answered" || r.guess != null);
 const isFull = (r) => r && r.grade != null && Number(r.grade) === 3;
 
-/* A model's rating: the top-setting rating on the one scale (core.json ratings.models[*].top.both). */
+/* A model's PELO: the top-setting rating on the one scale (core.json ratings.models[*].top.both). */
 function ratingOf(modelId, core) {
   const models = (core && core.ratings && core.ratings.models) || [];
   const s = String(modelId || "");
@@ -776,7 +776,7 @@ export function mountPlay(root, { core, store, sharePayload = null, openKeyDialo
       react: "cheer",
     })).join("");
     const countHtml = !clue || !state.revealed || clue.isFriend ? "" : `<h4 class="play-count">${best.all
-      ? `${best.all} of the ${recorded.length} recorded readings of this message earned full credit${best.all > best.shown.length ? `. Here are the ${best.shown.length} by the models with the highest rating.` : ""}`
+      ? `${best.all} of the ${recorded.length} recorded readings of this message earned full credit${best.all > best.shown.length ? `. Here are the ${best.shown.length} by the models with the highest PELO.` : ""}`
       : "No recorded reading of this message earned full credit"}</h4>`;
 
     /* The recorded hint of a secret's kind was written for a reader that answers, and after a colon it says how to

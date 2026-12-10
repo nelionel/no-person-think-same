@@ -1,10 +1,11 @@
 /* Hash & deep-link router for Universal Semantic Tunneling.
- * Preserves every existing _drafts/explorer/ hash route, adds clean X-thread aliases
- * (#play, #erasure, #kimi, #visual, #limitations, #difficulty), Play->Inspect (?msg=<row_id>),
- * and friend-shared encoded clues (#m=<base64>).
+ * Short aliases (#play, #erasure, #kimi, #visual, #difficulty), Play->Inspect (?msg=<row_id>),
+ * and friend-shared encoded clues (#m=<base64>). Links made for older versions of the site still open:
+ * #studies and #studies-<part> open the same part of Findings; #limitations and #audit-..., whose
+ * section was removed on 10 December 2026, open Start.
  */
 
-export const VIEWS = ["start", "ratings", "games", "findings", "studies", "method", "audit"];
+export const VIEWS = ["start", "findings", "ratings", "games", "method"];
 
 export function slug(id) {
   return String(id || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -27,10 +28,9 @@ export function parseRoute(rawHash) {
   // Short X-thread & convenience aliases
   if (pathPart === "start") return { view: "start" };
   if (pathPart === "play") return { view: "start", anchor: "play" };
-  if (pathPart === "erasure") return { view: "studies", study: "encoding-robustness" };
-  if (pathPart === "kimi") return { view: "studies", study: "cot-free" };
-  if (pathPart === "visual") return { view: "studies", study: "svg-reconstructions" };
-  if (pathPart === "limitations") return { view: "audit", audit: "00" };
+  if (pathPart === "erasure") return { view: "findings", part: "encoding-robustness" };
+  if (pathPart === "kimi") return { view: "findings", part: "cot-free" };
+  if (pathPart === "visual") return { view: "findings", part: "svg-reconstructions" };
   if (pathPart === "difficulty") return { view: "games", sub: "difficulty" };
 
   // Ratings & Correlates map
@@ -53,18 +53,11 @@ export function parseRoute(rawHash) {
     return { view: "games", sub: "lists" };
   }
 
-  // Findings, Studies, Method, Audit
-  if (pathPart === "findings") return { view: "findings" };
-  if (pathPart === "studies") return { view: "studies" };
-  if (pathPart.startsWith("studies-")) return { view: "studies", study: pathPart.slice(8) };
+  // Findings and its parts (#studies... is the old name of the parts), Method
+  if (pathPart === "findings" || pathPart === "studies") return { view: "findings" };
+  if (pathPart.startsWith("findings-")) return { view: "findings", part: pathPart.slice(9) };
+  if (pathPart.startsWith("studies-")) return { view: "findings", part: pathPart.slice(8) };
   if (pathPart === "method") return { view: "method" };
-  if (pathPart === "audit") return { view: "audit" };
-  if (pathPart.startsWith("audit-")) {
-    const rest = pathPart.slice(6);
-    const fm = /^(\d{2})-(A\d+-[FC]\d+)$/i.exec(rest);
-    if (fm) return { view: "audit", audit: fm[1], finding: fm[2].toUpperCase() };
-    return { view: "audit", audit: rest };
-  }
 
   return { view: "start" };
 }
@@ -74,23 +67,27 @@ export function gameDeepLink(qid, rowId) {
   return rowId ? `${base}?msg=${encodeURIComponent(rowId)}` : base;
 }
 
-/* The sections in reading order. The top bar lists them in this order and every page ends with a
+/* The sections in reading order. The rail lists them in this order and every page ends with a
  * link to the one before and the one after, so the site reads as one story from Start to Method. */
 export const STORY = [
   { view: "start", href: "#start", label: "Start", title: "The game, and one round to play" },
-  { view: "findings", href: "#findings", label: "Findings", title: "What gets through" },
-  { view: "studies", href: "#studies", label: "Studies", title: "How narrow the channel can get" },
+  { view: "findings", href: "#findings", label: "Findings", title: "What gets through, and how narrow the channel can get" },
   { view: "ratings", href: "#ratings", label: "Ratings", title: "Who plays best" },
-  { view: "audit", href: "#limitations", label: "Limits", title: "What this cannot show" },
   { view: "games", href: "#games", label: "Games", title: "Every message, guess and grade" },
   { view: "method", href: "#method", label: "Method", title: "How it is measured" },
 ];
 
-export function pagerHtml(view) {
+/* parts: a section that has parts of its own ({ steps: [{ href, label, title }], at }) steps through them
+ * before it leaves for the section before or after it. */
+export function pagerHtml(view, parts = null) {
   const i = STORY.findIndex((s) => s.view === view);
   if (i < 0) return "";
-  const prev = i > 0 ? STORY[i - 1] : null;
-  const next = i < STORY.length - 1 ? STORY[i + 1] : { href: "#start", label: "Start", title: "Back to the start" };
+  let prev = i > 0 ? STORY[i - 1] : null;
+  let next = i < STORY.length - 1 ? STORY[i + 1] : { href: "#start", label: "Start", title: "Back to the start" };
+  if (parts && Array.isArray(parts.steps) && parts.at >= 0) {
+    if (parts.at > 0) prev = parts.steps[parts.at - 1];
+    if (parts.at < parts.steps.length - 1) next = parts.steps[parts.at + 1];
+  }
   const cell = (s, cls, word) => `<a class="${cls}" href="${s.href}"><span>${word}: ${s.label}</span><b>${s.title}</b></a>`;
   return `<nav class="pager" aria-label="Continue reading">
     ${prev ? cell(prev, "pager-prev", "Back") : ""}

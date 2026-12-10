@@ -1,6 +1,6 @@
 # The website
 
-One page with seven sections (Start, Findings, Studies, Ratings, Limits, Games, Method) and Play.
+One page with five sections (Start, Findings, Ratings, Games, Method) and Play. Findings holds the side studies as its parts.
 
 ```bash
 python3 -B tools/build_workbench_data.py --out site/inspect/data   # what Games, Studies and Limits read (not in the repository)

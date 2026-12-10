@@ -1,13 +1,14 @@
 /* App entry point: the top bar, the hash router, the kit's pixel characters (<ust-avatar>),
  * the dialog for a visitor's own API key (site/play/js/providers/keystore.js), the resizable list rail,
- * deferred KaTeX hydration, the zoom dialog, and the seven views.
+ * deferred KaTeX hydration, the zoom dialog, and the five sections.
  */
 import { parseRoute } from "./router.js";
 import { createStore, hydratePendingMath, ENABLE_EXTERNAL_CORRELATES } from "./data.js";
 import { renderStart } from "./exposition.js";
 import { renderRatings } from "./ratings.js";
 import { renderGames } from "./workbench.js";
-import { renderFindings, renderStudies, renderMethod, renderAudit } from "./studies_audit.js";
+import { renderFindings } from "./findings.js";
+import { renderMethod } from "./method.js";
 import { setKey, forgetAll } from "../../play/js/providers/keystore.js";
 
 const VIEW = document.getElementById("view");
@@ -202,16 +203,14 @@ async function dispatch() {
   setNav(route.view);
 
   if (route.view === "start") renderStart(VIEW, ctx);
+  else if (route.view === "findings") await renderFindings(VIEW, ctx);
   else if (route.view === "ratings") renderRatings(VIEW, ctx);
   else if (route.view === "games") await renderGames(VIEW, ctx);
-  else if (route.view === "findings") renderFindings(VIEW, ctx);
-  else if (route.view === "studies") await renderStudies(VIEW, ctx);
   else if (route.view === "method") renderMethod(VIEW, ctx);
-  else if (route.view === "audit") await renderAudit(VIEW, ctx);
   else renderStart(VIEW, ctx);
 
   scheduleMathHydration();
-  if (!route.anchor && !route.finding && !route.msg) window.scrollTo(0, 0);
+  if (!route.anchor && !route.msg) window.scrollTo(0, 0);
 }
 
 async function boot() {

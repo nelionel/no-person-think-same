@@ -112,6 +112,6 @@ with code 1. With the true data and a copy of `same_developer.json` whose estima
 | File | What |
 |---|---|
 | `data/analysis/global/same_developer.json` | the term in the global model: intervals, permutation test, splits, refusal counts |
-| `data/analysis/same_developer.json` | the first draft's model fitted on each grid alone, with the term |
+| `data/analysis/same_developer.json` | the first draft's model fitted on each grid alone, with the term; its `combined` is the first draft's sqrt(E × D), not PELO |
 | `tools/global_ratings.py`, `tools/ratings.py` | the code that wrote them |
 | `evals/same-developer/expected.json` | the values the check compares against |

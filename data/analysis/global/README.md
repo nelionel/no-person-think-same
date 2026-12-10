@@ -109,14 +109,14 @@ expected.
 **Check.** Restricted to the low grid (`coverage-20261117`, `coverage-read2-20261117`, `low-joiners-20261117`)
 with model main effects only (no alpha, beta, u, w), the same code reproduces `tools/ratings.py` exactly:
 `python3 -B tools/global_ratings.py --check-lowgrid` (Claude Fable 5.2 122.10, Gemini 4 Carbon 121.27, GPT-6
-Astra 119.79, GPT-6.2 Astra 113.23 as sqrt(E*D); every model and role within 0.005).
+Astra 119.79, GPT-6.2 Astra 113.23 as the first draft's sqrt(E*D), not PELO; every model and role within 0.005).
 
 ## 2. Estimands (one sentence each)
 
 - **Player rating E(i,a), D(j,b).** The rating of model i writing (reading) at requested effort a, on the common
   scale where 100 is roughly the average model at low effort and 40 points multiply the odds of the expected grade
   fraction by ten, adjusted for partner, target and vocabulary, and shrunk as specified above.
-- **Combined rating C(i,a) = (E(i,a) + D(i,a)) / 2**, for a model@effort measured in both roles; the arithmetic
+- **Combined rating, PELO: C(i,a) = (E(i,a) + D(i,a)) / 2**, for a model@effort measured in both roles; the arithmetic
   mean replaces the first draft's sqrt(E*D), which depends on the arbitrary centre of 100.
 - **alpha_a (beta_b).** The effect of requested effort a relative to low on a model's writer (reader) rating,
   common to all models, identified by within-model comparisons, i.e. a precision-weighted average over the models
@@ -160,10 +160,10 @@ Astra 119.79, GPT-6.2 Astra 113.23 as sqrt(E*D); every model and role within 0.0
 | departure_from_common_effect | u_(i,a) or w_(j,b) (blank at low, where it is 0 by definition) |
 
 ### `models.csv` (one row per model)
-writer/reader/combined ratings at low and at high with both bootstrap intervals and a Laplace interval for the
+writer/reader/combined (PELO) ratings at low and at high with both bootstrap intervals and a Laplace interval for the
 combined rating; graded readings per role and level; `best_supported_effort` (level with the most graded readings
 in both roles combined: low for 27 models, high for GPT-6.2 Astra and GPT-6.2 Sol) and `combined_at_best_supported`;
-`model_summary` = **combined rating at low effort**, the one level every model has (rankings compare models at a
+`model_summary` = **PELO at low effort**, the one level every model has (rankings compare models at a
 common requested effort; note that through e_i a model's low rating also uses its readings at other levels, since
 u_low = 0: a refit on low/low readings only moves low ratings by up to 6.9 points,
 `sensitivity.json: low_low_readings_only`); `combined_low_sqrt_ED` (the first draft's geometric mean, for

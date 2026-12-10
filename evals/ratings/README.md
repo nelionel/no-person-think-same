@@ -120,10 +120,10 @@ is the average effect of each effort level, and how well does the model predict 
   errors are two to three times the bootstrap's (high: 2.2 writer, 1.6 reader). With token-ceiling outcomes counted as 0 for
   the player whose reply was cut: writer max +14.1, reader max +11.0. The matched panels in
   [`evals/effort`](../effort/) give a reader gain at high of about 4 points, not 9.
-- **Top combined ratings at low effort** (arithmetic mean of writer and reader): Claude Fable 5.2 127.2 (95%:
+- **Top PELO at low effort** (PELO, the combined rating, is the arithmetic mean of writer and reader): Claude Fable 5.2 127.2 (95%:
   124.7 to 130.1), Gemini 4 Carbon 122.8, Gemini 4 Argon 119.9, GPT-6.1 Sol 118.8, GPT-6 Astra 117.5.
 - **Reproduction:** restricted to the low grid with no effort terms, the code reproduces `tools/ratings.py`
-  exactly (Fable 5.2 122.10, Carbon 121.27, GPT-6 Astra 119.79, GPT-6.2 Astra 113.23 as sqrt(E D)). Two separately
+  exactly (Fable 5.2 122.10, Carbon 121.27, GPT-6 Astra 119.79, GPT-6.2 Astra 113.23 as the first draft's sqrt(E D), not PELO). Two separately
   written implementations (the orchestrator's and a referee's) agree with `players.csv` to 0.005 on all 254 players.
 
 ### What this shows, and what it does not
@@ -165,7 +165,7 @@ python3 -B evals/ratings/check.py --published DIR    # against another copy of d
 
 The check does not import `tools/global_ratings.py`: it builds the primary fit from the specification with its own
 index arrays and scipy's L-BFGS-B and compares it with `players.csv` (every player with 30 or more graded readings),
-`models.csv` (combined at low and high), `effort_effects.json` (the eight effects), the first draft's four low-grid
+`models.csv` (PELO at low and high), `effort_effects.json` (the eight effects), the first draft's four low-grid
 ratings and `expected.json` (494 comparisons, tolerance 0.05 points). Tested 2026-11-30:
 - on a copy of `games.csv` with one coverage grade changed (game 0, 3 to 0) and one matched-read grade changed
   (game 22193, 3 to 1): 17 mismatches (e.g. Kimi K3.1 Pro writing at low 103.29 to 103.08, Grok 4.7 reading at low

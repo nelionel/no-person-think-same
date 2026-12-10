@@ -1,26 +1,36 @@
-/* Findings, the four side studies (short encodings, erasure and noise, Kimi with reasoning off,
- * drawings and exploratory media), Method, and Limits with the audit records behind them.
- * Every page opens with the same head and ends with the same pager.
+/* Findings: what gets through over the whole benchmark, then the side studies as parts of the same section
+ * (short messages and word lists, erasure and noise, Kimi with reasoning off, drawings and exploratory media).
+ * One head, one row of parts, and a pager that steps through the parts before it leaves the section.
+ * Two plots here are also drawn on Start: the kinds of secret, and word list against message length.
  */
 import {
   esc, fmt, intFmt, pct, gradeClass, LIST_NAMES, LAB_NAMES, mailIcon,
-  secretDiffMap, prettyModelName, renderMath, renderCleanText,
-  pageHead, barRowsHtml, markRowsHtml, pipsHtml, lineChartSvg, legendHtml, chartW, isNarrow,
+  secretDiffMap, prettyModelName, renderCleanText,
+  pageHead, markRowsHtml, pipsHtml, lineChartSvg, legendHtml, isNarrow,
   sceneHtml, bindScenes, SERIES_COLORS, avatarFor, wilson, INTERVAL } from "./data.js";
 import * as D from "./data.js";      // the helpers that may not be there in every build are read from this (fileBoxHtml, stampHtml, foldTextHtml)
 import { pagerHtml } from "./router.js";
 
-const STUDIES = [
-  { id: "short-encodings", title: "Short Encodings", tab: "Short encodings", file: "short_encodings",
-    summary: "How much can you shrink a message (10 to 1,000 words) or swap the vocabulary (Bear, Gen-Z, Five Words) before decoding breaks?" },
-  { id: "encoding-robustness", title: "Erasure & Noise tolerance", tab: "Erasure and noise", file: "noise_erasure",
-    summary: "Replacing words with blanks while preserving length and punctuation: recovery drops from intact reads to 0% at 100% erased." },
-  { id: "cot-free", title: "CoT-free decoding (Kimi)", tab: "Kimi, reasoning off", file: "cot_free_kimi",
-    summary: "Kimi K3.1 Pro reading 45 selected messages with reasoning switched off (0 reported reasoning tokens)." },
-  { id: "svg-reconstructions", title: "Visual reconstructions & Exploratory", tab: "Visual and exploratory", file: "exploratory_multimedia",
+/* The parts of Findings, in reading order. The first covers the whole benchmark; each of the others is a side study,
+ * read from its own file (inspect/data/studies/<file>.json.gz). A part opens at #findings-<id>. */
+const PARTS = [
+  { id: "overview", tab: "What gets through", title: "What gets through",
+    summary: (core) => `Across ${intFmt(core.facts.models)} models and ${intFmt(core.facts.graded_fitted)} graded readings.` },
+  { id: "short-encodings", tab: "Short messages", title: "How narrow the channel can get", file: "short_encodings",
+    summary: "How far can a message shrink (10 to 1,000 words), or its word list (33 Classic, 33 Gen-Z, 20 Bears, 5 Brain++), before decoding breaks?" },
+  { id: "encoding-robustness", tab: "Erasure and noise", title: "How much erasure a message survives", file: "noise_erasure",
+    summary: "Words replaced with blanks, length and punctuation kept: recovery falls from intact reads to 0% at 100% erased." },
+  { id: "cot-free", tab: "Kimi, reasoning off", title: "Decoding with reasoning off", file: "cot_free_kimi",
+    summary: "Kimi K3.1 Pro read 45 selected messages with reasoning switched off (0 reported reasoning tokens)." },
+  { id: "svg-reconstructions", tab: "Drawings and media", title: "Drawings and other media, exploratory", file: "exploratory_multimedia",
     /* The count of sessions is read from core.json (facts.multimedia_sessions), never typed here. */
-    summary: (core) => `Storm SVG image reconstructions (clean of A8-F07) plus ${intFmt(core.facts.multimedia_sessions)} scrubbed exploratory audio/video Codex sessions.` },
+    summary: (core) => `Storm SVG drawings, and ${intFmt(core.facts.multimedia_sessions)} scrubbed exploratory audio and video sessions with Codex.` },
 ];
+const partHref = (p) => (p.id === PARTS[0].id ? "#findings" : `#findings-${p.id}`);
+
+/* An audit finding named on a page links to its record in the repository. */
+const AUDIT_URL = "https://github.com/nelionel/no-person-think-same/blob/main/audit/ISSUES.md";
+const auditLink = (id) => `<a class="textlink" href="${AUDIT_URL}#${id.toLowerCase()}" target="_blank" rel="noopener">${esc(id)}</a>`;
 
 /* The interval of a share over its bar: w is [low, high] as shares (data.js wilson), max the share at the track's
  * right end, cls "c1" or "c2" for the upper or the lower of two bars in one row. */
@@ -125,9 +135,9 @@ function estimateRowsHtml(rows, { unit = "", digits = 1 } = {}) {
   return html.replace(/<span class="track">/g, `<span class="track"><span class="zero" style="left:${zero.toFixed(1)}%"></span>`);
 }
 
-export function renderFindings(root, { core }) {
+/* The first part: what gets through over the whole benchmark. */
+function overviewHtml(core) {
   const f = (core && core.exposition_plots) || {};
-  const facts = (core && core.facts) || {};
   const tb = f.test_b;
   const hc = f.handicaps;
   const sl = f.same_lab;
@@ -163,9 +173,7 @@ export function renderFindings(root, { core }) {
   const refTop = ref && Array.isArray(ref.by_model)
     ? Math.max(refMax, ...ref.by_model.flatMap((r) => [wilson(r.enc_refused, r.enc_asked), wilson(r.dec_refused, r.dec_asked)]).map((w) => (w ? w[1] : 0))) : 1;
 
-  root.innerHTML = `<div class="view d-view">
-    ${pageHead("Findings", "What gets through", `Across ${intFmt(facts.models)} models and ${intFmt(facts.graded_fitted)} graded readings.`)}
-
+  return `
     ${familiesPlotHtml(f.families)}
 
     ${hc && Array.isArray(hc.effects) ? `
@@ -227,9 +235,7 @@ export function renderFindings(root, { core }) {
         <p class="cap">Refusals concentrate overwhelmingly on Anthropic models reading long or unusual-vocabulary messages. The ${ref.by_model.length} models with at least one refusal are shown. The longest bar is ${pct(refMax)}. The thin black line on a bar is the ${INTERVAL.label} of its share.</p>
       </div>
     ` : ""}
-
-    ${pagerHtml("findings")}
-  </div>`;
+  `;
 }
 
 /* ---------- One recorded reading, shown as a turn of the video's game scene.
@@ -602,18 +608,20 @@ function renderShortEncodingsBench(box, data, core) {
   drawReading();
 }
 
-export async function renderStudies(root, { core, store, route, openZoom }) {
-  const activeId = route.study || STUDIES[0].id;
-  const active = STUDIES.find((s) => s.id === activeId) || STUDIES[0];
+/* ---------- The section: one head, the row of parts, the chosen part, and the pager through the parts */
+export async function renderFindings(root, { core, store, route, openZoom }) {
+  const active = PARTS.find((p) => p.id === route.part) || PARTS[0];
+  const steps = PARTS.map((p) => ({ href: partHref(p), label: "Findings", title: p.title }));
 
   root.innerHTML = `<div class="view d-view">
-    ${pageHead("Studies", active.title, esc(typeof active.summary === "function" ? active.summary(core) : active.summary))}
-    <nav class="subtabs" aria-label="Side studies">
-      ${STUDIES.map((s) => `<a href="#studies-${s.id}" aria-current="${s.id === active.id ? "page" : "false"}">${esc(s.tab)}</a>`).join("")}
+    ${pageHead("Findings", active.title, esc(typeof active.summary === "function" ? active.summary(core) : active.summary))}
+    <nav class="subtabs" aria-label="Parts of the findings">
+      ${PARTS.map((p) => `<a href="${partHref(p)}" aria-current="${p === active ? "page" : "false"}">${esc(p.tab)}</a>`).join("")}
     </nav>
-    <div class="col" id="study-body"><p>Loading study data…</p></div>
-    ${pagerHtml("studies")}
+    <div class="col" id="study-body">${active.file ? "<p>Loading study data…</p>" : overviewHtml(core)}</div>
+    ${pagerHtml("findings", { steps, at: PARTS.indexOf(active) })}
   </div>`;
+  if (!active.file) return;
 
   const box = root.querySelector("#study-body");
   try {
@@ -637,8 +645,8 @@ export async function renderStudies(root, { core, store, route, openZoom }) {
         <section class="banner-red">
           <h3>Exploratory and uncleaned: read the provenance carefully</h3>
           <ul>
-            <li><b>Storm SVG reconstructions (clean of A8-F07):</b> ran without the strict word cleaner and without blind quantitative scoring against the AI-generated source image (Audits A2-F04, A8-F04).</li>
-            <li><b>Audio &amp; video Codex sessions (${logLbl}):</b> ${esc((mmData && mmData.warning) || "Ran unsandboxed on third-party or unidentified sources (A8-F07). Zero copyrighted binaries are shipped.")}</li>
+            <li><b>Storm SVG drawings:</b> made without the strict word cleaner and without blind quantitative scoring against the AI-generated source image (audit findings ${auditLink("A2-F04")} and ${auditLink("A8-F04")}). They hold no third-party media (finding ${auditLink("A8-F07")}).</li>
+            <li><b>Audio and video sessions with Codex (${logLbl}):</b> ${esc((mmData && mmData.warning) || "Ran unsandboxed on third-party or unidentified sources (A8-F07). Zero copyrighted binaries are shipped.")}</li>
           </ul>
         </section>
         ${svgs.length ? `
@@ -698,245 +706,5 @@ export async function renderStudies(root, { core, store, route, openZoom }) {
     renderShortEncodingsBench(box, data, core);
   } catch (err) {
     box.innerHTML = `<div class="card"><p>Study shard <code>inspect/data/studies/${esc(active.file)}.json.gz</code> not loaded (${esc(err.message)}).</p></div>`;
-  }
-}
-
-/* ---------- Method */
-export function renderMethod(root, { core }) {
-  const eqMean = renderMath(
-    String.raw`\log_{10}\!\left(\frac{\mu_r}{1 - \mu_r}\right) = \frac{W(i,a,k) + R(j,b,k) - 200 - q_k - v_l}{40}`,
-    true,
-    "log10(mu / (1 - mu)) = (W(i,a,k) + R(j,b,k) - 200 - q_k - v_l) / 40"
-  );
-  const eqW = renderMath(
-    String.raw`W(i,a,k) = 100 + e_i + \alpha_a + u_{i,a} + s_{i,k}`,
-    true,
-    "W(i,a,k) = 100 + e_i + alpha_a + u_(i,a) + s_(i,k)"
-  );
-  const eqR = renderMath(
-    String.raw`R(j,b,k) = 100 + d_j + \beta_b + w_{j,b} + t_{j,k}`,
-    true,
-    "R(j,b,k) = 100 + d_j + beta_b + w_(j,b) + t_(j,k)"
-  );
-  const eqDecode = renderMath(
-    String.raw`D_{\text{decode}}(g) = 200 + q_k + v_l - W(i,a,k)`,
-    true,
-    "D_decode(g) = 200 + q_k + v_l - W(i,a,k)"
-  );
-
-  const broken = core && core.effort && core.effort.broken_effort;
-  const limits = (core && core.ratings && core.ratings.limits) || [];
-  root.innerHTML = `<div class="view d-view">
-    ${pageHead("Method", "How it is measured", "The judge, the rating model, its known limits, and why the November effort chart is marked broken.")}
-
-    <section class="card lead">
-      <h3>1. Judge &amp; exact-match shortcut</h3>
-      <p>Every guess is first normalized (lowercased, outer punctuation and leading articles stripped). Matches against the secret or its 3-point rubric examples receive <b>3 / 3</b> automatically. All other guesses are scored by <b>Claude Opus 5.5</b> (high effort) on the scale 0, 0.5, 1, 1.5, 2, 2.5, 3 using fixed anchor examples; the reader's written explanation is <b>not</b> passed to the judge.</p>
-    </section>
-
-    <section class="card lead">
-      <h3>2. Robust one-scale ELO estimator</h3>
-      <p>Let ${renderMath(String.raw`y_r = \text{grade} / 3`, false, "y_r = grade / 3")} for reading <i>r</i> of message <i>g</i> written by model <i>i</i> at effort <i>a</i> on secret <i>k</i> in word list <i>l</i>, decoded by model <i>j</i> at effort <i>b</i>:</p>
-      <div class="math-eq">${eqMean}</div>
-      <div class="math-eq">${eqW}${eqR}</div>
-      <p>A message-level random effect absorbs repeated readings of the same clue so heavily re-read messages cannot dominate the fit. Uncertainty intervals come from 100 bootstrap refits resampling secrets (widened where output-limit cuts occur). For Play mode, a clue's decoding difficulty ELO is:</p>
-      <div class="math-eq">${eqDecode}</div>
-    </section>
-
-    ${limits.length ? `
-      <section class="card lead">
-        <h3>3. Known limits of the rating model</h3>
-        <ul>${limits.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
-      </section>
-    ` : ""}
-
-    ${broken ? `
-      <section class="banner-red">
-        <h3><span class="broken-mark">${esc(broken.status || "Broken")}:</span> ${esc(String(broken.label || "November effort comparison").replace(/\s*\(Broken\)\s*$/, ""))}</h3>
-        <p>${esc(broken.summary || "")}</p>
-      </section>
-    ` : ""}
-
-    ${pagerHtml("method")}
-  </div>`;
-}
-
-/* How often a blind judge's grade matched the original: a square per pair of grades, its area the count. */
-function agreementSvg(regrades, key, yTitle) {
-  const grades = [0, 0.5, 1, 1.5, 2, 2.5, 3];
-  const counts = new Map();
-  let max = 1;
-  for (const r of regrades) {
-    if (r.score == null || r[key] == null) continue;
-    const k = `${Number(r.score)}|${Number(r[key])}`;
-    const n = (counts.get(k) || 0) + 1;
-    counts.set(k, n);
-    if (n > max) max = n;
-  }
-  // two plots stand side by side when the column (beside the list of records on a wide window) has room for both
-  const avail = chartW(1080, 316);
-  const W = Math.round(Math.min(440, avail >= 634 ? (avail - 34) / 2 : avail));
-  const fs = 15;
-  const l = 46, r = 8, t = 30, b = 54;
-  const cell = (W - l - r) / grades.length;
-  const H = Math.round(t + cell * grades.length + b);
-  const X = (g) => l + (grades.indexOf(g) + 0.5) * cell;
-  const Y = (g) => t + (grades.length - 1 - grades.indexOf(g) + 0.5) * cell;
-  let svg = `<text x="${l}" y="${t - 12}" font-size="${fs}" font-weight="600">${esc(yTitle)}</text>`;
-  svg += `<line x1="${l}" y1="${t + cell * grades.length}" x2="${l + cell * grades.length}" y2="${t}" stroke="var(--grid)" stroke-width="${(cell * 0.9).toFixed(1)}" stroke-linecap="butt" opacity=".55"/>`;
-  for (const g of grades) {
-    svg += `<text x="${X(g).toFixed(1)}" y="${t + cell * grades.length + 22}" text-anchor="middle" font-size="${fs}">${g}</text>`;
-    svg += `<text x="${l - 10}" y="${(Y(g) + fs * 0.35).toFixed(1)}" text-anchor="end" font-size="${fs}">${g}</text>`;
-  }
-  svg += `<text x="${l + (cell * grades.length) / 2}" y="${H - 8}" text-anchor="middle" font-size="${fs}" font-weight="600">Original grade</text>`;
-  for (const [k, n] of counts) {
-    const [x, y] = k.split("|").map(Number);
-    if (!grades.includes(x) || !grades.includes(y)) continue;
-    const side = Math.max(4, Math.sqrt(n / max) * cell * 0.9);
-    const same = x === y;
-    svg += `<rect x="${(X(x) - side / 2).toFixed(1)}" y="${(Y(y) - side / 2).toFixed(1)}" width="${side.toFixed(1)}" height="${side.toFixed(1)}" fill="${same ? "var(--accent)" : "var(--part)"}"><title>Original ${x}, this judge ${y}: ${n} guesses</title></rect>`;
-  }
-  return `<svg viewBox="0 0 ${W} ${H}" style="max-width:${W}px" role="img" aria-label="${esc(`${yTitle} against the original grade`)}">${svg}</svg>`;
-}
-
-/* ---------- Limits, with the audit records behind them */
-export async function renderAudit(root, { core, store, route }) {
-  const nAudits = core && core.facts && core.facts.audit_counts && core.facts.audit_counts.audits;
-  root.innerHTML = `<div class="view d-view">
-    ${pageHead("Limits", "What this benchmark cannot show", `Before release, ${nAudits ? intFmt(nAudits) : "the"} red-team audits went through the prompts, the reasoning, the scoring and the claims. This page keeps every weakness they found: what was fixed, what was withdrawn, and what remains stated as a limit.`)}
-    <div class="col" id="audit-body"><p>Loading audit records…</p></div>
-    ${pagerHtml("audit")}
-  </div>`;
-
-  const box = root.querySelector("#audit-body");
-  try {
-    const [A, limNums] = await Promise.all([store.getAudit(), store.getLimitNumbers()]);
-    const expandMacros = (txt) => String(txt || "").replace(/\{\{(\w+)\}\}/g, (m, k) => (limNums && limNums[k] != null ? limNums[k] : m));
-    const findings = A.findings || [];
-    const limits = A.limits || [];
-    const summaries = A.reasoning_summaries || [];
-    const regrades = A.judge_regrades || [];
-
-    const byAud = new Map();
-    for (const f of findings) {
-      const k = f.audit || "other";
-      if (!byAud.has(k)) byAud.set(k, []);
-      byAud.get(k).push(f);
-    }
-    const audits = [...byAud.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([dir, items]) => {
-      const num = dir.slice(0, 2);
-      const label = dir.slice(3).replace(/-/g, " ").replace(/^gpt62\b/i, "GPT-6.2").replace(/^\w/, (c) => c.toUpperCase());
-      return { num, dir, label, items };
-    });
-
-    const cur = route.audit || "00";
-    const pickOpts = [
-      `<option value="00"${cur === "00" ? " selected" : ""}>What the data cannot show (${limits.length} limits)</option>`,
-      `<option value="regrades"${cur === "regrades" ? " selected" : ""}>Blind judge re-grades (${intFmt(regrades.length)})</option>`,
-      `<option value="summaries"${cur === "summaries" ? " selected" : ""}>Reasoning trace summaries (${intFmt(summaries.length)})</option>`,
-      ...audits.map((a) => `<option value="${esc(a.num)}"${cur === a.num ? " selected" : ""}>Audit ${esc(a.num)}: ${esc(a.label)} (${a.items.length})</option>`),
-    ].join("");
-
-    const navHtml = `
-      <h4>Summary and evidence</h4>
-      <a class="item plain" href="#audit-00" aria-current="${cur === "00" ? "true" : "false"}"><span>What the data cannot show</span><span class="v">${limits.length}</span></a>
-      <a class="item plain" href="#audit-regrades" aria-current="${cur === "regrades" ? "true" : "false"}"><span>Blind judge re-grades</span><span class="v">${regrades.length}</span></a>
-      <a class="item plain" href="#audit-summaries" aria-current="${cur === "summaries" ? "true" : "false"}"><span>Reasoning summaries</span><span class="v">${summaries.length}</span></a>
-      <h4>${audits.length} audits, ${findings.length} findings</h4>
-      ${audits.map((a) => `<a class="item plain" href="#audit-${esc(a.num)}" aria-current="${cur === a.num ? "true" : "false"}"><span>${esc(a.label)}</span><span class="v">${a.items.length}</span></a>`).join("")}
-    `;
-
-    let rightHtml = "";
-    if (cur === "00") {
-      rightHtml = `<div class="card lead">
-        <h3>What the data cannot show (${limits.length} limits)</h3>
-        <div class="stack" style="gap:0">${limits.map((L, i) => `
-          <div class="stack" style="border-top:${i ? "1px solid var(--line)" : "0"};padding:${i ? "20px" : "0"} 0 20px;gap:8px">
-            <h4>${i + 1}. ${esc(expandMacros(L.title))}</h4>
-            <p>${esc(expandMacros(L.text))}</p>
-            ${(L.findings || []).length || L.see ? `<details class="more">
-              <summary>Where this comes from (${(L.findings || []).length} audit findings)</summary>
-              <div class="body">
-                ${L.see ? `<p>In the repository: <code>${esc(L.see)}</code></p>` : ""}
-                ${(L.findings || []).length ? `<p>Audit findings: ${L.findings.map((fid) => `<a href="#audit-${String((/^A(\d+)/.exec(fid) || [0, "01"])[1]).padStart(2, "0")}-${esc(fid)}">${esc(fid)}</a>`).join(", ")}</p>` : ""}
-              </div>
-            </details>` : ""}
-          </div>
-        `).join("")}</div>
-      </div>`;
-    } else if (cur === "regrades") {
-      const exactA = regrades.filter((r) => r.regrade_a != null && Number(r.regrade_a) === Number(r.score)).length;
-      const exactB = regrades.filter((r) => r.regrade_b != null && Number(r.regrade_b) === Number(r.score)).length;
-      const nA = regrades.filter((r) => r.regrade_a != null && r.score != null).length;
-      const nB = regrades.filter((r) => r.regrade_b != null && r.score != null).length;
-      rightHtml = `<div class="card">
-        <h3>Two blind judges re-graded ${intFmt(regrades.length)} guesses</h3>
-        <div class="agree-pair" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 34px">
-          <div class="chart">${agreementSvg(regrades, "regrade_a", "Judge A's grade")}<p class="cap">Judge A gave the original grade to ${intFmt(exactA)} of ${intFmt(nA)} guesses.</p></div>
-          <div class="chart">${agreementSvg(regrades, "regrade_b", "Judge B's grade")}<p class="cap">Judge B gave the original grade to ${intFmt(exactB)} of ${intFmt(nB)} guesses.</p></div>
-        </div>
-        <p class="cap">Each square is a count of guesses: across, the original grade from Claude Opus 5.5, and up, the blind judge's grade. Squares on the diagonal are agreements. Hover a square for its count.</p>
-        <details class="more">
-          <summary>Read ${Math.min(80, regrades.length)} of the re-graded guesses</summary>
-          <div class="body">
-            <div class="legend"><span><i class="tick" style="background:var(--ink)"></i>Original grade</span><span><i class="sq" style="background:var(--enc)"></i>Judge A</span><span><i class="dia" style="background:var(--lab-anthropic)"></i>Judge B</span></div>
-            ${markRowsHtml(regrades.slice(0, 80).map((r) => ({
-              labelHtml: `<b>${esc(r.guess || "no guess")}</b><span class="sub-sans">Secret ${esc(r.question_id)}: ${esc(r.target || "")}</span>`,
-              marks: [
-                { v: r.score, cls: "o", title: `Original grade: ${r.score ?? "–"}` },
-                { v: r.regrade_a, cls: "a", title: `Judge A: ${r.regrade_a ?? "–"}` },
-                { v: r.regrade_b, cls: "b", title: `Judge B: ${r.regrade_b ?? "–"}` },
-              ],
-            })), { min: 0, max: 3, cls: "text-lab", ticks: [0, 1, 2, 3], tickFmt: (v) => `${v} / 3` })}
-          </div>
-        </details>
-      </div>`;
-    } else if (cur === "summaries") {
-      rightHtml = `<div class="card lead">
-        <h3>Audited reasoning trace summaries (${intFmt(summaries.length)})</h3>
-        <div class="stack">${summaries.slice(0, 50).map((s) => `<details class="more">
-          <summary>${esc(s.target || "")}, ${esc(prettyModelName(s.model, core))} (${esc(s.role || "")}, ${esc(s.effort || "")}), grade ${esc(gradeWords(s.score))}</summary>
-          <div class="body">
-            <p>${esc(s.summary || "")}</p>
-            ${s.deciding_cue ? `<p><b>Deciding cue:</b> ${esc(s.deciding_cue)}</p>` : ""}
-            ${s.key_quote ? `<blockquote style="margin:0;padding-left:14px;border-left:3px solid var(--accent)">${esc(s.key_quote)}</blockquote>` : ""}
-            <div class="step-more"><a class="textlink" href="#games-${esc(s.question_id)}">Open secret ${esc(s.question_id)} and its messages &rarr;</a></div>
-          </div>
-        </details>`).join("")}</div>
-      </div>`;
-    } else {
-      const a = audits.find((x) => x.num === cur) || audits[0];
-      rightHtml = `<div class="card lead">
-        <h3>Audit ${esc(a.num)}: ${esc(a.label)} (${a.items.length} findings)</h3>
-        <div class="stack">${a.items.map((f) => {
-          const hit = route.finding && f.id === route.finding;
-          const sevCls = f.severity === "critical" || f.severity === "major" ? "none" : f.severity === "clean" ? "full" : "part";
-          return `<details class="more" id="f-${esc(f.id)}"${hit ? " open" : ""}>
-            <summary><span class="chip sev ${sevCls}">${esc(f.severity)}</span> ${esc(f.id)}: ${esc(f.title)}</summary>
-            <div class="body">
-              <p>${esc(f.what)}</p>
-              ${f.action ? `<p><b>Disposition (${esc(f.status || "")}):</b> ${esc(f.action)}</p>` : (f.status ? `<p><b>Status:</b> ${esc(f.status)}</p>` : "")}
-            </div>
-          </details>`;
-        }).join("")}</div>
-      </div>`;
-    }
-
-    box.innerHTML = `<div class="split-bench">
-      <div class="bench-list">
-        <div class="pick"><select id="audit-pick" aria-label="Choose a record">${pickOpts}</select></div>
-        <div class="groups">${navHtml}</div>
-        <span class="rail-divider" data-rail="bench"></span>
-      </div>
-      <div class="col">${rightHtml}</div>
-    </div>`;
-
-    box.querySelector("#audit-pick").addEventListener("change", (e) => { location.hash = `#audit-${e.target.value}`; });
-    if (route.finding) {
-      const el = box.querySelector(`#f-${CSS.escape(route.finding)}`);
-      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
-    }
-  } catch (err) {
-    box.innerHTML = `<div class="card"><p>Audit shard not loaded (${esc(err.message)}).</p></div>`;
   }
 }

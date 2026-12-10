@@ -16,9 +16,9 @@ import { slug, pagerHtml } from "./router.js";
 const AXES = [
   ["eci", "Epoch ECI"],
   ["ncri", "NCRI (mixed sources)"],
-  ["rating", "UST Rating"],
-  ["writer", "UST Writer"],
-  ["reader", "UST Reader"],
+  ["rating", "PELO"],
+  ["writer", "Encoder ELO"],
+  ["reader", "Decoder ELO"],
   ["nocot", "METR no-CoT (min)"],
 ];
 
@@ -26,14 +26,14 @@ const AXES = [
  * of numbered points ("this is very, very confusing"), then on the three named views that replaced them ("Against
  * Epoch's index", "Against the no-reasoning index", "Writer against reader"): "have a very clear "X axis and Y axis"
  * two rows here, were Encoder ELO, Decoder ELO, PELO are the options, and ther eis a button for display at differnt
- * reasonign". So each axis has a row of measures: the writer's rating (the encoder's), the reader's (the decoder's),
- * the one overall rating, and the two outside indexes, which stay exploratory. A third row shows each model at every
+ * reasonign". So each axis has a row of measures: Encoder ELO (the writer's rating), Decoder ELO (the reader's),
+ * PELO (their mean, the one overall rating), and the two outside indexes, which stay exploratory. A third row shows each model at every
  * effort it was rated at. The plot is the launch kit's rating figure (ust-launch-kit, assets/js/t2_figs.js): every
  * model its own symbol, an interval through every point on both axes, r written in the plot. */
 const MEASURES = [
-  { id: "rating", pick: "Overall", name: "UST rating, overall", t: "UST rating", int: "95% interval, UST rating" },
-  { id: "writer", pick: "Writer", name: "UST rating as writer", t: "writer rating", int: "95% interval, UST rating" },
-  { id: "reader", pick: "Reader", name: "UST rating as reader", t: "reader rating", int: "95% interval, UST rating" },
+  { id: "rating", pick: "PELO", name: "PELO", t: "PELO", int: "95% interval, PELO" },
+  { id: "writer", pick: "Encoder ELO", name: "Encoder ELO (as writer)", t: "Encoder ELO", int: "95% interval, Encoder ELO" },
+  { id: "reader", pick: "Decoder ELO", name: "Decoder ELO (as reader)", t: "Decoder ELO", int: "95% interval, Decoder ELO" },
   { id: "eci", pick: "Epoch ECI", name: "Epoch Capabilities Index (ECI)", t: "Epoch's Capabilities Index", int: "90% interval, Epoch's index", outside: true },
   { id: "ncri", pick: "NCRI", name: "No-Chain-of-Thought Reasoning Index (NCRI)", t: "the No-Chain-of-Thought Reasoning Index", int: "95% interval, NCRI", outside: true },
 ];
@@ -366,20 +366,20 @@ export function renderRatings(root, { core, route, avatar }) {
 
       <div class="kpi-grid">
         <div class="kpi-cell span2">
-          <span class="k">${view === "top" ? `Top setting (${esc(m.top_setting || "–")})` : "Low &amp; high"}</span>
+          <span class="k">PELO, ${view === "top" ? `top setting (${esc(m.top_setting || "–")})` : "low &amp; high"}</span>
           <span class="v">${fmt(active?.both?.[0])}</span>
           <span class="s">Place ${esc(String(active?.tie || active?.rank || "–").replace("-", "–"))}</span>
         </div>
         <div class="kpi-cell">
-          <span class="k">Writer</span>
+          <span class="k">Encoder ELO</span>
           <span class="v">${fmt(active?.writer?.[0])}</span>
         </div>
         <div class="kpi-cell">
-          <span class="k">Reader</span>
+          <span class="k">Decoder ELO</span>
           <span class="v">${fmt(active?.reader?.[0])}</span>
         </div>
         <div class="kpi-cell">
-          <span class="k">${view === "top" ? "Low &amp; high" : "Top setting"}</span>
+          <span class="k">PELO, ${view === "top" ? "low &amp; high" : "top setting"}</span>
           <span class="v">${fmt(view === "top" ? l?.both?.[0] : t?.both?.[0])}</span>
         </div>
         <div class="kpi-cell">
@@ -409,7 +409,7 @@ export function renderRatings(root, { core, route, avatar }) {
 
     const anyFlagged = state.headline === "top" && rows.some((m) => m.top && m.top.flagged_cells);
     // the heading states the measure and the count; the axis over the rows gives the scale of every band
-    const measure = state.role === "writer" ? "UST Writer rating" : state.role === "reader" ? "UST Reader rating" : "UST Rating";
+    const measure = state.role === "writer" ? "Encoder ELO" : state.role === "reader" ? "Decoder ELO" : "PELO";
     const heading = `${measure} of ${rows.length === models.length ? `the ${models.length} models` : `${rows.length} of the ${models.length} models`}, ${state.headline === "top" ? "each at its top setting" : "each averaged over low and high effort"}`;
     const axisTicks = [];
     for (let v = Math.ceil(lo / 20) * 20; v <= hi; v += 20) if (v > lo && v < hi) axisTicks.push(v);
@@ -421,9 +421,9 @@ export function renderRatings(root, { core, route, avatar }) {
           <button type="button" data-hl="lh" aria-pressed="${state.headline === "lh"}">Low &amp; high</button>
         </div>
         <div class="seg" role="group" aria-label="Role">
-          <button type="button" data-role="both" aria-pressed="${state.role === "both"}">Overall</button>
-          <button type="button" data-role="writer" aria-pressed="${state.role === "writer"}">Writer</button>
-          <button type="button" data-role="reader" aria-pressed="${state.role === "reader"}">Reader</button>
+          <button type="button" data-role="both" aria-pressed="${state.role === "both"}">PELO</button>
+          <button type="button" data-role="writer" aria-pressed="${state.role === "writer"}">Encoder ELO</button>
+          <button type="button" data-role="reader" aria-pressed="${state.role === "reader"}">Decoder ELO</button>
         </div>
       </div>
       <div class="leader-axis" aria-hidden="true"><span class="ticks">${axisTicks.map((v) => `<span style="left:${pos(v)}%">${v}</span>`).join("")}</span></div>
@@ -601,7 +601,7 @@ export function renderRatings(root, { core, route, avatar }) {
         ${mapNamesHtml(M, "map-names-inline")}
         ${missing.length || noBar.length ? `<p class="cap">${missing.length ? `Not in this plot, for lack of a value on one of its two measures: ${missing.map((m) => esc(m.name)).join(", ")}. ` : ""}${noBar.length ? `No interval was reported with the value of ${noBar.map((m) => esc(m.name)).join(" and ")} on the ${esc(mX.name)}, so ${noBar.length === 1 ? "it has" : "they have"} no bar across.` : ""}</p>` : ""}
       </div>
-      ${mX.outside || mY.outside ? `<p class="cap"><b>Exploratory external reference.</b> Epoch ECI values come from an 18 Nov snapshot and may have drifted; NCRI mixes CSV rows with third-party system-card numbers. No UST rating or headline claim depends on external indexes. <a href="#audit-05-A5-F09">Audit finding A5-F09</a>, <a href="#audit-10-A10-F07">A10-F07</a>.</p>` : ""}
+      ${mX.outside || mY.outside ? `<p class="cap"><b>Exploratory external reference.</b> Epoch ECI values come from an 18 Nov snapshot and may have drifted; NCRI mixes CSV rows with third-party system-card numbers. Encoder ELO, Decoder ELO, PELO and the headline claims do not depend on external indexes. <a href="#audit-05-A5-F09">Audit finding A5-F09</a>, <a href="#audit-10-A10-F07">A10-F07</a>.</p>` : ""}
       <div class="map-model">${modelCardHtml("top")}</div>
     </div>`;
   }
@@ -665,9 +665,9 @@ export function renderRatings(root, { core, route, avatar }) {
     const common = eff.common;
     const effortCats = common ? EFFORT_ORDER.filter((e) => common.mean && common.mean[e]) : [];
     const effortSeries = common ? [
-      { label: "Overall lift", color: "var(--accent)", points: effortCats.map((e) => common.mean?.[e] || null) },
-      { label: "Writer lift", color: "var(--enc)", points: effortCats.map((e) => common.writer?.[e] || null) },
-      { label: "Reader lift", color: "var(--lab-anthropic)", points: effortCats.map((e) => common.reader?.[e] || null) },
+      { label: "PELO lift", color: "var(--accent)", points: effortCats.map((e) => common.mean?.[e] || null) },
+      { label: "Encoder ELO lift", color: "var(--enc)", points: effortCats.map((e) => common.writer?.[e] || null) },
+      { label: "Decoder ELO lift", color: "var(--lab-anthropic)", points: effortCats.map((e) => common.reader?.[e] || null) },
     ] : [];
     const status = (broken && broken.status) || "Broken";
     // the data's label ends with the status in brackets; the red word in front already says it
@@ -681,7 +681,7 @@ export function renderRatings(root, { core, route, avatar }) {
             ${intervalChartSvg({
               cats: effortCats, series: effortSeries,
               yFmt: (v) => `${v > 0 ? "+" : ""}${Math.round(v * 10) / 10}`,
-              xTitle: "Reasoning effort", aria: "Rating-point lift over low effort, by effort, for the overall rating, the writer and the reader",
+              xTitle: "Reasoning effort", aria: "Rating-point lift over low effort, by effort, for PELO, Encoder ELO and Decoder ELO",
               maxW: 1080,
             })}
           </div>
@@ -706,7 +706,7 @@ export function renderRatings(root, { core, route, avatar }) {
     const keepY = keepScroll ? window.scrollY : null;
     const M = sub === "map" ? mapModel() : null;
     root.innerHTML = `<div class="view ratings-view d-view">
-      ${pageHead("Ratings", "Who plays best", `Every model on one scale. 100 is the average of the ${intFmt(facts.released_models)} released models at low and high effort, and 40 points multiply the odds by ten. Select a model to see its card, its effort curve and its games.`)}
+      ${pageHead("Ratings", "Who plays best", `Every model on one scale. PELO is the mean of a model's Encoder ELO (its rating as writer) and Decoder ELO (as reader). 100 is the average of the ${intFmt(facts.released_models)} released models at low and high effort, and 40 points multiply the odds by ten. Select a model to see its card, its effort curve and its games.`)}
       <nav class="subtabs" aria-label="Ratings views">
         <a href="#ratings" aria-current="${sub === "rank" ? "page" : "false"}">Ranking</a>
         ${hasExternal ? `<a href="#map" aria-current="${sub === "map" ? "page" : "false"}">Correlates map (exploratory)</a>` : ""}
@@ -715,7 +715,6 @@ export function renderRatings(root, { core, route, avatar }) {
         <div class="col">${sub === "map" ? mapHtml(M) : rankingHtml()}</div>
         <aside class="rail">${sub === "map" ? mapNamesHtml(M, "in-rail") : modelCardHtml(state.headline)}</aside>
       </div>
-      <div class="step-more"><a class="textlink" href="#limitations">What these ratings cannot show &rarr;</a></div>
       ${effortSectionHtml()}
       ${pagerHtml("ratings")}
     </div>`;

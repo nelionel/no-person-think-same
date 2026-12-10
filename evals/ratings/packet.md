@@ -138,10 +138,10 @@ is the average effect of each effort level, and how well does the model predict 
   errors are two to three times the bootstrap's (high: 2.2 writer, 1.6 reader). With token-ceiling outcomes counted as 0 for
   the player whose reply was cut: writer max +14.1, reader max +11.0. The matched panels in
   [`evals/effort`](../effort/) give a reader gain at high of about 4 points, not 9.
-- **Top combined ratings at low effort** (arithmetic mean of writer and reader): Claude Fable 5.2 127.2 (95%:
+- **Top PELO at low effort** (PELO, the combined rating, is the arithmetic mean of writer and reader): Claude Fable 5.2 127.2 (95%:
   124.7 to 130.1), Gemini 4 Carbon 122.8, Gemini 4 Argon 119.9, GPT-6.1 Sol 118.8, GPT-6 Astra 117.5.
 - **Reproduction:** restricted to the low grid with no effort terms, the code reproduces `tools/ratings.py`
-  exactly (Fable 5.2 122.10, Carbon 121.27, GPT-6 Astra 119.79, GPT-6.2 Astra 113.23 as sqrt(E D)). Two separately
+  exactly (Fable 5.2 122.10, Carbon 121.27, GPT-6 Astra 119.79, GPT-6.2 Astra 113.23 as the first draft's sqrt(E D), not PELO). Two separately
   written implementations (the orchestrator's and a referee's) agree with `players.csv` to 0.005 on all 254 players.
 
 ### What this shows, and what it does not
@@ -183,7 +183,7 @@ python3 -B evals/ratings/check.py --published DIR    # against another copy of d
 
 The check does not import `tools/global_ratings.py`: it builds the primary fit from the specification with its own
 index arrays and scipy's L-BFGS-B and compares it with `players.csv` (every player with 30 or more graded readings),
-`models.csv` (combined at low and high), `effort_effects.json` (the eight effects), the first draft's four low-grid
+`models.csv` (PELO at low and high), `effort_effects.json` (the eight effects), the first draft's four low-grid
 ratings and `expected.json` (494 comparisons, tolerance 0.05 points). Tested 2026-11-30:
 - on a copy of `games.csv` with one coverage grade changed (game 0, 3 to 0) and one matched-read grade changed
   (game 22193, 3 to 1): 17 mismatches (e.g. Kimi K3.1 Pro writing at low 103.29 to 103.08, Grok 4.7 reading at low
@@ -223,6 +223,8 @@ ratings: 688 of 688 comparisons agree (independent L-BFGS fit; optimizer max gra
 (no row sample for this evaluation: see its README for the files)
 
 ## Known issues that bear on this evaluation
+
+PST-Elo, in these findings, is the first draft's combined rating, sqrt(writer × reader); since A12-F12 the combined rating is PELO, the mean (writer + reader) / 2.
 
 - **A11-F01** (major; stated) Ratings at a requested effort are not capability rankings: at 'low' the GPT-6.2 models did not reason. At requested low effort, 87/90 GPT-6.2 Astra and 88/90 GPT-6.2 Sol writer calls report zero reasoning tokens (GPT-6 Astra 6/90, GPT-6.1 Sol 4/90), on every host including OpenAI's own. What was done: No rating here is compared with an outside index. evals/effort and evals/ratings say a requested effort is a request, not a measured amount of reasoning.
 - **A11-F02** (major; fixed) The high-effort grid is uneven: twelve models wrote only 24-60 of its 90 problems. The dearest writers were never completed in the high grid, while late-joining models wrote all 90 problems. Refitting on the 60 problems GPT-6 Astra wrote halves its combined gap to GPT-6.2 Astra (6.3 to 3.1 points) and removes the reader gap (+3.5 to -1.0). The rating model assumes no model-by-problem interaction, so unequal coverage can move ratings by a few points. What was done: One global model replaces the per-grid fits, with a sensitivity check on the problems every high-grid writer wrote; evals/cross-developer reports the incomplete grid.
