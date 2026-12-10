@@ -220,6 +220,20 @@ def build_studies_and_audit(out: Path) -> dict:
     mm_transcripts = read_jsonl(ROOT / "data/studies/multimedia-exploratory/codex_transcripts.jsonl.gz")
     mm_unsandboxed = sum(1 for r in mm_sessions if r["sandbox_policy"] == "danger-full-access")
     mm_with_title = sum(1 for r in mm_sessions if r["title_in_dir_listing"] == "1")
+    # The site gets each session's record and nothing of its text: the prompts, replies, file lists and
+    # previews in data/studies/multimedia-exploratory/ name local folders and downloaded media.
+    mm_fields = ("session_id", "rollout_date", "is_fork", "in_audit_08", "medium", "subject", "model", "effort",
+                 "sandbox_policy", "evidence_grade", "tool_calls", "web_search_calls", "imagegen_calls",
+                 "title_in_dir_listing", "evidence_flags", "rights_status")
+    mm_tools = {t["session_id"]: t.get("tool_names") or [] for t in mm_transcripts}
+
+    def mm_flags(text):
+        # a flag that lists the files a session opened keeps its kind and drops the file names
+        flags = (f.strip() for f in (text or "").split(";"))
+        return "; ".join(f.split(":", 1)[0] if f.startswith("source_or_downloads_referenced:") else f for f in flags if f)
+
+    mm_site = [dict({k: r.get(k, "") for k in mm_fields}, evidence_flags=mm_flags(r.get("evidence_flags")),
+                    tool_names=mm_tools.get(r["session_id"], [])) for r in mm_sessions]
     sz = write_gz_json(studies_dir / "exploratory_multimedia.json.gz", {
         "evidence_grade": "exploratory_uncontrolled",
         "warning": (
@@ -227,8 +241,7 @@ def build_studies_and_audit(out: Path) -> dict:
             f"{mm_with_title} listed title-bearing filenames; "
             "zero third-party audio/video binaries are shipped (A8-F07). No benchmark rating or headline claim rests on these sessions."
         ),
-        "sessions": mm_sessions,
-        "transcripts": mm_transcripts,
+        "sessions": mm_site,
     })
     manifest["exploratory_multimedia"] = {"file": "studies/exploratory_multimedia.json.gz", "rows": len(mm_sessions), "bytes_gz": sz}
 

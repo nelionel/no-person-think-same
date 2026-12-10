@@ -24,7 +24,7 @@ const PARTS = [
     summary: "Kimi K3.1 Pro read 45 selected messages with reasoning switched off (0 reported reasoning tokens)." },
   { id: "svg-reconstructions", tab: "Drawings and media", title: "Drawings and other media, exploratory", file: "exploratory_multimedia",
     /* The count of sessions is read from core.json (facts.multimedia_sessions), never typed here. */
-    summary: (core) => `Storm SVG drawings, and ${intFmt(core.facts.multimedia_sessions)} scrubbed exploratory audio and video sessions with Codex.` },
+    summary: (core) => `Storm SVG drawings, and the records of ${intFmt(core.facts.multimedia_sessions)} exploratory audio and video sessions with Codex.` },
 ];
 const partHref = (p) => (p.id === PARTS[0].id ? "#findings" : `#findings-${p.id}`);
 
@@ -631,9 +631,8 @@ export async function renderFindings(root, { core, store, route, openZoom }) {
         store.getStormSvgs().catch(() => null),
       ]);
       const sessions = (mmData && mmData.sessions) || [];
-      const transcripts = new Map(((mmData && mmData.transcripts) || []).map((t) => [t.session_id, t]));
       const svgs = (svgData && svgData.svgs) || [];
-      const logLbl = `${intFmt(sessions.length)} scrubbed ${sessions.length === 1 ? "log" : "logs"}`;
+      const logLbl = `${intFmt(sessions.length)} ${sessions.length === 1 ? "session" : "sessions"}`;
       // the records separate the parts of a title and of a caption with a middle dot; the page writes commas
       const commas = (t) => String(t || "").replace(/\s*·\s*/g, ", ");
       const splitTile = (t, i) => {
@@ -670,18 +669,16 @@ export async function renderFindings(root, { core, store, route, openZoom }) {
         ` : ""}
         ${sessions.length ? `
           <div class="card lead">
-            <h3>Scrubbed exploratory audio/video Codex sessions (${intFmt(sessions.length)})</h3>
-            <p>Every row is marked <code>exploratory_uncontrolled</code>. Zero third-party audio/video binaries are distributed. Open a session to read its scrubbed record.</p>
+            <h3>Exploratory audio and video sessions with Codex (${intFmt(sessions.length)})</h3>
+            <p>Every row is marked <code>exploratory_uncontrolled</code>. No third-party audio or video is distributed, and the sessions' prompts and replies are not shown. Open a session to see its record.</p>
             <div class="stack">
               ${sessions.map((s) => {
-                const tr = transcripts.get(s.session_id);
                 return `<details class="more">
                   <summary>${esc(s.subject || "No subject recorded")}${s.medium ? `, ${esc(s.medium)}` : ""}, ${esc(s.model ? prettyModelName(s.model, core) : "model not recorded")}</summary>
                   <div class="body">
                     <p>Session <code>${esc(s.session_id)}</code>, ${intFmt(s.tool_calls || 0)} tool calls, dated ${esc(s.rollout_date || "–")}. Sandbox: <code>${esc(s.sandbox_policy || "–")}</code>. Rights: <code>${esc(s.rights_status || "–")}</code>.</p>
                     ${s.evidence_flags ? `<p><b>Evidence flags:</b> ${esc(s.evidence_flags)}</p>` : ""}
-                    ${tr && tr.tool_names && tr.tool_names.length ? `<p><b>Tools called:</b> ${esc(tr.tool_names.join(", "))}</p>` : ""}
-                    ${tr && tr.user_turns && tr.user_turns.length ? `<details class="more"><summary>Scrubbed user turns (${tr.user_turns.length})</summary><div class="body">${tr.user_turns.map((turn, ti) => `<div class="d-turn"><h4>Turn ${ti + 1} of ${tr.user_turns.length}</h4><div class="trace-pre">${D.foldTextHtml ? D.foldTextHtml(turn, { limit: 120 }) : esc(turn)}</div></div>`).join("")}</div></details>` : ""}
+                    ${s.tool_names && s.tool_names.length ? `<p><b>Tools called:</b> ${esc(s.tool_names.join(", "))}</p>` : ""}
                   </div>
                 </details>`;
               }).join("")}

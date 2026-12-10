@@ -287,7 +287,7 @@ no `score`, as in `games.csv`.
 | `balanced-20261202/runs.json` | the run folders behind them | |
 | `balanced-20261202/length-20261201/` | the four OpenAI flagships writing at a fixed length (1 December 2026); in no rating | see its `README.md` |
 | `new-secrets-20261202/` | Test B: 24 fresh random secrets (N01-N24), 4 OpenAI writers x 2 efforts x 2 word lists x 4 readers (1,536/1,536 graded); separate from the 45-secret rating | 1,536 |
-| `multimedia-exploratory/` | archived scrubbed Codex Desktop sessions for exploratory video, audio, and portrait reconstructions (labelled `exploratory_uncontrolled`; zero third-party binaries) | 52 |
+| `multimedia-exploratory/` | archived Codex Desktop sessions for exploratory video, audio, and portrait reconstructions (labelled `exploratory_uncontrolled`; zero third-party binaries) | 52 |
 
 ### `studies/erasure/reads.jsonl`
 
@@ -811,7 +811,7 @@ Index of 52 exploratory Codex Desktop reconstruction sessions (video, audio, por
 
 ### `studies/multimedia-exploratory/codex_transcripts.jsonl.gz`
 
-Scrubbed user and assistant text excerpts (capped at 1,000 characters per turn, up to 12 turns per role; local paths, emails and base64 blobs scrubbed) for the 52 archived exploratory sessions.
+Scrubbed user and assistant text excerpts (capped at 1,000 characters per turn, up to 12 turns per role; home-folder paths shortened to `~`; e-mail addresses, private links and base64 blobs removed; folder paths and media file names remain) for the 52 archived exploratory sessions.
 
 | Column | Meaning |
 |---|---|

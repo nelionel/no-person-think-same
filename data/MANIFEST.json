@@ -2,8 +2,8 @@
  "what": "Every file under data/ with its sha256 and size. Written by tools/build_manifest.py.",
  "files": {
   "data/README.md": {
-   "sha256": "cdcfbddeb4ef37b215b8c1f4f9c0fabe63dbb9f3aa721c25c97bf3976f7bd890",
-   "bytes": 54086
+   "sha256": "2feb60b0b321711be21ef60aa24d3fd56b880017998103ff8588c1316172a2c1",
+   "bytes": 54166
   },
   "data/analysis/global/README.md": {
    "sha256": "1b8641fcc158a1e4697e65fc7555516432ec570ea55125056745b8ee0a24da15",
@@ -186,8 +186,8 @@
    "bytes": 483422
   },
   "data/studies/multimedia-exploratory/README.md": {
-   "sha256": "d86d0984b96b802b4d73a6892156dbb6c5da729593d3cfc1baae407ce12dc86e",
-   "bytes": 2009
+   "sha256": "b84e15a41b9dab3a3da3b3a4202d0856bfb1726e681f48e3e164f55c9625e809",
+   "bytes": 2113
   },
   "data/studies/multimedia-exploratory/codex_sessions.csv": {
    "sha256": "3d47682b11e4c0db74513c933af0f479c113b2dfbc93f3886bfbdbb2585642ee",
@@ -262,5 +262,5 @@
    "bytes": 5028533
   }
  },
- "total_bytes": 115465270
+ "total_bytes": 115465454
 }

@@ -11,8 +11,8 @@ secret.
 
 A picked example, from the start of the video on the website: of the 25-word Gen-Z messages for statements, models from another developer read {{FigGenzBase}} in full.
 
-**Play it:** the website, https://universal-semantic-tunneling.github.io (source in [`site/`](site/)), lets you guess
-a secret, write for a model, or watch two models.
+**Play it:** the website, https://nelionel.github.io/ust (source in [`site/`](site/)), lets you guess
+a secret, or write a message for models to read (with your own API key).
 **Check it:** `python3 -B tools/check_all.py` recomputes every number below from the data.
 
 ## What the data show
@@ -28,10 +28,9 @@ a secret, write for a model, or watch two models.
    developers recovered a whole statement in {{LenBearLongHits}} of {{LenBearLongN}} readings of messages longer than 250 words. With a list of
    five words: {{LenFiveLongHits}} of {{LenFiveLongN}}.
 
-**No person has been tested.** Nothing here supports a claim about what people can or cannot read. The
-instrument exists: the site serves a fixed sample of messages first and saves a visitor's answers, and
-[`evals/humans`](evals/humans/) scores them against the models on the same messages. Nothing has been run, and
-a web page cannot enforce test conditions.
+**No person has been tested.** Nothing here supports a claim about what people can or cannot read. A
+protocol and a scorer for answer files are in [`evals/humans`](evals/humans/). The site does not collect answers,
+nobody has taken part, and a web page cannot enforce test conditions.
 
 ## The rating: PELO
 

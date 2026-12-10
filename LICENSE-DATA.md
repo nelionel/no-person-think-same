@@ -25,4 +25,5 @@ website's code under `site/`) is under the MIT licence: see [LICENSE](LICENSE).
 - The replies in `data/` were written by the models of several providers, through their paid services. They are
   published as they were received, for research.
 - The source film, song and other third-party media used in exploratory studies are not in this repository.
-  Only numbers derived from them appear here.
+  What appears here about them is numbers, file names, and the text of the exploratory sessions that used them
+  (`data/studies/multimedia-exploratory/`, `audit/08-multimedia/`).
